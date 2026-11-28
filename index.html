@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: one narrow reading column; each interest is a heading, a few lines, and an expander. */
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --fg: #1b1f27;
+    --muted: #5f6675;
+    --line: #e2e5eb;
+    --live: #c62828;
+    --win: #1d7a46;
+    --loss: #b3261e;
+    --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b;
+      --surface: #1a1e26;
+      --fg: #e8eaef;
+      --muted: #9aa1af;
+      --line: #2b313c;
+      --live: #ff6b6b;
+      --win: #5cc98a;
+      --loss: #ff8a80;
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 15px/1.5 var(--font-body);
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
+  /* Sections sit side by side and wrap to fewer columns (down to one) as the window narrows. */
+  #teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px 40px; align-items: start; }
+  section.team { min-width: 0; }
+
+  .page-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .page-head h1 {
+    font: 700 2.25rem/1 var(--font-display);
+    letter-spacing: 0.01em;
+    margin: 0;
+  }
+  .updated { color: var(--muted); font-size: 0.8125rem; }
+  .updated button {
+    font: inherit; color: inherit; background: none; border: 1px solid var(--line);
+    border-radius: 6px; padding: 2px 8px; margin-left: 6px; cursor: pointer;
+  }
+  .updated button:hover { color: var(--fg); }
+
+  section.team { display: flex; flex-direction: column; gap: 10px; }
+  .team-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; border-bottom: 3px solid var(--team, var(--fg)); padding-bottom: 6px; }
+  .team-head h2 {
+    font: 700 1.6rem/1.1 var(--font-display);
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .team-head h2 a { color: inherit; text-decoration: none; }
+  .team-head h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .record {
+    font: 700 1.35rem/1 var(--font-display);
+    font-variant-numeric: tabular-nums;
+  }
+  .standing { color: var(--muted); font-size: 0.8125rem; }
+
+  ul.games { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  ul.games li {
+    display: grid;
+    grid-template-columns: 9.25rem 1fr auto;
+    gap: 4px 14px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+  ul.games li:last-child { border-bottom: 0; }
+  .when { font-variant-numeric: tabular-nums; font-weight: 500; }
+  .when .time { display: block; color: var(--muted); font-weight: 400; font-size: 0.8125rem; }
+  .opp { min-width: 0; }
+  .opp a { color: inherit; text-decoration: none; }
+  .opp a:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .opp .rank { color: var(--muted); font-size: 0.75rem; margin-right: 2px; }
+  .tv { color: var(--muted); font-size: 0.75rem; text-align: right; white-space: nowrap; }
+  .result { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.875rem; text-align: right; white-space: nowrap; }
+  .result.W { color: var(--win); }
+  .result.L { color: var(--loss); }
+  .result.live { color: var(--live); }
+  .result .time { display: block; color: var(--muted); font-weight: 400; font-size: 0.75rem; }
+  .note { color: var(--muted); font-size: 0.875rem; margin: 0; }
+  .err { color: var(--loss); font-size: 0.875rem; margin: 0; }
+
+  details { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  summary {
+    cursor: pointer; padding: 8px 12px; font-size: 0.8125rem; font-weight: 600;
+    letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted);
+    list-style: none; display: flex; justify-content: space-between; align-items: center;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 1.1rem; line-height: 1; }
+  details[open] summary::after { content: "–"; }
+  summary:hover { color: var(--fg); }
+  summary:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--team, var(--fg)); outline-offset: 2px; }
+  details ul.games { position: relative; padding: 0 12px 8px; max-height: 420px; overflow-y: auto; }
+  details ul.games li.past .when, details ul.games li.past .opp { color: var(--muted); }
+  details ul.games li.next { font-weight: 600; }
+
+  @media (max-width: 480px) {
+    ul.games li { grid-template-columns: 7.25rem 1fr auto; gap: 2px 10px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="page-head">
+    <h1>My Dashboard</h1>
+    <span class="updated"><span id="updated">Loading…</span><button id="refresh" type="button">Refresh</button></span>
+  </header>
+  <div id="teams"></div>
+</main>
+
+<script>
+// ---- Add or remove teams here. `path` is the ESPN API sport/league; `id` is ESPN's team id. ----
+const TEAMS = [
+  { title: "Kansas Jayhawks Men's Basketball", path: "basketball/mens-college-basketball", id: "2305", color: "#0051ba" },
+  { title: "Kansas City Chiefs", path: "football/nfl", id: "kc", color: "#e31837" },
+  { title: "Los Angeles Dodgers", path: "baseball/mlb", id: "lad", color: "#005a9c" },
+];
+
+const TZ = "America/Los_Angeles";
+const fmtDay  = new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", month: "short", day: "numeric" });
+const fmtDayET = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric" });
+const fmtYear =new Intl.DateTimeFormat("en-US", { timeZone: TZ, year: "numeric" });
+const fmtTime = new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+
+async function getJSON(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+async function loadTeam(t) {
+  const base = `https://site.api.espn.com/apis/site/v2/sports/${t.path}/teams/${t.id}/schedule`;
+  // Regular season always; postseason when it exists (empty otherwise).
+  const [reg, post] = await Promise.all([
+    getJSON(base),
+    getJSON(base + "?seasontype=3").catch(() => null),
+  ]);
+  const seen = new Set();
+  const events = [...(reg.events || []), ...((post && post.events) || [])]
+    .filter(e => !seen.has(e.id) && seen.add(e.id))
+    .sort((a, b) => new Date(a.date) - new Date(b.date));
+
+  // The schedule feed leaves scores blank while a game is in progress; fill them from the game summary.
+  await Promise.all(events.filter(e => e.competitions[0].status.type.state === "in").map(async e => {
+    try {
+      const s = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${t.path}/summary?event=${e.id}`);
+      const live = s.header.competitions[0];
+      const c = e.competitions[0];
+      c.status = live.status;
+      c.competitors.forEach(x => {
+        const m = live.competitors.find(y => y.team.id === x.team.id);
+        if (m) x.score = m.score;
+      });
+    } catch (_) { /* keep schedule data */ }
+  }));
+  return { team: reg.team, season: reg.season, events };
+}
+
+function parseGame(e, teamId) {
+  const c = e.competitions[0];
+  const us = c.competitors.find(x => x.team.id === teamId) || c.competitors[0];
+  const them = c.competitors.find(x => x !== us);
+  const state = c.status.type.state; // pre | in | post
+  const score = x => (x.score && typeof x.score === "object") ? x.score.displayValue : x.score;
+  const rank = them.curatedRank && them.curatedRank.current && them.curatedRank.current <= 25 ? them.curatedRank.current : null;
+  const tv = (c.broadcasts || []).map(b => b.media && b.media.shortName).filter(Boolean);
+  const link = (e.links || []).find(l => l.href && l.href.startsWith("https://"));
+  return {
+    date: new Date(e.date),
+    timeValid: e.timeValid !== false,
+    state,
+    detail: c.status.type.shortDetail || c.status.type.detail || "",
+    canceled: /postpon|cancel/i.test(c.status.type.name || ""),
+    prefix: c.neutralSite ? "vs" : (us.homeAway === "home" ? "vs" : "at"),
+    opponent: them.team.shortDisplayName || them.team.displayName,
+    rank,
+    tv: [...new Set(tv)].join(", "),
+    href: link ? link.href : null,
+    us: score(us), them: score(them),
+    won: us.winner === true, lost: them.winner === true,
+    postseason: e.seasonType && e.seasonType.type === 3,
+  };
+}
+
+function gameRow(g, opts = {}) {
+  const li = el("li");
+  if (g.state === "post") li.classList.add("past");
+  if (opts.next) li.classList.add("next");
+
+  const when = el("span", "when");
+  const showYear = fmtYear.format(g.date) !== fmtYear.format(new Date());
+  // ESPN stores games with no set time as midnight Eastern, so read the date in Eastern for those.
+  const day = g.timeValid ? fmtDay.format(g.date) : fmtDayET.format(g.date);
+  when.append(day + (showYear ? ", " + fmtYear.format(g.date) : ""));
+  if (g.state !== "post") when.append(el("span", "time", g.timeValid ? fmtTime.format(g.date) : "Time TBD"));
+  li.append(when);
+
+  const opp = el("span", "opp");
+  const label = el(g.href ? "a" : "span");
+  if (g.href) { label.href = g.href; label.target = "_blank"; label.rel = "noopener"; }
+  label.append(g.prefix + " ");
+  if (g.rank) label.append(el("span", "rank", "#" + g.rank));
+  label.append(g.opponent);
+  opp.append(label);
+  li.append(opp);
+
+  let right;
+  if (g.state === "in") {
+    right = el("span", "result live", g.us != null ? `LIVE ${g.us}–${g.them}` : "LIVE");
+    if (g.detail) right.append(el("span", "time", g.detail));
+  } else if (g.state === "post" && g.us != null && !g.canceled) {
+    const wl = g.won ? "W" : g.lost ? "L" : "T";
+    right = el("span", "result " + wl, `${wl} ${g.us}–${g.them}`);
+  } else if (g.canceled) {
+    right = el("span", "tv", g.detail);
+  } else {
+    right = el("span", "tv", g.tv);
+  }
+  li.append(right);
+  return li;
+}
+
+function renderTeam(t, data) {
+  const sec = el("section", "team");
+  sec.style.setProperty("--team", t.color);
+
+  const head = el("div", "team-head");
+  const h2 = el("h2");
+  const a = el("a", null, t.title);
+  a.href = (data && data.team.clubhouse) || "#"; a.target = "_blank"; a.rel = "noopener";
+  h2.append(a);
+  head.append(h2);
+  sec.append(head);
+
+  if (!data) { sec.append(el("p", "err", "Couldn't load this schedule. Check your connection and press Refresh.")); return sec; }
+
+  const { team, season, events } = data;
+  if (team.recordSummary) head.append(el("span", "record", team.recordSummary));
+  const sub = [];
+  if (season && /off season/i.test(season.name || "")) sub.push(`${season.displayName} final record`);
+  if (team.standingSummary) sub.push(team.standingSummary);
+  if (sub.length) head.append(el("span", "standing", sub.join(" · ")));
+
+  const games = events.map(e => parseGame(e, team.id));
+  const upcoming = games.filter(g => g.state !== "post");
+  const nextIdx = games.findIndex(g => g.state !== "post");
+
+  const ul = el("ul", "games");
+  upcoming.slice(0, 3).forEach(g => ul.append(gameRow(g)));
+  if (upcoming.length) sec.append(ul);
+  else sec.append(el("p", "note", "No upcoming games on the schedule yet."));
+
+  if (games.length) {
+    const det = el("details");
+    const sum = el("summary", null, `Full schedule (${games.length} games)`);
+    det.append(sum);
+    const all = el("ul", "games");
+    games.forEach((g, i) => all.append(gameRow(g, { next: i === nextIdx })));
+    det.append(all);
+    // Scroll the long list so the next game is in view when opened.
+    det.addEventListener("toggle", () => {
+      if (det.open && nextIdx > 2) all.scrollTop = all.children[nextIdx - 1].offsetTop;
+    }, { once: true });
+    sec.append(det);
+  }
+  return sec;
+}
+
+async function load() {
+  const root = document.getElementById("teams");
+  const stamp = document.getElementById("updated");
+  stamp.textContent = "Loading…";
+  // Remember which full schedules were open (and where they were scrolled) so Refresh doesn't close them.
+  const prev = [...root.querySelectorAll("section.team")].map(s => {
+    const d = s.querySelector("details");
+    return d && d.open ? d.querySelector("ul").scrollTop : null;
+  });
+  const results = await Promise.all(TEAMS.map(t => loadTeam(t).catch(() => null)));
+  root.replaceChildren(...TEAMS.map((t, i) => renderTeam(t, results[i])));
+  root.querySelectorAll("section.team").forEach((s, i) => {
+    const d = s.querySelector("details");
+    if (d && prev[i] != null) {
+      d.open = true;
+      setTimeout(() => { d.querySelector("ul").scrollTop = prev[i]; }, 50); // after the open-toggle handler
+    }
+  });
+  stamp.textContent = "Updated " + fmtTime.format(new Date());
+}
+
+document.getElementById("refresh").addEventListener("click", load);
+load();
+</script>
+</body>
+</html>
