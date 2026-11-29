@@ -1,7 +1,7 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-11-29T21:50:34+00:00",
- "last_attempt_at": "2026-11-29T21:50:34+00:00",
+ "fetched_at": "2026-11-29T21:57:27+00:00",
+ "last_attempt_at": "2026-11-29T21:57:27+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -1366,29 +1366,29 @@
   "clubs": {
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-11-29T21:50:34+00:00",
-    "last_ok": "2026-11-29T21:50:34+00:00",
+    "checked": "2026-11-29T21:57:27+00:00",
+    "last_ok": "2026-11-29T21:57:27+00:00",
     "shows": 25,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": false,
-    "checked": "2026-11-29T21:50:34+00:00",
-    "last_ok": "2026-11-29T21:45:48+00:00",
+    "ok": true,
+    "checked": "2026-11-29T21:57:28+00:00",
+    "last_ok": "2026-11-29T21:57:28+00:00",
     "shows": 3,
-    "error": "ValueError: no shows found on the page; its layout may have changed"
+    "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-11-29T21:50:34+00:00",
-    "last_ok": "2026-11-29T21:50:34+00:00",
+    "checked": "2026-11-29T21:57:28+00:00",
+    "last_ok": "2026-11-29T21:57:28+00:00",
     "shows": 21,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-11-29T21:50:34+00:00",
-    "last_ok": "2026-11-29T21:50:34+00:00",
+    "checked": "2026-11-29T21:57:28+00:00",
+    "last_ok": "2026-11-29T21:57:28+00:00",
     "shows": 64,
     "error": null
    }

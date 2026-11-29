@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-11-29T21:50:35+00:00",
- "last_attempt_at": "2026-11-29T21:50:35+00:00",
+ "fetched_at": "2026-11-29T21:57:29+00:00",
+ "last_attempt_at": "2026-11-29T21:57:29+00:00",
  "error": null,
  "data": {
   "events": [
@@ -4549,36 +4549,6 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17441090",
-    "type": "Concert",
-    "title": "Gibby Haynes",
-    "start": "2027-03-02T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Glass House",
-    "venue_id": "jambase:62412",
-    "city": "Pomona",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Gibby Haynes"
-    ],
-    "performer_ids": [
-     "jambase:9597545"
-    ],
-    "headliner_ids": [
-     "jambase:9597545"
-    ],
-    "link": "https://www.jambase.com/show/gibby-haynes-the-glass-house-20270302",
-    "why": "artist",
-    "tracked": [
-     "Gibby Haynes"
-    ],
-    "at_followed_venue": false,
-    "anywhere": false
-   },
-   {
     "id": "jambase:17269590",
     "type": "Concert",
     "title": "Daniel Donato",
@@ -4640,14 +4610,14 @@
    }
   ],
   "quota": {
-   "used_before_run": 147,
-   "calls_this_run": 10,
+   "used_before_run": 157,
+   "calls_this_run": 7,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-11-29T21:50:49+00:00"
+   "checked_at": "2026-11-29T21:57:37+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"
@@ -4658,6 +4628,7 @@
   ],
   "dropped_cities": {
    "San Francisco": 11,
+   "Pomona": 1,
    "Felton": 1,
    "Del Mar": 1,
    "Solana Beach": 1,
