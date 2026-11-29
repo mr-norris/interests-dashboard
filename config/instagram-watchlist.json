@@ -124,6 +124,25 @@
       "source_basis": "Dashboard music and comedy venue."
     },
     {
+      "username": "nicos.wines",
+      "name": "Nico Wines + Baby Battista",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "comedy",
+        "date_night"
+      ],
+      "priority": "core",
+      "area": "Atwater Village",
+      "check_for": [
+        "music nights",
+        "comedy shows",
+        "wine events",
+        "schedule changes"
+      ],
+      "source_basis": "Verified 2026-11-29 from Instagram profile identifying the Nico bottle shop and Baby Battista bar in Atwater Village; official site homepage and events views checked did not show an Instagram link."
+    },
+    {
       "username": "justineswinebar",
       "name": "Justine Wine Bar",
       "section": "live_music",
@@ -975,14 +994,5 @@
       "source_basis": "Bio lists 2115 Sunset Blvd, Los Angeles."
     }
   ],
-  "needs_handle_verification": [
-    {
-      "name": "Nico",
-      "dashboard_sections": [
-        "live_music",
-        "comedy"
-      ],
-      "note": "Dashboard venue in Atwater Village; Instagram search did not verify a handle on 2026-11-29, and the official events page check is still pending."
-    }
-  ]
+  "needs_handle_verification": []
 }
