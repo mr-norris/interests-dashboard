@@ -169,6 +169,94 @@ function renderWeather(file) {
   tile.append(detail);
 }
 
+// ---------- Word of the day ----------
+
+const REGISTER_LABEL = { everyday: "everyday", colloquial: "colloquial", vulgar: "vulgar" };
+
+// The entry for today's date in Los Angeles, else the latest one before it.
+function forToday(list) {
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date()); // YYYY-MM-DD
+  const past = (list || []).filter((x) => x.date <= today);
+  return past.find((x) => x.date === today) || past[past.length - 1] || null;
+}
+
+function wordHead(lang, word, pos, register) {
+  const head = el("span", "wd-word");
+  head.append(el("span", "lang", lang), word, " ");
+  if (pos) head.append(el("span", "wd-pos", pos));
+  if (register && register !== "everyday") head.append(el("span", "wd-reg " + register, REGISTER_LABEL[register] || register));
+  return head;
+}
+
+function renderWord(file) {
+  const tile = document.getElementById("word-tile");
+  const summary = el("summary");
+  summary.append(el("span", "tile-label", "Word of the day"));
+  const body = el("span", "tile-body");
+  summary.append(body);
+  const detail = el("div", "tile-detail");
+  tile.replaceChildren(summary, detail);
+
+  const d = file.data;
+  if (!d) {
+    body.append(failureNote(file) || el("span", "note", "No words yet."));
+    return;
+  }
+  const en = forToday(d.english);
+  const es = forToday(d.spanish);
+
+  // Collapsed: each word with a one-line meaning.
+  if (en) {
+    const b = el("span", "wd");
+    b.append(wordHead("EN", en.word, en.pos), el("span", "wd-line", en.definition || ""));
+    body.append(b);
+  } else {
+    body.append(el("span", "note", "English word unavailable."));
+  }
+  if (es) {
+    const b = el("span", "wd");
+    b.append(wordHead("ES", es.word, es.pos, es.register), el("span", "wd-line", es.gloss_en));
+    body.append(b);
+  }
+  const fail = failureNote(file);
+  if (fail) body.append(fail);
+
+  // Expanded: the Spanish meaning and example, and more English senses.
+  if (es) {
+    const block = el("div", "mx-block");
+    block.append(el("h4", null, "Español de México"));
+    block.append(wordHead("ES", es.word, es.pos, es.register));
+    block.append(el("p", "mx-text", es.meaning_es));
+    const ex = el("p", "mx-text");
+    ex.append(el("i", null, es.example));
+    block.append(ex, el("span", "meta", `English: ${es.gloss_en}`));
+    const links = el("span", "links");
+    links.append(safeLink(es.dem_link, "DEM (El Colegio de México)"), safeLink(es.rae_link, "RAE"));
+    block.append(links);
+    detail.append(block);
+  }
+  if (en) {
+    const block = el("div", "mx-block");
+    block.append(el("h4", null, "English"));
+    block.append(wordHead("EN", en.word, en.pos));
+    const senses = en.senses && en.senses.length ? en.senses : [en.definition].filter(Boolean);
+    if (senses.length > 1) {
+      const ol = el("ol", "mx-text");
+      ol.style.paddingLeft = "1.2rem";
+      ol.style.margin = "0";
+      for (const s of senses) ol.append(el("li", null, s));
+      block.append(ol);
+    } else if (senses.length) block.append(el("p", "mx-text", senses[0]));
+    block.append(safeLink(en.link, "Full entry on Wiktionary"));
+    detail.append(block);
+  } else if (d.english_error) {
+    detail.append(el("p", "note", "The English word couldn't be loaded on the last update."));
+  }
+  const note = el("p", "wx-extra");
+  note.append(el("span", null, "The Spanish word list was drafted by an AI and may contain errors."));
+  detail.append(note);
+}
+
 // ---------- Marine tiles (sailing, surfing): measurements only, no verdicts ----------
 
 const DASH = "–";
@@ -563,6 +651,8 @@ loadData("weather").then(renderWeather).catch((e) => {
   const body = document.querySelector("#weather-tile .tile-body");
   showLoadError(body, e);
 });
+loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
+
 // The marine zone file is shared by both marine tiles; a missing zone file doesn't block them.
 const zonePromise = loadData("marine_zone").catch((e) => { console.error(e); return null; });
 for (const [name, id, render] of [["sailing", "sailing-tile", renderSailing], ["surfing", "surf-tile", renderSurfing]]) {

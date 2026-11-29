@@ -18,11 +18,12 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Marine zone forecast and alerts (shared) | `marine_zone.py` (NWS, zone PZZ655) | `config/marine.json` | Hourly |
 | San Pedro sailing tile | `sailing.py` (NDBC, Open-Meteo, CO-OPS tides) | `config/marine.json` | Hourly |
 | County Line surf tile | `surfing.py` (Open-Meteo Marine, NDBC, CO-OPS tides) | `config/marine.json` | Hourly |
+| Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
 
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather marine_zone sailing surfing sports; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather marine_zone sailing surfing sports word_of_day; do python3 $f.py; done && cd ..
 ```
 
 ```bash
@@ -34,10 +35,11 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 ## Workflows
 
 - `hourly.yml`: runs at 17 minutes past each hour, or by hand from the Actions tab.
+- `daily.yml`: runs at 08:23 UTC (just after midnight in Los Angeles), or by hand.
 - `deploy.yml`: publishes the site. It runs on pushes to `main`, by hand, and at the end of each fetch run.
 
 GitHub turns off scheduled workflows in a public repo after 60 days with no activity. If the data stops updating, check the Actions tab and re-enable the workflow.
 
 ## Credits
 
-Weather and marine forecasts by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts and the marine zone forecast from the National Weather Service. Buoy observations from NOAA NDBC; tide predictions from NOAA CO-OPS. Schedules from ESPN.
+Weather and marine forecasts by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts and the marine zone forecast from the National Weather Service. Buoy observations from NOAA NDBC; tide predictions from NOAA CO-OPS. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN.

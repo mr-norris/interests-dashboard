@@ -1,0 +1,225 @@
+{
+ "source": "word_of_day",
+ "fetched_at": "2026-11-29T01:09:33+00:00",
+ "last_attempt_at": "2026-11-29T01:09:33+00:00",
+ "error": null,
+ "data": {
+  "english": [
+   {
+    "date": "2026-11-20",
+    "word": "adiaphoron",
+    "pos": "noun",
+    "definition": "A matter which is neither inherently good nor bad; an indifferent matter.",
+    "senses": [
+     "A matter which is neither inherently good nor bad; an indifferent matter."
+    ],
+    "link": "https://en.wiktionary.org/wiki/adiaphoron#English"
+   },
+   {
+    "date": "2026-11-21",
+    "word": "culch",
+    "pos": "noun",
+    "definition": "(uncountable) Debris, rubbish, trash.",
+    "senses": [
+     "(uncountable) Debris, rubbish, trash.",
+     "(figurative)",
+     "(transitive)"
+    ],
+    "link": "https://en.wiktionary.org/wiki/culch#English"
+   },
+   {
+    "date": "2026-11-22",
+    "word": "plinky-plonky",
+    "pos": "adjective",
+    "definition": "Especially of a musical instrument such as a piano: making sharp, tinny sounds; plinky.",
+    "senses": [
+     "Especially of a musical instrument such as a piano: making sharp, tinny sounds; plinky.",
+     "Having a simple, repetitive, percussive melody.",
+     "(chiefly music, informal) Used to represent a series of sharp, tinny sounds, especially those made by a musical instrument such as a piano: plinkety."
+    ],
+    "link": "https://en.wiktionary.org/wiki/plinky-plonky#English"
+   },
+   {
+    "date": "2026-11-23",
+    "word": "interplay",
+    "pos": "noun",
+    "definition": "(uncountable) Mutual or reciprocal interaction between people or things; (countable) an instance of this.",
+    "senses": [
+     "(uncountable) Mutual or reciprocal interaction between people or things; (countable) an instance of this.",
+     "(intransitive) Of two or more people or things: to mutually or reciprocally interact."
+    ],
+    "link": "https://en.wiktionary.org/wiki/interplay#English"
+   },
+   {
+    "date": "2026-11-24",
+    "word": "transfect",
+    "pos": "verb",
+    "definition": "To introduce into (a eukaryotic cell) foreign material, especially a nucleic acid such as deoxyribonucleic acid (DNA) or ribonucleic acid (RNA), originally using a virus and thus causing infection of the cell, and now also through artificial methods to incorporate the nucleic acid into the cell genome.",
+    "senses": [
+     "To introduce into (a eukaryotic cell) foreign material, especially a nucleic acid such as deoxyribonucleic acid (DNA) or ribonucleic acid (RNA), originally using a virus and thus causing infection of the cell, and now also through artificial methods to incorporate the nucleic acid into the cell genome.",
+     "To introduce (foreign material, especially a nucleic acid, or genetic material) into a eukaryotic cell."
+    ],
+    "link": "https://en.wiktionary.org/wiki/transfect#English"
+   },
+   {
+    "date": "2026-11-25",
+    "word": "itinerant",
+    "pos": "adjective",
+    "definition": "Habitually travelling from place to place.",
+    "senses": [
+     "Habitually travelling from place to place.",
+     "(figurative)",
+     "One who habitually travels from place to place."
+    ],
+    "link": "https://en.wiktionary.org/wiki/itinerant#English"
+   },
+   {
+    "date": "2026-11-26",
+    "word": "pumpkin chunkin'",
+    "pos": "noun",
+    "definition": "(originally and chiefly US, informal) The informal sport of hurling a pumpkin as far as possible by mechanical means.",
+    "senses": [
+     "(originally and chiefly US, informal) The informal sport of hurling a pumpkin as far as possible by mechanical means."
+    ],
+    "link": "https://en.wiktionary.org/wiki/pumpkin_chunkin%27#English"
+   },
+   {
+    "date": "2026-11-27",
+    "word": "Lancashire hotpot",
+    "pos": "noun",
+    "definition": "(uncountable) A stew of lamb or mutton and onions topped with sliced potatoes baked in a pot; (countable) a dish of this.",
+    "senses": [
+     "(uncountable) A stew of lamb or mutton and onions topped with sliced potatoes baked in a pot; (countable) a dish of this."
+    ],
+    "link": "https://en.wiktionary.org/wiki/Lancashire_hotpot#English"
+   },
+   {
+    "date": "2026-11-28",
+    "word": "birl",
+    "pos": "verb",
+    "definition": "(transitive) To cause (something) to rotate quickly; to spin.",
+    "senses": [
+     "(transitive) To cause (something) to rotate quickly; to spin.",
+     "(intransitive) To rotate quickly, especially with a whirring sound; to spin, to whirl.",
+     "(originally Scotland, music) In bagpipe playing: a grace note played by quickly alternating between a low-A and low-G several times, producing a low rippling sound; also, in fiddle playing: three repeated notes played quickly to produce a rippling sound. [...]"
+    ],
+    "link": "https://en.wiktionary.org/wiki/birl#English"
+   },
+   {
+    "date": "2026-11-29",
+    "word": "exodist",
+    "pos": "noun",
+    "definition": "A member of an exodus (“a sudden departure of a large number of people”); specifically (biblical), a Hebrew slave who departed from Egypt under the leadership of Moses.",
+    "senses": [
+     "A member of an exodus (“a sudden departure of a large number of people”); specifically (biblical), a Hebrew slave who departed from Egypt under the leadership of Moses.",
+     "(by extension) One who leaves a place to settle in another; one who emigrates; an emigrant, an émigré."
+    ],
+    "link": "https://en.wiktionary.org/wiki/exodist#English"
+   }
+  ],
+  "english_error": null,
+  "spanish": [
+   {
+    "date": "2026-11-27",
+    "word": "elote",
+    "pos": "sustantivo",
+    "meaning_es": "Mazorca tierna de maíz.",
+    "gloss_en": "ear of corn",
+    "example": "Compramos un elote con mayonesa, queso y chile.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/elote",
+    "rae_link": "https://dle.rae.es/elote"
+   },
+   {
+    "date": "2026-11-28",
+    "word": "dar lata",
+    "pos": "locución verbal",
+    "meaning_es": "Molestar, causar problemas.",
+    "gloss_en": "to be a pain",
+    "example": "Los niños dieron mucha lata en el viaje.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/lata",
+    "rae_link": "https://dle.rae.es/lata"
+   },
+   {
+    "date": "2026-11-29",
+    "word": "varo",
+    "pos": "sustantivo",
+    "meaning_es": "Peso; dinero.",
+    "gloss_en": "buck; money",
+    "example": "¿Me prestas cien varos?",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/varo",
+    "rae_link": "https://dle.rae.es/varo"
+   },
+   {
+    "date": "2026-11-30",
+    "word": "agüitarse",
+    "pos": "verbo",
+    "meaning_es": "Entristecerse o desanimarse.",
+    "gloss_en": "to get bummed out",
+    "example": "No te agüites, ya habrá otro concierto.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/ag%C3%BCitarse",
+    "rae_link": "https://dle.rae.es/ag%C3%BCitarse"
+   },
+   {
+    "date": "2026-12-01",
+    "word": "consentido",
+    "pos": "adjetivo, sustantivo",
+    "meaning_es": "Mimado; persona favorita.",
+    "gloss_en": "pampered; favorite",
+    "example": "Es la consentida de su abuelo.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/consentido",
+    "rae_link": "https://dle.rae.es/consentido"
+   },
+   {
+    "date": "2026-12-02",
+    "word": "amolado",
+    "pos": "adjetivo",
+    "meaning_es": "Fastidiado, en mala situación.",
+    "gloss_en": "in a bad way, broke",
+    "example": "Ando amolado de dinero.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/amolar",
+    "rae_link": "https://dle.rae.es/amolar"
+   },
+   {
+    "date": "2026-12-03",
+    "word": "chido",
+    "pos": "adjetivo",
+    "meaning_es": "Bonito, bueno o agradable.",
+    "gloss_en": "cool",
+    "example": "¡Qué chido está tu cuarto!",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/chido",
+    "rae_link": "https://dle.rae.es/chido"
+   },
+   {
+    "date": "2026-12-04",
+    "word": "chapulín",
+    "pos": "sustantivo",
+    "meaning_es": "Saltamontes.",
+    "gloss_en": "grasshopper",
+    "example": "En Oaxaca comimos chapulines con limón.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/chapul%C3%ADn",
+    "rae_link": "https://dle.rae.es/chapul%C3%ADn"
+   },
+   {
+    "date": "2026-12-05",
+    "word": "¿qué onda?",
+    "pos": "locución",
+    "meaning_es": "Saludo informal: ¿qué tal?",
+    "gloss_en": "what's up?",
+    "example": "¿Qué onda? ¿Cómo te fue en el examen?",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/onda",
+    "rae_link": "https://dle.rae.es/onda"
+   }
+  ],
+  "spanish_list_size": 269,
+  "include_vulgar": true
+ }
+}

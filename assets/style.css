@@ -101,6 +101,21 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .wx-days .rain { color: var(--muted); }
 .wx-extra { margin: 6px 0 0; font-size: 0.75rem; color: var(--muted); display: flex; flex-direction: column; gap: 2px; }
 
+/* Word of the day */
+.wd { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.wd + .wd { margin-top: 6px; }
+.wd-word { font-weight: 700; font-size: 1rem; line-height: 1.25; }
+.wd-word .lang { font-size: 0.625rem; font-weight: 600; letter-spacing: 0.06em; color: var(--muted); margin-right: 6px; vertical-align: 2px; }
+.wd-pos { font-style: italic; color: var(--muted); font-size: 0.75rem; }
+.wd-line {
+  font-size: 0.8125rem; color: var(--fg);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.wd-reg { font-size: 0.6875rem; padding: 0 5px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); margin-left: 4px; font-style: normal; }
+.wd-reg.vulgar { border-color: var(--loss); color: var(--loss); }
+.mx-text i { color: var(--muted); }
+.links { display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.8125rem; }
+
 /* Marine tiles: label/value lines, measurements only. */
 @media (min-width: 1000px) { .tile.wide[open] { grid-column: span 2; } }
 .kv { display: grid; grid-template-columns: 2.9rem minmax(0, 1fr); gap: 6px; font-size: 0.8125rem; font-variant-numeric: tabular-nums; align-items: baseline; }

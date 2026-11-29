@@ -1,0 +1,6 @@
+{
+  "_help": "Word of the day tile. include_vulgar: false leaves vulgar entries out of the Mexican Spanish rotation. days_ahead: how many future days of Spanish words to precompute, so the tile stays right if a scheduled run is late.",
+  "include_vulgar": true,
+  "days_ahead": 7,
+  "rotation_start": "2026-01-01"
+}

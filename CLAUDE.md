@@ -17,8 +17,9 @@ Built so far (November 28, 2026):
 - **Sailing conditions in San Pedro**, end to end (`fetchers/sailing.py`, `data/sailing.json`).
 - **Surfing conditions at County Line**, end to end (`fetchers/surfing.py`, `data/surfing.json`).
 - Stations, points, and thresholds for both marine tiles live in `config/marine.json`. Shared NOAA parsing is in `fetchers/noaa.py`.
+- **Word of the day**, end to end (`fetchers/word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, `data/word_of_day.json`), run by the daily workflow (`.github/workflows/daily.yml`). See "Word of the day" below for the source change.
 
-Next: the word of the day tile, then the S&P 500 widget.
+Next: the S&P 500 widget, then album release dates.
 
 **Station checks, November 28, 2026** (see the marine tile sections for details):
 
@@ -231,18 +232,22 @@ The owner wants a chart or small area near the top showing the status of the S&P
 
 The owner wants a word of the day in English and in Mexican Spanish near the top.
 
-**Reading of the request (a default, not confirmed):** two words each day, one English and one Mexican Spanish, on one tile. Each shows the word, its part of speech, and a one-line meaning. The Spanish word also shows an English gloss. Expanding the tile shows an example sentence for each.
+**Reading of the request (confirmed by the owner on November 28, 2026):** two words each day, one English and one Mexican Spanish, on one tile. Each shows the word, its part of speech, and a one-line meaning. The Spanish word also shows an English gloss. Expanding the tile shows an example sentence for each.
 
 **English word**
 
-- Merriam-Webster publishes its Word of the Day as an RSS feed (`https://www.merriam-webster.com/wotd/feed/rss2`). Fetch it once a day in the job.
-- The feed's content is copyrighted. Show only the word, part of speech, a one-line definition, and a link to the full entry, and check Merriam-Webster's terms before publishing even that.
-- Fallback: Wiktionary's Word of the Day, which has RSS and Atom feeds and is freely licensed with attribution.
+- **Merriam-Webster is ruled out.** Its terms of use (last updated October 23, 2024, checked November 28, 2026) allow display only "for your personal, non-commercial use", say you "may not publish, distribute, retransmit" its content, and forbid "data mining, robots… or similar data gathering" without written consent. A public page fetched by a scheduled job does both.
+- **Source in use: Wiktionary's Word of the Day** feed (`https://en.wiktionary.org/w/api.php?action=featuredfeed&feed=wotd&feedformat=rss`), freely licensed (CC BY-SA 4.0). Credit Wiktionary and the license on the page.
+- The feed carries the last ten days plus tomorrow. Each item's title names its day ("Word of the day for November 28"); the HTML has `WOTD-rss-title` for the word, an `<i>` after it for the part of speech, and `WOTD-rss-description` with the senses as list items.
+- The tile shows the word, part of speech, and first sense; expanded, up to three senses and a link to the entry. No example sentence for English: Wiktionary's quotations are long and vary in format.
 
 **Mexican Spanish word**
 
 - No feed for a Mexican Spanish word of the day was found. The Real Academia Española shows a "palabra del día" on its dictionary site, but no feed was found for it, and it covers general Spanish, not Mexican usage.
-- Build a word list that lives in the repo (for example `data/palabras-mx.json`). Each entry: the word or phrase, part of speech, a short meaning in Spanish, an English gloss, an example sentence in Mexican Spanish, and a register note (everyday, colloquial, or vulgar).
+- The word list lives in **`config/palabras-mx.json`** (config, not data, because the owner edits it). It started with 269 AI-drafted entries (139 everyday, 110 colloquial, 20 vulgar), none checked yet. An optional `lookup` field gives the dictionary headword for phrases.
+- DEM (`dem.colmex.mx`) and RAE (`dle.rae.es`) both put automated visitors behind a bot check, so link formats could not be confirmed automatically. The tile links to `https://dem.colmex.mx/Ver/<word>` and `https://dle.rae.es/<word>`. Check one by hand.
+- Selection: each pass through the list is shuffled with a fixed seed (`palabras-mx-<pass number>`), counting days from `rotation_start` in `config/word-of-day.json`. No word repeats within a pass. Editing the list changes the order from that day on, which can cause an early repeat. The daily job writes yesterday through seven days ahead, so the tile is right even if a run is late.
+- Original plan wording for reference: build a word list that lives in the repo (for example `data/palabras-mx.json`). Each entry: the word or phrase, part of speech, a short meaning in Spanish, an English gloss, an example sentence in Mexican Spanish, and a register note (everyday, colloquial, or vulgar).
 - Pick the day's word from the date, in Los Angeles time, so it is the same all day and needs no fetch. Do not repeat a word until the list is used up.
 - Draft a starting list of a few hundred entries that mixes Mexican-specific words with everyday vocabulary as used in Mexico. **This list is drafted by an AI and can contain errors.** Tell the owner so, make the file easy for him to correct, and check entries against the Diccionario del Español de México (`dem.colmex.mx`) where possible.
 - Link each word to a dictionary lookup so the owner can verify it. Do not scrape dictionary sites to fill the list.
@@ -706,7 +711,6 @@ The owner is considering Meta's Muse agent to watch a handful of artists' Instag
 
 The owner answered the main questions on November 28, 2026. These are open. New questions that come up during the build go here.
 
-- **Word of the day:** is "one English word and one Mexican Spanish word each day" the right reading?
 - **Films:** which production studios go in the starting list?
 
 ## Defaults set without asking the owner
