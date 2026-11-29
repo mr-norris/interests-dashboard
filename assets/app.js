@@ -410,19 +410,31 @@ function renderAlbums(file) {
   const upcoming = all.filter((r) => earliest(r.date) > today);
   const recent = all.filter((r) => earliest(r.date) <= today).reverse();
 
-  const col = (title, list, newestFirst, empty) => {
+  // `limit`: show only the first few rows, with the full list behind an expander (like the sports schedules).
+  const col = (title, list, newestFirst, empty, limit) => {
     const c = el("div");
     c.append(el("h3", null, title));
-    if (list.length) {
-      const ul = el("ul", "rel-list");
-      ul.append(...releaseRows(list, newestFirst));
-      c.append(ul);
-    } else c.append(el("p", "note", empty));
+    if (!list.length) {
+      c.append(el("p", "note", empty));
+      return c;
+    }
+    // The preview shows exactly `limit` releases, one per row; grouping only applies in the full list.
+    const ul = el("ul", "rel-list");
+    ul.append(...releaseRows(limit ? list.slice(0, limit) : list, newestFirst));
+    c.append(ul);
+    if (limit && list.length > limit) {
+      const det = el("details", "schedule");
+      det.append(el("summary", null, `All releases, last ${d.lookback_days} days (${list.length})`));
+      const all = el("ul", "rel-list");
+      all.append(...releaseRows(list, newestFirst));
+      det.append(all);
+      c.append(det);
+    }
     return c;
   };
   root.replaceChildren(
     col("Upcoming", upcoming, false, "Nothing announced yet."),
-    col(`Last ${d.lookback_days} days`, recent, true, "No releases in this window."),
+    col(`Last ${d.lookback_days} days`, recent, true, "No releases in this window.", 3),
   );
 
   if (d.needs_attention && d.needs_attention.length) {
@@ -434,7 +446,7 @@ function renderAlbums(file) {
   }
   const fail = failureNote(file);
   if (fail) root.prepend(fail);
-  if (file.fetched_at) meta.textContent = `${d.tracked_count} artists · updated ${fmtStamp.format(new Date(file.fetched_at))}`;
+  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
 // ---------- Sports ----------
