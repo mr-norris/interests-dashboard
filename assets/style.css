@@ -210,6 +210,15 @@ details.schedule li.next { font-weight: 600; }
 .rel-group ul a { color: inherit; }
 .albums details.schedule { margin-top: 8px; }
 .albums details.schedule .rel-list { padding: 0 12px 6px; }
+/* New restaurants: Eastside first, other LA openings behind an expander. */
+.restaurants { display: flex; flex-direction: column; gap: 10px; max-width: 760px; }
+.restaurants h3 {
+  margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+.restaurants details.schedule .rel-list { padding: 0 12px 6px; }
+.hood { color: var(--accent); font-weight: 600; }
+.more-link { font-size: 0.875rem; }
+
 /* Comedy: a link card per venue calendar. */
 .venue-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
 .venue-cards li { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }

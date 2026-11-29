@@ -1,0 +1,9 @@
+{
+  "_help": "New restaurants (section 3). Stories come from Eater LA's feed; only headlines, dates and links are kept and shown. 'opening_categories' marks a story as an opening; 'review_categories' stories are kept only when they're in the Eastside. 'keep_days' is how long a story stays on the list. 'roundup_url' is Eater's running list of LA openings, linked under the section.",
+  "feed_url": "https://la.eater.com/rss/index.xml",
+  "source_name": "Eater LA",
+  "opening_categories": ["LA Restaurant Openings"],
+  "review_categories": ["Dining Reports"],
+  "keep_days": 60,
+  "roundup_url": "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles"
+}

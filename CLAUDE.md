@@ -19,6 +19,7 @@ Built so far (November 28, 2026):
 - **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
 
 - **Comedy (section 4)**: links only, at the owner's request: a card per venue pointing at its own calendar (`fetchers/comedy.py`, `config/comedy-venues.json`, `data/comedy.json`), nine venues including The Upstairs Comedy Club and The Ice House (added November 28, 2026). No show list, no tracked comedians, no Eventbrite. Wrestling is not built yet.
+- **New restaurants (section 3), first pass**: Eater LA headlines, Eastside highlighted (`fetchers/restaurants.py`, `config/restaurants.json`, `config/eastside.json`, `data/restaurants.json`), in the daily workflow. See "How it's built" under section 3. The City of LA "newly registered" list is not built yet.
 
 Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5).  After that: new restaurants on the Eastside.
 
@@ -62,7 +63,7 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 - Run fetchers on a schedule, at a rate that fits the data:
   - Weather and sports: hourly
   - Album releases, comedy, live music, wrestling, films, and the English word of the day: daily
-  - Restaurant sections: weekly
+  - New restaurants: daily (the plan said weekly, but Eater LA's feed holds only about four days of stories); date night: weekly
 - Do not fetch on page load.
 - Keep API keys, tokens, and the owner's home location out of the repo and out of anything published. Store them as GitHub Actions secrets, with a `.env.example` for local runs. See Hosting below.
 - Put the owner's choices in config files, not code: the two artist lists, the comedian list, the director and studio lists, Eastside neighborhoods, comedy venues, date-night candidates, weather stations and coordinates.
@@ -338,6 +339,15 @@ With only two candidates the weekly pick will alternate between them. Say so on 
 - **Reservations:** Resy and OpenTable have no public API. Link out to the booking page. Do not try to fetch availability.
 
 ### 3. New restaurants on the Eastside of LA
+
+**How it's built (November 28, 2026)** — the owner chose Eater LA headlines with the Eastside highlighted.
+
+- Eater LA's feed (`https://la.eater.com/rss/index.xml`, Atom) is live but holds only the **10 newest stories, about four days**, so `fetchers/restaurants.py` runs **daily** and keeps a running list for `keep_days` (60) in `data/restaurants.json`. It stores only headline, date, kind and link, never article text.
+- **Openings** are stories tagged "LA Restaurant Openings" (Eater's own category). **Reviews** ("Dining Reports") are kept only when they're in the Eastside. Guides, weekend lists and "best of" maps are dropped. Eater's running roundup ("All the New Restaurant Openings to Know in Los Angeles") is linked under the section, not listed.
+- **Eastside matching** uses only the headline and the story's web address, which nearly always name the neighborhood. Article text often mentions other places in passing (Belle's in Sierra Madre names Highland Park), so it isn't used. Names come from `config/eastside.json`, matched as whole words; bare "Downtown" is excluded so "Downtown Santa Monica" doesn't count, while "DTLA", "Arts District", "Little Tokyo" and the other Downtown sub-areas do.
+- Page: Eastside stories first (neighborhood in the accent color), then "Other LA openings" behind an expander, then a link to Eater's roundup. Placed after Album releases; move it if the owner prefers.
+- Not built yet: the City of LA "newly registered" list below, and The Infatuation / LAist / LA Times checks.
+
 
 Filter everything in this section to the eight neighborhoods above.
 

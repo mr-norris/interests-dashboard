@@ -412,6 +412,66 @@ function renderComedy(file) {
   root.replaceChildren(ul);
 }
 
+// ---------- New restaurants ----------
+
+function storyRows(list) {
+  return list.map((s) => {
+    const li = el("li");
+    const d = new Date(s.published);
+    li.append(el("span", "rel-date", fmtDay.format(d)));
+    const main = el("span", "rel-main");
+    const t = el("span", "rel-title");
+    t.append(safeLink(s.link, s.title));
+    main.append(t);
+    const sub = el("span", "rel-type");
+    if (s.eastside && s.eastside.length) sub.append(el("span", "hood", s.eastside.join(", ")), " · ");
+    sub.append(`${s.kind} · ${s.source}`);
+    main.append(sub);
+    li.append(main);
+    return li;
+  });
+}
+
+function renderRestaurants(file) {
+  const root = document.getElementById("restaurants-body");
+  const meta = document.getElementById("restaurants-meta");
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No restaurant news yet."));
+    return;
+  }
+  const stories = d.stories || [];
+  const east = stories.filter((s) => s.eastside && s.eastside.length);
+  const other = stories.filter((s) => !(s.eastside && s.eastside.length));
+
+  const eastBlock = el("div");
+  eastBlock.append(el("h3", null, "Eastside"));
+  if (east.length) {
+    const ul = el("ul", "rel-list");
+    ul.append(...storyRows(east));
+    eastBlock.append(ul);
+  } else {
+    eastBlock.append(el("p", "note", `No Eastside openings in the last ${d.keep_days} days yet.`));
+  }
+  root.replaceChildren(eastBlock);
+
+  if (other.length) {
+    const det = el("details", "schedule");
+    det.append(el("summary", null, `Other LA openings (${other.length})`));
+    const ul = el("ul", "rel-list");
+    ul.append(...storyRows(other));
+    det.append(ul);
+    root.append(det);
+  }
+  const more = el("p", "more-link");
+  more.append(safeLink(d.roundup_url, `All new LA openings on ${d.source_name} →`));
+  root.append(more);
+
+  const fail = failureNote(file);
+  if (fail) root.prepend(fail);
+  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
+}
+
 // ---------- Sports ----------
 
 function gameRow(g, opts = {}) {
@@ -525,5 +585,6 @@ loadData("weather").then(renderWeather).catch((e) => {
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
 loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
+loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));

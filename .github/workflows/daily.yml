@@ -1,6 +1,6 @@
 name: Daily fetch
 
-# Word of the day, comedy and album releases (and later live music, wrestling and films).
+# Word of the day, comedy, new restaurants and album releases (and later live music, wrestling and films).
 # 08:23 UTC is just after midnight in Los Angeles. Odd minute because top-of-the-hour
 # runs are often delayed or skipped.
 on:
@@ -39,6 +39,12 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python comedy.py
+
+      # Eater LA's feed holds only its 10 newest stories, so this runs daily and keeps a running list.
+      - name: New restaurants (Eater LA)
+        continue-on-error: true
+        working-directory: fetchers
+        run: python restaurants.py
 
       # MusicBrainz allows one request per second, so this takes a minute or more.
       - name: Album releases (MusicBrainz)

@@ -1,0 +1,57 @@
+{
+ "source": "restaurants",
+ "fetched_at": "2026-11-29T04:06:54+00:00",
+ "last_attempt_at": "2026-11-29T04:06:54+00:00",
+ "error": null,
+ "data": {
+  "stories": [
+   {
+    "title": "Sous Sous Is the Dining Celebration Silver Lake Has Been Waiting For",
+    "link": "https://la.eater.com/dining-report/308721/sous-sous-silver-lake-review",
+    "published": "2026-11-25T21:40:00+00:00",
+    "kind": "Review",
+    "eastside": [
+     "Silver Lake"
+    ],
+    "source": "Eater LA"
+   },
+   {
+    "title": "Belle’s Brings a New Destination for Bagels and Latkes to Sierra Madre",
+    "link": "https://la.eater.com/restaurant-openings/308709/belles-bagels-opening-sierra-madre",
+    "published": "2026-11-25T19:35:00+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "West Hollywood’s Kōzo Blends West African and Asian Flavors With Fine Dining",
+    "link": "https://la.eater.com/restaurant-openings/308684/kozo-kozo-west-hollywood-restaurant-opening-asian-west-african-dining",
+    "published": "2026-11-24T23:21:54+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "Chef Charbel Hayek Brings a Casual Lebanese Cafe to Downtown Santa Monica",
+    "link": "https://la.eater.com/restaurant-openings/308618/laya-cafe-santa-monica-restaurant-opening-chef-charbel-hayek-lebanese-middle-eastern",
+    "published": "2026-11-20T22:48:14+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   }
+  ],
+  "keep_days": 60,
+  "roundup_url": "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles",
+  "source_name": "Eater LA",
+  "neighborhoods": [
+   "Silver Lake",
+   "Echo Park",
+   "Highland Park",
+   "Eagle Rock",
+   "Glassell Park",
+   "Cypress Park",
+   "Atwater Village",
+   "Downtown LA"
+  ]
+ }
+}
