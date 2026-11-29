@@ -1,0 +1,28 @@
+{
+  "_help": "Greater LA for live music means Los Angeles County (CLAUDE.md, section 5). A JamBase show is kept when its venue's city (as JamBase gives it) is in one of these lists, ignoring case and punctuation. 'cities' are the county's 88 incorporated cities; 'communities' are Los Angeles neighborhoods and unincorporated areas that listings sometimes use as the city. Written from general knowledge on November 29, 2026, not checked against an official list. The job output lists California cities it dropped, so a missing name can be added here.",
+  "cities": [
+    "Agoura Hills", "Alhambra", "Arcadia", "Artesia", "Avalon", "Azusa", "Baldwin Park", "Bell", "Bell Gardens",
+    "Bellflower", "Beverly Hills", "Bradbury", "Burbank", "Calabasas", "Carson", "Cerritos", "Claremont",
+    "Commerce", "Compton", "Covina", "Cudahy", "Culver City", "Diamond Bar", "Downey", "Duarte", "El Monte",
+    "El Segundo", "Gardena", "Glendale", "Glendora", "Hawaiian Gardens", "Hawthorne", "Hermosa Beach",
+    "Hidden Hills", "Huntington Park", "Industry", "City of Industry", "Inglewood", "Irwindale",
+    "La Canada Flintridge", "La Habra Heights", "La Mirada", "La Puente", "La Verne", "Lakewood", "Lancaster",
+    "Lawndale", "Lomita", "Long Beach", "Los Angeles", "Lynwood", "Malibu", "Manhattan Beach", "Maywood",
+    "Monrovia", "Montebello", "Monterey Park", "Norwalk", "Palmdale", "Palos Verdes Estates", "Paramount",
+    "Pasadena", "Pico Rivera", "Pomona", "Rancho Palos Verdes", "Redondo Beach", "Rolling Hills",
+    "Rolling Hills Estates", "Rosemead", "San Dimas", "San Fernando", "San Gabriel", "San Marino",
+    "Santa Clarita", "Santa Fe Springs", "Santa Monica", "Sierra Madre", "Signal Hill", "South El Monte",
+    "South Gate", "South Pasadena", "Temple City", "Torrance", "Vernon", "Walnut", "West Covina",
+    "West Hollywood", "Westlake Village", "Whittier"
+  ],
+  "communities": [
+    "Hollywood", "North Hollywood", "Studio City", "Sherman Oaks", "Van Nuys", "Encino", "Tarzana",
+    "Woodland Hills", "Canoga Park", "Reseda", "Northridge", "Chatsworth", "Sun Valley", "Sylmar", "Sunland",
+    "Tujunga", "Toluca Lake", "Universal City", "Venice", "Marina del Rey", "Playa Vista", "Mar Vista",
+    "Westwood", "Brentwood", "Pacific Palisades", "San Pedro", "Wilmington", "Highland Park", "Eagle Rock",
+    "Silver Lake", "Silverlake", "Echo Park", "Los Feliz", "Atwater Village", "Koreatown", "Downtown Los Angeles",
+    "DTLA", "East Los Angeles", "Altadena", "La Crescenta", "Montrose", "Topanga", "Valencia", "Newhall",
+    "Saugus", "Canyon Country", "Hacienda Heights", "Rowland Heights", "West Los Angeles", "Boyle Heights",
+    "Frogtown", "Elysian Valley", "Cypress Park", "Glassell Park", "Lincoln Heights"
+  ]
+}

@@ -263,15 +263,23 @@ function showRows(list, withYear) {
   return list.map((s) => {
     const li = el("li");
     const d = new Date(s.start);
-    const when = el("span", "rel-date", fmtDay.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
-    when.append(el("span", "sub", fmtTime.format(d).replace(/ (PST|PDT)$/, "")));
+    // Shows abroad (Despacio) are given in local time there, with its zone; everything else in LA time.
+    const zone = s.tz && s.tz !== TZ ? { timeZone: s.tz } : null;
+    const day = zone ? new Intl.DateTimeFormat("en-US", { ...zone, weekday: "short", month: "short", day: "numeric" }) : fmtDay;
+    const time = zone ? new Intl.DateTimeFormat("en-US", { ...zone, hour: "numeric", minute: "2-digit", timeZoneName: "short" }) : fmtTime;
+    const when = el("span", "rel-date", day.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
+    when.append(el("span", "sub", zone ? time.format(d) + " local" : time.format(d).replace(/ (PST|PDT)$/, "")));
     const main = el("span", "rel-main");
     const t = el("span", "rel-title");
-    t.append(safeLink(s.link, s.title));
+    const a = safeLink(s.link, s.title);
+    if (s.source === "jambase" && a.tagName === "A") a.rel = "noopener nofollow"; // JamBase display terms
+    t.append(a);
+    if (s.status) t.append(el("span", "dn-new", s.status));
     main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
     const bits = [];
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
-    if (s.doors) bits.push(`Doors ${fmtTime.format(new Date(s.doors)).replace(/ (PST|PDT)$/, "")}`);
+    const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });
+    if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);
     if (s.performers && s.performers.length) bits.push(s.performers.join(", "));
     if (bits.length) main.append(el("span", "rel-type", bits.join(" · ")));
     if (s.tracked && s.tracked.length) main.append(el("span", "star", `★ ${s.tracked.join(", ")}`));
@@ -300,9 +308,19 @@ function renderMusic(file) {
   const whatsOn = el("div");
   whatsOn.append(el("h3", null, "What's on"));
   if (soon.length) {
+    // Keep the list short: the first rows, then the rest of the two weeks behind an expander.
+    const FIRST = 10;
     const ul = el("ul", "rel-list");
-    ul.append(...showRows(soon, false));
+    ul.append(...showRows(soon.slice(0, FIRST), false));
     whatsOn.append(ul);
+    if (soon.length > FIRST) {
+      const more = el("details", "schedule");
+      more.append(el("summary", null, `${soon.length - FIRST} more in the next two weeks`));
+      const ul2 = el("ul", "rel-list");
+      ul2.append(...showRows(soon.slice(FIRST), false));
+      more.append(ul2);
+      whatsOn.append(more);
+    }
   } else {
     whatsOn.append(el("p", "note", "Nothing listed for the next two weeks yet."));
   }
@@ -330,6 +348,15 @@ function renderMusic(file) {
   }
   det.append(ul);
   parts.push(det);
+
+  if (d.jambase) {
+    // Required by JamBase's display terms: a visible credit linked to jambase.com, nofollow.
+    const credit = el("p", "note", "Concert data by ");
+    const a = safeLink("https://www.jambase.com", "JamBase");
+    a.rel = "noopener nofollow";
+    credit.append(a);
+    parts.push(credit);
+  }
 
   root.replaceChildren(...parts);
   const fail = failureNote(file);

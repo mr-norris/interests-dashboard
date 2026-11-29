@@ -1,6 +1,6 @@
 name: Daily fetch
 
-# Word of the day, comedy, new restaurants, date night, live music and album releases (and later wrestling and films).
+# Word of the day, comedy, new restaurants, date night, JamBase, live music and album releases (and later wrestling and films).
 # 08:23 UTC is just after midnight in Los Angeles. Odd minute because top-of-the-hour
 # runs are often delayed or skipped.
 on:
@@ -53,7 +53,18 @@ jobs:
         working-directory: fetchers
         run: python date_night.py
 
-      # Venue links and hand-entered (or Muse-found) music nights; no outside calls.
+      # JamBase: tracked artists' LA County dates, Despacio anywhere, and two weeks at the owner's venues.
+      # Must never cost money: it checks JamBase's free quota count first and stops at 600 calls a period
+      # (and 80 a run), well under the 1,000 free ones. Skipped when the secret isn't set.
+      - name: JamBase
+        continue-on-error: true
+        timeout-minutes: 10
+        working-directory: fetchers
+        env:
+          JAMBASE_API_KEY: ${{ secrets.JAMBASE_API_KEY }}
+        run: python jambase.py
+
+      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase shows above.
       - name: Live music
         continue-on-error: true
         working-directory: fetchers

@@ -2,8 +2,10 @@
 
 No outside service is called. None of the owner's venues has a calendar feed (checked November 28, 2026),
 so shows come from config/music-shows.json: nights the owner hears about, or what the owner's Muse agent
-finds on Instagram (Muse runs outside this project; the dashboard never reads Instagram). Touring-act
-dates for tracked artists will come from JamBase later, if the owner signs up.
+finds on Instagram (Muse runs outside this project; the dashboard never reads Instagram), plus JamBase
+(data/jambase.json, written by fetchers/jambase.py just before this runs): tracked artists' LA County dates,
+Despacio anywhere, and the next two weeks at the owner's venues. A hand-entered show wins over a JamBase
+show on the same date at the same venue.
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name, 'also' names, matched as whole words in the title
@@ -15,13 +17,14 @@ Run daily. Writes data/live_music.json.
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import load_config, run
+from common import DATA_DIR, load_config, run
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -106,6 +109,14 @@ def at(day: date, hhmm: str) -> str:
     return datetime.combine(day, time(h, m), tzinfo=LA).isoformat()
 
 
+def load_jambase() -> tuple[list[dict], str | None]:
+    try:
+        f = json.loads((DATA_DIR / "jambase.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return [], None
+    return (f.get("data") or {}).get("events", []), f.get("fetched_at")
+
+
 def fetch() -> dict:
     venues, window = load_venues()
     shows = load_shows()
@@ -137,9 +148,43 @@ def fetch() -> dict:
                 "tracked": hits,
                 "source": "manual",
             })
-    out.sort(key=lambda x: x["start"])
+
+    # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
+    manual_keys = {(x["start"][:10], words(x["venue"])) for x in out}
+    jb_events, jb_at = load_jambase()
+    jb_count = 0
+    for e in jb_events:
+        day = e["start"][:10]
+        tracked = e.get("tracked") or []
+        if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
+            continue
+        if (day, words(e.get("venue") or "")) in manual_keys:
+            continue
+        venue = e.get("venue") or "Venue TBA"
+        if e.get("anywhere"):
+            venue = ", ".join(x for x in (venue, e.get("city"), e.get("country")) if x)
+        elif venue not in known and e.get("city"):
+            venue = f"{venue}, {e['city']}"
+        performers = [p for p in e.get("performers", []) if words(p) != words(e["title"])]
+        out.append({
+            "title": e["title"],
+            "venue": venue,
+            "start": e["start"],
+            "doors": e.get("doors"),
+            "cover": None,
+            "tz": e.get("tz") if e.get("anywhere") else None,
+            "performers": performers[:6] + ([f"+{len(performers) - 6} more"] if len(performers) > 6 else []),
+            "link": e.get("link"),
+            "recurring": False,
+            "tracked": tracked,
+            "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,
+            "source": "jambase",
+        })
+        jb_count += 1
+    out.sort(key=lambda x: datetime.fromisoformat(x["start"]))
     return {
         "window_days": window,
+        "jambase": {"shows": jb_count, "fetched_at": jb_at} if jb_at else None,
         "shows": out,
         "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"]} for v in venues],
     }

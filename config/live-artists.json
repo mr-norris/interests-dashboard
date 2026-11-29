@@ -1,5 +1,5 @@
 {
-  "_help": "Artists whose Greater LA shows you want to see (section 5, Part C). Separate from the album list on purpose. One entry per artist; only 'name' is required. Optional: 'also' (other names they tour under), 'hint' (words that pick the right artist when several share the name), 'mbid' (a MusicBrainz artist ID, which wins), 'match_title' (true to also match the name in event titles, for club nights and recurring events), 'any_location' (true to show shows anywhere in the world), 'allow_festivals' (true to show festival appearances), 'note' (for you; not used by the code). NOT IN USE YET: live music is waiting on a data source.",
+  "_help": "Artists whose Greater LA shows you want to see (section 5, Part C). Separate from the album list on purpose. One entry per artist; only 'name' is required. Optional: 'also' (other names they tour under), 'hint' (words that pick the right artist when several share the name), 'mbid' (a MusicBrainz artist ID, which wins), 'match_title' (true to also match the name in event titles, for club nights and recurring events), 'any_location' (true to show shows anywhere in the world), 'allow_festivals' (true to show festival appearances), 'title_only' (true for a night or series that isn't an artist, so it's found only by event title), 'note' (for you; not used by the code). Used by fetchers/live_music.py (hand-entered shows) and fetchers/jambase.py (JamBase dates).",
   "artists": [
     { "name": "Freddie Gibbs" },
     { "name": "The Alchemist", "hint": "hip hop producer", "note": "Often a DJ or guest; match headline billing only." },
@@ -30,7 +30,7 @@
     { "name": "Thundercat" },
     { "name": "Daniel Donato", "also": ["Daniel Donato's Cosmic Country"] },
     { "name": "Grateful Shred", "note": "The Los Angeles Grateful Dead tribute band." },
-    { "name": "LA Dead Night", "match_title": true, "note": "Not an artist: a recurring Grateful Dead night, currently at Old Towne Pub, 22 E Holly St, Pasadena. Expect to enter it by hand." },
+    { "name": "LA Dead Night", "match_title": true, "title_only": true, "note": "Not an artist: a recurring Grateful Dead night, currently at Old Towne Pub, 22 E Holly St, Pasadena. Expect to enter it by hand." },
     { "name": "Tommy Wright III" },
     { "name": "Danny Brown", "hint": "rapper", "note": "The rapper." },
     { "name": "Juicy J", "hint": "rapper", "note": "The rapper." },

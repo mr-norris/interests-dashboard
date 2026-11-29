@@ -1,10 +1,11 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T07:37:57+00:00",
- "last_attempt_at": "2026-11-29T07:37:57+00:00",
+ "fetched_at": "2026-11-29T08:23:06+00:00",
+ "last_attempt_at": "2026-11-29T08:23:06+00:00",
  "error": null,
  "data": {
   "window_days": 14,
+  "jambase": null,
   "shows": [
    {
     "title": "A New Year's Eve Celebration with LA Dead Night Allstars",

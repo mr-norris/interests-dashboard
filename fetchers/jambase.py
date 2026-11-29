@@ -1,0 +1,400 @@
+"""JamBase (section 5): tracked artists' LA County shows, Despacio anywhere, and the next two weeks at the owner's venues.
+
+The owner's rule (November 29, 2026): JamBase must never cost money. The Developer plan bills calls past its
+1,000 a month instead of blocking them, and has no cap the owner can set, so this job enforces its own and
+fails closed:
+  - Before anything else it asks GET /v3/quota (free) how many calls the account has used this billing period.
+    If that fails or can't be read, it makes no calls and the last good data stays.
+  - It stops for the period at `period_limit` (600) calls, and each run may make at most `run_limit` (80).
+    Every request is counted before it's sent, retries included, even though JamBase doesn't charge for errors.
+  - One retry at most, only for a short rate limit; any other error ends the run.
+  - Requests go one at a time, about one a second (the Developer plan's steady rate).
+
+Calls per run, once IDs are known: about seven (artist batches of 25, Despacio worldwide, title searches,
+venue batches, each one page of 100 unless there are more). The first runs also look up each artist's and
+venue's JamBase ID once (about 70 calls, spread over runs by `reserve_for_searches`); results are cached in
+data/jambase_ids.json, and misses are re-checked after `recheck_missing_days`.
+
+Artist IDs: the live-artists list is resolved to MusicBrainz IDs (same no-guessing rules as the album list),
+then to JamBase IDs with JamBase's reverse lookup (/v3/artists/id/musicbrainz:<mbid>).
+
+Display terms (https://data.jambase.com/api/docs/attribution): the page credits "Concert data by JamBase"
+linked to jambase.com, and every JamBase show links to its JamBase event page, all with rel="nofollow".
+
+Needs the JAMBASE_API_KEY secret. Without it the job does nothing and writes nothing. Run daily, before
+live_music.py, which merges these shows into the Live music section. Writes data/jambase.json.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+import musicbrainz
+from common import DATA_DIR, USER_AGENT, load_config, now_iso, run
+
+API = "https://api.data.jambase.com/v3/"
+LA = ZoneInfo("America/Los_Angeles")
+IDS_FILE = DATA_DIR / "jambase_ids.json"
+BATCH = 25          # IDs per request (pipe-separated)
+MAX_PAGES = 3       # per query, at 100 a page
+
+
+class StopRun(Exception):
+    """Out of budget or JamBase said stop. Ends the run; the last good data stays."""
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "").casefold()
+    return " ".join("".join(ch if ch.isalnum() else " " for ch in s).split())
+
+
+def venue_key(s: str) -> str:
+    n = norm(s)
+    return n[4:] if n.startswith("the ") else n
+
+
+class Client:
+    def __init__(self, key: str):
+        self.key = key
+        self.allowed = 0
+        self.used = 0
+        self._last = 0.0
+
+    def _request(self, path: str, params: dict | None) -> dict:
+        wait = 1.1 - (time.monotonic() - self._last)
+        if wait > 0:
+            time.sleep(wait)
+        self._last = time.monotonic()
+        url = API + path + ("?" + urllib.parse.urlencode(params, safe=":|") if params else "")
+        req = urllib.request.Request(url, headers={
+            "Authorization": f"Bearer {self.key}", "User-Agent": USER_AGENT, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.load(resp)
+
+    def quota(self) -> dict:
+        """GET /v3/quota. JamBase doesn't count it. Any failure stops the run before a single counted call."""
+        try:
+            q = self._request("quota", None)
+        except Exception as e:  # noqa: BLE001
+            raise StopRun(f"couldn't read the JamBase quota, so no calls were made ({e})")
+        used = q.get("usedCalls")
+        if not isinstance(used, int) or used < 0:
+            raise StopRun(f"the JamBase quota answer had no usable usedCalls ({json.dumps(q)[:200]}), so no calls were made")
+        return q
+
+    def get(self, path: str, params: dict | None = None, *, missing_ok: bool = False) -> dict | None:
+        """One counted call. Returns None for a 404/400 when missing_ok (an ID JamBase doesn't have)."""
+        for attempt in (1, 2):
+            if self.used >= self.allowed:
+                raise StopRun(f"stopped at this run's limit of {self.allowed} calls")
+            self.used += 1
+            try:
+                return self._request(path, params)
+            except urllib.error.HTTPError as e:
+                try:
+                    problem = json.load(e)
+                except Exception:  # noqa: BLE001
+                    problem = {}
+                kind = str(problem.get("type") or problem.get("code") or "")
+                if missing_ok and e.code in (400, 404):
+                    return None
+                short_wait = e.code == 429 and ("rate-limit" in kind or "admission" in kind)
+                if short_wait and attempt == 1:
+                    retry = min(int(e.headers.get("Retry-After") or 5), 60)
+                    time.sleep(retry + 1)
+                    continue
+                raise StopRun(f"JamBase answered {e.code} {kind or e.reason} for {path}; stopping")
+            except (urllib.error.URLError, TimeoutError) as e:
+                raise StopRun(f"couldn't reach JamBase for {path} ({e}); stopping")
+        raise StopRun("unreachable")
+
+
+# ---------- IDs ----------
+
+def load_ids() -> dict:
+    try:
+        d = json.loads(IDS_FILE.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        d = {}
+    return {"_help": "Generated by fetchers/jambase.py. Do not edit; set 'mbid' in config/live-artists.json or 'jambase_id' in config/music-venues.json instead.",
+            "artists": d.get("artists", {}), "venues": d.get("venues", {})}
+
+
+def save_ids(ids: dict) -> None:
+    IDS_FILE.write_text(json.dumps(ids, indent=1, ensure_ascii=False) + "\n")
+
+
+def due(entry: dict | None, today: date, recheck: int) -> bool:
+    if not entry:
+        return True
+    if entry.get("jambase"):
+        return False
+    try:
+        return (today - date.fromisoformat(entry.get("checked", "2000-01-01"))).days >= recheck
+    except ValueError:
+        return True
+
+
+def find_jambase_id(resp: dict | None) -> str | None:
+    if not resp:
+        return None
+    for obj in (resp.get("artist"), resp.get("venue"), resp):
+        if isinstance(obj, dict) and str(obj.get("identifier", "")).startswith("jambase:"):
+            return obj["identifier"]
+    return None
+
+
+def resolve_artists(client: Client, artists: list[dict], ids: dict, today: date, cfg: dict, stop_at: int, notes: list[str]) -> None:
+    for a in artists:
+        if a.get("title_only"):
+            continue  # a recurring night, not an artist: found by title search only
+        key = f"{a['name']}|{a.get('hint', '')}|{a.get('mbid', '')}"
+        entry = ids["artists"].get(key)
+        if not due(entry, today, cfg["recheck_missing_days"]):
+            continue
+        entry = dict(entry or {})
+        if not entry.get("mbid"):
+            r = musicbrainz.artist_by_id(a["mbid"]) if a.get("mbid") else musicbrainz.resolve_artist(a["name"], a.get("hint"))
+            if r["status"] != "resolved":
+                ids["artists"][key] = {"name": a["name"], "status": f"musicbrainz {r['status']}", "candidates": r.get("candidates", []), "checked": today.isoformat()}
+                notes.append(f"{a['name']}: MusicBrainz {r['status']}; add a 'hint' or 'mbid' in config/live-artists.json")
+                continue
+            entry.update({"name": a["name"], "mbid": r["mbid"], "mb_name": r["mb_name"]})
+        if client.used >= stop_at:
+            ids["artists"][key] = {**entry, "checked": entry.get("checked", "2000-01-01")}
+            continue
+        resp = client.get(f"artists/id/musicbrainz:{entry['mbid']}", missing_ok=True)
+        jb = find_jambase_id(resp)
+        entry.update({"jambase": jb, "status": "resolved" if jb else "not on JamBase", "checked": today.isoformat()})
+        if jb:
+            entry["jambase_name"] = (resp.get("artist") or resp).get("name")
+        else:
+            notes.append(f"{a['name']}: JamBase has no artist for MusicBrainz ID {entry['mbid']}")
+        ids["artists"][key] = entry
+        save_ids(ids)
+
+
+def resolve_venues(client: Client, venues: list[dict], ids: dict, today: date, cfg: dict, stop_at: int, notes: list[str]) -> None:
+    for v in venues:
+        if v.get("jambase_id"):
+            ids["venues"][v["name"]] = {"jambase": v["jambase_id"], "status": "set in config", "checked": today.isoformat()}
+            continue
+        entry = ids["venues"].get(v["name"])
+        if not due(entry, today, cfg["recheck_missing_days"]) or client.used >= stop_at:
+            continue
+        resp = client.get("venues", {"venueName": v["name"], "geoStateIso": cfg["state"], "perPage": 25}) or {}
+        found = [x for x in resp.get("venues", []) if venue_key(x.get("name", "")) == venue_key(v["name"])]
+        if len(found) > 1 and v.get("address"):
+            number = v["address"].split()[0]
+            found = [x for x in found if str((x.get("address") or {}).get("streetAddress", "")).startswith(number)] or found
+        if len(found) == 1:
+            ids["venues"][v["name"]] = {"jambase": found[0]["identifier"], "jambase_name": found[0].get("name"),
+                                        "city": (found[0].get("address") or {}).get("addressLocality"), "status": "resolved", "checked": today.isoformat()}
+        else:
+            status = "ambiguous" if found else "not on JamBase"
+            ids["venues"][v["name"]] = {"jambase": None, "status": status, "checked": today.isoformat(),
+                                        "candidates": [f"{x.get('name')} ({(x.get('address') or {}).get('streetAddress')}, {(x.get('address') or {}).get('addressLocality')}) {x.get('identifier')}" for x in found[:5]]}
+            notes.append(f"{v['name']}: {status} on JamBase" + ("; add 'jambase_id' to config/music-venues.json" if found else ""))
+        save_ids(ids)
+
+
+# ---------- Events ----------
+
+def search(client: Client, params: dict) -> list[dict]:
+    out = []
+    for page in range(1, MAX_PAGES + 1):
+        resp = client.get("events", {**params, "perPage": 100, "page": page}) or {}
+        out.extend(resp.get("events", []))
+        if not (resp.get("pagination") or {}).get("nextPage"):
+            break
+    return out
+
+
+def local_iso(s: str | None, tz: str | None) -> str | None:
+    if not s:
+        return None
+    try:
+        dt = datetime.fromisoformat(s.replace("Z", ""))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=ZoneInfo(tz or "America/Los_Angeles"))
+    return dt.isoformat()
+
+
+def normalize(ev: dict, why: str) -> dict | None:
+    if ev.get("deletionStatus") or ev.get("eventStatus") == "cancelled":
+        return None
+    loc = ev.get("location") or {}
+    addr = loc.get("address") or {}
+    tz = addr.get("x-timezone")
+    start = local_iso(ev.get("startDate"), tz)
+    if not start:
+        return None
+    performers = [p for p in ev.get("performer") or [] if isinstance(p, dict)]
+    return {
+        "id": ev.get("identifier"),
+        "type": ev.get("@type"),
+        "title": ev.get("x-customTitle") or ev.get("name") or "",
+        "start": start,
+        "doors": local_iso(ev.get("doorTime"), tz),
+        "tz": tz,
+        "status": ev.get("eventStatus"),
+        "venue": loc.get("name"),
+        "venue_id": loc.get("identifier"),
+        "city": addr.get("addressLocality"),
+        "region": (addr.get("addressRegion") or {}).get("alternateName"),
+        "country": (addr.get("addressCountry") or {}).get("identifier"),
+        "performers": [p.get("name") for p in performers if p.get("name")],
+        "performer_ids": [p.get("identifier") for p in performers if p.get("identifier")],
+        "headliner_ids": [p.get("identifier") for p in performers if p.get("x-isHeadliner")],
+        "link": ev.get("url"),
+        "why": why,
+    }
+
+
+def fetch() -> dict:
+    key = os.environ.get("JAMBASE_API_KEY", "").strip()
+    cfg = {"period_limit": 600, "run_limit": 80, "reserve_for_searches": 15, "lookahead_days": 180,
+           "recheck_missing_days": 30, "state": "US-CA", **load_config("jambase.json")}
+    if cfg["period_limit"] > 900:
+        raise SystemExit("config/jambase.json: period_limit must stay well under JamBase's free 1,000 calls")
+    artists = load_config("live-artists.json").get("artists", [])
+    venues = load_config("music-venues.json").get("venues", [])
+    la = load_config("la-county.json")
+    la_names = {norm(n) for n in la.get("cities", []) + la.get("communities", [])}
+    today = datetime.now(LA).date()
+
+    client = Client(key)
+    q = client.quota()
+    period_left = cfg["period_limit"] - q["usedCalls"]
+    client.allowed = max(0, min(cfg["run_limit"], period_left))
+    print(f"[jambase] quota: {q['usedCalls']} used of {q.get('quota')} this period "
+          f"({q.get('periodStart')} to {q.get('periodEnd')}, plan {q.get('plan')}, limit {q.get('limitType')}); "
+          f"this run may make {client.allowed}", file=sys.stderr)
+    if client.allowed <= 0:
+        raise StopRun(f"{q['usedCalls']} calls used this period, at or past this dashboard's stop of {cfg['period_limit']}; no calls made until {q.get('periodEnd')}")
+
+    notes: list[str] = []
+    ids = load_ids()
+    stop_lookups = client.allowed - cfg["reserve_for_searches"]
+    resolve_artists(client, artists, ids, today, cfg, stop_lookups, notes)
+    resolve_venues(client, venues, ids, today, cfg, stop_lookups, notes)
+    save_ids(ids)
+
+    by_jb = {}  # JamBase artist ID -> our live-artists entry
+    for a in artists:
+        e = ids["artists"].get(f"{a['name']}|{a.get('hint', '')}|{a.get('mbid', '')}") or {}
+        if e.get("jambase"):
+            by_jb[e["jambase"]] = a
+    local_ids = [j for j, a in by_jb.items() if not a.get("any_location")]
+    world_ids = [j for j, a in by_jb.items() if a.get("any_location")]
+    venue_ids = {e["jambase"]: name for name, e in ids["venues"].items() if e.get("jambase") and name in {v["name"] for v in venues}}
+
+    horizon = (today + timedelta(days=cfg["lookahead_days"])).isoformat()
+    window = int(load_config("music-venues.json").get("window_days", 14))
+    raw: list[tuple[dict, str]] = []
+    for i in range(0, len(local_ids), BATCH):
+        for ev in search(client, {"artistId": "|".join(local_ids[i:i + BATCH]), "geoStateIso": cfg["state"],
+                                  "eventType": "concert", "eventDateFrom": today.isoformat(), "eventDateTo": horizon}):
+            raw.append((ev, "artist"))
+    for i in range(0, len(world_ids), BATCH):
+        for ev in search(client, {"artistId": "|".join(world_ids[i:i + BATCH]), "eventDateFrom": today.isoformat(), "eventDateTo": horizon}):
+            raw.append((ev, "artist-anywhere"))
+    for a in artists:
+        if a.get("match_title"):
+            params = {"name": a["name"], "eventDateFrom": today.isoformat(), "eventDateTo": horizon}
+            if not a.get("any_location"):
+                params["geoStateIso"] = cfg["state"]
+            for ev in search(client, params):
+                raw.append((ev, f"title:{a['name']}"))
+    vids = list(venue_ids)
+    for i in range(0, len(vids), BATCH):
+        for ev in search(client, {"venueId": "|".join(vids[i:i + BATCH]), "eventType": "concert",
+                                  "eventDateFrom": today.isoformat(), "eventDateTo": (today + timedelta(days=window)).isoformat()}):
+            raw.append((ev, "venue"))
+
+    events: dict[str, dict] = {}
+    dropped: dict[str, int] = {}
+    for ev, why in raw:
+        n = normalize(ev, why)
+        if not n or not n["id"]:
+            continue
+        tracked = []
+        for jid in n["performer_ids"]:
+            a = by_jb.get(jid)
+            if not a:
+                continue
+            if a.get("name") == "The Alchemist" and n["headliner_ids"] and jid not in n["headliner_ids"]:
+                continue  # often a guest or DJ; headline billing only
+            tracked.append(a["name"])
+        if why.startswith("title:"):
+            name = why[6:]
+            if norm(name) in norm(n["title"]):
+                tracked.append(name)
+            else:
+                continue
+        anywhere = any((a.get("any_location") for a in artists if a["name"] in tracked))
+        festival = n["type"] == "Festival"
+        if festival:
+            allowed = [t for t in tracked if any(a["name"] == t and a.get("allow_festivals") for a in artists)]
+            if not allowed:
+                continue
+            tracked = allowed
+            n["title"] = f"{allowed[0]} at {n['title']}"
+        in_la = norm(n["city"]) in la_names and n["country"] in (None, "US")
+        at_venue = venue_ids.get(n["venue_id"])
+        if not (in_la or anywhere or at_venue):
+            if n["country"] == "US" and n["region"] == "CA":
+                dropped[n["city"] or "?"] = dropped.get(n["city"] or "?", 0) + 1
+            continue
+        if at_venue:
+            n["venue"] = at_venue  # the owner's name for it
+        n["tracked"] = sorted(set(tracked) | set(events.get(n["id"], {}).get("tracked", [])))
+        n["at_followed_venue"] = bool(at_venue) or events.get(n["id"], {}).get("at_followed_venue", False)
+        n["anywhere"] = anywhere and not in_la
+        events[n["id"]] = n
+
+    if dropped:
+        print("[jambase] California shows dropped as outside LA County (add a city to config/la-county.json if it's wrong): "
+              + ", ".join(f"{c} ({k})" for c, k in sorted(dropped.items())), file=sys.stderr)
+    for line in notes:
+        print(f"[jambase] {line}", file=sys.stderr)
+    print(f"[jambase] {client.used} calls this run; {len(events)} shows kept", file=sys.stderr)
+
+    return {
+        "events": sorted(events.values(), key=lambda e: e["start"]),
+        "quota": {"used_before_run": q["usedCalls"], "calls_this_run": client.used, "stop_at": cfg["period_limit"],
+                  "free_quota": q.get("quota"), "period_start": q.get("periodStart"), "period_end": q.get("periodEnd"),
+                  "plan": q.get("plan"), "checked_at": now_iso()},
+        "unresolved_artists": sorted({e.get("name") for e in ids["artists"].values() if not e.get("jambase")} - {None}),
+        "unresolved_venues": sorted(n for n, e in ids["venues"].items() if not e.get("jambase")),
+        "dropped_cities": dropped,
+    }
+
+
+def main() -> int:
+    if not os.environ.get("JAMBASE_API_KEY", "").strip():
+        print("[jambase] JAMBASE_API_KEY isn't set; skipped (nothing written)")
+        return 0
+
+    def guarded() -> dict:
+        try:
+            return fetch()
+        except StopRun as e:
+            raise RuntimeError(str(e)) from None
+
+    return run("jambase", guarded)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
