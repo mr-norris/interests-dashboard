@@ -598,7 +598,7 @@ Notes for these four:
 
 Upcoming shows by specific artists, at any venue in Greater Los Angeles.
 
-- **Area:** the owner chose Greater LA, giving Pasadena, Long Beach, and Inglewood as examples. Treat that as Los Angeles County. Leave out Orange County, Ventura County, the Inland Empire, and anything farther.
+- **Area:** the owner chose Greater LA, giving Pasadena, Long Beach, and Inglewood as examples. Treat that as Los Angeles County. **Narrowed November 29, 2026:** "only events in the greater Los Angeles and Long Beach areas; Pomona should not be included". `config/la-county.json` now leaves out the Pomona Valley (Pomona, Claremont, La Verne, San Dimas, Diamond Bar, Walnut), the Antelope Valley (Lancaster, Palmdale), the Santa Clarita Valley (Santa Clarita, Valencia, Newhall, Saugus, Canyon Country) and Avalon; they're listed under `excluded` for reference. Leave out Orange County, Ventura County, the Inland Empire, and anything farther.
 - Ticketmaster's Los Angeles market is larger than the county, so filter its results by venue city or coordinates after fetching. Keep the area definition in config so the owner can widen it later.
 - One entry, Despacio, is exempt from the area rule. See the notes under "No festivals".
 
