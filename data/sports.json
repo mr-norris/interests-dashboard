@@ -1,12 +1,12 @@
 {
  "source": "sports",
- "fetched_at": "2026-11-29T00:47:13+00:00",
- "last_attempt_at": "2026-11-29T00:47:13+00:00",
+ "fetched_at": "2026-11-29T00:52:48+00:00",
+ "last_attempt_at": "2026-11-29T00:52:48+00:00",
  "error": null,
  "data": {
   "teams": [
    {
-    "title": "Kansas Jayhawks Men's Basketball",
+    "title": "Kansas Jayhawks",
     "color": "#0051ba",
     "record": "7-1",
     "standing": "1st in Big 12",
