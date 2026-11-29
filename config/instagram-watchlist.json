@@ -1,5 +1,5 @@
 {
-  "_help": "Instagram accounts for the owner's Muse agent to check for Los Angeles announcements. This is a source list, not dashboard data: verify dates, times, venues, and ticket or reservation links against the official venue, restaurant, or organizer page before adding anything to the dashboard. Core accounts are the first pass; secondary accounts are for a slower weekly pass. Built 2026-11-29 from the dashboard venue and restaurant config and other Los Angeles accounts worth watching. Handles were verified on 2026-11-29 against Instagram profile details or an official site link; dashboard venues without a verified handle yet are listed under needs_handle_verification.",
+  "_help": "Instagram accounts for the owner's Muse agent to check for Los Angeles announcements. This is a source list, not dashboard data: verify dates, times, venues, and ticket or reservation links against the official venue, restaurant, or organizer page before adding anything to the dashboard. Core accounts are the first pass; secondary accounts are for a slower weekly pass. Built 2026-11-29 from the dashboard venue and restaurant config and other Los Angeles accounts worth watching. Handles were verified on 2026-11-29 against Instagram profile details or an official site link; dashboard venues without a verified handle yet are listed under needs_handle_verification. Each account has 'muse' ('watch': Muse's job; 'skip': already covered by the source in 'covered_by', or nowhere on the dashboard to put it; 'hold': not used yet) and 'covered_by'. See MUSE.md for what each source covers and how to add a show.",
   "built": "2026-11-29",
   "basis": "Dashboard config (config/music-venues.json, config/comedy-venues.json, config/restaurants.json, config/eastside.json) and Los Angeles venues, restaurants and event listings worth watching, plus a 2026-11-29 check of each account's public Instagram profile.",
   "accounts": [
@@ -12,6 +12,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Highland Park",
       "check_for": [
         "show announcements",
@@ -30,6 +34,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Frogtown",
       "check_for": [
         "concerts",
@@ -47,6 +55,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "East Hollywood",
       "check_for": [
         "live music nights",
@@ -64,6 +76,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Cypress Park",
       "check_for": [
         "shows",
@@ -81,6 +97,8 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
       "area": "Glassell Park",
       "check_for": [
         "music nights",
@@ -97,6 +115,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (no shows listed)"
+      ],
       "area": "Cypress Park",
       "check_for": [
         "DJ nights",
@@ -115,6 +137,11 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase",
+        "eventbrite"
+      ],
       "area": "Atwater Village",
       "check_for": [
         "music shows",
@@ -132,6 +159,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (no shows listed)"
+      ],
       "area": "Elysian Valley",
       "check_for": [
         "music nights",
@@ -148,6 +179,10 @@
         "live_music"
       ],
       "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (no shows listed)"
+      ],
       "area": "Pasadena",
       "check_for": [
         "music nights",
@@ -164,6 +199,10 @@
         "live_music"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Echo Park",
       "check_for": [
         "show announcements",
@@ -180,6 +219,10 @@
         "live_music"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Westlake",
       "check_for": [
         "show announcements",
@@ -196,6 +239,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "333 S Boylston St, Los Angeles",
       "check_for": [
         "show announcements",
@@ -211,6 +258,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Hollywood",
       "check_for": [
         "show announcements",
@@ -226,6 +277,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "West Hollywood",
       "check_for": [
         "show announcements",
@@ -241,6 +296,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Fashion District",
       "check_for": [
         "show announcements",
@@ -256,6 +315,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Koreatown",
       "check_for": [
         "show announcements",
@@ -271,6 +334,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Downtown LA",
       "check_for": [
         "concerts",
@@ -288,6 +355,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Mid-Wilshire",
       "check_for": [
         "show announcements",
@@ -303,6 +374,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Downtown LA",
       "check_for": [
         "concerts",
@@ -319,6 +394,10 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (no shows listed)"
+      ],
       "area": "Studio City",
       "check_for": [
         "jazz shows",
@@ -335,6 +414,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "jambase"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "jazz shows",
@@ -351,6 +434,8 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "watch",
+      "covered_by": [],
       "area": "Hollywood Hills",
       "check_for": [
         "small venue shows",
@@ -366,6 +451,8 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "watch",
+      "covered_by": [],
       "area": "Los Angeles",
       "check_for": [
         "house music events",
@@ -381,6 +468,8 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "watch",
+      "covered_by": [],
       "area": "Los Angeles",
       "check_for": [
         "DJ sets",
@@ -396,6 +485,8 @@
         "live_music"
       ],
       "priority": "secondary",
+      "muse": "watch",
+      "covered_by": [],
       "area": "Los Angeles",
       "check_for": [
         "listening events",
@@ -411,6 +502,10 @@
         "comedy"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "West Hollywood",
       "check_for": [
         "show announcements",
@@ -426,6 +521,10 @@
         "comedy"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Fairfax",
       "check_for": [
         "show announcements",
@@ -441,6 +540,10 @@
         "comedy"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Hollywood",
       "check_for": [
         "show announcements",
@@ -456,6 +559,10 @@
         "comedy"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Pasadena",
       "check_for": [
         "show announcements",
@@ -471,6 +578,10 @@
         "comedy"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Downtown LA",
       "check_for": [
         "show announcements",
@@ -487,6 +598,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Echo Park",
       "check_for": [
         "comedy shows",
@@ -505,6 +620,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Silver Lake",
       "check_for": [
         "comedy shows",
@@ -521,6 +640,10 @@
         "comedy"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "area": "Westlake",
       "check_for": [
         "show announcements",
@@ -537,6 +660,10 @@
         "live_music"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "eventbrite"
+      ],
       "area": "Atwater Village",
       "check_for": [
         "Thursday comedy lineups",
@@ -552,6 +679,10 @@
         "comedy"
       ],
       "priority": "secondary",
+      "muse": "skip",
+      "covered_by": [
+        "none: the comedy section is links only"
+      ],
       "check_for": [
         "live show announcements"
       ],
@@ -566,6 +697,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "eater_feed"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "restaurant openings",
@@ -583,6 +718,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "restaurant openings",
@@ -600,6 +739,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "new restaurant recommendations",
@@ -618,6 +761,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "new openings",
@@ -637,6 +784,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "things to do",
@@ -655,6 +806,10 @@
         "live_music"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Highland Park",
       "check_for": [
         "menu or hours changes",
@@ -672,6 +827,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Eagle Rock",
       "check_for": [
         "events",
@@ -689,6 +848,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Cypress Park and Silver Lake",
       "check_for": [
         "location changes",
@@ -706,6 +869,10 @@
         "date_night"
       ],
       "priority": "core",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Highland Park and Downtown LA",
       "check_for": [
         "location changes",
@@ -723,6 +890,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "vendor announcements",
@@ -740,6 +911,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Eagle Rock",
       "check_for": [
         "events",
@@ -756,6 +931,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "2425 Daly St, Los Angeles",
       "check_for": [
         "events",
@@ -773,6 +952,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "El Sereno",
       "check_for": [
         "reservation announcements",
@@ -790,6 +973,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "2118 N. Broadway, Los Angeles",
       "check_for": [
         "specials",
@@ -807,6 +994,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "check_for": [
         "events",
         "special menus"
@@ -822,6 +1013,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "check_for": [
         "events",
         "menu changes"
@@ -837,6 +1032,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "pickup or delivery changes",
@@ -853,6 +1052,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Atwater Village",
       "check_for": [
         "market changes",
@@ -872,6 +1075,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "event discoveries"
@@ -889,6 +1096,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "city guides",
@@ -905,6 +1116,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Feliz",
       "check_for": [
         "festival announcements",
@@ -921,6 +1136,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Hollywood",
       "check_for": [
         "screenings",
@@ -936,6 +1155,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "screenings",
@@ -951,6 +1174,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Los Angeles",
       "check_for": [
         "art openings",
@@ -966,6 +1193,10 @@
         "date_night"
       ],
       "priority": "secondary",
+      "muse": "hold",
+      "covered_by": [
+        "none: no place on the dashboard yet"
+      ],
       "area": "Echo Park",
       "check_for": [
         "exhibits",
@@ -982,7 +1213,7 @@
         "live_music",
         "comedy"
       ],
-      "note": "Dashboard venue in Atwater Village; Instagram search did not verify a handle on 2026-11-29, and the official events page check is still pending."
+      "note": "Dashboard venue in Atwater Village; Instagram search did not verify a handle on 2026-11-29, and the official events page check is still pending. Covered by Eventbrite (Baby Battista @ Nico's), so Muse can skip it."
     }
   ]
 }

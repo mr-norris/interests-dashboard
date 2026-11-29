@@ -41,6 +41,8 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 - Terms: no storing content about past events, so `eventbrite_shows.py` runs in the deploy step and its file is never committed. Each listing shows its title and links to its Eventbrite page, and the page doesn't use Eventbrite's name or logo.
 - Organizers followed: Baby Battista @ Nico's (77451581323), Peacock at Club Tee Gee (19355816876), Game Changer Wrestling (16962477962).
 
+**Muse** (the owner's Instagram agent) covers what JamBase and Eventbrite can't see. Its guide is [MUSE.md](MUSE.md), and its account list is `config/instagram-watchlist.json`.
+
 ## Running it locally
 
 ```bash

@@ -173,6 +173,14 @@
       "calendar_url": "https://www.thebakedpotato.com/events-calendar/",
       "jambase_search": "Baked Potato",
       "ticketing": "Jazz club since 1970, two sets most nights; calendar and tickets on its own site. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue."
+    },
+    {
+      "name": "Blue Note Los Angeles",
+      "neighborhood": "Hollywood",
+      "address": "6372 Sunset Blvd",
+      "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view",
+      "jambase_search": "Blue Note",
+      "ticketing": "Jazz club next to the Cinerama Dome, opened August 2025; tickets through TicketWeb (Ticketmaster). Added by the owner on 2026-11-29; shows come from JamBase. JamBase also has Blue Note Napa, so only a name starting 'Blue Note' in LA County is accepted."
     }
   ]
 }
