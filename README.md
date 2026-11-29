@@ -4,7 +4,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 
 ## How it works
 
-- **The page** (`index.html`, `assets/`) is plain HTML, CSS and JavaScript. It reads the JSON files in `data/`. The one outside service it calls is TradingView, for the S&P 500 tile, loaded after everything else.
+- **The page** (`index.html`, `assets/`) is plain HTML, CSS and JavaScript. It only reads the JSON files in `data/`. Opening it never calls an outside service.
 - **Fetchers** (`fetchers/*.py`, Python standard library only) each get data from one source and write `data/<source>.json` with a `fetched_at` time. If a fetch fails, the previous data is kept and the error is recorded, and the page shows the last good data with its age.
 - **GitHub Actions** runs the fetchers on a schedule, commits the updated data files, and publishes the site to GitHub Pages.
 - **Settings** you're likely to change live in `config/`, not in code.
@@ -16,7 +16,6 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
-| S&P 500 tile (SPY ETF) | none: TradingView widgets load in the browser | `assets/app.js` (`SPX`) | Live, delayed |
 | Album releases | `albums.py` (MusicBrainz; manual additions) | `config/album-artists.json`, `config/manual-releases.json` | Daily |
 
 ## Running it locally
@@ -41,4 +40,4 @@ GitHub turns off scheduled workflows in a public repo after 60 days with no acti
 
 ## Credits
 
-Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). SPY quote and chart by TradingView. Schedules from ESPN. Release data from MusicBrainz.
+Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN. Release data from MusicBrainz.

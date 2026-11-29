@@ -15,7 +15,6 @@ Built so far (November 28, 2026):
 - **Sports section**, moved from view-time ESPN calls to the hourly fetch (`fetchers/sports.py`, `config/teams.json`, `data/sports.json`). See "Sports section" below.
 - **Word of the day**, end to end (`fetchers/word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, `data/word_of_day.json`), run by the daily workflow (`.github/workflows/daily.yml`). See "Word of the day" below for the source change.
 
-- **S&P 500 tile**, using TradingView widgets for SPY (code in `assets/app.js`, no fetcher). See "S&P 500" below for what was checked and the gaps.
 
 - **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
 
@@ -23,17 +22,18 @@ Next: live music by tracked artist, on hold until the owner picks a source (see 
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
+**Removed:** The owner removed the S&P 500 tile on November 28, 2026. Its code (two TradingView widgets for SPY) is in git history at commit `99c03ee` if it comes back. Findings worth keeping: the S&P 500 index itself is not offered in TradingView's free widgets (only US stock exchanges such as NYSE Arca, so SPY stood in for it), TradingView's newer web-component widgets need an account to copy the embed code, and FRED's S&P 500 series may not be republished without S&P's permission.
+
 ## Page layout
 
-**Top of the page: three compact tiles** (sailing and surfing were removed; see Status)
+**Top of the page: two compact tiles** (sailing, surfing and the S&P 500 were removed; see Status)
 
 - **Los Angeles weather**: current conditions, expandable to a seven-day forecast
-- **S&P 500**: a small chart or status area
 - **Word of the day**: one English word and one Mexican Spanish word
 
 These are glanceable. Each shows a handful of numbers or words and, where it applies, the time of the reading. Put the weather tile first. The order of the rest is a default the owner can change.
 
-Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`, so three tiles are a third each); on a phone, weather and word of the day sit two across and the S&P 500 tile takes the full width. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
+Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
 **Below: the sports section, then the six sections**
 
@@ -50,7 +50,7 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 
 1. **Custom code, not prebuilt widgets.** The dashboard is a single custom page with its own layout, so sections can be mixed freely.
 2. **APIs first, scraping last.** Use an API or a published feed (RSS, iCal, open data) wherever one exists. Scrape only when there is no alternative, and never as the primary source.
-3. **Gather data separately from displaying it.** A scheduled job fetches from each source and writes normalized data to a local store. The page only reads that store. It must never fetch third-party sites at view time. The one exception is the S&P 500 tile: the owner chose an embedded TradingView widget, which loads from TradingView when the page opens. Do not treat that as permission for any other view-time call.
+3. **Gather data separately from displaying it.** A scheduled job fetches from each source and writes normalized data to a local store. The page only reads that store. It must never fetch third-party sites at view time. There are no exceptions: the S&P 500 tile, which loaded TradingView widgets when the page opened, was removed on November 28, 2026.
 4. **Static content stays static.** Anything that rarely changes (favorite albums, reference links) is written into the page or a config file, not fetched.
 
 ## Architecture rules
@@ -60,13 +60,12 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 - Run fetchers on a schedule, at a rate that fits the data:
   - Weather and sports: hourly
   - Album releases, comedy, live music, wrestling, films, and the English word of the day: daily
-  - S&P 500: no scheduled fetch, because the embedded widget supplies its own data
   - Restaurant sections: weekly
 - Do not fetch on page load.
 - Keep API keys, tokens, and the owner's home location out of the repo and out of anything published. Store them as GitHub Actions secrets, with a `.env.example` for local runs. See Hosting below.
 - Put the owner's choices in config files, not code: the two artist lists, the comedian list, the director and studio lists, Eastside neighborhoods, comedy venues, date-night candidates, weather stations and coordinates.
 - Hosting is decided (GitHub Pages, see below). **Stack confirmed by the owner on November 28, 2026:** plain HTML, CSS, and JavaScript reading JSON files from `data/`, with Python fetch scripts (standard library only) run by GitHub Actions.
-- The page uses system fonts only. Do not add web fonts from a font host. The only third-party requests when the page opens are the S&P 500 tile's TradingView widgets, which the owner chose (decision 3).
+- The page uses system fonts only. Do not add web fonts from a font host. Opening the page makes no third-party requests.
 
 ## Hosting: GitHub Pages
 
@@ -108,7 +107,7 @@ The owner will host the dashboard on GitHub Pages for now and set it as his brow
 
 ## Top-of-page tiles
 
-The weather tile uses free public weather data. The S&P 500 and word of the day tiles have their own subsections below.
+The weather tile uses free public weather data. The word of the day tile has its own subsection below.
 
 The National Weather Service API (`api.weather.gov`) requires a descriptive `User-Agent` header.
 
@@ -147,40 +146,9 @@ A general weather tile for Los Angeles, first in the top row.
 
 The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
-### S&P 500
+### S&P 500 (removed)
 
-The owner wants a chart or small area near the top showing the status of the S&P 500.
-
-**The constraint: index values are licensed.** The obvious free source, the Federal Reserve's FRED service, publishes the daily close but carries a notice that reproducing the S&P 500 data is prohibited without S&P's written permission. Do not republish FRED's S&P 500 series on this public page. Free market-data APIs each have their own rules on display and redistribution, and many allow personal use only.
-
-**Decision: the owner chose Option A, the embedded TradingView widget.** Build that. Option B is kept below as the fallback if the widget cannot show the S&P 500, stops being free, or proves too slow.
-
-- **Option A, an embedded TradingView widget (chosen).** TradingView offers free embeddable widgets, such as its Mini Chart and Symbol Overview, that it hosts itself and supplies with data. They carry TradingView branding, and stock data in them is delayed.
-  - For: the data provider handles the licensing, the chart moves during the trading day, and no key or account is needed.
-  - Against: it breaks decision 3, because the widget loads from TradingView every time the page opens. That adds a third-party script, exposes the visit to TradingView, and can slow the page.
-  - If chosen: load it after the rest of the page has rendered, reserve its space so the layout does not jump, and show a plain link if it fails to load or is blocked.
-  - Check TradingView's list of markets available in widgets for the S&P 500 index itself. If the index is not offered, use an S&P 500 ETF such as SPY and label it as the ETF.
-- **Option B, stored end-of-day data (fallback only).** Fetch daily prices in the scheduled job and draw a small chart on the page from stored data.
-  - For: fast, private, and consistent with every other tile.
-  - Against: it updates once a day after the close, and the source's terms must explicitly allow showing the data on a public page.
-  - Use an S&P 500 ETF (SPY or VOO) as a stand-in for the index, label it as the ETF, and confirm the provider's display terms before building. A free key is likely needed. Confirm no payment details are required.
-
-**As built (November 28, 2026)**
-
-- **The S&P 500 index is not available in TradingView's free widgets.** Their "Available markets" pages list NASDAQ, NYSE, and NYSE Arca stocks (delayed, via Cboe One) but no S&P Dow Jones Indices data; the only "S&P 500" symbols offered are broker CFDs, which are not the index. So the tile shows **SPY (`AMEX:SPY`)**, labeled "S&P 500 (SPY ETF)".
-- Two classic embeds from `s3.tradingview.com/external-embedding/`: the **Single Ticker** widget (`embed-widget-single-quote.js`) for price and the day's change in dollars and percent, and the **Mini Chart** (`embed-widget-mini-symbol-overview.js`, `chartOnly: true`, `dateRange: "1M"`) for the month. TradingView's newer web-component versions require a TradingView account to copy the embed code, so they are not used.
-- The Symbol Overview widget was tried and dropped: at tile width it truncates, and its change figure covers the chart's date range (the month), not the day.
-- Loading: after the window `load` event and an idle callback, into a box with reserved height (190 px). If either embed's script fails, or two iframes haven't appeared within 12 seconds, the box is replaced by a plain "SPY on TradingView" link.
-- The widget theme follows `prefers-color-scheme` at load. The iframes get `color-scheme: light` so the browser doesn't paint an opaque white box behind them in dark mode.
-- On a desktop the three tiles share the row evenly, which gives the quote widget about 390 px; at a fifth of the row (the original five-tile layout) it truncated the fund name and squeezed the numbers. On screens under 1000 px wide the tile spans the full row; dense packing moves the word tile up beside the weather. The widget box is 178 px (quote 78, chart 100).
-- **Gaps against "Either way" below**, because the data is inside TradingView's cross-origin frames and can't be restyled: the dollar change has no "+" sign (the percent does), there is no arrow (direction is shown by sign and color), and there is no "as of" time (the widget shows its own delayed-data marker, and the tile says "delayed"). Option B would close these gaps if they matter.
-
-**Either way**
-
-- Show the latest value, the day's change in points and percent, a small chart (one month by default), and an "as of" time with a "delayed" or "end of day" label.
-- Show direction with a sign and an arrow as well as color, so it reads without relying on color.
-- Display only. No commentary, signals, or advice.
-- Markets are closed on weekends and US holidays. Show the last close with its date rather than an empty tile.
+The owner removed the S&P 500 tile on November 28, 2026. Its code (two TradingView widgets for SPY) is in git history at commit `99c03ee` if it comes back. Findings worth keeping: the S&P 500 index itself is not offered in TradingView's free widgets (only US stock exchanges such as NYSE Arca, so SPY stood in for it), TradingView's newer web-component widgets need an account to copy the embed code, and FRED's S&P 500 series may not be republished without S&P's permission.
 
 ### Word of the day (English and Mexican Spanish)
 
@@ -572,7 +540,7 @@ An artist with no upcoming shows simply shows nothing. Do not display "no shows 
 
 - **Ticketmaster sign-up now needs a company email.** The developer registration form asks for first and last name, company name, company site URL, phone, email and a one-sentence use case, and says requests from personal email addresses (Gmail, Outlook, Yahoo) "will not be approved". No payment fields. Whether the owner can or wants to apply this way is open.
 - Ticketmaster's default quota is now **2 requests per second and 5,000 per day** (not 5 per second as written above). A daily run for 45 artists needs about 100 calls.
-- Ticketmaster General Terms of Use (last updated June 27, 2023): don't cache or store Event Content "other than for reasonable periods in order to provide the service" (a daily refresh fits); remove Event Content within 24 hours if its owner asks; and disclose in a privacy policy or **in the footer of each page** how the app collects, uses, stores and discloses visitor data, including third parties that may set cookies. If Ticketmaster is used, add a footer line saying the page collects no visitor data and that the S&P 500 chart loads from TradingView, which may set cookies.
+- Ticketmaster General Terms of Use (last updated June 27, 2023): don't cache or store Event Content "other than for reasonable periods in order to provide the service" (a daily refresh fits); remove Event Content within 24 hours if its owner asks; and disclose in a privacy policy or **in the footer of each page** how the app collects, uses, stores and discloses visitor data, including third parties that may set cookies. If Ticketmaster is used, add a footer line saying the page collects no visitor data and loads nothing from third parties.
 - **JamBase Data pricing:** the Developer plan is $0 a month for non-commercial use, with 1,000 calls a month included, then **$0.05 per call**, events up to 6 months ahead, attribution required. Their FAQ: "Calls above that are billed at $0.05 each, so a runaway loop can cost money." That implies a payment method on file, so ask the owner before signing up. Daily runs for 45 artists would be about 1,350 calls a month, over the free quota; a run every three days (about 450) or a hard cap in code would stay inside it. Paid plans start at $500 a month. A 14-day free trial needs no credit card.
 - Part C is on hold until the owner picks a source.
 
@@ -703,7 +671,7 @@ These were chosen to keep things moving. Each is easy to change, so build them a
 - **Comedy:** no general "other LA comedy" list.
 - **Stack:** plain HTML, CSS, and JavaScript for the page, with Python fetch scripts. Confirmed by the owner on November 28, 2026.
 - **Films:** upcoming releases plus the last 60 days, US release dates, director credits only, no posters.
-- **Top tiles:** order is weather, S&P 500, word of the day.
+- **Top tiles:** order is weather, word of the day.
 - **Album releases:** mixtapes are included and labeled.
 - **Word of the day:** vulgar Mexican Spanish words are included but marked, with a switch to turn them off.
 

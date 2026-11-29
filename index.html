@@ -14,22 +14,11 @@
     <h1 id="today">Interests Dashboard</h1>
   </header>
 
-  <!-- Top tiles: weather, S&P 500, word of the day. -->
+  <!-- Top tiles: weather, word of the day. -->
   <section class="tiles" aria-label="Conditions">
     <details class="tile" id="weather-tile">
       <summary><span class="tile-label">Downtown LA</span><span class="tile-body">Loading…</span></summary>
     </details>
-    <!-- S&P 500: the one view-time third-party load (TradingView), chosen by the owner. Loaded after the page. -->
-    <div class="tile spx" id="spx-tile">
-      <div class="spx-head">
-        <span class="tile-label-plain">S&amp;P 500 (SPY ETF)</span>
-        <span class="meta">delayed · 1 month</span>
-      </div>
-      <div class="spx-widget" id="spx-widget" aria-label="SPY price chart from TradingView"></div>
-      <p class="spx-fallback" id="spx-fallback" hidden>
-        Chart didn't load. <a href="https://www.tradingview.com/symbols/AMEX-SPY/">SPY on TradingView</a>
-      </p>
-    </div>
     <details class="tile" id="word-tile">
       <summary><span class="tile-label">Word of the day</span><span class="tile-body">Loading…</span></summary>
     </details>
@@ -55,7 +44,6 @@
     <span>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</span>
     <span>Alerts from the <a href="https://www.weather.gov/">National Weather Service</a></span>
     <span>English word of the day from <a href="https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day">Wiktionary</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>)</span>
-    <span>SPY quote and chart by <a href="https://www.tradingview.com/">TradingView</a> (delayed)</span>
     <span>Schedules from <a href="https://www.espn.com/">ESPN</a></span>
     <span>Release data from <a href="https://musicbrainz.org/">MusicBrainz</a></span>
   </footer>

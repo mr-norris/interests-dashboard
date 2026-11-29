@@ -101,21 +101,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .wx-days .rain { color: var(--muted); }
 .wx-extra { margin: 6px 0 0; font-size: 0.75rem; color: var(--muted); display: flex; flex-direction: column; gap: 2px; }
 
-/* S&P 500 (TradingView widget). Height is reserved so the page doesn't jump when it loads. */
-.spx { display: flex; flex-direction: column; padding: 10px 12px 6px; gap: 2px; }
-.spx-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-.tile-label-plain { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-.spx-widget { height: 178px; min-width: 0; }
-/* The widget's own document is light-scheme; matching it keeps the browser from painting an opaque white box in dark mode. */
-.spx-widget iframe { display: block; color-scheme: light; }
-/* On narrow screens the quote needs the full row; dense packing pulls the next tile up beside the weather. */
-@media (max-width: 999px) {
-  .tiles { grid-auto-flow: row dense; }
-  .spx { grid-column: 1 / -1; }
-}
-.spx-fallback { margin: 0; font-size: 0.8125rem; color: var(--muted); }
-.spx-widget[hidden] + .spx-fallback { margin-top: 6px; }
-
 /* Word of the day */
 .wd { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .wd + .wd { margin-top: 6px; }

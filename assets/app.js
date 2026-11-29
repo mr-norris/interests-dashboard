@@ -169,65 +169,6 @@ function renderWeather(file) {
   tile.append(detail);
 }
 
-// ---------- S&P 500 (TradingView widget) ----------
-// The one view-time third-party load on the page, chosen by the owner (see CLAUDE.md).
-// TradingView's free widgets don't carry the S&P 500 index itself, so this shows SPY, an S&P 500 ETF.
-// Loaded after everything else has rendered; a plain link replaces it if it fails or is blocked.
-
-const SPX = {
-  symbol: "AMEX:SPY",
-  link: "https://www.tradingview.com/symbols/AMEX-SPY/",
-  base: "https://s3.tradingview.com/external-embedding/",
-  timeoutMs: 12000,
-};
-
-// One TradingView embed: a container div with the widget's settings in its script tag.
-function tvEmbed(file, config, height, onError) {
-  const container = el("div", "tradingview-widget-container");
-  container.style.height = height;
-  const inner = el("div", "tradingview-widget-container__widget");
-  inner.style.height = "100%";
-  const script = document.createElement("script");
-  script.src = SPX.base + file;
-  script.async = true;
-  script.onerror = onError;
-  script.textContent = JSON.stringify(config);
-  container.append(inner, script);
-  return container;
-}
-
-function loadSpxWidget() {
-  const box = document.getElementById("spx-widget");
-  const fallback = document.getElementById("spx-fallback");
-  if (!box || box.dataset.loaded) return;
-  box.dataset.loaded = "1";
-
-  const fail = () => {
-    if (box.querySelectorAll("iframe").length >= 2) return;
-    box.hidden = true;
-    fallback.hidden = false;
-  };
-  const theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-
-  // Single ticker: price and the day's change in dollars and percent.
-  box.append(tvEmbed("embed-widget-single-quote.js", {
-    symbol: SPX.symbol, width: "100%", isTransparent: true, colorTheme: theme, locale: "en",
-  }, "78px", fail));
-  // Mini chart, chart only: the past month.
-  box.append(tvEmbed("embed-widget-mini-symbol-overview.js", {
-    symbol: SPX.symbol, width: "100%", height: "100%", locale: "en", dateRange: "1M",
-    colorTheme: theme, isTransparent: true, autosize: true, largeChartUrl: "", chartOnly: true, noTimeScale: false,
-  }, "100px", fail));
-  setTimeout(fail, SPX.timeoutMs);
-}
-
-// Wait for the page (and its data) to finish, then for an idle moment, so the widget never delays the rest.
-function scheduleSpx() {
-  const go = () => ("requestIdleCallback" in window ? requestIdleCallback(loadSpxWidget, { timeout: 2000 }) : setTimeout(loadSpxWidget, 300));
-  if (document.readyState === "complete") go();
-  else window.addEventListener("load", go, { once: true });
-}
-
 // ---------- Word of the day ----------
 
 const REGISTER_LABEL = { everyday: "everyday", colloquial: "colloquial", vulgar: "vulgar" };
@@ -559,7 +500,6 @@ loadData("weather").then(renderWeather).catch((e) => {
   const body = document.querySelector("#weather-tile .tile-body");
   showLoadError(body, e);
 });
-scheduleSpx();
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
