@@ -170,7 +170,8 @@
       "address": "2640 N Figueroa St",
       "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
       "jambase_search": "Footsies",
-      "ticketing": "Dive bar with DJ nights and some shows; no calendar of its own (Instagram), so the card links to its Songkick venue page. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue."
+      "ticketing": "Dive bar with DJ nights and some shows; no calendar of its own (Instagram), so the card links to its Songkick venue page. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue.",
+      "pop_in": true
     },
     {
       "name": "The Baked Potato",

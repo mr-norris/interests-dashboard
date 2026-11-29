@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T21:21:32+00:00",
- "last_attempt_at": "2026-11-29T21:21:32+00:00",
+ "fetched_at": "2026-11-29T21:23:32+00:00",
+ "last_attempt_at": "2026-11-29T21:23:32+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -2548,7 +2548,7 @@
     "name": "Footsie's",
     "neighborhood": "Cypress Park",
     "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
-    "pop_in": false
+    "pop_in": true
    },
    {
     "name": "The Baked Potato",
