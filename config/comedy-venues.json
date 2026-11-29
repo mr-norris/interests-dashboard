@@ -1,5 +1,5 @@
 {
-  "_help": "Comedy venues for section 4. 'window_days' is how far ahead the show list looks. Each venue's 'audit' records what was checked on 2026-11-28, in the plan's order: official calendar feed, ticketing-platform API, Ticketmaster, structured event data in the page. 'calendar_url' is where the venue's link card points. Club Tee Gee is here only for its weekly Peacock show; its other events belong to live music.",
+  "_help": "Comedy venues for section 4. 'eventbrite' (optional): 'organizer_id', plus 'include_title_words' (keep only events whose title has one of these words) or 'exclude_title_words' (drop events whose title has one), matched as whole words, ignoring case. 'window_days' is how far ahead the show list looks. Each venue's 'audit' records what was checked on 2026-11-28, in the plan's order: official calendar feed, ticketing-platform API, Ticketmaster, structured event data in the page. 'calendar_url' is where the venue's link card points. Club Tee Gee is here only for its weekly Peacock show; its other events belong to live music.",
   "window_days": 14,
   "venues": [
     {
@@ -77,7 +77,11 @@
         "ticketing_api": "Calendar widget fed by Eventbrite (some shows on TicketSpice); the Eventbrite API needs a token from the owner",
         "ticketmaster": "not used",
         "page_event_data": "none",
-        "result": "link card; Eventbrite possible"
+        "result": "Eventbrite (organizer 58553675543), from November 28, 2026"
+      },
+      "eventbrite": {
+        "organizer_id": "58553675543",
+        "exclude_title_words": ["mic", "workshop", "zine", "open screen", "writer's block"]
       }
     },
     {
@@ -91,7 +95,11 @@
         "ticketing_api": "Peacock is an Eventbrite series (lineup in the description); needs an Eventbrite token",
         "ticketmaster": "n/a",
         "page_event_data": "n/a",
-        "result": "weekly entry in config/manual-shows.json"
+        "result": "Eventbrite (organizer 19355816876) for dates and lineups; the weekly entry in config/manual-shows.json is the fallback"
+      },
+      "eventbrite": {
+        "organizer_id": "19355816876",
+        "include_title_words": ["peacock"]
       }
     }
   ]

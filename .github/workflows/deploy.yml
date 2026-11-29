@@ -38,6 +38,16 @@ jobs:
           V=$(cat assets/* | sha1sum | cut -c1-8)
           sed -i -E "s#(assets/[A-Za-z0-9_-]+\.(css|js))\"#\1?v=${V}\"#g" _site/index.html
           grep -E 'assets/.*\?v=' _site/index.html
+      # Fetched here, not in the daily job, so it is never committed: Eventbrite's API terms
+      # bar storing content about past events. Skipped quietly when there is no token.
+      - name: Comedy shows from Eventbrite
+        continue-on-error: true
+        working-directory: fetchers
+        env:
+          EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
+        run: |
+          python3 eventbrite_comedy.py
+          if [ -f ../data/comedy_eventbrite.json ]; then cp ../data/comedy_eventbrite.json ../_site/data/; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

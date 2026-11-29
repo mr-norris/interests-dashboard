@@ -392,7 +392,23 @@ function renderAlbums(file) {
 
 // ---------- Comedy ----------
 
-function renderComedy(file) {
+// Eventbrite shows (when the deploy step fetched them) replace a hand-entered show at the same venue on the same day.
+function mergeShows(manual, ebFile) {
+  const eb = (ebFile && ebFile.data && ebFile.data.shows) || [];
+  if (!eb.length) return manual;
+  const key = (s) => `${s.venue}|${s.start.slice(0, 10)}`;
+  const byKey = new Map(eb.map((s) => [key(s), s]));
+  const kept = manual.filter((m) => {
+    const e = byKey.get(key(m));
+    if (!e) return true;
+    e.doors = e.doors || m.doors;
+    e.price = e.price || m.price;
+    return false;
+  });
+  return kept.concat(eb).sort((a, b) => new Date(a.start) - new Date(b.start));
+}
+
+function renderComedy(file, ebFile) {
   const root = document.getElementById("comedy-body");
   const meta = document.getElementById("comedy-meta");
   const d = file.data;
@@ -402,7 +418,7 @@ function renderComedy(file) {
   }
   // Shows already over (data can be a day old) drop off.
   const now = Date.now() - 2 * 36e5;
-  const shows = (d.shows || []).filter((s) => new Date(s.start).getTime() > now);
+  const shows = mergeShows(d.shows || [], ebFile).filter((s) => new Date(s.start).getTime() > now);
 
   const list = el("div");
   list.append(el("h3", null, `Next ${d.window_days} days`));
@@ -566,6 +582,9 @@ loadData("weather").then(renderWeather).catch((e) => {
 });
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
-loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
+// comedy_eventbrite.json exists only on the published site, and only when an Eventbrite token is set.
+Promise.all([loadData("comedy"), loadData("comedy_eventbrite").catch(() => null)])
+  .then(([file, eb]) => renderComedy(file, eb))
+  .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));

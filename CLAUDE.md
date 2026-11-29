@@ -20,7 +20,7 @@ Built so far (November 28, 2026):
 
 - **Comedy (section 4), first pass**: venue audit done; the section shows the next two weeks of hand-entered shows (Peacock every Thursday) and a link card per venue (`fetchers/comedy.py`, `config/comedy-venues.json`, `config/manual-shows.json`, `config/comedians.json`, `data/comedy.json`), in the daily workflow. See "Venue audit" under section 4. Wrestling is not built yet.
 
-Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5). Open for comedy: whether to use Eventbrite (needs a token) or ask about scraping. After that: new restaurants on the Eastside.
+Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5). Comedy: Eventbrite is built and waits for the owner's token (GitHub secret `EVENTBRITE_TOKEN`). After that: new restaurants on the Eastside.
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
@@ -396,6 +396,14 @@ Club Tee Gee is a music venue covered in section 5. In this section, include onl
 - Option 4 (fetching venue pages) was not used anywhere. Ask the owner before trying it; Lyric Hyperion's `robots.txt` (Squarespace's default) blocks many AI crawlers by name.
 - `fetchers/comedy.py` makes no outside calls: it expands `config/manual-shows.json` (weekly or one-off shows, with optional `skip` dates) into the 14-day window, marks tracked comedians (exact names in the lineup, else in the title), and passes the venue link cards through. The page lists the shows, then the link cards.
 - `config/comedians.json` starts empty, as the plan says.
+
+**Eventbrite (approved by the owner on November 28, 2026)**
+
+- Covers Lyric Hyperion (organizer `58553675543`) and Peacock at Club Tee Gee (organizer `19355816876`), set in each venue's `eventbrite` entry in `config/comedy-venues.json`. Peacock keeps only titles with "peacock"; Lyric Hyperion drops titles with "mic", "workshop", "zine", "open screen" or "writer's block" (its organizer page also lists open mics, story nights, a music open mic and a zine workshop). Both lists are whole-word, editable defaults.
+- `fetchers/eventbrite_comedy.py` lists each organizer's live, future events (`/v3/organizers/{id}/events/`), keeps the 14-day window, and reads Peacock's weekly lineup from the event description ("LINEUP THURSDAY NOVEMBER 19TH:" then "Name - credit" lines), attaching it only to the show on that date.
+- **API Terms of Use (last updated May 30, 2025):** 3.1 bars storing content about past events, so this output is **never committed**: `data/comedy_eventbrite.json` is in `.gitignore`, and the deploy workflow runs the script and copies the file straight into the published site (every hourly and daily deploy, plus pushes). 3.2 requires each listing's title and a direct, crawlable link to its Eventbrite page (the page links titles there, without `nofollow`). 3.3 bars using Eventbrite's name or logo, so there is no Eventbrite credit; the footer says the page collects no visitor data and isn't affiliated with the services it links to. 3.5: 1,000 calls an hour per token; each deploy makes a handful.
+- The page merges Eventbrite shows over hand-entered ones at the same venue on the same day (keeping the hand-entered doors time and price), so the weekly Peacock entry stays as the fallback.
+- Without the `EVENTBRITE_TOKEN` secret the step skips quietly. The token is a personal OAuth token from the owner's Eventbrite account (Account settings → Developer links → API keys); the owner adds it with `gh secret set EVENTBRITE_TOKEN`. Not tested against the live API until the token exists.
 
 **Step 3: fall back to a link.** For any venue with nothing usable, show a card with a link to its calendar. A partly automated section is acceptable.
 
