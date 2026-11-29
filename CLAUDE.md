@@ -19,7 +19,7 @@ Built so far (November 28, 2026):
 
 - **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
 
-Next: live music by tracked artist (reuses `fetchers/musicbrainz.py`; separate `config/live-artists.json`).
+Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5). After that: new restaurants on the Eastside.
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
@@ -561,6 +561,14 @@ An artist with no upcoming shows simply shows nothing. Do not display "no shows 
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
 - **JamBase Data API (broader, may cost money).** It combines Ticketmaster with dozens of other ticketing and venue sources, supports lookups by external IDs such as MusicBrainz, and has an `eventType=concert` filter. It offers a trial and paid plans. Check current pricing and ask the owner before subscribing.
 - **Not available:** the Bandsintown API is limited to artists and their representatives, and Songkick is reported to have stopped issuing keys for hobby projects.
+
+**Source check, November 28, 2026 (before building Part C)**
+
+- **Ticketmaster sign-up now needs a company email.** The developer registration form asks for first and last name, company name, company site URL, phone, email and a one-sentence use case, and says requests from personal email addresses (Gmail, Outlook, Yahoo) "will not be approved". No payment fields. Whether the owner can or wants to apply this way is open.
+- Ticketmaster's default quota is now **2 requests per second and 5,000 per day** (not 5 per second as written above). A daily run for 45 artists needs about 100 calls.
+- Ticketmaster General Terms of Use (last updated June 27, 2023): don't cache or store Event Content "other than for reasonable periods in order to provide the service" (a daily refresh fits); remove Event Content within 24 hours if its owner asks; and disclose in a privacy policy or **in the footer of each page** how the app collects, uses, stores and discloses visitor data, including third parties that may set cookies. If Ticketmaster is used, add a footer line saying the page collects no visitor data and that the S&P 500 chart loads from TradingView, which may set cookies.
+- **JamBase Data pricing:** the Developer plan is $0 a month for non-commercial use, with 1,000 calls a month included, then **$0.05 per call**, events up to 6 months ahead, attribution required. Their FAQ: "Calls above that are billed at $0.05 each, so a runaway loop can cost money." That implies a payment method on file, so ask the owner before signing up. Daily runs for 45 artists would be about 1,350 calls a month, over the free quota; a run every three days (about 450) or a hard cap in code would stay inside it. Paid plans start at $500 a month. A 14-day free trial needs no credit card.
+- Part C is on hold until the owner picks a source.
 
 **No festivals**
 
