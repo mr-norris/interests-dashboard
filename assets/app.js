@@ -447,7 +447,7 @@ function tonightGroups(list, days) {
     if (!onDay.length) return;
     nodes.push(el("h4", "sub-h", i === 0 ? "Tonight" : i === 1 ? "Tomorrow" : dayLabel(day)));
     const ul = el("ul", "rel-list");
-    ul.append(...showRows(onDay, false, true));
+    ul.append(...showRows(onDay, false, true, true)); // no star line here either (owner, November 29, 2026)
     nodes.push(ul);
   });
   return nodes;
