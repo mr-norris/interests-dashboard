@@ -206,6 +206,13 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 - The owner confirmed that Downtown sub-areas count as Downtown LA. Treat the Arts District, Little Tokyo, Chinatown, the Historic Core, the Fashion District, South Park, Bunker Hill, and the Financial District as Downtown.
 - For matching article text, use the neighborhood names plus common variants ("DTLA", "Silverlake") and the Downtown sub-area names above.
 
+### Out tonight (supports date night)
+
+**Built November 29, 2026, at the owner's request:** a section right under Date night and New restaurants, for places to drop in on the night of.
+
+- **Pop-in tonight** (left): tonight's shows, music and comedy, at venues marked `pop_in: true` in `config/music-venues.json`. It starts with Club Tee Gee, Nico's, Justine's Wine Bar, Zebulon and Permanent Records Roadhouse; the owner will add more. It has no fetch of its own: the page filters the same merged data as Live music (JamBase and hand-entered shows from `data/live_music.json`, plus Eventbrite's deploy-time `data/eventbrite_shows.json`). The owner asked that this be efficient, so one set of jobs fills both sections. What's on stays the full aggregate. If nothing is listed tonight, the next three shows at those venues appear under "Next up".
+- **Art** (right): openings and events in the next seven days, and exhibitions on view now (upcoming first), then the gallery list, all from `config/galleries.json`. Muse finds galleries and openings and adds them by pull request (MUSE.md, job 4); `fetchers/art.py` validates the file and writes `data/art.json` daily, with no outside calls. It starts empty.
+
 ## Data sources by section
 
 ### 1. Album release dates

@@ -17,10 +17,17 @@ Muse watches Instagram for the dashboard's owner and adds what it finds to this 
 
 ## Muse's jobs
 
-1. **Instagram-only venues** (`muse: "watch"` in the watchlist): Footsie's, Solarc Brewing, Old Towne Pub (home of LA Dead Night), Justine's Wine Bar and The Baked Potato. JamBase lists little or nothing at these, and none of them sells on Eventbrite or DICE. Add their music nights to `config/music-shows.json`. Weekly nights go in once, as `weekly`.
+1. **Instagram-only venues** (`muse: "watch"` in the watchlist): Footsie's, Solarc Brewing, Old Towne Pub (home of LA Dead Night), Justine's Wine Bar and The Baked Potato. Justine's and the other venues marked `pop_in` in `config/music-venues.json` also feed **Out tonight**, the drop-in list that supports date night, so their nights matter most. JamBase lists little or nothing at these, and none of them sells on Eventbrite or DICE. Add their music nights to `config/music-shows.json`. Weekly nights go in once, as `weekly`.
 2. **Tracked artists' LA shows that JamBase misses.** These are mostly DJ and club nights by Four Tet, Moodymann, Theo Parrish, Floating Points, 2manydjs, Madlib and Harvey Sutherland, and Despacio anywhere in the world. Before adding one, check `data/jambase.json`. If a show with the same date and venue is there, skip it.
 3. **Music accounts that aren't dashboard venues** (`muse: "watch"`): Nichols Canyon Music, Bean Radio, Tana Yonas, In Sheep Clothing. Add a night only when it's a public show in Los Angeles County.
-4. **New-album announcements** by artists in `config/album-artists.json` that MusicBrainz doesn't have yet (check `data/albums.json`): add them to `config/manual-releases.json`. Remove an entry once MusicBrainz has it; the daily job says so in its log.
+4. **Art galleries and openings** for the Out tonight section, which supports date night. Find galleries worth a visit, favoring the Eastside and Downtown (Chinatown, Highland Park, the Arts District, Echo Park, Silver Lake), and add them to `galleries` in `config/galleries.json`. Then add their openings, talks and current exhibitions to `events` in the same file. An opening shows on the page from a week before its date, and an exhibition with an `ends` date shows as on view until then. Check dates on the gallery's own site. Useful starting points: ART OPENINGS LA and Heavy Manners Library (`muse: "watch"` in the watchlist).
+
+   ```json
+   { "name": "Example Gallery", "neighborhood": "Chinatown", "address": "123 Example St", "link": "https://example.com", "instagram": "examplegallery" }
+   { "title": "Opening: Example show", "gallery": "Example Gallery", "date": "2027-01-09", "time": "18:00", "ends": "2027-02-20", "kind": "opening", "link": "https://example.com/show", "note": "Free; checked on the gallery's site 2026-12-01." }
+   ```
+
+5. **New-album announcements** by artists in `config/album-artists.json` that MusicBrainz doesn't have yet (check `data/albums.json`): add them to `config/manual-releases.json`. Remove an entry once MusicBrainz has it; the daily job says so in its log.
 
 Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, Permanent Records Roadhouse, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA), Nico's and Peacock (Eventbrite), and Game Changer Wrestling (Eventbrite). Comedy clubs are also not Muse's job: the comedy section is links only, so comedy shows have nowhere to go unless they're at Nico's or Club Tee Gee, which Eventbrite covers. Restaurant and event accounts are on hold until the owner decides what they're for.
 
@@ -39,7 +46,7 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, Per
    - `link` must start with `https://`. Prefer the ticket or venue page over an Instagram post.
 3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". The owner merges it, and the next daily run puts the shows on the page. The job checks the file's format and keeps the last good data if an entry is malformed.
 
-Don't edit other files. The dashboard reads only `config/music-shows.json` and `config/manual-releases.json` from Muse's work.
+Don't edit other files. The dashboard reads only `config/music-shows.json`, `config/galleries.json` and `config/manual-releases.json` from Muse's work.
 
 ## Sources not to use automatically
 

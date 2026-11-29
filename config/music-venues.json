@@ -1,5 +1,5 @@
 {
-  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set.",
+  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'pop_in': true puts a venue's shows in the Out tonight section (places to drop in on the night of, supporting date night); its shows still appear in What's on too.",
   "window_days": 14,
   "venues": [
     {
@@ -30,7 +30,8 @@
           "music",
           "comedy"
         ]
-      }
+      },
+      "pop_in": true
     },
     {
       "name": "Club Tee Gee",
@@ -46,14 +47,16 @@
           "music",
           "comedy"
         ]
-      }
+      },
+      "pop_in": true
     },
     {
       "name": "Justine's Wine Bar",
       "neighborhood": "Elysian Valley (Frogtown)",
       "address": "2029 Blake Ave #102",
       "calendar_url": "https://justineswinebar.com/",
-      "ticketing": "No music schedule found; the site didn't respond on 2026-11-28"
+      "ticketing": "No music schedule found; the site didn't respond on 2026-11-28",
+      "pop_in": true
     },
     {
       "name": "Solarc Brewing",
@@ -87,7 +90,8 @@
       "name": "Zebulon",
       "neighborhood": "Frogtown",
       "calendar_url": "https://zebulon.la/",
-      "added": "2026-11-28 by the owner"
+      "added": "2026-11-28 by the owner",
+      "pop_in": true
     },
     {
       "name": "Teragram Ballroom",
@@ -156,7 +160,8 @@
       "neighborhood": "Cypress Park",
       "calendar_url": "https://www.permanentrecordsroadhouse.com/",
       "ticketing": "Redirects to roadhouse.permanentrecordsla.com",
-      "added": "2026-11-28 by the owner"
+      "added": "2026-11-28 by the owner",
+      "pop_in": true
     },
     {
       "name": "Footsie's",

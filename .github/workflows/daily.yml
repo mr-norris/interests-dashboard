@@ -1,6 +1,6 @@
 name: Daily fetch
 
-# Word of the day, comedy, new restaurants, date night, JamBase, live music and album releases (and later wrestling and films).
+# Word of the day, comedy, art, new restaurants, date night, JamBase, live music and album releases (and later wrestling and films).
 # 08:23 UTC is just after midnight in Los Angeles. Odd minute because top-of-the-hour
 # runs are often delayed or skipped.
 on:
@@ -39,6 +39,12 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python comedy.py
+
+      # Galleries and openings from config/galleries.json (Muse adds them); no outside calls.
+      - name: Art
+        continue-on-error: true
+        working-directory: fetchers
+        run: python art.py
 
       # Eater LA's feed holds only its 10 newest stories, so this runs daily and keeps a running list.
       - name: New restaurants (Eater LA)

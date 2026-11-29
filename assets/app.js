@@ -306,6 +306,18 @@ function appendShort(box, list, withYear, moreLabel) {
   }
 }
 
+// Every show the jobs found: JamBase and hand-entered (data/live_music.json) plus Eventbrite's
+// (data/eventbrite_shows.json, built at deploy time), skipping an Eventbrite show already listed that
+// night at that venue. Shared by Live music and Out tonight, so neither fetches anything of its own.
+function allShows(d, ebFile) {
+  const key = (s) => `${s.start.slice(0, 10)}|${s.venue}|${s.title.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
+  const nightVenue = (s) => `${s.start.slice(0, 10)}|${s.venue}`;
+  const listed = new Set((d.shows || []).map(key));
+  const listedNights = new Set((d.shows || []).filter((s) => s.source === "manual").map(nightVenue));
+  const extra = ((ebFile && ebFile.data && ebFile.data.shows) || []).filter((s) => !listed.has(key(s)) && !listedNights.has(nightVenue(s)));
+  return (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
+}
+
 function renderMusic(file, ebFile) {
   const root = document.getElementById("music-body");
   const meta = document.getElementById("music-meta");
@@ -320,14 +332,7 @@ function renderMusic(file, ebFile) {
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
   const starred = (s) => s.tracked && s.tracked.length;
-  // Merge in Eventbrite's small-venue shows, skipping any already listed that night at that venue.
-  const key = (s) => `${s.start.slice(0, 10)}|${s.venue}|${s.title.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
-  const nightVenue = (s) => `${s.start.slice(0, 10)}|${s.venue}`;
-  const listed = new Set((d.shows || []).map(key));
-  const listedNights = new Set((d.shows || []).filter((s) => s.source === "manual").map(nightVenue));
-  const extra = ((ebFile && ebFile.data && ebFile.data.shows) || []).filter((s) => !listed.has(key(s)) && !listedNights.has(nightVenue(s)));
-  const all = (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
-  const future = all.filter((s) => new Date(s.start).getTime() > now);
+  const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now);
   const yours = future.filter(starred);
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s));
 
@@ -378,6 +383,99 @@ function renderMusic(file, ebFile) {
   const fail = failureNote(file);
   if (fail) root.prepend(fail);
   if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
+}
+
+// ---------- Out tonight (supports date night) ----------
+
+const laDate = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(d);
+const plusDays = (iso, n) => {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+const fmtShortDay = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
+const dayLabel = (iso) => fmtShortDay.format(new Date(`${iso}T12:00:00Z`));
+
+// Left: tonight's shows at the venues marked pop_in (drop-in places), from the same data as Live music.
+// Right: art openings and shows on view this week, and the gallery list, from config/galleries.json.
+function renderOutTonight(musicFile, ebFile, artFile) {
+  const root = document.getElementById("tonight-body");
+  const d = musicFile && musicFile.data;
+  const cols = el("div", "split music-split");
+
+  const left = el("div");
+  left.append(el("h3", null, "Pop-in tonight"));
+  const spots = ((d && d.venues) || []).filter((v) => v.pop_in).map((v) => v.name);
+  const today = laDate(new Date());
+  const now = Date.now() - 3 * 36e5;
+  const atSpots = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && new Date(s.start).getTime() > now) : [];
+  const tonight = atSpots.filter((s) => laDate(new Date(s.start)) === today);
+  if (tonight.length) {
+    const ul = el("ul", "rel-list");
+    ul.append(...showRows(tonight, false));
+    left.append(ul);
+  } else {
+    left.append(el("p", "note", "Nothing listed at your pop-in spots tonight."));
+    const next = atSpots.slice(0, 3);
+    if (next.length) {
+      left.append(el("h4", "sub-h", "Next up"));
+      const ul = el("ul", "rel-list");
+      ul.append(...showRows(next, false));
+      left.append(ul);
+    }
+  }
+  if (spots.length) left.append(el("p", "note spots", `Pop-in spots: ${spots.join(" · ")}`));
+
+  const right = el("div");
+  right.append(el("h3", null, "Art"));
+  const art = artFile && artFile.data;
+  const weekEnd = plusDays(today, 7);
+  // Openings and one-day events in the next week; exhibitions already on view.
+  const events = ((art && art.events) || []).filter((e) =>
+    (e.date >= today && e.date <= weekEnd) || (e.ends && e.date <= today && e.ends >= today))
+    // Openings and events coming up first, by date; shows already on view after them.
+    .sort((x, y) => (x.date < today) - (y.date < today) || x.date.localeCompare(y.date));
+  if (events.length) {
+    const ul = el("ul", "rel-list");
+    for (const e of events) {
+      const li = el("li");
+      const onView = e.ends && e.date < today;
+      const when = el("span", "rel-date", onView ? `Until ${dayLabel(e.ends)}` : e.date === today ? "Tonight" : dayLabel(e.date));
+      if (!onView && e.time) {
+        const [h, m] = e.time.split(":").map(Number);
+        when.append(el("span", "sub", `${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`));
+      }
+      const main = el("span", "rel-main");
+      const t = el("span", "rel-title");
+      t.append(safeLink(e.link, e.title));
+      main.append(t, el("span", "rel-artist", [e.gallery, e.neighborhood].filter(Boolean).join(" · ")));
+      const kind = { opening: "Opening", exhibition: "On view", talk: "Talk", event: "Event" }[e.kind] || "";
+      const bits = [kind, e.note].filter(Boolean);
+      if (bits.length) main.append(el("span", "rel-type", bits.join(" · ")));
+      li.append(when, main);
+      ul.append(li);
+    }
+    right.append(ul);
+  } else {
+    right.append(el("p", "note", "No openings listed this week."));
+  }
+  const galleries = (art && art.galleries) || [];
+  if (galleries.length) {
+    right.append(el("h4", "sub-h", "Galleries"));
+    const ul = el("ul", "gallery-list");
+    for (const g of galleries) {
+      const li = el("li");
+      li.append(safeLink(g.link, g.name));
+      if (g.neighborhood) li.append(el("span", "vc-sub", ` ${g.neighborhood}`));
+      ul.append(li);
+    }
+    right.append(ul);
+  } else {
+    right.append(el("p", "note", "Muse will add galleries here."));
+  }
+
+  cols.append(left, right);
+  root.replaceChildren(cols);
 }
 
 // ---------- Album releases ----------
@@ -768,9 +866,15 @@ loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getEle
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;
-// it may not exist, and the section works without it.
-Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null)])
-  .then(([music, eb]) => renderMusic(music, eb))
-  .catch((e) => showLoadError(document.getElementById("music-body"), e));
+// it may not exist, and both sections work without it. The same data fills Live music and Out tonight.
+Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null), loadData("art").catch(() => null)])
+  .then(([music, eb, art]) => {
+    try { renderMusic(music, eb); } catch (e) { showLoadError(document.getElementById("music-body"), e); }
+    try { renderOutTonight(music, eb, art); } catch (e) { showLoadError(document.getElementById("tonight-body"), e); }
+  })
+  .catch((e) => {
+    showLoadError(document.getElementById("music-body"), e);
+    showLoadError(document.getElementById("tonight-body"), e);
+  });
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));

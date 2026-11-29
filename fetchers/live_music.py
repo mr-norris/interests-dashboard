@@ -196,7 +196,8 @@ def fetch() -> dict:
         "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error"),
                     "usage": jambase_usage(jb_file)} if jb_file else None,
         "shows": out,
-        "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"]} for v in venues],
+        "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"],
+                    "pop_in": bool(v.get("pop_in"))} for v in venues],
     }
 
 

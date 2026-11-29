@@ -1171,13 +1171,12 @@
       "name": "ART OPENINGS LA",
       "section": "events",
       "dashboard_sections": [
+        "art",
         "date_night"
       ],
       "priority": "secondary",
-      "muse": "hold",
-      "covered_by": [
-        "none: no place on the dashboard yet"
-      ],
+      "muse": "watch",
+      "covered_by": [],
       "area": "Los Angeles",
       "check_for": [
         "art openings",
@@ -1190,13 +1189,12 @@
       "name": "Heavy Manners Library",
       "section": "events",
       "dashboard_sections": [
+        "art",
         "date_night"
       ],
       "priority": "secondary",
-      "muse": "hold",
-      "covered_by": [
-        "none: no place on the dashboard yet"
-      ],
+      "muse": "watch",
+      "covered_by": [],
       "area": "Echo Park",
       "check_for": [
         "exhibits",

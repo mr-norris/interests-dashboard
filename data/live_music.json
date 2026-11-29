@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T20:34:20+00:00",
- "last_attempt_at": "2026-11-29T20:34:20+00:00",
+ "fetched_at": "2026-11-29T20:43:17+00:00",
+ "last_attempt_at": "2026-11-29T20:43:17+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -2411,117 +2411,140 @@
    {
     "name": "Lodge Room",
     "neighborhood": "Highland Park",
-    "calendar_url": "https://www.lodgeroomhlp.com/"
+    "calendar_url": "https://www.lodgeroomhlp.com/",
+    "pop_in": false
    },
    {
     "name": "Gold-Diggers",
     "neighborhood": "East Hollywood",
-    "calendar_url": "https://gold-diggers.com/pages/drink#events"
+    "calendar_url": "https://gold-diggers.com/pages/drink#events",
+    "pop_in": false
    },
    {
     "name": "Nico's",
     "neighborhood": "Atwater Village",
-    "calendar_url": "https://nicosla.com/events"
+    "calendar_url": "https://nicosla.com/events",
+    "pop_in": true
    },
    {
     "name": "Club Tee Gee",
     "neighborhood": "Atwater Village",
-    "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee"
+    "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee",
+    "pop_in": true
    },
    {
     "name": "Justine's Wine Bar",
     "neighborhood": "Elysian Valley (Frogtown)",
-    "calendar_url": "https://justineswinebar.com/"
+    "calendar_url": "https://justineswinebar.com/",
+    "pop_in": true
    },
    {
     "name": "Solarc Brewing",
     "neighborhood": "Glassell Park",
-    "calendar_url": "https://www.solarcbrewing.com/new-events-1"
+    "calendar_url": "https://www.solarcbrewing.com/new-events-1",
+    "pop_in": false
    },
    {
     "name": "Old Towne Pub",
     "neighborhood": "Pasadena",
-    "calendar_url": "https://www.facebook.com/oldtownepubmusic/"
+    "calendar_url": "https://www.facebook.com/oldtownepubmusic/",
+    "pop_in": false
    },
    {
     "name": "The Echo",
     "neighborhood": "Echo Park",
-    "calendar_url": "https://www.theecho.com/"
+    "calendar_url": "https://www.theecho.com/",
+    "pop_in": false
    },
    {
     "name": "Echoplex",
     "neighborhood": "Echo Park",
-    "calendar_url": "https://www.theecho.com/"
+    "calendar_url": "https://www.theecho.com/",
+    "pop_in": false
    },
    {
     "name": "Zebulon",
     "neighborhood": "Frogtown",
-    "calendar_url": "https://zebulon.la/"
+    "calendar_url": "https://zebulon.la/",
+    "pop_in": true
    },
    {
     "name": "Teragram Ballroom",
     "neighborhood": "Westlake",
-    "calendar_url": "https://teragramballroom.com/"
+    "calendar_url": "https://teragramballroom.com/",
+    "pop_in": false
    },
    {
     "name": "The Bellwether",
     "neighborhood": "Studio City",
-    "calendar_url": "https://thebellwetherla.com/"
+    "calendar_url": "https://thebellwetherla.com/",
+    "pop_in": false
    },
    {
     "name": "The Fonda Theatre",
     "neighborhood": "Hollywood",
-    "calendar_url": "https://www.fondatheatre.com/"
+    "calendar_url": "https://www.fondatheatre.com/",
+    "pop_in": false
    },
    {
     "name": "Troubadour",
     "neighborhood": "West Hollywood",
-    "calendar_url": "https://www.troubadour.com/"
+    "calendar_url": "https://www.troubadour.com/",
+    "pop_in": false
    },
    {
     "name": "1720",
     "neighborhood": "Fashion District",
-    "calendar_url": "https://1720.la/"
+    "calendar_url": "https://1720.la/",
+    "pop_in": false
    },
    {
     "name": "The Wiltern",
     "neighborhood": "Koreatown",
-    "calendar_url": "https://www.wiltern.com/"
+    "calendar_url": "https://www.wiltern.com/",
+    "pop_in": false
    },
    {
     "name": "The Regent Theater",
     "neighborhood": "Downtown LA",
-    "calendar_url": "https://www.theregenttheater.com/"
+    "calendar_url": "https://www.theregenttheater.com/",
+    "pop_in": false
    },
    {
     "name": "El Rey Theatre",
     "neighborhood": "Mid-Wilshire",
-    "calendar_url": "https://www.theelrey.com/"
+    "calendar_url": "https://www.theelrey.com/",
+    "pop_in": false
    },
    {
     "name": "The Belasco",
     "neighborhood": "Downtown LA",
-    "calendar_url": "https://www.thebelasco.com/"
+    "calendar_url": "https://www.thebelasco.com/",
+    "pop_in": false
    },
    {
     "name": "Permanent Records Roadhouse",
     "neighborhood": "Cypress Park",
-    "calendar_url": "https://www.permanentrecordsroadhouse.com/"
+    "calendar_url": "https://www.permanentrecordsroadhouse.com/",
+    "pop_in": true
    },
    {
     "name": "Footsie's",
     "neighborhood": "Cypress Park",
-    "calendar_url": "https://www.songkick.com/venues/1272536-footsies"
+    "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
+    "pop_in": false
    },
    {
     "name": "The Baked Potato",
     "neighborhood": "Studio City",
-    "calendar_url": "https://www.thebakedpotato.com/events-calendar/"
+    "calendar_url": "https://www.thebakedpotato.com/events-calendar/",
+    "pop_in": false
    },
    {
     "name": "Blue Note Los Angeles",
     "neighborhood": "Hollywood",
-    "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view"
+    "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view",
+    "pop_in": false
    }
   ]
  }
