@@ -220,6 +220,22 @@
       "calendar_url": "https://www.bigfootlodge.com/",
       "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
       "pop_in": true
+    },
+    {
+      "name": "1642",
+      "neighborhood": "Historic Filipinotown",
+      "address": "1642 W Temple St",
+      "calendar_url": "https://www.instagram.com/1642_bar",
+      "ticketing": "Beer and wine bar with nightly live music; its site points to Instagram for what's on, so the card links there. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "The Continental Club",
+      "neighborhood": "Downtown LA",
+      "address": "116 W 4th St",
+      "calendar_url": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+      "ticketing": "Downtown club with DJs, dancing and live jazz; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
     }
   ]
 }
