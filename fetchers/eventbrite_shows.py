@@ -27,15 +27,18 @@ Writes data/eventbrite_shows.json.
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import sys
 import unicodedata
+import urllib.error
 import urllib.parse
+import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import get_json, load_config, run
+from common import USER_AGENT, load_config, run
 
 LA = ZoneInfo("America/Los_Angeles")
 API = "https://www.eventbriteapi.com/v3/"
@@ -57,16 +60,29 @@ def has_word(text: str, words: list[str]) -> bool:
 
 
 def eb_get(path: str, token: str, params: dict | None = None) -> dict:
+    """GET with the token; on an HTTP error, include Eventbrite's own explanation in the message."""
     url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
-    return get_json(url, headers={"Authorization": f"Bearer {token}"}, retries=1)
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": USER_AGENT, "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            body = json.load(e)
+            why = f"{body.get('error')}: {body.get('error_description')}"
+        except Exception:  # noqa: BLE001
+            why = e.reason
+        raise RuntimeError(f"{path} answered {e.code} ({why})") from None
 
 
 def organizer_events(org_id: str, token: str, last: date) -> list[dict]:
     out, page = [], 1
     while page <= 4:
         d = eb_get(f"organizers/{org_id}/events/", token, {
-            "status": "live", "order_by": "start_asc", "time_filter": "current_future",
-            "expand": "venue,category,subcategory", "page_size": 50, "page": page,
+            "status": "live", "order_by": "start_asc", "only_public": "true",
+            "start_date.range_start": datetime.now(LA).strftime("%Y-%m-%dT00:00:00"),
+            "start_date.range_end": f"{last.isoformat()}T23:59:59",
+            "expand": "venue,category,subcategory", "page": page,
         })
         events = d.get("events", [])
         out.extend(events)
