@@ -276,4 +276,3 @@ details.schedule li.next { font-weight: 600; }
 
 /* Before/After Dinner: pop-in shows and art openings in one list, sharing the Live music list styles. */
 .sub-h { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 10px 0 4px; }
-.note.spots { font-size: 0.75rem; margin-top: 8px; }

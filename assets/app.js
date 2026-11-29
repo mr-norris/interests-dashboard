@@ -436,7 +436,7 @@ function renderOutTonight(musicFile, ebFile, artFile) {
     ul.append(...showRows(tonight, false));
     parts.push(ul);
   } else {
-    parts.push(el("p", "note", "Nothing listed at your pop-in spots tonight."));
+    parts.push(el("p", "note", "Nothing listed tonight."));
     const next = items.slice(0, 3);
     if (next.length) {
       parts.push(el("h4", "sub-h", "Next up"));
@@ -445,8 +445,6 @@ function renderOutTonight(musicFile, ebFile, artFile) {
       parts.push(ul);
     }
   }
-  const hasArt = ((artFile && artFile.data && artFile.data.galleries) || []).length > 0;
-  if (spots.length) parts.push(el("p", "note spots", `Pop-in spots: ${spots.join(" · ")}.` + (hasArt ? "" : " Art openings join this list as Muse adds galleries.")));
   root.replaceChildren(...parts);
 }
 
