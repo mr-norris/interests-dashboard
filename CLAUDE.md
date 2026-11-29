@@ -226,7 +226,7 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 **Tracked artists: two hand-edited files in the repo.** The owner wants album releases and live shows kept separate, so there are two lists that he edits himself:
 
 - `config/album-artists.json` (example name): artists whose album releases he follows. Section 1 reads this.
-- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 55 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
+- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 59 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
 
 An artist can appear in one list or both. Never merge the lists or copy entries between them. The rules below apply to both files.
 
@@ -544,7 +544,7 @@ Show two things: a list of announced upcoming LA dates, and recent headlines abo
     - API details checked on JamBase's reference pages, November 29, 2026: `GET /v3/events` takes several IDs at once, separated by `|`, in `artistId` and `venueId`, plus `geoStateIso`, `eventType=concert|festival`, `eventDateFrom`/`eventDateTo`, `name` (title keywords), `perPage` up to 100. `startDate` is the venue's local time with no offset; the zone is in `location.address.x-timezone`. Every request also needs a `User-Agent`.
     - IDs, once: each live artist is resolved to a MusicBrainz ID (same no-guessing rules as the album list), then to a JamBase ID with `/v3/artists/id/musicbrainz:<mbid>`. Each venue is found with `/v3/venues?venueName=…&geoStateIso=US-CA`, exact name only (with the street number to break a tie); `jambase_id` in `config/music-venues.json` overrides. About 70 calls over the first two runs, cached in `data/jambase_ids.json`; misses are re-checked after 30 days.
     - Searches, each run (about 6 calls): tracked artists in batches of 25, California only, concerts only, six months ahead; artists marked `any_location` (Despacio) worldwide, festivals allowed and shown as "Despacio at [festival]"; `match_title` entries by event title (LA Dead Night is `title_only`, so it isn't looked up as an artist); the 20 venues for the next 14 days. That's about 180 calls a month.
-    - Kept: shows whose city is in `config/la-county.json` (the county's 88 cities plus neighborhoods listings use as the city, written from general knowledge), shows at the owner's venues, and `any_location` artists anywhere. The job output lists California cities it dropped, so a missing city can be added. The Alchemist counts only when headlining (if JamBase marks headliners). Cancelled shows are dropped; postponed and rescheduled ones are labeled.
+    - Kept: shows whose city is in `config/la-county.json` (the county's 88 cities plus neighborhoods listings use as the city, written from general knowledge), shows at the owner's venues, and `any_location` artists anywhere. The job output lists California cities it dropped, so a missing city can be added. Cancelled shows are dropped; postponed and rescheduled ones are labeled.
     - On the page, JamBase shows join the hand-entered ones in What's on and Coming up: your artists; a hand-entered show on the same date at the same venue wins. What's on shows ten rows, with the rest behind an expander. Each JamBase show links to its JamBase event page with `rel="nofollow"`, and "Concert data by JamBase" (linked, nofollow) appears under the section, per JamBase's attribution rules. Shows abroad are given in local time there.
     - Tested offline with fake answers (quota unreadable → no calls; 600 used → no calls; 590 used → stays within 10; first runs 71 then 10 calls; steady state 6).
     - **First real runs, November 29, 2026** (trial plan, `limitType` "hard"): 71, 26 and 9 calls, 92 in all; a normal day is about 7, so about 210 a month. About 140 shows kept, mostly the venues' next two weeks.
@@ -559,6 +559,7 @@ Show two things: a list of announced upcoming LA dates, and recent headlines abo
   - **Secrets for the deploy step:** the hourly and daily workflows call `deploy.yml` with `secrets: inherit`; without it a called workflow gets no secrets, so the Eventbrite step skipped and each automatic publish dropped the Eventbrite shows (found and fixed November 29, 2026).
   - **The Baked Potato** (owner, November 29, 2026): the Studio City jazz club, 3787 Cahuenga Blvd W; calendar at thebakedpotato.com/events-calendar/; searched on JamBase as "Baked Potato". 22 venues now. Both it and Footsie's resolved on JamBase on the first try, but JamBase listed no shows at either in the next two weeks; The Baked Potato sells through ThunderTix (no API checked) and Footsie's mostly posts DJ nights on Instagram. Checked the same day: none of the venues without JamBase shows (Solarc Brewing, Justine's, Old Towne Pub, Footsie's, The Baked Potato) sells on Eventbrite or DICE; Solarc's nights are listed on ma.to.
   - **Known gap: shows billed under another name** (found November 29, 2026): Gibby Haynes's Lodge Room date on March 3, 2027 is billed "Love, Gibby; The Singer & Songs of The Butthole Surfers", and JamBase hadn't linked it to his artist page, so the artist search missed it; the venue search only looks 14 days ahead. It was added by hand to `config/music-shows.json` from Lodge Room's site, and "Love, Gibby" is an `also` name. `live_music.py` now also matches tracked names and `also` names in JamBase shows' titles and performers (not only JamBase artist IDs), and maps an `also` name back to the artist. Muse's guide asks it to watch for this.
+  - **Tribute nights don't count** (November 29, 2026, when Neil Young was added): name matching ignores a show's title when it contains "tribute", as it already ignored tribute acts in lineups, so "A Neil Young Tribute" isn't a Neil Young show.
   - **Weekly venue sweep** (owner, November 29, 2026, to close that gap): once a week `jambase.py` reads all the owner's venues' JamBase listings from two weeks out to six months, keeping only shows whose title or lineup names a tracked artist or an `also` name, or that JamBase links to one. At most `sweep_pages` (30) calls, 100 shows each; skipped and retried the next run if the run's budget can't cover it; its finds are carried forward between sweeps. Expected about 20–25 calls a sweep, so the month comes to roughly 310 calls (210 daily plus about 100 for sweeps), under the 600 stop. Tested offline: the sweep stops at 30 calls, matches "Love, Gibby" to Gibby Haynes, skips when 20 calls were left, and carries its finds forward.
   - **Blue Note Los Angeles** (owner, November 29, 2026): 6372 Sunset Blvd, Hollywood, next to the Cinerama Dome (opened August 2025); tickets through TicketWeb; searched on JamBase as "Blue Note", where the close-name rule keeps only an LA County match (JamBase also has Blue Note Napa). 23 venues now.
   - **Resident Advisor** (asked November 29, 2026, for DJ nights): no public API or developer keys; third-party tools use its site's internal GraphQL endpoint, which is scraping, so it isn't used. DJ nights by tracked artists are Muse's job (below).
@@ -607,14 +608,14 @@ Upcoming shows by specific artists, at any venue in Greater Los Angeles.
 
 - **Artist list:** the live-shows file described in section 1 (for example `config/live-artists.json`), which is separate from the album list. Resolve its names to MusicBrainz IDs the same way and use the IDs to match artists across sources.
 
-**Starting live-shows list (55 entries, from the owner)**
+**Starting live-shows list (59 entries, from the owner)**
 
 The owner asked for the album list minus acts that no longer perform, plus four additions.
 
 | Artist | Note for matching |
 |---|---|
 | Freddie Gibbs | |
-| The Alchemist | The hip-hop producer. Often appears as a DJ or guest, so match headline billing only. |
+| The Alchemist | The hip-hop producer. Counts whenever he appears on a bill, headliner, guest or DJ (owner, November 29, 2026; the headline-only rule was removed). |
 | Madlib | Often billed for DJ sets. |
 | Viagra Boys | |
 | Ween | |
@@ -668,8 +669,12 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Game Changer Wrestling | Added by the owner on November 29, 2026: announced Los Angeles County shows only, from GCW's Eventbrite page (see "Game Changer Wrestling in Your artists" above). |
 | Nu Genea | The Naples duo, formerly Nu Guinea (both names matched). Added by the owner on November 29, 2026. |
 | Joe Russo's Almost Dead | The Grateful Dead–inspired band led by Joe Russo; "JRAD" also matched. Added by the owner on November 29, 2026. |
+| Julian Lage | The jazz guitarist. Added by the owner on November 29, 2026. |
+| Neil Young | Added by the owner on November 29, 2026. MusicBrainz has three; the hint "Canadian" picks the songwriter. Also matched as Neil Young & Crazy Horse and Neil Young and the Chrome Hearts. |
+| Pino Palladino | The bassist, often with Blake Mills. Added by the owner on November 29, 2026. |
+| André 3000 | Also matched as "Andre 3000". Added by the owner on November 29, 2026. |
 
-That makes 55 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+That makes 59 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
 
 An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.

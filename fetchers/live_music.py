@@ -140,7 +140,7 @@ def fetch() -> dict:
     for s in shows:
         # Tribute acts ("Peenus (Ween tribute)") aren't the artist, so they don't count as a match.
         performers = [p for p in s.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([s["title"], *performers]))
+        hay = words(" ".join([s["title"] if " tribute " not in words(s["title"]) else "", *performers]))
         hits = sorted({artist for n, artist in names.items() if words(n) in hay})
         last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the window
         if s["venue"] not in known:
@@ -170,7 +170,7 @@ def fetch() -> dict:
     for s in vp.get("shows", []):
         day = s["start"][:10]
         perf = [p for p in s.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([s["title"], *perf]))
+        hay = words(" ".join([s["title"] if " tribute " not in words(s["title"]) else "", *perf]))
         hits = sorted({artist for n, artist in names.items() if words(n) in hay})
         if day < today.isoformat() or (day > soon.isoformat() and not hits):
             continue
@@ -189,7 +189,7 @@ def fetch() -> dict:
         # JamBase links shows to tracked artists by its artist IDs; also match their names and 'also' names in
         # the title and performers, for shows billed differently (Gibby Haynes as "Love, Gibby").
         eb_perf = [p for p in e.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([e.get("title", ""), *eb_perf]))
+        hay = words(" ".join([e.get("title", "") if " tribute " not in words(e.get("title", "")) else "", *eb_perf]))
         tracked = sorted(set(e.get("tracked") or []) | {artist for n, artist in names.items() if words(n) in hay})
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue

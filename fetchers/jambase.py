@@ -411,13 +411,12 @@ def fetch() -> dict:
             a = by_jb.get(jid)
             if not a:
                 continue
-            if a.get("name") == "The Alchemist" and n["headliner_ids"] and jid not in n["headliner_ids"]:
-                continue  # often a guest or DJ; headline billing only
             tracked.append(a["name"])
         # Also match tracked names and 'also' names in the title and lineup (tribute acts don't count), for
         # shows JamBase hasn't linked to the artist's page (Gibby Haynes billed as "Love, Gibby").
         lineup = [p for p in n["performers"] if " tribute " not in f" {norm(p)} "]
-        hay = f" {norm(' '.join([n['title'], *lineup]))} "
+        title_ok = " tribute " not in f" {norm(n['title'])} "  # "A Neil Young Tribute" isn't Neil Young
+        hay = f" {norm(' '.join([n['title'] if title_ok else '', *lineup]))} "
         tracked += [artist for name_, artist in name_map.items() if f" {norm(name_)} " in hay]
         if why == "venue-sweep" and not tracked:
             continue  # the sweep keeps only shows by tracked artists
