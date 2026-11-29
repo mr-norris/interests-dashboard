@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T21:50:23+00:00",
- "last_attempt_at": "2026-11-29T21:50:23+00:00",
+ "fetched_at": "2026-11-29T21:50:49+00:00",
+ "last_attempt_at": "2026-11-29T21:50:49+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
-   "shows": 158,
-   "fetched_at": "2026-11-29T21:45:49+00:00",
+   "shows": 159,
+   "fetched_at": "2026-11-29T21:50:35+00:00",
    "error": null,
    "usage": {
-    "used": 147,
+    "used": 157,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -2354,6 +2354,22 @@
     "recurring": false,
     "tracked": [
      "Dwight Yoakam"
+    ],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Nu Genea",
+    "venue": "The Belasco",
+    "start": "2027-02-17T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
+    "recurring": false,
+    "tracked": [
+     "Nu Genea"
     ],
     "status": null,
     "source": "jambase"

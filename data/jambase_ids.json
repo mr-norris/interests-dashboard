@@ -455,6 +455,15 @@
    "jambase_name": "Dave Harrington",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-11-29"
+  },
+  "Nu Genea||": {
+   "name": "Nu Genea",
+   "mbid": "0ff4cd5b-3153-45ad-b965-79196c0b165b",
+   "mb_name": "Nu Genea",
+   "jambase": "jambase:7830316",
+   "jambase_name": "Nu Genea",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-29"
   }
  },
  "venues": {
@@ -611,6 +620,20 @@
   "Blue Note Los Angeles": {
    "jambase": "jambase:14311623",
    "jambase_name": "Blue Note Los Angeles",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-11-29"
+  },
+  "1642": {
+   "jambase": "jambase:11464208",
+   "jambase_name": "1642",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-11-29"
+  },
+  "The Continental Club": {
+   "jambase": "jambase:5908920",
+   "jambase_name": "The Continental Club",
    "city": "Los Angeles",
    "status": "resolved",
    "checked": "2026-11-29"

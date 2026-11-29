@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-11-29T21:45:49+00:00",
- "last_attempt_at": "2026-11-29T21:45:49+00:00",
+ "fetched_at": "2026-11-29T21:50:35+00:00",
+ "last_attempt_at": "2026-11-29T21:50:35+00:00",
  "error": null,
  "data": {
   "events": [
@@ -4519,6 +4519,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17440473",
+    "type": "Concert",
+    "title": "Nu Genea",
+    "start": "2027-02-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Nu Genea"
+    ],
+    "performer_ids": [
+     "jambase:7830316"
+    ],
+    "headliner_ids": [
+     "jambase:7830316"
+    ],
+    "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
+    "why": "artist",
+    "tracked": [
+     "Nu Genea"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17441090",
     "type": "Concert",
     "title": "Gibby Haynes",
@@ -4610,14 +4640,14 @@
    }
   ],
   "quota": {
-   "used_before_run": 140,
-   "calls_this_run": 7,
+   "used_before_run": 147,
+   "calls_this_run": 10,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-11-29T21:45:57+00:00"
+   "checked_at": "2026-11-29T21:50:49+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"
@@ -4627,7 +4657,7 @@
    "Solarc Brewing"
   ],
   "dropped_cities": {
-   "San Francisco": 10,
+   "San Francisco": 11,
    "Felton": 1,
    "Del Mar": 1,
    "Solana Beach": 1,
