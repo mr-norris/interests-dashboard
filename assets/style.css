@@ -205,6 +205,39 @@ details.schedule ul.games { position: relative; padding: 0 12px 8px; max-height:
 details.schedule li.past .when, details.schedule li.past .opp { color: var(--muted); }
 details.schedule li.next { font-weight: 600; }
 
+/* Album releases: upcoming and recent side by side, one column when narrow. */
+.albums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 40px; align-items: start; }
+@media (max-width: 760px) { .albums { grid-template-columns: minmax(0, 1fr); } }
+.albums h3 {
+  margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+.rel-list { list-style: none; margin: 0; padding: 0; }
+.rel-list > li {
+  display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 2px 12px; padding: 7px 0;
+  border-bottom: 1px solid var(--line); align-items: baseline;
+}
+.rel-list > li:last-child { border-bottom: 0; }
+.rel-date { font-variant-numeric: tabular-nums; font-size: 0.875rem; color: var(--muted); }
+.rel-main { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.rel-title { font-weight: 600; }
+.rel-title a { color: inherit; text-decoration: none; }
+.rel-title a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.rel-artist { font-size: 0.875rem; }
+.rel-type { font-size: 0.75rem; color: var(--muted); }
+.rel-type.studio {
+  color: var(--accent); font-weight: 600;
+}
+.rel-group summary { cursor: pointer; list-style: none; }
+.rel-group summary::-webkit-details-marker { display: none; }
+.rel-group summary .rel-type::after { content: " · show"; }
+.rel-group[open] summary .rel-type::after { content: " · hide"; }
+.rel-list > li.has-group .rel-group[open] { grid-column: 1 / -1; }
+.rel-list > li.has-group:has(.rel-group[open]) > .rel-date { display: none; }
+.rel-group ul { list-style: none; margin: 6px 0 0; padding: 0 0 0 10px; border-left: 2px solid var(--line); font-size: 0.8125rem; }
+.rel-group ul li { padding: 2px 0; display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 8px; }
+.rel-group ul a { color: inherit; }
+.attn { grid-column: 1 / -1; font-size: 0.8125rem; color: var(--muted); margin: 0; }
+
 .credits {
   display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 14px; border-top: 1px solid var(--line);
   color: var(--muted); font-size: 0.75rem;

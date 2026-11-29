@@ -1,0 +1,450 @@
+{
+ "source": "albums",
+ "fetched_at": "2026-11-29T01:29:22+00:00",
+ "last_attempt_at": "2026-11-29T01:29:22+00:00",
+ "error": null,
+ "data": {
+  "lookback_days": 60,
+  "since": "2026-09-29",
+  "releases": [
+   {
+    "id": "c84bf330-f3ee-460e-9486-2124369f0352",
+    "title": "The Good Book 3",
+    "date": "2026",
+    "type": "Studio album",
+    "studio": true,
+    "artists": "The Alchemist & Budgie",
+    "matched": [
+     "The Alchemist"
+    ],
+    "link": "https://musicbrainz.org/release-group/c84bf330-f3ee-460e-9486-2124369f0352",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "d0c4d5f3-9bf4-4cdc-bc7f-5891e88971a5",
+    "title": "1985-03-25: Springfield Civic Center, Springfield, MA, USA",
+    "date": "2026-10-06",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/d0c4d5f3-9bf4-4cdc-bc7f-5891e88971a5",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "d344ee2b-48b5-4c3c-897d-66b22e30b69b",
+    "title": "1985-03-31: Cumberland County Civic Center, Portland, ME, USA",
+    "date": "2026-10-06",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/d344ee2b-48b5-4c3c-897d-66b22e30b69b",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "3fcd2d9d-0287-4183-a4be-146b90b48570",
+    "title": "1985-04-01: Cumberland County Civic Center, Portland, ME, USA",
+    "date": "2026-10-06",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/3fcd2d9d-0287-4183-a4be-146b90b48570",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a5db68fb-52ab-4e88-8821-dcf4ee6423a5",
+    "title": "1985-04-03: Providence Civic Center, Providence, RI, USA",
+    "date": "2026-10-06",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/a5db68fb-52ab-4e88-8821-dcf4ee6423a5",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "5ee14265-dc7a-44a3-babf-7f9d55b70f16",
+    "title": "Calabama",
+    "date": "2026-10-09",
+    "type": "EP",
+    "studio": true,
+    "artists": "Prince",
+    "matched": [
+     "Prince"
+    ],
+    "link": "https://musicbrainz.org/release-group/5ee14265-dc7a-44a3-babf-7f9d55b70f16",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "b8bfeda7-8756-31cc-b33a-2cdd998eb88a",
+    "title": "1985‐04‐06: Wachovia Spectrum, Philadelphia, PA, USA",
+    "date": "2026-10-13",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/b8bfeda7-8756-31cc-b33a-2cdd998eb88a",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "d8173abe-cc27-467a-9a1c-4bbac0505c72",
+    "title": "1985‐04‐07: The Spectrum, Philadelphia, PA, USA",
+    "date": "2026-10-13",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/d8173abe-cc27-467a-9a1c-4bbac0505c72",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "b7dbe73c-a5a9-48b4-b86e-79233967ece3",
+    "title": "1985‐04‐08: The Spectrum, Philadelphia, PA, USA",
+    "date": "2026-10-13",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/b7dbe73c-a5a9-48b4-b86e-79233967ece3",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "93412951-8b1b-4b06-9dce-7b276f40af86",
+    "title": "Boognish Provides",
+    "date": "2026-10-14",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Ween",
+    "matched": [
+     "Ween"
+    ],
+    "link": "https://musicbrainz.org/release-group/93412951-8b1b-4b06-9dce-7b276f40af86",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "83ac6d88-399a-48ac-aed2-fe237a3e50c0",
+    "title": "1992‐03‐05: Hampton Coliseum, Hampton, VA, USA",
+    "date": "2026-10-20",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/83ac6d88-399a-48ac-aed2-fe237a3e50c0",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "4364945d-dc27-44ca-9032-48521ce5c745",
+    "title": "1992‐03‐06: Hampton Coliseum, Hampton, VA, USA",
+    "date": "2026-10-20",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/4364945d-dc27-44ca-9032-48521ce5c745",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a66be3cc-5894-4e1b-8a15-e622fb22e769",
+    "title": "1973-09-17: Onondaga County War Memorial, Syracuse, NY, USA",
+    "date": "2026-10-27",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/a66be3cc-5894-4e1b-8a15-e622fb22e769",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a60c644f-f1e9-3233-83be-c8c2d0126877",
+    "title": "1992‐03‐01: The Omni, Atlanta, GA, USA",
+    "date": "2026-10-27",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/a60c644f-f1e9-3233-83be-c8c2d0126877",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a92d2c5e-67e3-4908-ac81-5b873635ddbc",
+    "title": "The Rolling Thunder Revue 1976: Fort Collins Colorado, May 23rd",
+    "date": "2026-10-30",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Bob Dylan",
+    "matched": [
+     "Bob Dylan"
+    ],
+    "link": "https://musicbrainz.org/release-group/a92d2c5e-67e3-4908-ac81-5b873635ddbc",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "3ad84c26-8771-35b8-84fb-e1d05121bac0",
+    "title": "1992‐03‐08: Capital Centre, Landover, MD, USA",
+    "date": "2026-11-03",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/3ad84c26-8771-35b8-84fb-e1d05121bac0",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "81dc3eb1-e266-4e56-a18c-4af1546ee657",
+    "title": "Dave's Picks, Volume 60 (Hampton Coliseum, Hampton, VA • 4/13/84 & 4/14/84)",
+    "date": "2026-11-03",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/81dc3eb1-e266-4e56-a18c-4af1546ee657",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a2bc6b54-cedc-47dd-82f1-32d71c4f0e5a",
+    "title": "The Rolling Thunder Revue: Fort Worth Texas 1976",
+    "date": "2026-11-06",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Bob Dylan",
+    "matched": [
+     "Bob Dylan"
+    ],
+    "link": "https://musicbrainz.org/release-group/a2bc6b54-cedc-47dd-82f1-32d71c4f0e5a",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "05cde05a-a0ee-4aa8-b2f7-359a12e7fadb",
+    "title": "The Rolling Thunder Revue: The 1976 Live Recordings",
+    "date": "2026-11-06",
+    "type": "Live compilation",
+    "studio": false,
+    "artists": "Bob Dylan",
+    "matched": [
+     "Bob Dylan"
+    ],
+    "link": "https://musicbrainz.org/release-group/05cde05a-a0ee-4aa8-b2f7-359a12e7fadb",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a85455aa-76c1-4755-95b2-66c3ffd57619",
+    "title": "The Rolling Thunder Revue: The 1976 Live Recordings (volume 3)",
+    "date": "2026-11-06",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Bob Dylan",
+    "matched": [
+     "Bob Dylan"
+    ],
+    "link": "https://musicbrainz.org/release-group/a85455aa-76c1-4755-95b2-66c3ffd57619",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "32c7245c-83f5-48d4-a966-23f92d29d671",
+    "title": "1992-03-11: Nassau Coliseum, Uniondale, NY, USA",
+    "date": "2026-11-10",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/32c7245c-83f5-48d4-a966-23f92d29d671",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "a6bb6e4a-ec99-4b49-b38c-b3280e4ae700",
+    "title": "1992-03-12: Nassau Coliseum, Uniondale, NY, USA",
+    "date": "2026-11-10",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/a6bb6e4a-ec99-4b49-b38c-b3280e4ae700",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "01eb03c7-5910-431f-8f7e-b357957c1e2b",
+    "title": "The Last Leaf Anthology",
+    "date": "2026-11-10",
+    "type": "Compilation",
+    "studio": false,
+    "artists": "Willie Nelson",
+    "matched": [
+     "Willie Nelson"
+    ],
+    "link": "https://musicbrainz.org/release-group/01eb03c7-5910-431f-8f7e-b357957c1e2b",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "fea28d72-f99f-4a22-b39d-6cd73c82a5fd",
+    "title": "Diamonds",
+    "date": "2026-11-13",
+    "type": "Compilation",
+    "studio": false,
+    "artists": "Waylon Jennings",
+    "matched": [
+     "Waylon Jennings"
+    ],
+    "link": "https://musicbrainz.org/release-group/fea28d72-f99f-4a22-b39d-6cd73c82a5fd",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "2bc88eb5-17c3-447a-bebf-9e193ac77a0c",
+    "title": "1992-03-13: Nassau Coliseum, Uniondale, NY, USA",
+    "date": "2026-11-17",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/2bc88eb5-17c3-447a-bebf-9e193ac77a0c",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "5aae1689-14ac-4844-bd64-9c76718cf415",
+    "title": "1992-03-16: The Spectrum, Philadelphia, PA, USA",
+    "date": "2026-11-17",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/5aae1689-14ac-4844-bd64-9c76718cf415",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "6f3ddf8b-e8e5-4d93-abe6-c40af209d7df",
+    "title": "1979-07-01: Seattle Center Arena, Seattle, WA, USA",
+    "date": "2026-11-24",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/6f3ddf8b-e8e5-4d93-abe6-c40af209d7df",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "84f2b974-f8c4-446e-ba38-f542fc270631",
+    "title": "1986-04-13: Irvine Meadows, Irvine, CA, USA",
+    "date": "2026-11-24",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Grateful Dead",
+    "matched": [
+     "Grateful Dead"
+    ],
+    "link": "https://musicbrainz.org/release-group/84f2b974-f8c4-446e-ba38-f542fc270631",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "250c8257-e112-4bb8-92b8-1ac75fa8fb05",
+    "title": "3121 Las Vegas Live",
+    "date": "2026-11-27",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Prince",
+    "matched": [
+     "Prince"
+    ],
+    "link": "https://musicbrainz.org/release-group/250c8257-e112-4bb8-92b8-1ac75fa8fb05",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "7769e240-60b7-47f3-bce4-2db14ca0eeb5",
+    "title": "Shinola, Vol. 2",
+    "date": "2026-11-27",
+    "type": "Compilation",
+    "studio": false,
+    "artists": "Ween",
+    "matched": [
+     "Ween"
+    ],
+    "link": "https://musicbrainz.org/release-group/7769e240-60b7-47f3-bce4-2db14ca0eeb5",
+    "source": "musicbrainz"
+   },
+   {
+    "id": "d94298ef-12fe-4f95-9500-2703727874b5",
+    "title": "Live at FEVER 20181229",
+    "date": "2026-12-09",
+    "type": "Live album",
+    "studio": false,
+    "artists": "Boris with Michio Kurihara",
+    "matched": [
+     "Boris"
+    ],
+    "link": "https://musicbrainz.org/release-group/d94298ef-12fe-4f95-9500-2703727874b5",
+    "source": "musicbrainz"
+   }
+  ],
+  "tracked_count": 31,
+  "needs_attention": [
+   {
+    "name": "Danny Brown",
+    "status": "ambiguous",
+    "candidates": [
+     "Danny Brown (US rapper, Person, US) 960afc67-9c21-46dd-9c7f-ff2b509e3150",
+     "Danny Brown (US R&B singer, Person, Los Angeles) 5386edcb-2038-4ed2-ae39-8d8c2a6af175",
+     "Danny Brown (Mega City Four member, Person) dad820ff-863b-4665-b303-659a5ec2812d",
+     "Danny Brown (engineer, Person, Dallas) 485aafec-d2b9-4eae-9ebe-97e90928a59a",
+     "Danny Brown (UK singer, Person, GB) a3a438eb-31d9-47e5-bd6b-f17accb68b56"
+    ]
+   },
+   {
+    "name": "Juicy J",
+    "status": "ambiguous",
+    "candidates": [
+     "Juicy J (US rapper, Person, US) c45d161f-83ce-4464-ba41-44202e6916d9",
+     "juicy j (4/22 Compilation Alias) 9b7d2516-acd9-41d8-a11f-343a373db21e"
+    ]
+   },
+   {
+    "name": "DJ Paul",
+    "status": "ambiguous",
+    "candidates": [
+     "DJ Paul (US rap & Three 6 Mafia DJ, Person, US) 43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
+     "DJ Paul (Pablo De Mattei, from Buenos Aires, Person, AR) 890cbd39-9c9c-4f5b-a2c9-4af5679c9526",
+     "DJ Paul (Paul Santoni; house / deep house / garage house, Person) 2d7ae14b-df6c-4aee-9224-2fc6abd03446",
+     "DJ Paul (South African DJ Paul Almeida, Person) 64eb2c9f-647d-418b-8cab-48870f0b4bf0",
+     "DJ Paul (Romanian hip hop DJ, Person, RO) c28219e0-2b0b-4969-b450-5ea8c5205c48"
+    ]
+   }
+  ],
+  "manual_in_musicbrainz": [],
+  "errors": []
+ }
+}

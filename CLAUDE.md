@@ -21,7 +21,9 @@ Built so far (November 28, 2026):
 
 - **S&P 500 tile**, using TradingView widgets for SPY (code in `assets/app.js`, no fetcher). See "S&P 500" below for what was checked and the gaps.
 
-Next: album release dates.
+- **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
+
+Next: live music by tracked artist (reuses `fetchers/musicbrainz.py`; separate `config/live-artists.json`).
 
 **Station checks, November 28, 2026** (see the marine tile sections for details):
 
@@ -356,6 +358,17 @@ Several of these artists put out far more archival and live material than new st
 - Do not make the owner look up IDs. Resolve each name to a MusicBrainz ID in the fetch job and store the result in a separate generated file, so the hand-edited file stays clean.
 - When a name matches more than one artist, do not guess. List the ambiguous names in the job output and let the owner add a disambiguating ID or note to that entry.
 - Validate the file at the start of each run and fail with a clear message if it is malformed, keeping the last good data.
+
+**How it's built (November 28, 2026)**
+
+- `config/album-artists.json` holds the 33 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (60) is at the top of the file.
+- **Resolving names without guessing** (`fetchers/musicbrainz.py`): an artist search, then only exact name matches (compared on letters and digits, so "El‐P" matches "El-P"). One match resolves. With several, the entry's `hint` must leave exactly one; hint words are matched against MusicBrainz's description, type, country, area and life-span years. Otherwise the name is reported and not tracked. Hints were taken from the owner's notes above: The Alchemist ("hip hop producer"), Natural Child ("Nashville"), Prince ("2016"), Harvey Sutherland ("Australia"), Boris ("Japanese"). Results are cached in `data/album_artist_ids.json`; only unresolved names are retried.
+- **Not yet matched (first run):** Danny Brown (a US rapper, a US R&B singer, a band member and an engineer share the name), Juicy J (the rapper and a "4/22 Compilation Alias"), DJ Paul (the Three 6 Mafia DJ and three others). Each needs a `hint` or `mbid` from the owner. The page lists them under the section.
+- **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − 60 days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.
+- **Kept:** primary type Album or EP; at least one release with status Official (drops bootleg-only, promo-only, withdrawn and cancelled groups); secondary types labeled ("Live album", "Compilation", "Mixtape", "Live compilation"…), and Interview, Audiobook, Audio drama, Spokenword and Field recording dropped. Studio albums (no secondary type) are highlighted on the page.
+- **Manual entries** in `config/manual-releases.json` win over MusicBrainz. When MusicBrainz has the same title by the same artist, the job says so, so the entry can be removed.
+- **Page:** two lists, Upcoming and Last 60 days. An artist with four or more non-studio releases in a list (Grateful Dead's archival series, for example) collapses into one expandable row, so studio albums stay visible without dropping any releases.
+- **Run time:** the first run took about five minutes because MusicBrainz was slow to answer; later runs skip name resolution. The daily workflow gives the step 20 minutes.
 
 **Use MusicBrainz as the primary source.**
 

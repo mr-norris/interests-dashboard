@@ -600,6 +600,127 @@ function renderSurfing(file, zoneFile) {
   detail.append(note);
 }
 
+// ---------- Album releases ----------
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+// MusicBrainz dates can be partial ("2027", "2027-03"); show them at the precision given.
+function relDate(d) {
+  const [y, m, day] = d.split("-");
+  if (!m) return y;
+  const thisYear = String(new Date().getFullYear());
+  if (!day) return `${MONTHS[+m - 1]} ${y}`;
+  const date = new Date(`${d}T12:00:00Z`);
+  const s = `${fmtWeekday.format(date)}, ${MONTHS[+m - 1]} ${+day}`;
+  return y === thisYear ? s : `${s}, ${y}`;
+}
+// Earliest day a partial date could mean, for deciding upcoming vs recent.
+const earliest = (d) => (d.length === 4 ? `${d}-01-01` : d.length === 7 ? `${d}-01` : d);
+const laToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date());
+
+function releaseMain(r) {
+  const main = el("span", "rel-main");
+  const t = el("span", "rel-title");
+  t.append(safeLink(r.link, r.title));
+  main.append(t, el("span", "rel-artist", r.artists));
+  main.append(el("span", "rel-type" + (r.studio ? " studio" : ""), r.type + (r.source === "manual" ? " · added by hand" : "")));
+  return main;
+}
+
+// Archival runs (Grateful Dead's daily show releases, for example) collapse into one row per artist
+// so a new studio album still stands out.
+const GROUP_AT = 4;
+function releaseRows(list, newestFirst) {
+  const rows = [];
+  const byArtist = new Map();
+  for (const r of list) {
+    if (r.studio) continue;
+    const k = r.artists;
+    byArtist.set(k, (byArtist.get(k) || 0) + 1);
+  }
+  const grouped = new Map();
+  for (const r of list) {
+    if (!r.studio && byArtist.get(r.artists) >= GROUP_AT) {
+      if (!grouped.has(r.artists)) {
+        const g = { artists: r.artists, items: [] };
+        grouped.set(r.artists, g);
+        rows.push({ group: g });
+      }
+      grouped.get(r.artists).items.push(r);
+    } else rows.push({ release: r });
+  }
+  return rows.map(({ release, group }) => {
+    const li = el("li");
+    if (release) {
+      li.append(el("span", "rel-date", relDate(release.date)), releaseMain(release));
+      return li;
+    }
+    const items = group.items;
+    const first = items[0]; // newest in the recent list, soonest in the upcoming list
+    const short = (r) => relDate(r.date).replace(/^\w+, /, "");
+    const dates = items.map((r) => r.date).sort();
+    const range = `${short({ date: dates[0] })} – ${short({ date: dates[dates.length - 1] })}`;
+    const det = el("details", "rel-group");
+    const sum = el("summary");
+    const main = el("span", "rel-main");
+    main.append(
+      el("span", "rel-title", `${items.length} releases`),
+      el("span", "rel-artist", group.artists),
+      el("span", "rel-type", `${[...new Set(items.map((x) => x.type))].join(", ")}, ${range}`),
+    );
+    sum.append(main);
+    const ul = el("ul");
+    for (const r of items) {
+      const row = el("li");
+      row.append(el("span", "rel-date", relDate(r.date).replace(/^\w+, /, "")), safeLink(r.link, r.title));
+      ul.append(row);
+    }
+    det.append(sum, ul);
+    li.classList.add("has-group");
+    li.append(el("span", "rel-date", relDate(first.date)), det);
+    return li;
+  });
+}
+
+function renderAlbums(file) {
+  const root = document.getElementById("albums-body");
+  const meta = document.getElementById("albums-meta");
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No release data yet."));
+    return;
+  }
+  const today = laToday();
+  const all = d.releases || [];
+  const upcoming = all.filter((r) => earliest(r.date) > today);
+  const recent = all.filter((r) => earliest(r.date) <= today).reverse();
+
+  const col = (title, list, newestFirst, empty) => {
+    const c = el("div");
+    c.append(el("h3", null, title));
+    if (list.length) {
+      const ul = el("ul", "rel-list");
+      ul.append(...releaseRows(list, newestFirst));
+      c.append(ul);
+    } else c.append(el("p", "note", empty));
+    return c;
+  };
+  root.replaceChildren(
+    col("Upcoming", upcoming, false, "Nothing announced yet."),
+    col(`Last ${d.lookback_days} days`, recent, true, "No releases in this window."),
+  );
+
+  if (d.needs_attention && d.needs_attention.length) {
+    const p = el("p", "attn");
+    const names = d.needs_attention.map((a) => a.name).join(", ");
+    p.append(`Not tracked until matched: ${names}. Several artists share ${d.needs_attention.length > 1 ? "these names" : "this name"}; add a "hint" or "mbid" in `);
+    p.append(safeLink("https://github.com/mr-norris/interests-dashboard/blob/main/config/album-artists.json", "config/album-artists.json"), ".");
+    root.append(p);
+  }
+  const fail = failureNote(file);
+  if (fail) root.prepend(fail);
+  if (file.fetched_at) meta.textContent = `${d.tracked_count} artists · updated ${fmtStamp.format(new Date(file.fetched_at))}`;
+}
+
 // ---------- Sports ----------
 
 function gameRow(g, opts = {}) {
@@ -720,4 +841,5 @@ for (const [name, id, render] of [["sailing", "sailing-tile", renderSailing], ["
     .then(([file, zone]) => render(file, zone))
     .catch((e) => showLoadError(document.querySelector(`#${id} .tile-body`), e));
 }
+loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));
