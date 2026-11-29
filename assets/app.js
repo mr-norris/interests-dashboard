@@ -308,16 +308,19 @@ function renderMusic(file) {
   const whatsOn = el("div");
   whatsOn.append(el("h3", null, "What's on"));
   if (soon.length) {
-    // Keep the list short: the first rows, then the rest of the two weeks behind an expander.
+    // Keep the list short: the first rows plus every show by your artists, then the rest behind an expander.
     const FIRST = 10;
+    const starred = (s) => s.tracked && s.tracked.length;
+    const shown = soon.filter((s, i) => i < FIRST || starred(s));
+    const rest = soon.filter((s, i) => i >= FIRST && !starred(s));
     const ul = el("ul", "rel-list");
-    ul.append(...showRows(soon.slice(0, FIRST), false));
+    ul.append(...showRows(shown, false));
     whatsOn.append(ul);
-    if (soon.length > FIRST) {
+    if (rest.length) {
       const more = el("details", "schedule");
-      more.append(el("summary", null, `${soon.length - FIRST} more in the next two weeks`));
+      more.append(el("summary", null, `${rest.length} more in the next two weeks`));
       const ul2 = el("ul", "rel-list");
-      ul2.append(...showRows(soon.slice(FIRST), false));
+      ul2.append(...showRows(rest, false));
       more.append(ul2);
       whatsOn.append(more);
     }
