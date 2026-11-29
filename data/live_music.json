@@ -1,25 +1,24 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T08:40:38+00:00",
- "last_attempt_at": "2026-11-29T08:40:38+00:00",
+ "fetched_at": "2026-11-29T08:41:49+00:00",
+ "last_attempt_at": "2026-11-29T08:41:49+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
-   "shows": 107,
-   "fetched_at": "2026-11-29T08:32:57+00:00",
+   "shows": 129,
+   "fetched_at": "2026-11-29T08:41:07+00:00",
    "error": null
   },
   "shows": [
    {
-    "title": "KnuckleSandwich at 1720",
+    "title": "KnuckleSandwich",
     "venue": "1720",
     "start": "2026-11-29T14:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "KnuckleSandwich",
      "Disfigured",
      "dont fear the end"
     ],
@@ -30,14 +29,13 @@
     "source": "jambase"
    },
    {
-    "title": "Thoughts on Bowling at The Echo",
+    "title": "Thoughts on Bowling",
     "venue": "The Echo",
     "start": "2026-11-29T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Thoughts on Bowling",
      "MooseCreek Park",
      "Softly",
      "HummusVacuum"
@@ -49,15 +47,13 @@
     "source": "jambase"
    },
    {
-    "title": "Tombstones in Their Eyes at Gold Diggers",
+    "title": "Tombstones in Their Eyes",
     "venue": "Gold-Diggers",
     "start": "2026-11-29T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Tombstones in Their Eyes"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/tombstones-in-their-eyes-gold-diggers-20261129",
     "recurring": false,
     "tracked": [],
@@ -65,15 +61,13 @@
     "source": "jambase"
    },
    {
-    "title": "Jeremiah Chiu at Zebulon",
+    "title": "Jeremiah Chiu",
     "venue": "Zebulon",
     "start": "2026-11-29T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Jeremiah Chiu"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/jeremiah-chiu-zebulon-20261129",
     "recurring": false,
     "tracked": [],
@@ -81,14 +75,13 @@
     "source": "jambase"
    },
    {
-    "title": "Malibu at Lodge Room",
+    "title": "Malibu",
     "venue": "Lodge Room",
     "start": "2026-11-29T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Malibu",
      "Two Abyss"
     ],
     "link": "https://www.jambase.com/show/malibu-lodge-room-20261129",
@@ -98,15 +91,13 @@
     "source": "jambase"
    },
    {
-    "title": "Alyssa Grace at The Troubadour",
+    "title": "Alyssa Grace",
     "venue": "Troubadour",
     "start": "2026-11-30T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Alyssa Grace"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/alyssa-grace-the-troubadour-20261130",
     "recurring": false,
     "tracked": [],
@@ -114,15 +105,13 @@
     "source": "jambase"
    },
    {
-    "title": "Joseph Solomon at The Echo",
+    "title": "Joseph Solomon",
     "venue": "The Echo",
     "start": "2026-11-30T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Joseph Solomon"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/joseph-solomon-the-echo-20261130",
     "recurring": false,
     "tracked": [],
@@ -130,14 +119,13 @@
     "source": "jambase"
    },
    {
-    "title": "Gary Wilson at Zebulon",
+    "title": "Gary Wilson",
     "venue": "Zebulon",
     "start": "2026-11-30T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Gary Wilson",
      "Good Dog Nigel"
     ],
     "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
@@ -147,14 +135,13 @@
     "source": "jambase"
    },
    {
-    "title": "Dave Harrington at Club Tee Gee",
+    "title": "Dave Harrington",
     "venue": "Club Tee Gee",
     "start": "2026-11-30T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Dave Harrington",
      "Jay Bellerose",
      "Billy Mohler"
     ],
@@ -165,15 +152,13 @@
     "source": "jambase"
    },
    {
-    "title": "Ovrkast. at The Echo",
+    "title": "Ovrkast.",
     "venue": "The Echo",
     "start": "2026-12-01T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Ovrkast."
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/ovrkast-the-echo-20261201",
     "recurring": false,
     "tracked": [],
@@ -181,15 +166,13 @@
     "source": "jambase"
    },
    {
-    "title": "Rita Wilson at The Troubadour",
+    "title": "Rita Wilson",
     "venue": "Troubadour",
     "start": "2026-12-01T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Rita Wilson"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/rita-wilson-the-troubadour-20261201",
     "recurring": false,
     "tracked": [],
@@ -197,14 +180,13 @@
     "source": "jambase"
    },
    {
-    "title": "MoRuf at Gold Diggers",
+    "title": "MoRuf",
     "venue": "Gold-Diggers",
     "start": "2026-12-01T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "MoRuf",
      "Devin Tracy",
      "Silas Short"
     ],
@@ -215,15 +197,27 @@
     "source": "jambase"
    },
    {
-    "title": "Darla Hawn at Club Tee Gee",
+    "title": "Alyssa Grace",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-01T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/alyssa-grace-el-rey-theatre-20261201",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Darla Hawn",
     "venue": "Club Tee Gee",
     "start": "2026-12-01T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Darla Hawn"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/darla-hawn-club-tee-gee-20261201",
     "recurring": false,
     "tracked": [],
@@ -231,15 +225,13 @@
     "source": "jambase"
    },
    {
-    "title": "Alyssa Grace at The Troubadour",
+    "title": "Alyssa Grace",
     "venue": "Troubadour",
     "start": "2026-12-02T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Alyssa Grace"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/alyssa-grace-the-troubadour-20261202",
     "recurring": false,
     "tracked": [],
@@ -247,14 +239,13 @@
     "source": "jambase"
    },
    {
-    "title": "Madeleine Mayi at Gold Diggers",
+    "title": "Madeleine Mayi",
     "venue": "Gold-Diggers",
     "start": "2026-12-02T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Madeleine Mayi",
      "Florrie"
     ],
     "link": "https://www.jambase.com/show/madeleine-mayi-gold-diggers-20261202",
@@ -264,14 +255,13 @@
     "source": "jambase"
    },
    {
-    "title": "campthehills at The Echo",
+    "title": "campthehills",
     "venue": "The Echo",
     "start": "2026-12-02T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "campthehills",
      "Babe Dylan"
     ],
     "link": "https://www.jambase.com/show/campthehills-the-echo-20261202",
@@ -281,15 +271,27 @@
     "source": "jambase"
    },
    {
-    "title": "UNKLE at Lodge Room",
+    "title": "Snoh Aalegra",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-02T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/snoh-aalegra-el-rey-theatre-20261202",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "UNKLE",
     "venue": "Lodge Room",
     "start": "2026-12-02T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "UNKLE"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/unkle-lodge-room-20261202",
     "recurring": false,
     "tracked": [],
@@ -297,15 +299,13 @@
     "source": "jambase"
    },
    {
-    "title": "Devon Ross at Zebulon",
+    "title": "Devon Ross",
     "venue": "Zebulon",
     "start": "2026-12-02T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Devon Ross"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/devon-ross-zebulon-20261202",
     "recurring": false,
     "tracked": [],
@@ -313,14 +313,29 @@
     "source": "jambase"
    },
    {
-    "title": "Reel Big Fish at The Wiltern",
+    "title": "bed bug guru",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-02T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Babe Ruthless"
+    ],
+    "link": "https://www.jambase.com/show/bed-bug-guru-permanent-records-roadhouse-20261202",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Reel Big Fish",
     "venue": "The Wiltern",
     "start": "2026-12-03T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Reel Big Fish",
      "The Goodwin Club",
      "The Originals"
     ],
@@ -331,15 +346,13 @@
     "source": "jambase"
    },
    {
-    "title": "Deap Vally at The Troubadour",
+    "title": "Deap Vally",
     "venue": "Troubadour",
     "start": "2026-12-03T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Deap Vally"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/deap-vally-the-troubadour-20261203",
     "recurring": false,
     "tracked": [],
@@ -347,15 +360,13 @@
     "source": "jambase"
    },
    {
-    "title": "Sunday Cruise at The Echo",
+    "title": "Sunday Cruise",
     "venue": "The Echo",
     "start": "2026-12-03T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Sunday Cruise"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/sunday-cruise-the-echo-20261203",
     "recurring": false,
     "tracked": [],
@@ -363,15 +374,13 @@
     "source": "jambase"
    },
    {
-    "title": "Ben Dunnill at Gold Diggers",
+    "title": "Ben Dunnill",
     "venue": "Gold-Diggers",
     "start": "2026-12-03T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Ben Dunnill"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/ben-dunnill-gold-diggers-20261203",
     "recurring": false,
     "tracked": [],
@@ -379,15 +388,13 @@
     "source": "jambase"
    },
    {
-    "title": "Twin Shadow at Lodge Room",
+    "title": "Twin Shadow",
     "venue": "Lodge Room",
     "start": "2026-12-03T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Twin Shadow"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/twin-shadow-lodge-room-20261203",
     "recurring": false,
     "tracked": [],
@@ -395,15 +402,13 @@
     "source": "jambase"
    },
    {
-    "title": "Squirrel Nut Zippers at The Bellwether",
+    "title": "Squirrel Nut Zippers",
     "venue": "The Bellwether",
     "start": "2026-12-03T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Squirrel Nut Zippers"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/squirrel-nut-zippers-the-bellwether-20261203",
     "recurring": false,
     "tracked": [],
@@ -411,14 +416,13 @@
     "source": "jambase"
    },
    {
-    "title": "Jalen Ngonda at The Fonda Theatre",
+    "title": "Jalen Ngonda",
     "venue": "The Fonda Theatre",
     "start": "2026-12-03T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Jalen Ngonda",
      "Brooke Combe"
     ],
     "link": "https://www.jambase.com/show/jalen-ngonda-the-fonda-theatre-20261203",
@@ -428,15 +432,30 @@
     "source": "jambase"
    },
    {
-    "title": "Baby G at Gold Diggers",
+    "title": "Jesse Detor",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-03T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Bloodsugar",
+     "Kit Major"
+    ],
+    "link": "https://www.jambase.com/show/jesse-detor-permanent-records-roadhouse-20261203",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Baby G",
     "venue": "Gold-Diggers",
     "start": "2026-12-03T22:30:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Baby G"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/baby-g-gold-diggers-20261203",
     "recurring": false,
     "tracked": [],
@@ -444,15 +463,13 @@
     "source": "jambase"
    },
    {
-    "title": "Angine de Poitrine at The Wiltern",
+    "title": "Angine de Poitrine",
     "venue": "The Wiltern",
     "start": "2026-12-04T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Angine de Poitrine"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261204",
     "recurring": false,
     "tracked": [],
@@ -460,15 +477,13 @@
     "source": "jambase"
    },
    {
-    "title": "Khantrast at The Echo",
+    "title": "Khantrast",
     "venue": "The Echo",
     "start": "2026-12-04T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Khantrast"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/khantrast-the-echo-20261204",
     "recurring": false,
     "tracked": [],
@@ -476,15 +491,13 @@
     "source": "jambase"
    },
    {
-    "title": "Red Leather at The Troubadour",
+    "title": "Red Leather",
     "venue": "Troubadour",
     "start": "2026-12-04T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Red Leather"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/red-leather-the-troubadour-20261204",
     "recurring": false,
     "tracked": [],
@@ -492,14 +505,13 @@
     "source": "jambase"
    },
    {
-    "title": "Alison's Halo at Teragram Ballroom",
+    "title": "Alison's Halo",
     "venue": "Teragram Ballroom",
     "start": "2026-12-04T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Alison’s Halo",
      "Seko"
     ],
     "link": "https://www.jambase.com/show/alisons-halo-seko-teragram-ballroom-20261204",
@@ -509,15 +521,13 @@
     "source": "jambase"
    },
    {
-    "title": "Grateful Shred at The Bellwether",
+    "title": "Grateful Shred",
     "venue": "The Bellwether",
     "start": "2026-12-04T19:30:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Grateful Shred"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/grateful-shred-the-bellwether-20261204",
     "recurring": false,
     "tracked": [
@@ -527,15 +537,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Hellp at The Fonda Theatre",
+    "title": "The Hellp",
     "venue": "The Fonda Theatre",
     "start": "2026-12-04T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Hellp"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261204",
     "recurring": false,
     "tracked": [],
@@ -543,14 +551,13 @@
     "source": "jambase"
    },
    {
-    "title": "Jonathan Richman at Lodge Room",
+    "title": "Jonathan Richman",
     "venue": "Lodge Room",
     "start": "2026-12-04T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Jonathan Richman",
      "Tommy Larkins"
     ],
     "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261204",
@@ -560,15 +567,27 @@
     "source": "jambase"
    },
    {
-    "title": "Space Wizard at 1720",
+    "title": "Mack Geiger",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-04T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/mack-geiger-el-rey-theatre-20261204",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Space Wizard",
     "venue": "1720",
     "start": "2026-12-04T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Space Wizard"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/space-wizard-1720-20261204",
     "recurring": false,
     "tracked": [],
@@ -576,14 +595,29 @@
     "source": "jambase"
    },
    {
-    "title": "Thundercat at Hollywood Palladium",
+    "title": "Kids in America",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-05T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Dana McCoy"
+    ],
+    "link": "https://www.jambase.com/show/kids-in-america-permanent-records-roadhouse-20261205",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Thundercat",
     "venue": "Hollywood Palladium, Los Angeles",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Thundercat",
      "fera"
     ],
     "link": "https://www.jambase.com/show/thundercat-hollywood-palladium-20261205",
@@ -595,15 +629,13 @@
     "source": "jambase"
    },
    {
-    "title": "Angine de Poitrine at The Wiltern",
+    "title": "Angine de Poitrine",
     "venue": "The Wiltern",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Angine de Poitrine"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261205",
     "recurring": false,
     "tracked": [],
@@ -611,15 +643,13 @@
     "source": "jambase"
    },
    {
-    "title": "Book Of Love at Teragram Ballroom",
+    "title": "Book Of Love",
     "venue": "Teragram Ballroom",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Book Of Love"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/book-of-love-teragram-ballroom-20261205",
     "recurring": false,
     "tracked": [],
@@ -627,14 +657,13 @@
     "source": "jambase"
    },
    {
-    "title": "COOL HEAT at Gold Diggers",
+    "title": "COOL HEAT",
     "venue": "Gold-Diggers",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "COOL HEAT",
      "BOYO",
      "Sunder"
     ],
@@ -645,15 +674,13 @@
     "source": "jambase"
    },
    {
-    "title": "Omni at Zebulon",
+    "title": "Omni",
     "venue": "Zebulon",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Omni"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/omni-zebulon-20261205",
     "recurring": false,
     "tracked": [],
@@ -661,15 +688,13 @@
     "source": "jambase"
    },
    {
-    "title": "Fireworks at Echoplex",
+    "title": "Fireworks",
     "venue": "Echoplex",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Fireworks"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/fireworks-echoplex-20261205",
     "recurring": false,
     "tracked": [],
@@ -677,14 +702,13 @@
     "source": "jambase"
    },
    {
-    "title": "Nightmare Of You at The Echo",
+    "title": "Nightmare Of You",
     "venue": "The Echo",
     "start": "2026-12-05T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Nightmare Of You",
      "Anthony Family"
     ],
     "link": "https://www.jambase.com/show/nightmare-of-you-the-echo-20261205",
@@ -694,15 +718,13 @@
     "source": "jambase"
    },
    {
-    "title": "Grateful Shred at The Bellwether",
+    "title": "Grateful Shred",
     "venue": "The Bellwether",
     "start": "2026-12-05T19:30:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Grateful Shred"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/grateful-shred-the-bellwether-20261205",
     "recurring": false,
     "tracked": [
@@ -712,14 +734,13 @@
     "source": "jambase"
    },
    {
-    "title": "Dwight Yoakam at Terrace Theatre",
+    "title": "Dwight Yoakam",
     "venue": "Terrace Theatre, Long Beach",
     "start": "2026-12-05T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Dwight Yoakam",
      "Wynn Williams"
     ],
     "link": "https://www.jambase.com/show/dwight-yoakam-terrace-theatre-20261205",
@@ -731,15 +752,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Hellp at The Fonda Theatre",
+    "title": "The Hellp",
     "venue": "The Fonda Theatre",
     "start": "2026-12-05T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Hellp"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261205",
     "recurring": false,
     "tracked": [],
@@ -747,14 +766,27 @@
     "source": "jambase"
    },
    {
-    "title": "Jonathan Richman at Lodge Room",
+    "title": "Emancipator",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/emancipator-el-rey-theatre-20261205",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Jonathan Richman",
     "venue": "Lodge Room",
     "start": "2026-12-05T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Jonathan Richman",
      "Tommy Larkins"
     ],
     "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261205",
@@ -764,15 +796,13 @@
     "source": "jambase"
    },
    {
-    "title": "OMAKS at 1720",
+    "title": "OMAKS",
     "venue": "1720",
     "start": "2026-12-05T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "OMAKS"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/omaks-1720-20261205",
     "recurring": false,
     "tracked": [],
@@ -780,15 +810,27 @@
     "source": "jambase"
    },
    {
-    "title": "The Kinison at Zebulon",
+    "title": "Dale Crover",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/dale-crover-permanent-records-roadhouse-20261205",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "The Kinison",
     "venue": "Zebulon",
     "start": "2026-12-06T14:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Kinison"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-kinison-zebulon-20261206",
     "recurring": false,
     "tracked": [],
@@ -796,15 +838,13 @@
     "source": "jambase"
    },
    {
-    "title": "Elijah Fox at Echoplex",
+    "title": "Elijah Fox",
     "venue": "Echoplex",
     "start": "2026-12-06T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Elijah Fox"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/elijah-fox-echoplex-20261206",
     "recurring": false,
     "tracked": [],
@@ -812,15 +852,13 @@
     "source": "jambase"
    },
    {
-    "title": "Lee DeWyze at The Troubadour",
+    "title": "Lee DeWyze",
     "venue": "Troubadour",
     "start": "2026-12-06T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Lee DeWyze"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/lee-dewyze-the-troubadour-20261206",
     "recurring": false,
     "tracked": [],
@@ -828,15 +866,13 @@
     "source": "jambase"
    },
    {
-    "title": "P.E.E. at Teragram Ballroom",
+    "title": "P.E.E.",
     "venue": "Teragram Ballroom",
     "start": "2026-12-06T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "P.E.E."
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/p-e-e-teragram-ballroom-20261206",
     "recurring": false,
     "tracked": [],
@@ -844,15 +880,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Hellp at The Fonda Theatre",
+    "title": "The Hellp",
     "venue": "The Fonda Theatre",
     "start": "2026-12-06T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Hellp"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261206",
     "recurring": false,
     "tracked": [],
@@ -860,14 +894,13 @@
     "source": "jambase"
    },
    {
-    "title": "Stolen Nova at Zebulon",
+    "title": "Stolen Nova",
     "venue": "Zebulon",
     "start": "2026-12-06T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Stolen Nova",
      "DAISY WORLD"
     ],
     "link": "https://www.jambase.com/show/stolen-nova-zebulon-20261206",
@@ -877,14 +910,13 @@
     "source": "jambase"
    },
    {
-    "title": "Jonathan Richman at Lodge Room",
+    "title": "Jonathan Richman",
     "venue": "Lodge Room",
     "start": "2026-12-06T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Jonathan Richman",
      "Tommy Larkins"
     ],
     "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261206",
@@ -894,14 +926,43 @@
     "source": "jambase"
    },
    {
-    "title": "Sasha Alex Sloan at The Troubadour",
+    "title": "LANNDS",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-06T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Small Shake"
+    ],
+    "link": "https://www.jambase.com/show/lannds-permanent-records-roadhouse-20261206",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Tommy Stinson",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-07T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/tommy-stinson-permanent-records-roadhouse-20261207",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Sasha Alex Sloan",
     "venue": "Troubadour",
     "start": "2026-12-07T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Sasha Alex Sloan",
      "Macy Todd"
     ],
     "link": "https://www.jambase.com/show/sasha-alex-sloan-the-troubadour-20261207",
@@ -911,15 +972,13 @@
     "source": "jambase"
    },
    {
-    "title": "Midwxst at Echoplex",
+    "title": "Midwxst",
     "venue": "Echoplex",
     "start": "2026-12-07T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Midwxst"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/midwxst-echoplex-20261207",
     "recurring": false,
     "tracked": [],
@@ -927,15 +986,13 @@
     "source": "jambase"
    },
    {
-    "title": "Gabriela Bee at The Echo",
+    "title": "Gabriela Bee",
     "venue": "The Echo",
     "start": "2026-12-07T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Gabriela Bee"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/gabriela-bee-the-echo-20261207",
     "recurring": false,
     "tracked": [],
@@ -943,15 +1000,27 @@
     "source": "jambase"
    },
    {
-    "title": "Nirosta Steel at Zebulon",
+    "title": "Ben Barnes",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-07T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/ben-barnes-el-rey-theatre-20261207",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Nirosta Steel",
     "venue": "Zebulon",
     "start": "2026-12-07T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Nirosta Steel"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/nirosta-steel-zebulon-20261207",
     "recurring": false,
     "tracked": [],
@@ -959,15 +1028,13 @@
     "source": "jambase"
    },
    {
-    "title": "seeTrees at The Troubadour",
+    "title": "seeTrees",
     "venue": "Troubadour",
     "start": "2026-12-08T18:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "seeTrees"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/seetrees-the-troubadour-20261208",
     "recurring": false,
     "tracked": [],
@@ -975,14 +1042,13 @@
     "source": "jambase"
    },
    {
-    "title": "Genevieve Artadi at The Echo",
+    "title": "Genevieve Artadi",
     "venue": "The Echo",
     "start": "2026-12-08T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Genevieve Artadi",
      "Louis Cole",
      "Chiquita Magic"
     ],
@@ -993,15 +1059,13 @@
     "source": "jambase"
    },
    {
-    "title": "Renee Christine at Gold Diggers",
+    "title": "Renee Christine",
     "venue": "Gold-Diggers",
     "start": "2026-12-08T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Renee Christine"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/renee-christine-gold-diggers-20261208",
     "recurring": false,
     "tracked": [],
@@ -1009,15 +1073,13 @@
     "source": "jambase"
    },
    {
-    "title": "Demola at Teragram Ballroom",
+    "title": "Demola",
     "venue": "Teragram Ballroom",
     "start": "2026-12-08T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Demola"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/demola-teragram-ballroom-20261208",
     "recurring": false,
     "tracked": [],
@@ -1025,15 +1087,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Pineapple Thief at The Bellwether",
+    "title": "The Pineapple Thief",
     "venue": "The Bellwether",
     "start": "2026-12-08T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Pineapple Thief"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-pineapple-thief-the-bellwether-20261208",
     "recurring": false,
     "tracked": [],
@@ -1041,15 +1101,13 @@
     "source": "jambase"
    },
    {
-    "title": "Mark Guiliana's Beat Music at Lodge Room",
+    "title": "Mark Guiliana's Beat Music",
     "venue": "Lodge Room",
     "start": "2026-12-08T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Mark Guiliana’s Beat Music"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/mark-guilianas-beat-music-lodge-room-20261208",
     "recurring": false,
     "tracked": [],
@@ -1057,15 +1115,13 @@
     "source": "jambase"
    },
    {
-    "title": "Phi-Psonics at Zebulon",
+    "title": "Phi-Psonics",
     "venue": "Zebulon",
     "start": "2026-12-08T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Phi-Psonics"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/phi-psonics-zebulon-20261208",
     "recurring": false,
     "tracked": [],
@@ -1073,15 +1129,41 @@
     "source": "jambase"
    },
    {
-    "title": "David Bisbal at The Wiltern",
+    "title": "Mack Geiger",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-08T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/mack-geiger-el-rey-theatre-20261208",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Coffin Prick",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-09T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/coffin-prick-permanent-records-roadhouse-20261209",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "David Bisbal",
     "venue": "The Wiltern",
     "start": "2026-12-09T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "David Bisbal"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/david-bisbal-the-wiltern-20261209",
     "recurring": false,
     "tracked": [],
@@ -1089,15 +1171,13 @@
     "source": "jambase"
    },
    {
-    "title": "Carter Vail at Gold Diggers",
+    "title": "Carter Vail",
     "venue": "Gold-Diggers",
     "start": "2026-12-09T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Carter Vail"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/carter-vail-gold-diggers-20261209",
     "recurring": false,
     "tracked": [],
@@ -1105,15 +1185,13 @@
     "source": "jambase"
    },
    {
-    "title": "Adanna Duru at The Echo",
+    "title": "Adanna Duru",
     "venue": "The Echo",
     "start": "2026-12-09T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Adanna Duru"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/adanna-duru-the-echo-20261209",
     "recurring": false,
     "tracked": [],
@@ -1121,14 +1199,13 @@
     "source": "jambase"
    },
    {
-    "title": "Frost Children at The Fonda Theatre",
+    "title": "Frost Children",
     "venue": "The Fonda Theatre",
     "start": "2026-12-09T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Frost Children",
      "kuru"
     ],
     "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261209",
@@ -1138,14 +1215,13 @@
     "source": "jambase"
    },
    {
-    "title": "Graham Hunt at Zebulon",
+    "title": "Graham Hunt",
     "venue": "Zebulon",
     "start": "2026-12-09T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Graham Hunt",
      "9Million"
     ],
     "link": "https://www.jambase.com/show/graham-hunt-zebulon-20261209",
@@ -1155,15 +1231,13 @@
     "source": "jambase"
    },
    {
-    "title": "The String Cheese Incident at The Wiltern",
+    "title": "The String Cheese Incident",
     "venue": "The Wiltern",
     "start": "2026-12-10T18:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The String Cheese Incident"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-string-cheese-incident-the-wiltern-20261210",
     "recurring": false,
     "tracked": [],
@@ -1171,15 +1245,27 @@
     "source": "jambase"
    },
    {
-    "title": "The Frights at Echoplex",
+    "title": "Tiger La Flor",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/tiger-la-flor-permanent-records-roadhouse-20261210",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "The Frights",
     "venue": "Echoplex",
     "start": "2026-12-10T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Frights"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-frights-echoplex-20261210",
     "recurring": false,
     "tracked": [],
@@ -1187,15 +1273,13 @@
     "source": "jambase"
    },
    {
-    "title": "June McDoom at The Echo",
+    "title": "June McDoom",
     "venue": "The Echo",
     "start": "2026-12-10T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "June McDoom"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/june-mcdoom-the-echo-20261210",
     "recurring": false,
     "tracked": [],
@@ -1203,14 +1287,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Rescues at The Troubadour",
+    "title": "The Rescues",
     "venue": "Troubadour",
     "start": "2026-12-10T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "The Rescues",
      "Garrison Starr"
     ],
     "link": "https://www.jambase.com/show/the-rescues-the-troubadour-20261210",
@@ -1220,15 +1303,13 @@
     "source": "jambase"
    },
    {
-    "title": "Labiahead (Tribute to Radiohead) at Teragram Ballroom",
+    "title": "Labiahead (Tribute to Radiohead)",
     "venue": "Teragram Ballroom",
     "start": "2026-12-10T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Labiahead (Tribute to Radiohead)"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/labiahead-tribute-to-radiohead-teragram-ballroom-20261210",
     "recurring": false,
     "tracked": [],
@@ -1236,14 +1317,27 @@
     "source": "jambase"
    },
    {
-    "title": "Wishy at Lodge Room",
+    "title": "The Womack Sisters",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/the-womack-sisters-el-rey-theatre-20261210",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Wishy",
     "venue": "Lodge Room",
     "start": "2026-12-10T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Wishy",
      "The Umbrellas"
     ],
     "link": "https://www.jambase.com/show/wishy-lodge-room-20261210",
@@ -1253,15 +1347,13 @@
     "source": "jambase"
    },
    {
-    "title": "Leafblower at Zebulon",
+    "title": "Leafblower",
     "venue": "Zebulon",
     "start": "2026-12-10T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Leafblower"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/leafblower-zebulon-20261210",
     "recurring": false,
     "tracked": [],
@@ -1269,14 +1361,13 @@
     "source": "jambase"
    },
    {
-    "title": "Frost Children at The Fonda Theatre",
+    "title": "Frost Children",
     "venue": "The Fonda Theatre",
     "start": "2026-12-10T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Frost Children",
      "kuru"
     ],
     "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261210",
@@ -1286,14 +1377,27 @@
     "source": "jambase"
    },
    {
-    "title": "Fatal Realm at 1720",
+    "title": "The Technicolors",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-10T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/the-technicolors-permanent-records-roadhouse-20261210",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Fatal Realm",
     "venue": "1720",
     "start": "2026-12-11T17:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Fatal Realm",
      "Piece By Piece",
      "Criminal Instinct",
      "Sin Against Sin",
@@ -1306,14 +1410,27 @@
     "source": "jambase"
    },
    {
-    "title": "Matt Hansen at The Troubadour",
+    "title": "Drauve",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-11T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/drauve-permanent-records-roadhouse-20261211",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Matt Hansen",
     "venue": "Troubadour",
     "start": "2026-12-11T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Matt Hansen",
      "Ashley Singh"
     ],
     "link": "https://www.jambase.com/show/matt-hansen-the-troubadour-20261211",
@@ -1323,15 +1440,13 @@
     "source": "jambase"
    },
    {
-    "title": "Maz at The Echo",
+    "title": "Maz",
     "venue": "The Echo",
     "start": "2026-12-11T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Maz"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/maz-the-echo-20261211",
     "recurring": false,
     "tracked": [],
@@ -1339,15 +1454,13 @@
     "source": "jambase"
    },
    {
-    "title": "Fat, Evil Children at Zebulon",
+    "title": "Fat, Evil Children",
     "venue": "Zebulon",
     "start": "2026-12-11T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Fat, Evil Children"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/fat-evil-children-zebulon-20261211",
     "recurring": false,
     "tracked": [],
@@ -1355,15 +1468,13 @@
     "source": "jambase"
    },
    {
-    "title": "Yachtley Crew at The Wiltern",
+    "title": "Yachtley Crew",
     "venue": "The Wiltern",
     "start": "2026-12-11T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Yachtley Crew"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/yachtley-crew-the-wiltern-20261211",
     "recurring": false,
     "tracked": [],
@@ -1371,15 +1482,13 @@
     "source": "jambase"
    },
    {
-    "title": "STUNTDRIVER at Gold Diggers",
+    "title": "STUNTDRIVER",
     "venue": "Gold-Diggers",
     "start": "2026-12-11T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "STUNTDRIVER"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/stuntdriver-gold-diggers-20261211",
     "recurring": false,
     "tracked": [],
@@ -1387,14 +1496,13 @@
     "source": "jambase"
    },
    {
-    "title": "Ramones X at Teragram Ballroom",
+    "title": "Ramones X",
     "venue": "Teragram Ballroom",
     "start": "2026-12-11T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Ramones X",
      "Living Eyes"
     ],
     "link": "https://www.jambase.com/show/ramones-x-teragram-ballroom-20261211",
@@ -1404,15 +1512,13 @@
     "source": "jambase"
    },
    {
-    "title": "the olllam at Lodge Room",
+    "title": "the olllam",
     "venue": "Lodge Room",
     "start": "2026-12-11T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "the olllam"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-olllam-lodge-room-20261211",
     "recurring": false,
     "tracked": [],
@@ -1420,14 +1526,13 @@
     "source": "jambase"
    },
    {
-    "title": "Frost Children at The Fonda Theatre",
+    "title": "Frost Children",
     "venue": "The Fonda Theatre",
     "start": "2026-12-11T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Frost Children",
      "kuru"
     ],
     "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261211",
@@ -1437,15 +1542,13 @@
     "source": "jambase"
    },
    {
-    "title": "Virgin Miri at Gold Diggers",
+    "title": "Virgin Miri",
     "venue": "Gold-Diggers",
     "start": "2026-12-11T22:30:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Virgin Miri"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/virgin-miri-gold-diggers-20261211",
     "recurring": false,
     "tracked": [],
@@ -1469,15 +1572,13 @@
     "source": "jambase"
    },
    {
-    "title": "Johnnie Guilbert at Echoplex",
+    "title": "Johnnie Guilbert",
     "venue": "Echoplex",
     "start": "2026-12-12T18:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Johnnie Guilbert"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/johnnie-guilbert-echoplex-20261212",
     "recurring": false,
     "tracked": [],
@@ -1485,14 +1586,27 @@
     "source": "jambase"
    },
    {
-    "title": "Swervedriver at Teragram Ballroom",
+    "title": "Exploding Flowers",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-12T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/exploding-flowers-permanent-records-roadhouse-20261212",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Swervedriver",
     "venue": "Teragram Ballroom",
     "start": "2026-12-12T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Swervedriver",
      "Bleary Eyed",
      "Cadet A"
     ],
@@ -1503,15 +1617,13 @@
     "source": "jambase"
    },
    {
-    "title": "Sam Quealy at The Echo",
+    "title": "Sam Quealy",
     "venue": "The Echo",
     "start": "2026-12-12T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Sam Quealy"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/sam-quealy-the-echo-20261212",
     "recurring": false,
     "tracked": [],
@@ -1519,14 +1631,13 @@
     "source": "jambase"
    },
    {
-    "title": "Henry Solomon at Zebulon",
+    "title": "Henry Solomon",
     "venue": "Zebulon",
     "start": "2026-12-12T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Henry Solomon",
      "Gene Perla",
      "Nicole McCabe",
      "Logan Kane"
@@ -1538,14 +1649,13 @@
     "source": "jambase"
    },
    {
-    "title": "Allah-Las at Lodge Room",
+    "title": "Allah-Las",
     "venue": "Lodge Room",
     "start": "2026-12-12T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Allah-Las",
      "Paycheque"
     ],
     "link": "https://www.jambase.com/show/allah-las-lodge-room-20261212",
@@ -1555,15 +1665,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Jayhawks at The Bellwether",
+    "title": "The Jayhawks",
     "venue": "The Bellwether",
     "start": "2026-12-12T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Jayhawks"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-jayhawks-the-bellwether-20261212",
     "recurring": false,
     "tracked": [],
@@ -1571,15 +1679,27 @@
     "source": "jambase"
    },
    {
-    "title": "feeble little horse at The Fonda Theatre",
+    "title": "The Bobby Lees",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-12T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/the-bobby-lees-el-rey-theatre-20261212",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "feeble little horse",
     "venue": "The Fonda Theatre",
     "start": "2026-12-12T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "feeble little horse"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/feeble-little-horse-the-fonda-theatre-20261212",
     "recurring": false,
     "tracked": [],
@@ -1587,15 +1707,27 @@
     "source": "jambase"
    },
    {
-    "title": "DJ Chaotic Ugly at 1720",
+    "title": "Tracey Nelson",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-12T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/tracey-nelson-permanent-records-roadhouse-20261212",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "DJ Chaotic Ugly",
     "venue": "1720",
     "start": "2026-12-12T21:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "DJ Chaotic Ugly"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/dj-chaotic-ugly-1720-20261212",
     "recurring": false,
     "tracked": [],
@@ -1603,14 +1735,13 @@
     "source": "jambase"
    },
    {
-    "title": "Emmure at 1720",
+    "title": "Emmure",
     "venue": "1720",
     "start": "2026-12-13T18:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Emmure",
      "Suicide Silence"
     ],
     "link": "https://www.jambase.com/show/emmure-1720-20261213",
@@ -1620,14 +1751,29 @@
     "source": "jambase"
    },
    {
-    "title": "DragonForce at The Wiltern",
+    "title": "The Heeters",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Motenko"
+    ],
+    "link": "https://www.jambase.com/show/the-heeters-permanent-records-roadhouse-20261213",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "DragonForce",
     "venue": "The Wiltern",
     "start": "2026-12-13T18:30:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "DragonForce",
      "Ensiferum",
      "Rhapsody of Fire"
     ],
@@ -1638,7 +1784,7 @@
     "source": "jambase"
    },
    {
-    "title": "Victor Wooten and The Wooten Brothers at Teragram Ballroom",
+    "title": "Victor Wooten and The Wooten Brothers",
     "venue": "Teragram Ballroom",
     "start": "2026-12-13T19:00:00-08:00",
     "doors": null,
@@ -1655,15 +1801,27 @@
     "source": "jambase"
    },
    {
-    "title": "Mondo Cozmo at The Troubadour",
+    "title": "Brother Ali",
+    "venue": "El Rey Theatre",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/brother-ali-el-rey-theatre-20261213",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Mondo Cozmo",
     "venue": "Troubadour",
     "start": "2026-12-13T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Mondo Cozmo"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/mondo-cozmo-the-troubadour-20261213",
     "recurring": false,
     "tracked": [],
@@ -1671,15 +1829,13 @@
     "source": "jambase"
    },
    {
-    "title": "Chris Farren at The Echo",
+    "title": "Chris Farren",
     "venue": "The Echo",
     "start": "2026-12-13T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Chris Farren"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/chris-farren-the-echo-20261213",
     "recurring": false,
     "tracked": [],
@@ -1687,15 +1843,13 @@
     "source": "jambase"
    },
    {
-    "title": "The Mastersons at Gold Diggers",
+    "title": "The Mastersons",
     "venue": "Gold-Diggers",
     "start": "2026-12-13T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "The Mastersons"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/the-mastersons-gold-diggers-20261213",
     "recurring": false,
     "tracked": [],
@@ -1703,14 +1857,13 @@
     "source": "jambase"
    },
    {
-    "title": "Allah-Las at Lodge Room",
+    "title": "Allah-Las",
     "venue": "Lodge Room",
     "start": "2026-12-13T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
     "performers": [
-     "Allah-Las",
      "Sepe"
     ],
     "link": "https://www.jambase.com/show/allah-las-lodge-room-20261213",
@@ -1720,15 +1873,13 @@
     "source": "jambase"
    },
    {
-    "title": "Tiny Habits at The Fonda Theatre",
+    "title": "Tiny Habits",
     "venue": "The Fonda Theatre",
     "start": "2026-12-13T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Tiny Habits"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/tiny-habits-the-fonda-theatre-20261213",
     "recurring": false,
     "tracked": [],
@@ -1754,15 +1905,13 @@
     "source": "manual"
    },
    {
-    "title": "Dwight Yoakam at The Roxy Theatre",
+    "title": "Dwight Yoakam",
     "venue": "The Roxy Theatre, West Hollywood",
     "start": "2027-02-03T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Dwight Yoakam"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/dwight-yoakam-the-roxy-theatre-20270203",
     "recurring": false,
     "tracked": [
@@ -1772,15 +1921,13 @@
     "source": "jambase"
    },
    {
-    "title": "Daniel Donato at The Bellwether",
+    "title": "Daniel Donato",
     "venue": "The Bellwether",
     "start": "2027-03-13T20:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Daniel Donato"
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "recurring": false,
     "tracked": [
@@ -1790,15 +1937,13 @@
     "source": "jambase"
    },
    {
-    "title": "Wheeler Walker, Jr. at The Troubadour",
+    "title": "Wheeler Walker, Jr.",
     "venue": "Troubadour",
     "start": "2027-03-16T19:00:00-07:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [
-     "Wheeler Walker, Jr."
-    ],
+    "performers": [],
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "recurring": false,
     "tracked": [
