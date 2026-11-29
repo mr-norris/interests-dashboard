@@ -420,7 +420,6 @@ function zonedIso(dateIso, hhmm) {
 }
 
 function renderOutTonight(musicFile, ebFile, artFile) {
-  const root = document.getElementById("tonight-body");
   const d = musicFile && musicFile.data;
   const spots = ((d && d.venues) || []).filter((v) => v.pop_in).map((v) => v.name);
   const now = Date.now() - 3 * 36e5;
@@ -431,21 +430,75 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
+  tonightState = { items, days };
+  fitTonight();
+}
 
+// The list is only as long as the three Date night cards beside it (owner, November 29, 2026); the rest of
+// the week sits behind an expander. It refits when the Date night cards load or change size.
+let tonightState = null;
+const TONIGHT_MIN = 3;
+
+function tonightGroups(list, days) {
+  const nodes = [];
+  days.forEach((day, i) => {
+    const onDay = list.filter((s) => laDate(new Date(s.start)) === day);
+    if (!onDay.length) return;
+    nodes.push(el("h4", "sub-h", i === 0 ? "Tonight" : i === 1 ? "Tomorrow" : dayLabel(day)));
+    const ul = el("ul", "rel-list");
+    ul.append(...showRows(onDay, false, true));
+    nodes.push(ul);
+  });
+  return nodes;
+}
+
+function drawTonight(shownCount) {
+  const root = document.getElementById("tonight-body");
+  const { items, days } = tonightState;
   if (!items.length) {
     root.replaceChildren(el("p", "note", "Nothing listed this week."));
     return;
   }
-  const parts = [];
-  days.forEach((day, i) => {
-    const onDay = items.filter((s) => laDate(new Date(s.start)) === day);
-    if (!onDay.length) return;
-    parts.push(el("h4", "sub-h", i === 0 ? "Tonight" : i === 1 ? "Tomorrow" : dayLabel(day)));
-    const ul = el("ul", "rel-list");
-    ul.append(...showRows(onDay, false, true));
-    parts.push(ul);
-  });
+  const shown = items.slice(0, shownCount);
+  const rest = items.slice(shownCount);
+  const parts = tonightGroups(shown, days);
+  if (rest.length) {
+    const more = el("details", "schedule");
+    more.append(el("summary", null, `${rest.length} more this week`));
+    more.append(...tonightGroups(rest, days));
+    parts.push(more);
+  }
   root.replaceChildren(...parts);
+}
+
+function fitTonight() {
+  if (!tonightState) return;
+  const root = document.getElementById("tonight-body");
+  const dn = document.getElementById("datenight-body");
+  const { items } = tonightState;
+  drawTonight(items.length);
+  const limit = dn && dn.querySelector(".dn-cards") ? dn.getBoundingClientRect().height : 0;
+  if (!limit || root.getBoundingClientRect().height <= limit) return; // Date night not loaded yet, or all fits
+  const top = root.getBoundingClientRect().top;
+  const room = limit - 48; // leave space for the "more this week" button
+  const rows = [...root.querySelectorAll(":scope > ul > li")];
+  const fits = rows.filter((li) => li.getBoundingClientRect().bottom - top <= room).length;
+  drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, items.length)));
+}
+
+if (window.ResizeObserver) {
+  let queued = false;
+  const refit = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; fitTonight(); });
+  };
+  const watch = () => {
+    const dn = document.getElementById("datenight-body");
+    if (dn) new ResizeObserver(refit).observe(dn);
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", watch);
+  else watch();
 }
 
 // ---------- Comedy ----------
