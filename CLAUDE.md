@@ -39,7 +39,7 @@ These are glanceable. Each shows a handful of numbers or words and, where it app
 
 Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
-**Below: the sports section, then the six sections** (page layout set by the owner on November 28, 2026: New restaurants on the left and Date night on the right, side by side above Sports; then Comedy and Album releases. Below 700 px wide the pair stacks, New restaurants first)
+**Below: the sports section, then the six sections** (page layout set by the owner on November 28, 2026: Date night on the left and New restaurants on the right, side by side above Sports; then Comedy and Album releases. Below 700 px wide the pair stacks, Date night first)
 
 0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
 

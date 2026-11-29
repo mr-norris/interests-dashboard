@@ -210,7 +210,7 @@ details.schedule li.next { font-weight: 600; }
 .rel-group ul a { color: inherit; }
 .albums details.schedule { margin-top: 8px; }
 .albums details.schedule .rel-list { padding: 0 12px 6px; }
-/* New restaurants (left) and Date night (right) side by side above Sports; one column when narrow. */
+/* Date night (left) and New restaurants (right) side by side above Sports; one column when narrow. */
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 40px; align-items: start; }
 .split > .section { min-width: 0; }
 .split .restaurants { max-width: none; }
