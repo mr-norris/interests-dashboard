@@ -109,12 +109,12 @@ def at(day: date, hhmm: str) -> str:
     return datetime.combine(day, time(h, m), tzinfo=LA).isoformat()
 
 
-def load_jambase() -> tuple[list[dict], str | None]:
+def load_jambase() -> tuple[list[dict], dict]:
     try:
         f = json.loads((DATA_DIR / "jambase.json").read_text())
     except (FileNotFoundError, json.JSONDecodeError):
-        return [], None
-    return (f.get("data") or {}).get("events", []), f.get("fetched_at")
+        return [], {}
+    return (f.get("data") or {}).get("events", []), f
 
 
 def fetch() -> dict:
@@ -151,7 +151,7 @@ def fetch() -> dict:
 
     # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out}
-    jb_events, jb_at = load_jambase()
+    jb_events, jb_file = load_jambase()
     jb_count = 0
     for e in jb_events:
         day = e["start"][:10]
@@ -184,7 +184,7 @@ def fetch() -> dict:
     out.sort(key=lambda x: datetime.fromisoformat(x["start"]))
     return {
         "window_days": window,
-        "jambase": {"shows": jb_count, "fetched_at": jb_at} if jb_at else None,
+        "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error")} if jb_file else None,
         "shows": out,
         "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"]} for v in venues],
     }

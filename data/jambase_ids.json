@@ -19,14 +19,6 @@
    "checked": "2026-11-29",
    "jambase_name": "The Alchemist"
   },
-  "Madlib||": {
-   "name": "Madlib",
-   "mbid": "ea9078ef-20ca-4506-81ea-2ae5fe3a42e8",
-   "mb_name": "Madlib",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
-  },
   "Viagra Boys||": {
    "name": "Viagra Boys",
    "mbid": "9df0c0ec-619e-447d-a155-23e19d9c84ce",
@@ -44,14 +36,6 @@
    "status": "resolved",
    "checked": "2026-11-29",
    "jambase_name": "Ween"
-  },
-  "Dean Ween||": {
-   "name": "Dean Ween",
-   "mbid": "526c5b19-e016-49bc-a8c3-5b196a0e47f4",
-   "mb_name": "Dean Ween",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
   },
   "Willie Nelson||": {
    "name": "Willie Nelson",
@@ -79,14 +63,6 @@
    "status": "resolved",
    "checked": "2026-11-29",
    "jambase_name": "Sturgill Simpson"
-  },
-  "Johnny Blue Skies||": {
-   "name": "Johnny Blue Skies",
-   "mbid": "94503728-8a9b-4d16-a2ee-963dba65ab32",
-   "mb_name": "Johnny Blue Skies",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
   },
   "Earthless||": {
    "name": "Earthless",
@@ -160,16 +136,6 @@
    "checked": "2026-11-29",
    "jambase_name": "FUZZ"
   },
-  "Soulwax||": {
-   "name": "Soulwax",
-   "status": "musicbrainz ambiguous",
-   "candidates": [
-    "Soulwax (Belgian indie/rock/electro band, Group, BE) 68ec1b08-3c2e-40b3-b0af-8f323743fdff",
-    "Soulwax (mashups) 79b5e7ba-a13c-40b6-ae78-73c4a9978ee3",
-    "Soulwax (synth) ec4e6d78-6c80-4d7d-a4ba-bfef8a965655"
-   ],
-   "checked": "2026-11-29"
-  },
   "Surprise Chef||": {
    "name": "Surprise Chef",
    "mbid": "be809d9a-5841-4733-ad12-979ad6047a22",
@@ -205,12 +171,6 @@
    "status": "resolved",
    "checked": "2026-11-29",
    "jambase_name": "2manydjs"
-  },
-  "Despacio||": {
-   "name": "Despacio",
-   "status": "musicbrainz not_found",
-   "candidates": [],
-   "checked": "2026-11-29"
   },
   "Death Grips||": {
    "name": "Death Grips",
@@ -257,14 +217,6 @@
    "checked": "2026-11-29",
    "jambase_name": "Grateful Shred"
   },
-  "Tommy Wright III||": {
-   "name": "Tommy Wright III",
-   "mbid": "d742b3f1-47fa-4031-b0ee-c411dad12a08",
-   "mb_name": "Tommy Wright III",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
-  },
   "Danny Brown|rapper|": {
    "name": "Danny Brown",
    "mbid": "960afc67-9c21-46dd-9c7f-ff2b509e3150",
@@ -300,14 +252,6 @@
    "status": "resolved",
    "checked": "2026-11-29",
    "jambase_name": "Project Pat"
-  },
-  "El-P||": {
-   "name": "El-P",
-   "mbid": "d9241f5b-721a-4e08-a25a-acd83ed878cc",
-   "mb_name": "El‐P",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
   },
   "Run the Jewels||": {
    "name": "Run the Jewels",
@@ -380,22 +324,6 @@
    "status": "resolved",
    "checked": "2026-11-29",
    "jambase_name": "Floating Points"
-  },
-  "Pentagram|doom metal|": {
-   "name": "Pentagram",
-   "mbid": "d7e9b9e7-8ac3-4be4-85c8-64601d68261c",
-   "mb_name": "Pentagram",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
-  },
-  "Darkside|electronic NYC|": {
-   "name": "Darkside",
-   "mbid": "116b79ab-b049-4299-8fd8-17ac8a18b7f3",
-   "mb_name": "DARKSIDE",
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29"
   },
   "Moodymann||": {
    "name": "Moodymann",
@@ -544,21 +472,6 @@
    "city": "Los Angeles",
    "status": "resolved",
    "checked": "2026-11-29"
-  },
-  "The Regent Theater": {
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29",
-   "candidates": []
-  },
-  "El Rey Theatre": {
-   "jambase": null,
-   "status": "ambiguous",
-   "checked": "2026-11-29",
-   "candidates": [
-    "El Rey Theatre (5515 Wilshire Blvd., Los Angeles) jambase:62384",
-    "El Rey Theatre (230 W. 2nd Street, Chico) jambase:192986"
-   ]
   }
  }
 }

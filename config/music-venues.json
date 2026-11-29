@@ -1,5 +1,5 @@
 {
-  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists.",
+  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name.",
   "window_days": 14,
   "venues": [
     {
@@ -115,14 +115,16 @@
       "neighborhood": "Downtown LA",
       "calendar_url": "https://www.theregenttheater.com/",
       "ticketing": "Spaceland Presents; redirects to its events page",
-      "added": "2026-11-28 by the owner"
+      "added": "2026-11-28 by the owner",
+      "jambase_search": "The Regent"
     },
     {
       "name": "El Rey Theatre",
       "neighborhood": "Mid-Wilshire",
       "calendar_url": "https://www.theelrey.com/",
       "ticketing": "Goldenvoice",
-      "added": "2026-11-28 by the owner"
+      "added": "2026-11-28 by the owner",
+      "jambase_id": "jambase:62384"
     },
     {
       "name": "The Belasco",
