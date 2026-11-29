@@ -210,6 +210,19 @@ details.schedule li.next { font-weight: 600; }
 .rel-group ul a { color: inherit; }
 .albums details.schedule { margin-top: 8px; }
 .albums details.schedule .rel-list { padding: 0 12px 6px; }
+/* Date night: three picks a week, as cards. */
+.dn-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.dn-card { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.dn-name { font: 700 1.2rem/1.15 var(--font-display); font-stretch: condensed; }
+.dn-name a { color: inherit; text-decoration: none; }
+.dn-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.dn-meta { font-size: 0.8125rem; color: var(--muted); }
+.dn-meta .hood { color: var(--accent); font-weight: 600; }
+.dn-new { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: var(--warn-bg); color: var(--warn-fg); vertical-align: 2px; }
+.dn-note { font-size: 0.875rem; margin: 2px 0 0; }
+.dn-links { display: flex; gap: 14px; font-size: 0.8125rem; margin-top: auto; padding-top: 6px; }
+.dn-foot { font-size: 0.8125rem; color: var(--muted); margin: 8px 0 0; display: flex; flex-direction: column; gap: 2px; }
+
 /* New restaurants: Eastside first, other LA openings behind an expander. */
 .restaurants { display: flex; flex-direction: column; gap: 10px; max-width: 760px; }
 .restaurants h3 {

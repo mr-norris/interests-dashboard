@@ -1,6 +1,6 @@
 name: Daily fetch
 
-# Word of the day, comedy, new restaurants and album releases (and later live music, wrestling and films).
+# Word of the day, comedy, new restaurants, date night and album releases (and later live music, wrestling and films).
 # 08:23 UTC is just after midnight in Los Angeles. Odd minute because top-of-the-hour
 # runs are often delayed or skipped.
 on:
@@ -45,6 +45,13 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python restaurants.py
+
+      # Picks three Eastside date-night spots once a week (Monday); later runs that week keep them.
+      # Runs after restaurants.py so its "not on your list yet" suggestions are current.
+      - name: Date night
+        continue-on-error: true
+        working-directory: fetchers
+        run: python date_night.py
 
       # MusicBrainz allows one request per second, so this takes a minute or more.
       - name: Album releases (MusicBrainz)

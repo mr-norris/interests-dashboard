@@ -412,6 +412,53 @@ function renderComedy(file) {
   root.replaceChildren(ul);
 }
 
+// ---------- Date night ----------
+
+function renderDateNight(file) {
+  const root = document.getElementById("datenight-body");
+  const meta = document.getElementById("datenight-meta");
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
+    return;
+  }
+  const ul = el("ul", "dn-cards");
+  for (const p of d.picks || []) {
+    const li = el("li", "dn-card");
+    const name = el("span", "dn-name");
+    name.append(safeLink(p.website || p.map, p.name));
+    if (p.tag === "new") name.append(el("span", "dn-new", "New"));
+    const metaLine = el("span", "dn-meta");
+    metaLine.append(el("span", "hood", p.area ? `${p.area}, ${p.neighborhood}` : p.neighborhood));
+    metaLine.append(` · ${[p.cuisine, p.price].filter(Boolean).join(" · ")}`);
+    li.append(name, metaLine);
+    if (p.note) li.append(el("p", "dn-note", p.note));
+    const links = el("span", "dn-links");
+    links.append(safeLink(p.map, "Map"));
+    if (p.booking) links.append(safeLink(p.booking, "Reserve"));
+    else if (p.website) links.append(safeLink(p.website, "Website"));
+    li.append(links);
+    ul.append(li);
+  }
+  root.replaceChildren(ul);
+
+  const foot = el("p", "dn-foot");
+  foot.append(el("span", null, `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} places left before any repeat.`));
+  if (d.suggestions && d.suggestions.length) {
+    const s = el("span");
+    s.append("New on the Eastside, not on your list yet: ");
+    d.suggestions.forEach((x, i) => {
+      if (i) s.append("; ");
+      s.append(safeLink(x.link, x.title), ` (${x.eastside.join(", ")})`);
+    });
+    foot.append(s);
+  }
+  root.append(foot);
+  const fail = failureNote(file);
+  if (fail) root.prepend(fail);
+  if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
+}
+
 // ---------- New restaurants ----------
 
 function storyRows(list) {
@@ -588,6 +635,7 @@ loadData("weather").then(renderWeather).catch((e) => {
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
 loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
+loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));

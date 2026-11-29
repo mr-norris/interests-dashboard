@@ -20,6 +20,7 @@ Built so far (November 28, 2026):
 
 - **Comedy (section 4)**: links only, at the owner's request: a card per venue pointing at its own calendar (`fetchers/comedy.py`, `config/comedy-venues.json`, `data/comedy.json`), nine venues including The Upstairs Comedy Club and The Ice House (added November 28, 2026). No show list, no tracked comedians, no Eventbrite. Wrestling is not built yet.
 - **New restaurants (section 3), first pass**: Eater LA headlines, Eastside highlighted (`fetchers/restaurants.py`, `config/restaurants.json`, `config/eastside.json`, `data/restaurants.json`), in the daily workflow. See "How it's built" under section 3. The City of LA "newly registered" list is not built yet.
+- **Date night (section 2)**: three Eastside picks each week from 45 candidates (`fetchers/date_night.py`, `config/date-night-candidates.json`, `data/date_night.json`), in the daily workflow. See "How it's built" under section 2.
 
 Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5).  After that: new restaurants on the Eastside.
 
@@ -38,7 +39,7 @@ These are glanceable. Each shows a handful of numbers or words and, where it app
 
 Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
-**Below: the sports section, then the six sections** (page order set by the owner on November 28, 2026: Sports, New restaurants, Comedy, Album releases)
+**Below: the sports section, then the six sections** (page order on November 28, 2026: Sports, Date night, New restaurants, Comedy, Album releases; date night was placed above new restaurants to follow the plan's numbering)
 
 0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
 
@@ -63,7 +64,8 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 - Run fetchers on a schedule, at a rate that fits the data:
   - Weather and sports: hourly
   - Album releases, comedy, live music, wrestling, films, and the English word of the day: daily
-  - New restaurants: daily (the plan said weekly, but Eater LA's feed holds only about four days of stories); date night: weekly
+  - New restaurants: daily (the plan said weekly, but Eater LA's feed holds only about four days of stories)
+  - Date night: picks once a week (Monday), from a step in the daily workflow that keeps the week's picks on later runs
 - Do not fetch on page load.
 - Keep API keys, tokens, and the owner's home location out of the repo and out of anything published. Store them as GitHub Actions secrets, with a `.env.example` for local runs. See Hosting below.
 - Put the owner's choices in config files, not code: the two artist lists, the comedian list, the director and studio lists, Eastside neighborhoods, comedy venues, date-night candidates, weather stations and coordinates.
@@ -300,6 +302,16 @@ Several of these artists put out far more archival and live material than new st
 **Manual overrides for upcoming albums.** Keep a small hand-edited file (for example `data/manual-releases.json`) for albums announced but not yet in MusicBrainz. Manual entries take priority over fetched data until MusicBrainz catches up.
 
 ### 2. Date night restaurant of the week
+
+**How it's built (November 28, 2026)** — changed by the owner: **three picks a week**, not one, and **no distance weighting** (no home location, so the secret and geocoding below are not used).
+
+- **Candidates:** `config/date-night-candidates.json`, 45 places: Downtown LA 22, Silver Lake 7, Echo Park 4, Eagle Rock 4, Atwater Village 3, Highland Park 2, Glassell Park 2, Cypress Park 1; 31 proven and 14 new; $$ 12, $$$ 26, $$$$ 7. The owner asked for more than 15–20. Bavel and Wife and the Somm are the owner's; the rest were researched on November 28, 2026 from current guides (The Infatuation's Downtown, Silver Lake, Echo Park, Highland Park, Eagle Rock and date-night guides; Resy; LA Times; LAist; the restaurants' own sites) and each was confirmed open. Each entry has a `checked` note with the source. Eater LA blocks automated fetches, so it wasn't used for checking.
+- Entries to re-check by hand: Brick Lane (listed $$; no menu prices found), Amiga Amore (newest proof of being open is March 2026), Henrietta (south edge of Echo Park, near Westlake), Queen's Raw Bar & Grill (on the Eagle Rock / Highland Park line), Cafe Stella (reopened after a 2024 closure; date unknown). Booking pages stand in for websites at Baroo, Kinjiro, Bengara, Brick Lane, Bar Besito and Osusume Fumio.
+- Left out by the research (closed, unconfirmed, $, or outside the eight neighborhoods), for reference: Rossoblu (closing), Yangban, Bar Amá, Alimento, Spoon & Pork, Bowery Bungalow, Bar Moruno, Causita, Ruby Fruit, Good Measure, Cafe Birdie, Otoño, Sonny's Hideaway, Holcomb and Taix (closed); Cha Cha Chá, Orsa & Winston, 71Above, Bar di Bello, The Lonely Oyster, Spina, All'Acqua, Checker Hall and Saade (unconfirmed); Hermon's, Morihiro and Kenbey Sushi (outside the area); Hayato (seven seats, sold out).
+- **Picking** (`fetchers/date_night.py`): three picks per week, Monday to Sunday in Los Angeles time, stored with the week in `data/date_night.json`; later runs that week keep them. No repeats until every active candidate has been picked once (a cycle); when fewer than three are left, the leftovers finish the old cycle and the rest of the week starts the new one. Each week includes a new and a proven place and three different neighborhoods where the pool allows, and avoids last week's picks. The order is shuffled with a fixed seed per week. A 20-week simulation with 10 test places picked each exactly six times.
+- `paused: true` skips a candidate without deleting it. Eastside opening and review stories from section 3 whose headlines name no candidate are shown under the cards as "not on your list yet", for the owner to add by hand.
+- Card: name (links to the website, or the map if none), "New" badge, area and neighborhood, cuisine, price, the note, and Map plus Website or Reserve links. Map links are plain Google Maps search URLs (no key).
+
 
 This is a selection feature more than a data feed. No source publishes "date night pick of the week", so the dashboard has to choose.
 
