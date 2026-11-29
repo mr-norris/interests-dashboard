@@ -1,5 +1,5 @@
 {
-  "_help": "Date-night candidates (section 2). Three are picked each week (Monday) with no repeats until everyone has had a turn. Required: name, address, neighborhood (one of the eight in config/eastside.json), price ($$, $$$ or $$$$; never $), tag (new or proven). Optional: area (e.g. Arts District), cuisine, website, booking (https only), note (shown on the card), checked (when and how it was confirmed open; not shown), paused (true to skip it without deleting). Bavel and Wife and the Somm are the owner's; the rest were researched and checked as open on November 28, 2026 from current guides (The Infatuation, Resy, LA Times, LAist and the restaurants' own sites). Restaurants close often, so re-check now and then.",
+  "_help": "Date-night candidates (section 2). Three are picked each week (Monday) with no repeats until everyone has had a turn. Required: name, address, neighborhood (one of the eight in config/eastside.json), price ($$, $$$ or $$$$; never $), tag (new or proven). Optional: area (e.g. Arts District), cuisine, website, booking (https only), note (shown on the card), checked (when and how it was confirmed open; not shown), paused (true to skip it without deleting). Bavel and Wife and the Somm are the owner's; the rest were researched and checked as open on November 28, 2026, in two rounds, from current guides (The Infatuation, Resy, LA Times, LAist and the restaurants' own sites). Restaurants close often, so re-check now and then.",
   "picks_per_week": 3,
   "candidates": [
     {
@@ -192,7 +192,8 @@
       "cuisine": "Californian",
       "website": "https://babybistrola.com/",
       "note": "A cottage-like restored house with cozy nooks and a short menu built for sharing between two.",
-      "checked": "2026-11-28: Opened 2025; Infatuation date-night guide, Nov 18 2026"
+      "checked": "2026-11-28: Opened 2025; Infatuation date-night guide, Nov 18 2026. Paused 2026-11-28: two research passes place 1027 Alpine St in Victor Heights, outside the eight Eastside neighborhoods. Remove 'paused' to keep it.",
+      "paused": true
     },
     {
       "name": "Berenjak",
@@ -518,6 +519,344 @@
       "website": "https://www.lawrysonline.com/tam-o-shanter/",
       "note": "A century-old storybook dining room with fireplaces, especially charming at the holidays.",
       "checked": "2026-11-28: Own site Thanksgiving 2026 hours and December 2026 carolers"
+    },
+    {
+      "name": "Dama",
+      "address": "612 E 11th St",
+      "neighborhood": "Downtown LA",
+      "area": "Fashion District",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Latin / Caribbean",
+      "website": "https://damafashiondistrict.com/",
+      "note": "A leafy, Havana-style patio in an old banana warehouse, with shareable plates and strong cocktails.",
+      "checked": "2026-11-28 (second round): OpenTable Dine LA Aug 2026; Infatuation DTLA guide Oct 2026"
+    },
+    {
+      "name": "Firstborn",
+      "address": "978 N Broadway",
+      "neighborhood": "Downtown LA",
+      "area": "Chinatown",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Chinese-American prix fixe",
+      "website": "https://firstborn.la",
+      "note": "A seasonal prix fixe with choices at each course, served in an art-deco room.",
+      "checked": "2026-11-28 (second round): Time Out Sep 2026; Michelin Guide Mar 2026"
+    },
+    {
+      "name": "Hayato",
+      "address": "1320 E 7th St, Suite 126",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District (Row DTLA)",
+      "price": "$$$$",
+      "tag": "proven",
+      "cuisine": "Japanese kaiseki",
+      "website": "https://www.hayatorestaurant.com",
+      "note": "Seven seats, one seating a night and a two-Michelin-star kaiseki meal for a milestone date. Book on Tock; seats sell out monthly.",
+      "checked": "2026-11-28 (second round): Resy Michelin recap Jun 2026; Time Out Nov 2026"
+    },
+    {
+      "name": "Orsa & Winston",
+      "address": "122 W 4th St",
+      "neighborhood": "Downtown LA",
+      "area": "Historic Core",
+      "price": "$$$$",
+      "tag": "proven",
+      "cuisine": "Italian-Japanese tasting menu",
+      "website": "https://www.orsaandwinston.com",
+      "note": "A calm room and a nightly-changing tasting menu, one of the gentler-priced Michelin-starred evenings.",
+      "checked": "2026-11-28 (second round): Michelin Guide 2026 (one star); OpenTable 2026 reviews"
+    },
+    {
+      "name": "Florence by the Water",
+      "address": "939 S Figueroa St (Hotel Figueroa)",
+      "neighborhood": "Downtown LA",
+      "area": "South Park",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Italian / Mediterranean",
+      "website": "https://www.hotelfigueroa.com/bars-restaurants",
+      "note": "Dinner by the pool at a 100-year-old hotel, with aperitivo cocktails and pasta.",
+      "checked": "2026-11-28 (second round): LAmag Jul 2026; Wallpaper Nov 2026 (opened Feb 2026)"
+    },
+    {
+      "name": "Sushi Takeda",
+      "address": "123 Astronaut Ellison S Onizuka St #307 (Weller Court, 3rd floor)",
+      "neighborhood": "Downtown LA",
+      "area": "Little Tokyo",
+      "price": "$$$$",
+      "tag": "proven",
+      "cuisine": "Edomae omakase",
+      "note": "An intimate counter of about eight seats where the chef serves you piece by piece.",
+      "checked": "2026-11-28 (second round): Resy Hit List Oct 2026; Infatuation DTLA guide Oct 2026. Booking link not confirmed"
+    },
+    {
+      "name": "La Morocha",
+      "address": "532 Mateo St",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Baja seafood, live fire",
+      "note": "The first US restaurant from the chef behind Fauna, with a Baja wine list and a patio.",
+      "checked": "2026-11-28 (second round): Infatuation new openings Nov 2026 (opened Nov 19 2026)"
+    },
+    {
+      "name": "Kar Son",
+      "address": "777 S Alameda St, ROW M1, Suite 134",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District (Row DTLA)",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Regional Chinese",
+      "website": "https://karsondining.com",
+      "note": "A calm, good-looking room and some of the city's best Chinese cooking; tea only until its liquor license comes through.",
+      "checked": "2026-11-28 (second round): Infatuation review Sep 2026; Best New Restaurants of 2026, Nov 2026"
+    },
+    {
+      "name": "The Factory Kitchen",
+      "address": "1300 Factory Pl #101",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Northern Italian",
+      "website": "https://www.thefactorykitchen.com",
+      "note": "Handmade pasta in a warm converted-factory room, a dependable cozy Italian dinner.",
+      "checked": "2026-11-28 (second round): Michelin 2026 Bib Gourmand; own site current hours"
+    },
+    {
+      "name": "Pizzeria Bianco",
+      "address": "1320 E 7th St #100",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District (Row DTLA)",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Pizza / Italian",
+      "website": "https://pizzeriabianco.com/los-angeles",
+      "note": "Chris Bianco's dinner-only pies and a short wine list for a laid-back date; book ahead.",
+      "checked": "2026-11-28 (second round): Infatuation DTLA guide Oct 2026; own site hours"
+    },
+    {
+      "name": "Sushi Gen",
+      "address": "422 E 2nd St",
+      "neighborhood": "Downtown LA",
+      "area": "Little Tokyo",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Sushi",
+      "note": "A long-running Little Tokyo sushi spot with excellent nigiri at fair prices, for a casual date.",
+      "checked": "2026-11-28 (second round): Time Out Nov 2026; Infatuation DTLA guide Oct 2026"
+    },
+    {
+      "name": "Baar Baar",
+      "address": "705 W 9th St",
+      "neighborhood": "Downtown LA",
+      "area": "South Park",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Modern Indian",
+      "booking": "https://www.opentable.com/r/baar-baar-la-los-angeles-2",
+      "note": "A stylish art-deco room with playful Indian small plates and Bollywood-inspired cocktails.",
+      "checked": "2026-11-28 (second round): Infatuation guide Sep 2026"
+    },
+    {
+      "name": "San Laurel",
+      "address": "100 S Grand Ave, 10th floor (Conrad Los Angeles)",
+      "neighborhood": "Downtown LA",
+      "area": "Bunker Hill",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Spanish-Californian",
+      "website": "https://www.hilton.com/en/hotels/laxavci-conrad-los-angeles/dining/san-laurel/",
+      "note": "A sunset terrace looking down on Disney Hall, good before or after a concert next door.",
+      "checked": "2026-11-28 (second round): Infatuation view restaurants Jun 2026"
+    },
+    {
+      "name": "Javier's DTLA",
+      "address": "1200 S Figueroa St, Unit C",
+      "neighborhood": "Downtown LA",
+      "area": "South Park",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Upscale Mexican",
+      "booking": "https://www.opentable.com/r/javiers-dtla-los-angeles",
+      "note": "A dramatic room with plant-lined booths for a dressed-up dinner before a show at the arena.",
+      "checked": "2026-11-28 (second round): Yelp Nov 2026; OpenTable active (weaker source)"
+    },
+    {
+      "name": "Cole's",
+      "address": "118 E 6th St",
+      "neighborhood": "Downtown LA",
+      "area": "Historic Core",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "American brasserie, French dips",
+      "note": "The relaunched 1908 landmark, now a warm brasserie with prime-rib dips, pastas and cocktails.",
+      "checked": "2026-11-28 (second round): LAist Nov 18 2026 (reopened under new owners)"
+    },
+    {
+      "name": "Sam's Place",
+      "address": "5530 Monte Vista St",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Wine bar / American",
+      "note": "A tiny, dim, wood-paneled wine bar with a good bar steak; walk-in only.",
+      "checked": "2026-11-28 (second round): Yelp Sep 2026; Infatuation Highland Park guide Mar 2026. No website; may be order-at-the-bar"
+    },
+    {
+      "name": "Ine",
+      "address": "4672 York Blvd",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Japanese bistro, handrolls",
+      "website": "https://inerestaurant.com/",
+      "note": "About 15 seats around an open counter, with sake to share over small plates.",
+      "checked": "2026-11-28 (second round): Infatuation review Jul 2026; Resy Jul 2026"
+    },
+    {
+      "name": "Checker Hall",
+      "address": "104 N Avenue 56, 2nd Floor",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Mediterranean",
+      "website": "https://www.checkerhall.com/",
+      "note": "Booths and cocktails in an old upstairs Masonic lodge, easy to pair with a show at the Lodge Room.",
+      "checked": "2026-11-28 (second round): Own site menus Nov 2026"
+    },
+    {
+      "name": "Little Ripper",
+      "address": "4155 Verdugo Rd",
+      "neighborhood": "Glassell Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Australian / natural wine bar",
+      "website": "https://www.littleripper.la/",
+      "note": "A bungalow cafe that turns into a relaxed natural-wine bar with dinner most evenings, plus a patio.",
+      "checked": "2026-11-28 (second round): Own site (dinner Wed-Sun); Yelp Nov 2026"
+    },
+    {
+      "name": "Holy Basil Atwater Village",
+      "address": "3170 Glendale Blvd, Unit C",
+      "neighborhood": "Atwater Village",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Thai",
+      "website": "https://www.holybasil-la.com/",
+      "note": "A small, intimate room with inventive Thai dishes; dinner can be booked ahead.",
+      "checked": "2026-11-28 (second round): OpenTable reviews Nov 2026; own site"
+    },
+    {
+      "name": "Spina",
+      "address": "3193 Glendale Blvd",
+      "neighborhood": "Atwater Village",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Italian pasta bar",
+      "note": "A warm little pasta bar; sit at the counter and watch the pasta made to order.",
+      "checked": "2026-11-28 (second round): Yelp Jun 2026; Infatuation Date Nights"
+    },
+    {
+      "name": "Aunt Yvette's Kitchen",
+      "address": "1743 Colorado Blvd",
+      "neighborhood": "Eagle Rock",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Ethiopian",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/aunt-yvettes-kitchen?venueId=78466",
+      "note": "A festive room built for sharing one big platter by hand.",
+      "checked": "2026-11-28 (second round): Infatuation Eagle Rock guide Nov 4 2026"
+    },
+    {
+      "name": "Casa Bianca Pizza Pie",
+      "address": "1650 Colorado Blvd",
+      "neighborhood": "Eagle Rock",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Italian-American pizza",
+      "website": "https://www.casabiancapizza.com/",
+      "note": "A classic, decades-old red-sauce pizzeria for a nostalgic, low-key date; cash only, no reservations for two.",
+      "checked": "2026-11-28 (second round): Infatuation Eagle Rock guide Nov 4 2026"
+    },
+    {
+      "name": "Butchr Bar",
+      "address": "301 Glendale Blvd",
+      "neighborhood": "Echo Park",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Steak and wine bar",
+      "website": "https://www.butchr.bar/",
+      "note": "A pink-walled wine bar serving dry-aged wagyu and charcuterie well below steakhouse prices.",
+      "checked": "2026-11-28 (second round): Own site dinner menu Oct 2026. On the Echo Park / Westlake edge"
+    },
+    {
+      "name": "Men & Beasts",
+      "address": "2100 W Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Vegan Chinese, dim sum",
+      "website": "https://menandbeasts.com/",
+      "note": "Plant-based dumplings and small plates in a room that works for a date.",
+      "checked": "2026-11-28 (second round): Infatuation review Sep 2026"
+    },
+    {
+      "name": "Saade",
+      "address": "3828 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Mexican-Lebanese",
+      "note": "Silver Lake's only rooftop, with olive trees, an indoor-outdoor room and floral cocktails.",
+      "checked": "2026-11-28 (second round): Infatuation new openings Nov 19 2026 (preview; only link is Instagram)"
+    },
+    {
+      "name": "Bar di Bello",
+      "address": "3300 W Sunset Blvd (Sunset Row)",
+      "neighborhood": "Silver Lake",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Northern Italian",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/bar-di-bello?venueId=94002",
+      "note": "Velvet banquettes, a red travertine bar, big Negronis and a chicken cutlet finished at the table.",
+      "checked": "2026-11-28 (second round): Infatuation review Jun 2026; Resy Apr 2026"
+    },
+    {
+      "name": "Amiguita",
+      "address": "3510 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Afro-Caribbean wine bar",
+      "website": "https://www.amiguitala.com/",
+      "note": "A calm 34-seat wine bar away from the Sunset Junction crowds; share a few plates and the flan.",
+      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026 (opened Mar 2026). Resy lists it as $"
+    },
+    {
+      "name": "Bobo Thai",
+      "address": "3705 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Thai",
+      "booking": "https://www.opentable.com/r/bobo-thai-los-angeles",
+      "note": "A casual sit-down dinner on a leafy back patio under a cherry tree.",
+      "checked": "2026-11-28 (second round): Time Out Oct 2026; Infatuation Aug 2026"
+    },
+    {
+      "name": "Pijja Palace",
+      "address": "2711 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Indian / Italian-American",
+      "website": "https://www.pijjapalace.com/",
+      "note": "A playful, offbeat sit-down spot for a first date, known for saag pizza and malai rigatoni.",
+      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026"
     }
   ]
 }
