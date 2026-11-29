@@ -505,6 +505,13 @@ Show two things: a list of announced upcoming LA dates, and recent headlines abo
   - **Developer plan** (sign-up at data.jambase.com/pricing → Developer → Choose Plan): $0, non-commercial use, 1,000 calls a month then $0.05 a call billed monthly, events up to 6 months ahead, month-to-month, community support only. It requires a "Powered by JamBase" or "Concert data by JamBase" credit and that each event links through JamBase. The first sign-up screen only asks for an account (separate from a jambase.com fan account); whether a later step asks for a card wasn't checked.
   - **Free trial:** 14 days, 1,000 calls, all features, no credit card. Good for checking coverage of these venues and artists before choosing the Developer plan.
   - The owner adds the key as a GitHub Actions secret: `gh secret set JAMBASE_API_KEY --repo mr-norris/interests-dashboard`.
+  - **JamBase must never cost money (the owner, November 29, 2026).** Checked the same day on JamBase's pricing page, FAQ and Developer terms (v1.3.1): on the Developer plan, calls over the 1,000 a month "are billed as overage rather than blocked" ($0.05 each, invoiced early at $150), and there is no spending cap or hard limit the owner can set; the FAQ says to "put a cap in your own code". Only the 14-day trial (and the separate MCP plan, 500 a month) stop at their limit. So the fetcher enforces it, and fails closed:
+    - Before any other call, ask `GET /v3/quota` (free, doesn't count) for calls used this billing period. If it fails or its answer can't be read, make no calls that run and keep the last good data.
+    - Stop for the period at **600 calls**, well under the 1,000 (the plan needs about 270). Each run may use at most the smaller of its own cap (80) and what's left under 600. Count every request before sending it, even though JamBase doesn't charge for errors, and cap pages per query.
+    - No retry loops: at most one retry per request, and a 429 ends the run.
+    - The quota counter is shared by every key on the account, so a local run with the key is held to the same limit. Run JamBase weekly, in the `data-commit` concurrency group, so two runs never overlap.
+    - Write the quota reading (used, limit, period dates) into the job output and `data/live_music.json`, so a climbing count is visible.
+    - At sign-up, if JamBase asks for a card, stop and ask the owner before going on. Without a card on file, JamBase can't collect an overage, but its terms still allow invoicing one and then suspending access, so the code cap stays the real guard either way.
 
 
 One date-sorted list of upcoming shows, built from three parts. Label each show with why it appears (venue, wine bar, or tracked artist).
