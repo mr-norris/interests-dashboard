@@ -46,6 +46,7 @@
     { "name": "Theo Parrish", "note": "Mostly DJ and club sets; expect gaps." },
     { "name": "Floating Points", "note": "DJ sets and live shows; expect gaps for club nights." },
     { "name": "Pentagram", "note": "The American doom metal band. Several bands share the name; needs a hint or mbid." },
-    { "name": "Darkside", "hint": "electronic NYC", "note": "Nicolas Jaar & Dave Harrington (MusicBrainz lists it as DARKSIDE)." }
+    { "name": "Darkside", "hint": "electronic NYC", "note": "Nicolas Jaar & Dave Harrington (MusicBrainz lists it as DARKSIDE)." },
+    { "name": "Moodymann", "note": "Kenny Dixon Jr., the Detroit house producer and DJ. Also listed in MusicBrainz as Moodyman." }
   ]
 }

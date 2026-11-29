@@ -259,6 +259,13 @@
    "mb_name": "D’Angelo",
    "description": "D’Angelo (US soul singer, songwriter & producer, Person, US) b66771cc-45fa-4a32-b14f-5337d7223d7a",
    "checked": "2026-11-28"
+  },
+  "Moodymann||": {
+   "status": "resolved",
+   "mbid": "17d69e72-9cf2-496f-aa64-ba238de2087e",
+   "mb_name": "Moodymann",
+   "description": "Moodymann (Detroit house/techno DJ, Person, Detroit) 17d69e72-9cf2-496f-aa64-ba238de2087e",
+   "checked": "2026-11-28"
   }
  }
 }
