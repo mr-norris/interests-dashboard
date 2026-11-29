@@ -273,3 +273,10 @@ details.schedule li.next { font-weight: 600; }
 
 /* Before/After Dinner: pop-in shows and art openings in one list, sharing the Live music list styles. */
 .sub-h { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 10px 0 4px; }
+/* Before/After Dinner: tighter day groups (owner, November 29, 2026). */
+#tonight-body { gap: 0; }
+#tonight-body .sub-h { margin: 8px 0 0; }
+#tonight-body > details.schedule { margin-top: 10px; }
+#tonight-body > .sub-h:first-child { margin-top: 0; }
+#tonight-body details.schedule > .sub-h { margin-top: 8px; }
+#tonight-body .rel-list > li { padding: 5px 0; }
