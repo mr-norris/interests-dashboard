@@ -38,7 +38,7 @@ These are glanceable. Each shows a handful of numbers or words and, where it app
 
 Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
-**Below: the sports section, then the six sections** (on the page, comedy sits above album releases at the owner's request, November 28, 2026)
+**Below: the sports section, then the six sections** (page order set by the owner on November 28, 2026: Sports, New restaurants, Comedy, Album releases)
 
 0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
 
@@ -345,7 +345,7 @@ With only two candidates the weekly pick will alternate between them. Say so on 
 - Eater LA's feed (`https://la.eater.com/rss/index.xml`, Atom) is live but holds only the **10 newest stories, about four days**, so `fetchers/restaurants.py` runs **daily** and keeps a running list for `keep_days` (60) in `data/restaurants.json`. It stores only headline, date, kind and link, never article text.
 - **Openings** are stories tagged "LA Restaurant Openings" (Eater's own category). **Reviews** ("Dining Reports") are kept only when they're in the Eastside. **Guides and roundups** (category "Dining Out in LA": weekend guides, "best dishes this week", holiday and best-of lists) are kept too, at the owner's request on November 28, 2026, in their own "Guides & roundups" expander (or in the Eastside list when they match). Eater's running roundup ("All the New Restaurant Openings to Know in Los Angeles") is linked under the section, not listed.
 - **Eastside matching** uses only the headline and the story's web address, which nearly always name the neighborhood. Article text often mentions other places in passing (Belle's in Sierra Madre names Highland Park), so it isn't used. Names come from `config/eastside.json`, matched as whole words; bare "Downtown" is excluded so "Downtown Santa Monica" doesn't count, while "DTLA", "Arts District", "Little Tokyo" and the other Downtown sub-areas do.
-- Page: Eastside stories first (neighborhood in the accent color), then "Other LA openings" and "Guides & roundups" behind expanders, then a link to Eater's roundup. Placed after Album releases; move it if the owner prefers.
+- Page: Eastside stories first (neighborhood in the accent color), then "Other LA openings" and "Guides & roundups" behind expanders, then a link to Eater's roundup. Placed above Comedy at the owner's request.
 - Not built yet: the City of LA "newly registered" list below, and The Infatuation / LAist / LA Times checks.
 
 
