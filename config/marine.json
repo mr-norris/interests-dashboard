@@ -1,0 +1,29 @@
+{
+  "_help": "Stations and points for the sailing and surfing tiles. Station IDs were checked on 2026-11-28. Readings older than stale_after_hours get a flag; readings older than offline_after_hours are treated as a station outage and shown as a dash.",
+  "zone": "PZZ655",
+  "stale_after_hours": 3,
+  "offline_after_hours": 24,
+
+  "sailing": {
+    "label": "San Pedro sailing",
+    "wind_station": { "id": "AGXC1", "name": "Angels Gate" },
+    "wave_buoys": [
+      { "id": "46222", "name": "San Pedro buoy" },
+      { "id": "46253", "name": "San Pedro South buoy" }
+    ],
+    "forecast_point": { "latitude": 33.71, "longitude": -118.25 },
+    "tide_station": { "id": "9410660", "name": "Los Angeles" }
+  },
+
+  "surfing": {
+    "label": "County Line surf",
+    "break_point": { "latitude": 34.0517, "longitude": -118.96 },
+    "swell_point": { "latitude": 34.04, "longitude": -118.965 },
+    "buoys": [
+      { "id": "46268", "name": "Topanga Nearshore" },
+      { "id": "46025", "name": "Santa Monica Basin" }
+    ],
+    "tide_station": { "id": "9410840", "name": "Santa Monica" },
+    "days": 3
+  }
+}

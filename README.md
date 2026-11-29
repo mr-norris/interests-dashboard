@@ -15,11 +15,14 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 |---|---|---|---|
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
+| Marine zone forecast and alerts (shared) | `marine_zone.py` (NWS, zone PZZ655) | `config/marine.json` | Hourly |
+| San Pedro sailing tile | `sailing.py` (NDBC, Open-Meteo, CO-OPS tides) | `config/marine.json` | Hourly |
+| County Line surf tile | `surfing.py` (Open-Meteo Marine, NDBC, CO-OPS tides) | `config/marine.json` | Hourly |
 
 ## Running it locally
 
 ```bash
-cd fetchers && python3 weather.py && python3 sports.py && cd ..
+cd fetchers && for f in weather marine_zone sailing surfing sports; do python3 $f.py; done && cd ..
 ```
 
 ```bash
@@ -37,4 +40,4 @@ GitHub turns off scheduled workflows in a public repo after 60 days with no acti
 
 ## Credits
 
-Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. Schedules from ESPN.
+Weather and marine forecasts by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts and the marine zone forecast from the National Weather Service. Buoy observations from NOAA NDBC; tide predictions from NOAA CO-OPS. Schedules from ESPN.

@@ -13,8 +13,18 @@ Built so far (November 28, 2026):
 - Scaffold: page shell (`index.html`, `assets/`), shared fetch helper (`fetchers/common.py`), Pages deploy workflow, hourly fetch workflow.
 - **Los Angeles weather tile**, end to end (`fetchers/weather.py`, `config/weather.json`, `data/weather.json`).
 - **Sports section**, moved from view-time ESPN calls to the hourly fetch (`fetchers/sports.py`, `config/teams.json`, `data/sports.json`). See "Sports section" below.
+- **Marine zone PZZ655**, fetched once for both marine tiles (`fetchers/marine_zone.py`, `data/marine_zone.json`).
+- **Sailing conditions in San Pedro**, end to end (`fetchers/sailing.py`, `data/sailing.json`).
+- **Surfing conditions at County Line**, end to end (`fetchers/surfing.py`, `data/surfing.json`).
+- Stations, points, and thresholds for both marine tiles live in `config/marine.json`. Shared NOAA parsing is in `fetchers/noaa.py`.
 
-Next: sailing conditions in San Pedro, then surfing at County Line.
+Next: the word of the day tile, then the S&P 500 widget.
+
+**Station checks, November 28, 2026** (see the marine tile sections for details):
+
+- Angels Gate (AGXC1 / CO-OPS 9410647) is listed but has reported nothing since November 19, 2026. All the Port of LA and Long Beach harbor stations (PFXC1, PRJC1, PSXC1, PFDC1) stopped at the same time, so it looks like a harbor-wide outage. The sailing tile shows a dash with "offline since" until it returns. No other nearby station has wind; Santa Monica (ICAC1) does but is 25 miles away, so it was not substituted.
+- Buoy 46217 (Anacapa Passage) is no longer active at NDBC. The surf tile uses **46268, Topanga Nearshore** (CDIP 103, 34.022, -118.578) in its place, alongside 46025, which works.
+- Confirmed: 46222 and 46253 (San Pedro), 46025, tide stations 9410660 (Los Angeles) and 9410840 (Santa Monica), the PZZ655 forecast text and alerts, and Open-Meteo Marine data at the County Line point (it snaps to 34.042, -118.958).
 
 ## Page layout
 
@@ -161,7 +171,7 @@ Show: wind speed, gusts, and direction now; wind forecast for the rest of the da
 | Wind now | NOAA station **AGXC1**, Angels Gate (CO-OPS station `9410647`) | At the harbor entrance. Wind speed, gusts, direction, pressure, air temperature. Available from NDBC (`https://www.ndbc.noaa.gov/data/realtime2/AGXC1.txt`) or the CO-OPS API (`https://tidesandcurrents.noaa.gov/api/`). |
 | Waves now | NDBC buoy **46222**, San Pedro (CDIP 092) | Wave height, period, direction, water temperature. `https://www.ndbc.noaa.gov/data/realtime2/46222.txt`. Buoy 46253 (San Pedro South) is a backup. |
 | Wind forecast | Open-Meteo forecast API, hourly wind speed, gusts, direction | Free for non-commercial use, no key. Request knots. Confirm the parameter names in its docs. |
-| Tides | NOAA CO-OPS tide predictions, Los Angeles station (believed to be `9410660`) | Confirm the station ID. Predictions can be fetched for a week at a time. |
+| Tides | NOAA CO-OPS tide predictions, Los Angeles station `9410660` | Confirmed November 28, 2026. Predictions can be fetched for a week at a time. |
 | Forecast text and alerts | NWS zone PZZ655 | See shared rules. |
 
 ### Surfing conditions at County Line
@@ -173,11 +183,18 @@ Show: swell height, period, and direction; local wind speed and direction; next 
 | Data | Source | Notes |
 |---|---|---|
 | Swell forecast | Open-Meteo Marine API, `https://marine-api.open-meteo.com/v1/marine` | Free for non-commercial use, no key. Hourly `swell_wave_height`, `swell_wave_period`, `swell_wave_direction`, plus `wave_height` and `wind_wave_height`. Points on the coast can return nulls, so use a point just offshore of the break and confirm it returns data. Credit Open-Meteo on the page (CC BY 4.0). |
-| Swell observed | NDBC buoys **46217** Anacapa Passage (CDIP 111) and **46025** Santa Monica Basin | Each is roughly 25 miles from the break. Use as a reality check on the forecast. Confirm both IDs. |
+| Swell observed | NDBC buoys **46268** Topanga Nearshore (CDIP 103) and **46025** Santa Monica Basin | 46217 (Anacapa Passage) was the first choice but is no longer active (checked November 28, 2026); 46268 replaced it. Each is roughly 20 to 30 miles from the break. Use as a reality check on the forecast. |
 | Wind | Open-Meteo forecast API at the break's coordinates | Wind direction matters as much as speed for surf. Show both. |
-| Tides | NOAA CO-OPS tide predictions, Santa Monica station (believed to be `9410840`) | Confirm the station ID. |
+| Tides | NOAA CO-OPS tide predictions, Santa Monica station `9410840` | Confirmed November 28, 2026. |
 | Sunrise and sunset | Open-Meteo daily values | |
 | Forecast text and alerts | NWS zone PZZ655 | See shared rules. |
+
+**How the tiles are built (November 28, 2026)**
+
+- Sailing, collapsed: wind now from Angels Gate (a dash and "offline since" when the station is down), waves from buoy 46222 (46253 if 46222 has no recent reading), the next tide, the reading time, and any active PZZ655 alert. Expanded: the station wind, the Open-Meteo wind forecast for the rest of the day, buoy detail with water temperature, the next four tides, and the zone forecast's headlines and current period as written.
+- Surfing, collapsed: this hour's forecast swell (height, period, direction) and wind at the break, the next tide, water temperature, and any alert. Expanded: today and the next two days at 7 AM, 10 AM, 1 PM and 4 PM, with sunrise, sunset and that day's tides, then the two buoys and the zone forecast.
+- A reading older than `stale_after_hours` (3) gets an age flag. One older than `offline_after_hours` (24) is treated as a station outage and shown as a dash. Both are in `config/marine.json`.
+- Wind is written direction first ("SW 8 kn, gusts 12") so the direction isn't read as belonging to the gusts.
 
 Limits to be upfront about on the tile:
 

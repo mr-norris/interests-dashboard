@@ -169,6 +169,290 @@ function renderWeather(file) {
   tile.append(detail);
 }
 
+// ---------- Marine tiles (sailing, surfing): measurements only, no verdicts ----------
+
+const DASH = "–";
+const fmtHM = fmt({ hour: "numeric", minute: "2-digit" });
+const fmtHour = fmt({ hour: "numeric" });
+const fmtShortDate = fmt({ month: "short", day: "numeric" });
+const fmtDayKey = fmt({ year: "numeric", month: "2-digit", day: "2-digit" });
+const dayKey = (d) => fmtDayKey.format(new Date(d));
+
+function windText(kn, gust, dir) {
+  if (kn == null) return DASH;
+  let s = `${dir ? dir + " " : ""}${Math.round(kn)} kn`;
+  if (gust != null && Math.round(gust) > Math.round(kn)) s += `, gusts ${Math.round(gust)}`;
+  return s;
+}
+function waveText(ft, period, dir) {
+  if (ft == null) return DASH;
+  return [`${ft.toFixed(1)} ft`, period != null ? `${Math.round(period)} s` : null, dir].filter(Boolean).join(" · ");
+}
+const signedFt = (v) => `${v < 0 ? "−" : ""}${Math.abs(v).toFixed(1)} ft`;
+const tideText = (e) => `${e.type} ${signedFt(e.height_ft)}, ${fmtHM.format(new Date(e.time))}`;
+const upcomingTides = (tides) => ((tides && tides.events) || []).filter((e) => new Date(e.time).getTime() > Date.now());
+
+// "fresh" | "stale" | "offline" for an observation time.
+function freshness(iso, d) {
+  if (!iso) return "offline";
+  const h = hoursSince(iso);
+  if (h > (d.offline_after_hours || 24)) return "offline";
+  if (h > (d.stale_after_hours || 3)) return "stale";
+  return "fresh";
+}
+
+function kv(k, v, sub) {
+  const row = el("span", "kv");
+  const val = el("span", "v");
+  if (v instanceof Node) val.append(v); else val.textContent = v;
+  if (sub) val.append(el("span", "sub meta", sub));
+  row.append(el("span", "k", k), val);
+  return row;
+}
+function withAge(text, iso, d) {
+  const span = el("span", null, text);
+  if (freshness(iso, d) === "stale") span.append(" ", el("span", "chip", ageText(iso)));
+  return span;
+}
+
+function zoneAlerts(zoneFile) {
+  const z = zoneFile && zoneFile.data;
+  if (!z || !z.alerts) return [];
+  return z.alerts.map((a) => {
+    const now = Date.now();
+    let when = "";
+    if (a.onset && new Date(a.onset).getTime() > now) when = ` from ${fmtStamp.format(new Date(a.onset))}`;
+    else if (a.ends) when = ` until ${fmtStamp.format(new Date(a.ends))}`;
+    return el("span", "wx-alert", `${a.event}${when}`);
+  });
+}
+
+function zoneBlock(zoneFile) {
+  const block = el("div", "mx-block");
+  block.append(el("h4", null, "NWS marine forecast"));
+  const z = zoneFile && zoneFile.data;
+  if (!z) {
+    block.append(el("p", "note", "Marine forecast not available."));
+    return block;
+  }
+  for (const h of z.headlines || []) block.append(el("p", "mx-text", `...${h}...`));
+  const p = (z.periods || [])[0];
+  if (p) {
+    const t = el("p", "mx-text");
+    t.append(el("b", null, p.name + ": "), p.text);
+    block.append(t);
+  }
+  const expired = z.expires && new Date(z.expires).getTime() < Date.now();
+  block.append(el("span", "meta", `Zone ${z.zone}, issued ${z.issued || "?"}${expired ? " (expired)" : ""}`));
+  if (z.alerts && z.alerts.length) {
+    for (const a of z.alerts) if (a.headline) block.append(el("span", "meta", a.headline));
+  } else if (z.alerts_error) {
+    block.append(el("span", "meta", "Marine alerts couldn't be checked on the last update."));
+  }
+  block.append(safeLink(z.link, "Full marine forecast"));
+  return block;
+}
+
+function tideBlock(tides, n) {
+  const block = el("div", "mx-block");
+  block.append(el("h4", null, `Tides, ${(tides && tides.station) || ""}`));
+  const ul = el("ul", "mx-rows");
+  for (const e of upcomingTides(tides).slice(0, n)) {
+    const d = new Date(e.time);
+    const li = el("li");
+    li.append(el("span", "t", dayKey(d) === dayKey(Date.now()) ? fmtHM.format(d) : `${fmtWeekday.format(d)} ${fmtHM.format(d)}`), el("span", null, `${e.type} ${signedFt(e.height_ft)}`));
+    ul.append(li);
+  }
+  if (!ul.children.length) block.append(el("p", "note", "No tide predictions available."));
+  else block.append(ul);
+  return block;
+}
+
+function tileShell(id, label) {
+  const tile = document.getElementById(id);
+  const summary = el("summary");
+  summary.append(el("span", "tile-label", label));
+  const body = el("span", "tile-body");
+  summary.append(body);
+  const detail = el("div", "tile-detail");
+  tile.replaceChildren(summary, detail);
+  return { body, detail };
+}
+
+// Hours to show for "the rest of the day": the remaining hours today, or the next 6 if few remain.
+function restOfDay(hourly) {
+  const now = Date.now();
+  let rows = (hourly || []).filter((h) => new Date(h.time).getTime() >= now - 30 * 60e3);
+  const today = rows.filter((h) => dayKey(h.time) === dayKey(now));
+  rows = today.length >= 4 ? today : rows.slice(0, 6);
+  if (rows.length > 8) rows = rows.filter((_, i) => i % 2 === 0);
+  return rows;
+}
+const currentHour = (hourly) =>
+  (hourly || []).filter((h) => new Date(h.time).getTime() <= Date.now()).pop() || (hourly || [])[0];
+
+function renderSailing(file, zoneFile) {
+  const d = file.data;
+  const { body, detail } = tileShell("sailing-tile", (d && d.label) || "San Pedro sailing");
+  if (!d) {
+    body.append(failureNote(file) || el("span", "note", "No sailing data yet."));
+    return;
+  }
+
+  // Wind now: the harbor-entrance station; a dash when it's offline.
+  const w = d.wind_obs;
+  const wState = freshness(w && w.time, d);
+  const offlineNote = w && w.time ? `${w.station} offline since ${fmtShortDate.format(new Date(w.time))}` : "Station offline";
+  if (wState === "offline") body.append(kv("Wind", DASH, offlineNote));
+  else body.append(kv("Wind", withAge(windText(w.wind_kn, w.gust_kn, w.wind_dir), w.time, d)));
+
+  const wv = d.waves;
+  if (wv && freshness(wv.time, d) !== "offline") body.append(kv("Waves", withAge(waveText(wv.wave_ft, wv.dominant_period_s, wv.wave_dir), wv.time, d)));
+  else body.append(kv("Waves", DASH, "Buoys offline"));
+
+  const next = upcomingTides(d.tides)[0];
+  body.append(kv("Tide", next ? tideText(next) : DASH));
+
+  const shown = [wState !== "offline" && w.time, wv && freshness(wv.time, d) !== "offline" && wv.time].filter(Boolean);
+  if (shown.length) body.append(el("span", "meta", `as of ${fmtHM.format(new Date(shown.sort()[0]))}`));
+  body.append(...zoneAlerts(zoneFile));
+  const fail = failureNote(file);
+  if (fail) body.append(fail);
+
+  // Expanded detail.
+  const windBlock = el("div", "mx-block");
+  windBlock.append(el("h4", null, `Wind at ${(w && w.station) || "Angels Gate"}`));
+  if (wState === "offline") {
+    windBlock.append(el("p", "note", w && w.time
+      ? `No reading since ${fmtStamp.format(new Date(w.time))}. The station appears to be offline.`
+      : "No recent reading. The station appears to be offline."));
+  } else {
+    windBlock.append(el("span", null, `${windText(w.wind_kn, w.gust_kn, w.wind_dir)}, ${fmtHM.format(new Date(w.time))}`));
+  }
+  detail.append(windBlock);
+
+  const fc = d.forecast;
+  const fcBlock = el("div", "mx-block");
+  fcBlock.append(el("h4", null, "Wind forecast (Open-Meteo)"));
+  const rows = fc ? restOfDay(fc.hourly) : [];
+  if (rows.length) {
+    const ul = el("ul", "mx-rows");
+    for (const h of rows) {
+      const li = el("li");
+      li.append(el("span", "t", fmtHour.format(new Date(h.time))), el("span", null, windText(h.wind_kn, h.gust_kn, h.wind_dir)));
+      ul.append(li);
+    }
+    fcBlock.append(ul);
+  } else fcBlock.append(el("p", "note", "Wind forecast not available."));
+  detail.append(fcBlock);
+
+  const wvBlock = el("div", "mx-block");
+  wvBlock.append(el("h4", null, wv ? `Waves at ${wv.buoy} (${wv.id})` : "Waves"));
+  if (wv) {
+    const bits = [
+      wv.wave_ft != null ? `${wv.wave_ft.toFixed(1)} ft` : null,
+      wv.dominant_period_s != null ? `dominant period ${Math.round(wv.dominant_period_s)} s` : null,
+      wv.average_period_s != null ? `average ${Math.round(wv.average_period_s)} s` : null,
+      wv.wave_dir ? `from ${wv.wave_dir}` : null,
+    ].filter(Boolean);
+    wvBlock.append(el("span", null, bits.join(", ") || DASH));
+    if (wv.water_f != null) wvBlock.append(el("span", null, `Water ${Math.round(wv.water_f)}°F`));
+    wvBlock.append(el("span", "meta", fmtStamp.format(new Date(wv.time))));
+  } else wvBlock.append(el("p", "note", "No buoy reading available."));
+  detail.append(wvBlock, tideBlock(d.tides, 4), zoneBlock(zoneFile));
+}
+
+function renderSurfing(file, zoneFile) {
+  const d = file.data;
+  const { body, detail } = tileShell("surf-tile", (d && d.label) || "County Line surf");
+  if (!d) {
+    body.append(failureNote(file) || el("span", "note", "No surf data yet."));
+    return;
+  }
+
+  // Collapsed: this hour's forecast at the break. Offshore swell, not surf height.
+  const h = currentHour(d.hourly);
+  if (h) {
+    body.append(
+      kv("Swell", waveText(h.swell_ft, h.swell_period_s, h.swell_dir)),
+      kv("Wind", windText(h.wind_kn, h.gust_kn, h.wind_dir)),
+    );
+  } else body.append(kv("Swell", DASH));
+  const next = upcomingTides(d.tides)[0];
+  body.append(kv("Tide", next ? tideText(next) : DASH));
+  if (h && h.water_f != null) body.append(kv("Water", `${Math.round(h.water_f)}°F`));
+  if (h) {
+    const age = file.fetched_at && hoursSince(file.fetched_at) > (d.stale_after_hours || 3);
+    const m = el("span", "meta", `forecast for ${fmtHour.format(new Date(h.time))}`);
+    if (age) m.append(" ", el("span", "chip", `updated ${ageText(file.fetched_at)}`));
+    body.append(m);
+  }
+  body.append(...zoneAlerts(zoneFile));
+  const fail = failureNote(file);
+  if (fail) body.append(fail);
+
+  // Expanded: today and the next two days at a few daylight hours, plus sun and tides.
+  const SNAP_HOURS = ["7 AM", "10 AM", "1 PM", "4 PM"];
+  const byDay = new Map();
+  for (const x of d.hourly || []) {
+    const k = dayKey(x.time);
+    if (!byDay.has(k)) byDay.set(k, []);
+    byDay.get(k).push(x);
+  }
+  const fcBlock = el("div", "mx-block");
+  fcBlock.append(el("h4", null, "Swell and wind forecast (Open-Meteo)"));
+  [...byDay.entries()].forEach(([k, hrs], i) => {
+    const first = new Date(hrs[0].time);
+    const sun = (d.sun || [])[i];
+    const head = el("div", "mx-day");
+    head.append(el("span", null, i === 0 ? "Today" : fmtLongDay.format(first).split(",")[0]));
+    if (sun) head.append(el("span", "meta", `Sunrise ${fmtHM.format(new Date(sun.sunrise))} · Sunset ${fmtHM.format(new Date(sun.sunset))}`));
+    fcBlock.append(head);
+
+    let snaps = hrs.filter((x) => SNAP_HOURS.includes(fmtHour.format(new Date(x.time))));
+    if (i === 0) snaps = snaps.filter((x) => new Date(x.time).getTime() > Date.now() - 36e5);
+    const ul = el("ul", "mx-rows");
+    for (const x of snaps) {
+      const li = el("li");
+      li.append(
+        el("span", "t", fmtHour.format(new Date(x.time))),
+        el("span", null, `Swell ${waveText(x.swell_ft, x.swell_period_s, x.swell_dir)} · Wind ${windText(x.wind_kn, null, x.wind_dir)}`),
+      );
+      ul.append(li);
+    }
+    const tides = upcomingTides(d.tides).filter((e) => dayKey(e.time) === k);
+    if (tides.length) {
+      const li = el("li");
+      li.append(el("span", "t", "Tides"), el("span", null, tides.map((e) => `${e.type} ${signedFt(e.height_ft)} ${fmtHM.format(new Date(e.time))}`).join(" · ")));
+      ul.append(li);
+    }
+    if (ul.children.length) fcBlock.append(ul);
+    else fcBlock.append(el("p", "note", "No more daylight forecast hours today."));
+  });
+  detail.append(fcBlock);
+
+  const bBlock = el("div", "mx-block");
+  bBlock.append(el("h4", null, "Buoys (observed, about 20–30 miles away)"));
+  const ul = el("ul", "mx-rows");
+  for (const b of d.buoys || []) {
+    const li = el("li");
+    const ok = b.time && freshness(b.time, d) !== "offline";
+    const val = el("span");
+    val.append(`${b.buoy} (${b.id}): `);
+    if (ok) {
+      val.append(withAge(waveText(b.wave_ft, b.dominant_period_s ?? b.average_period_s, b.wave_dir), b.time, d));
+      if (b.water_f != null) val.append(`, water ${Math.round(b.water_f)}°F`);
+    } else val.append(DASH);
+    li.append(el("span", "t", ok ? fmtHM.format(new Date(b.time)) : "offline"), val);
+    ul.append(li);
+  }
+  bBlock.append(ul);
+  detail.append(bBlock, zoneBlock(zoneFile));
+  const note = el("p", "wx-extra");
+  note.append(el("span", null, "Swell is the offshore forecast, not wave height at the break."));
+  detail.append(note);
+}
+
 // ---------- Sports ----------
 
 function gameRow(g, opts = {}) {
@@ -279,4 +563,11 @@ loadData("weather").then(renderWeather).catch((e) => {
   const body = document.querySelector("#weather-tile .tile-body");
   showLoadError(body, e);
 });
+// The marine zone file is shared by both marine tiles; a missing zone file doesn't block them.
+const zonePromise = loadData("marine_zone").catch((e) => { console.error(e); return null; });
+for (const [name, id, render] of [["sailing", "sailing-tile", renderSailing], ["surfing", "surf-tile", renderSurfing]]) {
+  Promise.all([loadData(name), zonePromise])
+    .then(([file, zone]) => render(file, zone))
+    .catch((e) => showLoadError(document.querySelector(`#${id} .tile-body`), e));
+}
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));

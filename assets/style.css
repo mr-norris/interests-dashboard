@@ -101,6 +101,25 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .wx-days .rain { color: var(--muted); }
 .wx-extra { margin: 6px 0 0; font-size: 0.75rem; color: var(--muted); display: flex; flex-direction: column; gap: 2px; }
 
+/* Marine tiles: label/value lines, measurements only. */
+@media (min-width: 1000px) { .tile.wide[open] { grid-column: span 2; } }
+.kv { display: grid; grid-template-columns: 2.9rem minmax(0, 1fr); gap: 6px; font-size: 0.8125rem; font-variant-numeric: tabular-nums; align-items: baseline; }
+.kv .k { color: var(--muted); font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.kv .v { min-width: 0; }
+.kv .v .sub { display: block; font-size: 0.75rem; }
+.mx-block { display: flex; flex-direction: column; gap: 3px; padding-top: 10px; }
+.mx-block h4 {
+  margin: 0; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted);
+}
+.mx-rows { list-style: none; margin: 0; padding: 0; font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.mx-rows li { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.mx-rows li:last-child { border-bottom: 0; }
+.mx-rows .t { color: var(--muted); }
+.mx-day { font-weight: 600; font-size: 0.8125rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding-top: 6px; }
+.mx-day .meta { font-weight: 400; }
+.mx-text { margin: 0; font-size: 0.8125rem; line-height: 1.45; }
+.mx-text b { font-weight: 600; }
+
 /* ---------- Sections ---------- */
 .section { display: flex; flex-direction: column; gap: 14px; }
 .section-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
