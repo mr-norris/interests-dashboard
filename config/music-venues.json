@@ -165,6 +165,14 @@
       "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
       "jambase_search": "Footsies",
       "ticketing": "Dive bar with DJ nights and some shows; no calendar of its own (Instagram), so the card links to its Songkick venue page. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue."
+    },
+    {
+      "name": "The Baked Potato",
+      "neighborhood": "Studio City",
+      "address": "3787 Cahuenga Blvd W",
+      "calendar_url": "https://www.thebakedpotato.com/events-calendar/",
+      "jambase_search": "Baked Potato",
+      "ticketing": "Jazz club since 1970, two sets most nights; calendar and tickets on its own site. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue."
     }
   ]
 }

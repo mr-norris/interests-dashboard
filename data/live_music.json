@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T19:52:44+00:00",
- "last_attempt_at": "2026-11-29T19:52:44+00:00",
+ "fetched_at": "2026-11-29T19:54:27+00:00",
+ "last_attempt_at": "2026-11-29T19:54:27+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -2229,6 +2229,11 @@
     "name": "Footsie's",
     "neighborhood": "Cypress Park",
     "calendar_url": "https://www.songkick.com/venues/1272536-footsies"
+   },
+   {
+    "name": "The Baked Potato",
+    "neighborhood": "Studio City",
+    "calendar_url": "https://www.thebakedpotato.com/events-calendar/"
    }
   ]
  }

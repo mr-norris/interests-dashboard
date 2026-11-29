@@ -316,7 +316,7 @@ function renderMusic(file, ebFile) {
   }
   // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
   // (each shown once, here), and What's on at all venues in the next two weeks on the right. They stack on
-  // a phone. Venue links sit behind one expander below.
+  // a phone.
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
   const starred = (s) => s.tracked && s.tracked.length;
@@ -352,19 +352,7 @@ function renderMusic(file, ebFile) {
   cols.append(mine, whatsOn);
   parts.push(cols);
 
-  const venues = d.venues || [];
-  const det = el("details", "schedule");
-  det.append(el("summary", null, `All venue calendars (${venues.length})`));
-  const ul = el("ul", "venue-cards");
-  for (const v of venues) {
-    const li = el("li");
-    const a = safeLink(v.calendar_url, null);
-    a.append(el("span", "vc-name", v.name), el("span", "vc-sub", v.neighborhood || ""));
-    li.append(a);
-    ul.append(li);
-  }
-  det.append(ul);
-  parts.push(det);
+  // No venue-calendar list: the owner asked to drop it once the search covered the venues (November 29, 2026).
 
   if (d.jambase) {
     // Required by JamBase's display terms: a visible credit linked to jambase.com, nofollow.
