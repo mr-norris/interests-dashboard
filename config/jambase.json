@@ -1,9 +1,11 @@
 {
-  "_help": "JamBase settings (section 5). The owner's rule (November 29, 2026): JamBase must never cost money. The Developer plan bills calls past 1,000 a month and has no cap of its own, so fetchers/jambase.py enforces these limits and stops when in doubt. 'period_limit' is the most calls used in one JamBase billing period before the job stops for the period (counting every key on the account). 'run_limit' is the most calls one run may make. 'reserve_for_searches' keeps that many calls of each run for the show searches when artist and venue IDs are still being looked up. 'lookahead_days' is how far ahead to ask for tracked artists' shows (the Developer plan gives up to six months). 'recheck_missing_days' is how long to wait before looking up an artist or venue JamBase didn't have. 'state' limits artist and venue searches to California; results are then kept only if they're in Los Angeles County (config/la-county.json), except for artists marked any_location.",
+  "_help": "JamBase settings (section 5). The owner's rule (November 29, 2026): JamBase must never cost money. The Developer plan bills calls past 1,000 a month and has no cap of its own, so fetchers/jambase.py enforces these limits and stops when in doubt. 'period_limit' is the most calls used in one JamBase billing period before the job stops for the period (counting every key on the account). 'run_limit' is the most calls one run may make. 'reserve_for_searches' keeps that many calls of each run for the show searches when artist and venue IDs are still being looked up. 'lookahead_days' is how far ahead to ask for tracked artists' shows (the Developer plan gives up to six months). 'recheck_missing_days' is how long to wait before looking up an artist or venue JamBase didn't have. 'state' limits artist and venue searches to California; results are then kept only if they're in Los Angeles County (config/la-county.json), except for artists marked any_location. 'sweep_every_days' and 'sweep_pages': once a week the job reads the owner's venues' listings from two weeks out to 'lookahead_days', keeping only shows that name a tracked artist, in at most 'sweep_pages' calls (100 shows a call); about 20-25 calls a sweep, so roughly 100 a month.",
   "period_limit": 600,
   "run_limit": 80,
   "reserve_for_searches": 15,
   "lookahead_days": 180,
   "recheck_missing_days": 30,
-  "state": "US-CA"
+  "state": "US-CA",
+  "sweep_every_days": 7,
+  "sweep_pages": 30
 }
