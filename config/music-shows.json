@@ -7,9 +7,25 @@
       "date": "2026-12-31",
       "time": "20:00",
       "doors": "19:00",
-      "performers": ["LA Dead Night Allstars", "Peenus (Ween tribute)", "Heads of Steele (Steely Dan tribute)"],
+      "performers": [
+        "LA Dead Night Allstars",
+        "Peenus (Ween tribute)",
+        "Heads of Steele (Steely Dan tribute)"
+      ],
       "link": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
       "note": "All ages. Checked 2026-11-28."
+    },
+    {
+      "title": "Love, Gibby; The Singer & Songs of The Butthole Surfers",
+      "venue": "Lodge Room",
+      "date": "2027-03-03",
+      "time": "20:00",
+      "doors": "19:00",
+      "performers": [
+        "Gibby Haynes"
+      ],
+      "link": "https://www.lodgeroomhlp.com/shows/love-gibby-the-singer-songs-of-the-butthole-surfers/",
+      "note": "All ages. Checked on Lodge Room's site 2026-11-29; JamBase hadn't linked it to Gibby Haynes."
     }
   ]
 }

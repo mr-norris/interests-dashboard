@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T20:43:17+00:00",
- "last_attempt_at": "2026-11-29T20:43:17+00:00",
+ "fetched_at": "2026-11-29T21:06:51+00:00",
+ "last_attempt_at": "2026-11-29T21:06:51+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -2373,6 +2373,22 @@
     ],
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Love, Gibby; The Singer & Songs of The Butthole Surfers",
+    "venue": "Lodge Room",
+    "start": "2027-03-03T20:00:00-08:00",
+    "doors": "2027-03-03T19:00:00-08:00",
+    "cover": null,
+    "performers": [
+     "Gibby Haynes"
+    ],
+    "link": "https://www.lodgeroomhlp.com/shows/love-gibby-the-singer-songs-of-the-butthole-surfers/",
+    "recurring": false,
+    "tracked": [
+     "Gibby Haynes"
+    ],
+    "source": "manual"
    },
    {
     "title": "Daniel Donato",

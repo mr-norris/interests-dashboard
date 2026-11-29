@@ -51,7 +51,7 @@
     { "name": "Dwight Yoakam", "note": "Added by the owner on 2026-11-28. Only one artist by this name in MusicBrainz." },
     { "name": "Yussef Dayes", "note": "The London jazz drummer. Added by the owner on 2026-11-28. Only one artist by this name in MusicBrainz." },
     { "name": "Wheeler Walker Jr.", "note": "Ben Hoffman's outlaw-country persona. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." },
-    { "name": "Gibby Haynes", "note": "The Butthole Surfers singer. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." },
+    { "name": "Gibby Haynes", "also": ["Love, Gibby"], "note": "The Butthole Surfers singer. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." },
     { "name": "Dave Harrington", "hint": "Jaar", "note": "The guitarist and producer, half of Darkside with Nicolas Jaar. Added by the owner on 2026-11-29. MusicBrainz also has a modern classical composer by this name; the hint picks this one." },
     { "name": "Game Changer Wrestling", "also": ["GCW"], "title_only": true, "kind": "wrestling", "eventbrite_organizers": ["16962477962"], "eventbrite_title_words": ["GCW", "Game Changer"], "note": "Added by the owner on 2026-11-29: announced shows in Los Angeles County only. Not a music act, so JamBase isn't asked; GCW sells its own tickets on Eventbrite (organizer 16962477962), usually at the Ukrainian Culture Center, 4315 Melrose Ave. Its JCW and Bloodsport shows on the same page are left out." }
   ]

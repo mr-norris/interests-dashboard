@@ -50,12 +50,13 @@ def load_venues() -> tuple[list[dict], int]:
     return venues, int(cfg.get("window_days", 14))
 
 
-def tracked_names() -> list[str]:
+def tracked_names() -> dict[str, str]:
+    """Every name to look for (each artist's name and its 'also' names) → the artist's name to show."""
     cfg = load_config("live-artists.json")
-    names = []
+    names = {}
     for a in cfg.get("artists", []):
-        names.append(a["name"])
-        names.extend(a.get("also", []))
+        for n in [a["name"], *a.get("also", [])]:
+            names[n] = a["name"]
     return names
 
 
@@ -140,7 +141,7 @@ def fetch() -> dict:
         # Tribute acts ("Peenus (Ween tribute)") aren't the artist, so they don't count as a match.
         performers = [p for p in s.get("performers", []) if " tribute " not in words(p)]
         hay = words(" ".join([s["title"], *performers]))
-        hits = [n for n in names if words(n) in hay]
+        hits = sorted({artist for n, artist in names.items() if words(n) in hay})
         last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the window
         if s["venue"] not in known:
             print(f"[live_music] {s['title']}: venue '{s['venue']}' isn't in config/music-venues.json; shown anyway", file=sys.stderr)
@@ -164,7 +165,11 @@ def fetch() -> dict:
     jb_count = 0
     for e in jb_events:
         day = e["start"][:10]
-        tracked = e.get("tracked") or []
+        # JamBase links shows to tracked artists by its artist IDs; also match their names and 'also' names in
+        # the title and performers, for shows billed differently (Gibby Haynes as "Love, Gibby").
+        eb_perf = [p for p in e.get("performers", []) if " tribute " not in words(p)]
+        hay = words(" ".join([e.get("title", ""), *eb_perf]))
+        tracked = sorted(set(e.get("tracked") or []) | {artist for n, artist in names.items() if words(n) in hay})
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue
         if (day, words(e.get("venue") or "")) in manual_keys:
