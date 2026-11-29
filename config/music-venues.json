@@ -157,6 +157,14 @@
       "calendar_url": "https://www.permanentrecordsroadhouse.com/",
       "ticketing": "Redirects to roadhouse.permanentrecordsla.com",
       "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "Footsie's",
+      "neighborhood": "Cypress Park",
+      "address": "2640 N Figueroa St",
+      "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
+      "jambase_search": "Footsies",
+      "ticketing": "Dive bar with DJ nights and some shows; no calendar of its own (Instagram), so the card links to its Songkick venue page. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue."
     }
   ]
 }

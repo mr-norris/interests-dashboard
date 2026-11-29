@@ -20,17 +20,38 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Comedy (links to venue calendars) | `comedy.py` (no outside calls) | `config/comedy-venues.json` | Daily |
 | New restaurants (Eastside highlighted) | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Date night (three Eastside picks a week) | `date_night.py` (no outside calls) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
-| Live music (venue links, hand-entered nights) | `live_music.py` (no outside calls) | `config/music-venues.json`, `config/music-shows.json`, `config/live-artists.json` | Daily |
+| Live music: your artists' LA shows and two weeks at your venues | `jambase.py` (JamBase Data), then `live_music.py` (merges hand-entered nights) | `config/live-artists.json`, `config/music-venues.json`, `config/music-shows.json`, `config/jambase.json`, `config/la-county.json` | Daily |
+| Live music: comedy and music at small venues, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
+
+## Data accounts and keys
+
+Two sources need a key. Each key is a GitHub Actions secret, never a file in the repo. To replace one, run the `gh secret set` line again and paste the new value.
+
+**JamBase Data** (concert listings for your artists and venues)
+- Account: [data.jambase.com/account](https://data.jambase.com/account). Usage: [data.jambase.com/account/usage](https://data.jambase.com/account/usage). Plans: [data.jambase.com/pricing](https://data.jambase.com/pricing).
+- Docs: [API docs](https://data.jambase.com/docs), [rate limits and quota](https://data.jambase.com/api/docs/rate-limits), [attribution rules](https://data.jambase.com/api/docs/attribution), [FAQ](https://data.jambase.com/faq).
+- Key: the API Key on the account's API Key tab, saved with `gh secret set JAMBASE_API_KEY --repo mr-norris/interests-dashboard`.
+- Plan: the 14-day free trial (no card, stops at 1,000 calls) ends December 13, 2026. The free Developer plan needs a card on file and bills calls over 1,000 a month at $0.05 each, so `jambase.py` checks the account's usage first and stops at 600 calls a billing period (`config/jambase.json`). It uses about 7 calls a day. The page shows the count under Live music ("99 of 600 calls used").
+- Display terms: "Concert data by JamBase" linked to jambase.com, and each JamBase show linked to its JamBase page, both with `rel="nofollow"`.
+
+**Eventbrite** (Nico's and Club Tee Gee comedy and music, Game Changer Wrestling's LA shows)
+- Key: the **Private Token** from [eventbrite.com/platform/api-keys](https://www.eventbrite.com/platform/api-keys) (Account Settings → Developer Links → API Keys), saved with `gh secret set EVENTBRITE_TOKEN --repo mr-norris/interests-dashboard`. The page's other values (API Key, Client Secret, Public Token) are rejected.
+- Docs: [API reference](https://www.eventbrite.com/platform/api), [API terms of use](https://www.eventbrite.com/help/en-us/articles/833731/eventbrite-api-terms-of-use/).
+- Free, about 1,000 calls an hour per token; this uses a few per deploy.
+- Terms: no storing content about past events, so `eventbrite_shows.py` runs in the deploy step and its file is never committed. Each listing shows its title and links to its Eventbrite page, and the page doesn't use Eventbrite's name or logo.
+- Organizers followed: Baby Battista @ Nico's (77451581323), Peacock at Club Tee Gee (19355816876), Game Changer Wrestling (16962477962).
 
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy restaurants date_night live_music albums; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy restaurants date_night jambase live_music albums eventbrite_shows; do python3 $f.py; done && cd ..
 ```
 
 ```bash
 python3 -m http.server 8765
 ```
+
+`jambase.py` and `eventbrite_shows.py` skip themselves unless `JAMBASE_API_KEY` and `EVENTBRITE_TOKEN` are set in your shell (see `.env.example`).
 
 Then open http://localhost:8765. Opening `index.html` directly from disk won't work, because browsers block reading the data files from a `file://` page.
 
@@ -44,4 +65,4 @@ GitHub turns off scheduled workflows in a public repo after 60 days with no acti
 
 ## Credits
 
-Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN. Release data from MusicBrainz. Restaurant headlines from Eater LA.
+Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN. Release data from MusicBrainz. Restaurant headlines from Eater LA. Concert data by [JamBase](https://www.jambase.com). Small-venue and wrestling listings from each organizer's Eventbrite page.

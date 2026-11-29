@@ -278,6 +278,7 @@ function showRows(list, withYear) {
     main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
     const bits = [];
     if (s.kind === "comedy") bits.push("Comedy");
+    if (s.kind === "wrestling") bits.push("Wrestling");
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
     const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });
     if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);

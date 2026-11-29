@@ -1,4 +1,5 @@
-"""Live music (section 5): the next two weeks of music and comedy at small venues that sell on Eventbrite.
+"""Live music (section 5): music and comedy at small venues that sell on Eventbrite, and tracked acts that
+sell their own shows there (Game Changer Wrestling, LA shows only).
 
 The owner, November 29, 2026: for small rooms such as Nico's and Club Tee Gee, list both the comedy and the
 music in What's on. Neither is on JamBase as a music venue, and both sell on Eventbrite, so this reads each
@@ -9,6 +10,10 @@ venue's Eventbrite organizer page through the Eventbrite API ("list events by or
     'kinds' says which shows to keep. A show counts as comedy when its title or Eventbrite category says
     comedy, stand-up or open mic; as music when Eventbrite files it under Music or its title names music
     (jazz, live band, DJ…). Anything else (wine tastings, private events) is left out.
+  - Tracked acts opt in from config/live-artists.json with "eventbrite_organizers" (and optionally
+    "eventbrite_title_words" to keep only shows whose title names them). Their shows are kept only when the
+    venue's city is in Los Angeles County (config/la-county.json), however far ahead, and go under
+    "Coming up: your artists" on the page.
   - Needs a free personal token from the owner's Eventbrite account, in the EVENTBRITE_TOKEN secret.
     Without it the script does nothing.
 
@@ -157,6 +162,48 @@ def fetch() -> dict:
                     "tracked": [],
                     "source": "eventbrite",
                 })
+    # Tracked acts that sell their own shows on Eventbrite (Game Changer Wrestling): every announced show in
+    # Los Angeles County, however far ahead, under "Coming up: your artists". Shows elsewhere are dropped.
+    la = load_config("la-county.json")
+    la_names = {norm(n) for n in la.get("cities", []) + la.get("communities", [])}
+    horizon = today + timedelta(days=400)
+    for a in load_config("live-artists.json").get("artists", []):
+        for org in a.get("eventbrite_organizers") or []:
+            try:
+                events = organizer_events(str(org), token, horizon)
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{a['name']} (organizer {org}): {e}")
+                continue
+            kept = 0
+            for ev in events:
+                title = ((ev.get("name") or {}).get("text") or "").strip()
+                start_local = (ev.get("start") or {}).get("local")
+                url = ev.get("url") or ""
+                venue = ev.get("venue") or {}
+                city = (venue.get("address") or {}).get("city") or ""
+                if not title or not start_local or not url.startswith("https://") or ev.get("id") in seen:
+                    continue
+                if norm(city) not in la_names or (venue.get("address") or {}).get("region") not in (None, "CA"):
+                    continue
+                if a.get("eventbrite_title_words") and not has_word(title, a["eventbrite_title_words"]):
+                    continue  # the organizer's other brands (JCW, Bloodsport) aren't this act
+                seen.add(ev.get("id"))
+                kept += 1
+                shows.append({
+                    "title": title,
+                    "venue": ", ".join(x for x in (venue.get("name"), city) if x) or "Venue TBA",
+                    "start": datetime.fromisoformat(start_local).replace(tzinfo=LA).isoformat(),
+                    "doors": None,
+                    "cover": None,
+                    "performers": [],
+                    "link": url,
+                    "kind": a.get("kind"),
+                    "recurring": False,
+                    "tracked": [a["name"]],
+                    "source": "eventbrite",
+                })
+            print(f"[eventbrite] {a['name']}: {kept} Los Angeles shows of {len(events)} announced", file=sys.stderr)
+
     if errors and not shows:
         raise RuntimeError("; ".join(errors))
     for e in errors:
