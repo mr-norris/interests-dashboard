@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T22:34:45+00:00",
- "last_attempt_at": "2026-11-29T22:34:45+00:00",
+ "fetched_at": "2026-11-29T22:35:25+00:00",
+ "last_attempt_at": "2026-11-29T22:35:25+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
    "shows": 145,
-   "fetched_at": "2026-11-29T21:57:29+00:00",
+   "fetched_at": "2026-11-29T22:35:15+00:00",
    "error": null,
    "usage": {
-    "used": 164,
+    "used": 171,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -710,7 +710,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "The Romance"
+    ],
     "link": "https://www.jambase.com/show/red-leather-the-troubadour-20261204",
     "recurring": false,
     "tracked": [],
