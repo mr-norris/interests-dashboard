@@ -104,6 +104,7 @@ The owner will host the dashboard on GitHub Pages for now and set it as his brow
 - The shortest schedule interval is five minutes. Hourly is the fastest this project needs.
 - Use separate workflows for the hourly, daily, and weekly fetchers so one failure does not block the others.
 - **Persistence, confirmed by the owner:** each fetch workflow commits the updated `data/*.json` files to `main`, then calls the deploy workflow. The last good data is therefore always in the repo. The cost is many small automated commits ("Update hourly data").
+- GitHub Pages lets browsers cache files for 10 minutes. The deploy step stamps the CSS and JS links in `index.html` with a hash of `assets/` (`?v=…`), so a new page never loads an old script or stylesheet.
 - Pushes made with a workflow's `GITHUB_TOKEN` do not trigger other workflows, so each fetch workflow calls `deploy.yml` itself. All fetch workflows share the `data-commit` concurrency group so their commits never race.
 - On the 60-day rule: the hourly workflow commits every hour, and those commits are widely reported to count as repository activity, but GitHub's documentation does not say so explicitly. If the schedules ever stop, re-enable them on the Actions tab.
 
