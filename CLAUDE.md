@@ -213,7 +213,7 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 **Tracked artists: two hand-edited files in the repo.** The owner wants album releases and live shows kept separate, so there are two lists that he edits himself:
 
 - `config/album-artists.json` (example name): artists whose album releases he follows. Section 1 reads this.
-- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 47 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
+- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 49 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
 
 An artist can appear in one list or both. Never merge the lists or copy entries between them. The rules below apply to both files.
 
@@ -545,7 +545,7 @@ Upcoming shows by specific artists, at any venue in Greater Los Angeles.
 
 - **Artist list:** the live-shows file described in section 1 (for example `config/live-artists.json`), which is separate from the album list. Resolve its names to MusicBrainz IDs the same way and use the IDs to match artists across sources.
 
-**Starting live-shows list (47 entries, from the owner)**
+**Starting live-shows list (49 entries, from the owner)**
 
 The owner asked for the album list minus acts that no longer perform, plus four additions.
 
@@ -598,8 +598,10 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Pentagram | The American doom metal band with Bobby Liebling, confirmed by the owner. MusicBrainz has 7 artists named Pentagram; the hint "doom metal" picks this one (formed 1971, Liebling listed as a member). |
 | Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
 | Moodymann | Kenny Dixon Jr., the Detroit house producer and DJ. Added by the owner on November 28, 2026, for both lists (written "Moodyman"; MusicBrainz has that as an alias of Moodymann, and both resolve to the same artist). DJ sets are often sold outside Ticketmaster, so expect gaps for live shows. |
+| Dwight Yoakam | Added for live shows by the owner on November 28, 2026. |
+| Yussef Dayes | The London jazz drummer. Added for live shows by the owner on November 28, 2026. |
 
-That makes 47 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+That makes 49 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
 
 An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
