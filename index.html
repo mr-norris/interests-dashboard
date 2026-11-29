@@ -44,13 +44,24 @@
     </section>
   </div>
 
-  <section class="section" id="restaurants" aria-labelledby="restaurants-h">
-    <div class="section-head">
-      <h2 id="restaurants-h">New restaurants</h2>
-      <span class="meta" id="restaurants-meta"></span>
-    </div>
-    <div class="restaurants" id="restaurants-body"><p class="note">Loading…</p></div>
-  </section>
+  <!-- New restaurants (left) and Comedy (right) share the second row, under Date night and Before/After
+       Dinner (owner, November 29, 2026); they stack on narrow screens. -->
+  <div class="split">
+    <section class="section" id="restaurants" aria-labelledby="restaurants-h">
+      <div class="section-head">
+        <h2 id="restaurants-h">New restaurants</h2>
+        <span class="meta" id="restaurants-meta"></span>
+      </div>
+      <div class="restaurants" id="restaurants-body"><p class="note">Loading…</p></div>
+    </section>
+    <section class="section" id="comedy" aria-labelledby="comedy-h">
+      <div class="section-head">
+        <h2 id="comedy-h">Comedy</h2>
+        <span class="meta">Next 2 weeks</span>
+      </div>
+      <div class="music" id="comedy-body"><p class="note">Loading…</p></div>
+    </section>
+  </div>
 
   <section class="section" id="sports" aria-labelledby="sports-h">
     <div class="section-head">
@@ -58,14 +69,6 @@
       <span class="meta" id="sports-meta"></span>
     </div>
     <div class="teams" id="teams"><p class="note">Loading schedules…</p></div>
-  </section>
-
-  <section class="section" id="comedy" aria-labelledby="comedy-h">
-    <div class="section-head">
-      <h2 id="comedy-h">Comedy</h2>
-      <span class="meta">Next 2 weeks</span>
-    </div>
-    <div class="music" id="comedy-body"><p class="note">Loading…</p></div>
   </section>
 
   <section class="section" id="music" aria-labelledby="music-h">
