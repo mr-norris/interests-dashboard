@@ -20,6 +20,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | New restaurants (Eastside highlighted) | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Date night (three Eastside picks a week) | `date_night.py` (no outside calls) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
 | Live music: your artists' LA shows and two weeks at your venues | `jambase.py` (JamBase Data), then `live_music.py` (merges hand-entered nights) | `config/live-artists.json`, `config/music-venues.json`, `config/music-shows.json`, `config/jambase.json`, `config/la-county.json` | Daily |
+| Live music: Permanent Records Roadhouse's own calendar (trivia, comedy, free nights) | `venue_pages.py` (reads its calendar page; used instead of JamBase there) | — | Daily |
 | Out tonight: tonight's shows at pop-in venues, and art galleries and openings | No fetch of its own: the page filters the live-music data to venues marked `pop_in`; `art.py` (no outside calls) builds the art list | `config/music-venues.json` (`pop_in`), `config/galleries.json` (Muse adds to it) | Daily |
 | Live music: comedy and music at small venues, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
 
@@ -46,7 +47,7 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night jambase live_music eventbrite_shows; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night jambase venue_pages live_music eventbrite_shows; do python3 $f.py; done && cd ..
 ```
 
 ```bash

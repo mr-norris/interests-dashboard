@@ -159,8 +159,29 @@ def fetch() -> dict:
                 "source": "manual",
             })
 
-    # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
+    # Venue pages (venue_pages.py): shows read from a venue's own calendar, which lists more than JamBase
+    # (trivia, comedy, free nights). For those venues the page is used instead of JamBase.
+    try:
+        vp = json.loads((DATA_DIR / "venue_pages.json").read_text()).get("data") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        vp = {}
+    page_venues = set((vp.get("venues") or {}).keys())
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out}
+    for s in vp.get("shows", []):
+        day = s["start"][:10]
+        perf = [p for p in s.get("performers", []) if " tribute " not in words(p)]
+        hay = words(" ".join([s["title"], *perf]))
+        hits = sorted({artist for n, artist in names.items() if words(n) in hay})
+        if day < today.isoformat() or (day > soon.isoformat() and not hits):
+            continue
+        if (day, words(s["venue"])) in manual_keys:
+            continue
+        out.append({"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
+                    "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
+                    "kind": s.get("kind"), "source": "venue page"})
+    manual_keys = {(x["start"][:10], words(x["venue"])) for x in out if x.get("source") == "manual"}
+
+    # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
     jb_events, jb_file = load_jambase()
     jb_count = 0
     for e in jb_events:
@@ -172,8 +193,8 @@ def fetch() -> dict:
         tracked = sorted(set(e.get("tracked") or []) | {artist for n, artist in names.items() if words(n) in hay})
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue
-        if (day, words(e.get("venue") or "")) in manual_keys:
-            continue
+        if (day, words(e.get("venue") or "")) in manual_keys or (e.get("venue") in page_venues):
+            continue  # a hand-entered show wins that night; a venue read from its own page doesn't need JamBase
         venue = e.get("venue") or "Venue TBA"
         if e.get("anywhere"):
             venue = ", ".join(x for x in (venue, e.get("city"), e.get("country")) if x)

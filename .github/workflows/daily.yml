@@ -78,6 +78,14 @@ jobs:
           JAMBASE_API_KEY: ${{ secrets.JAMBASE_API_KEY }}
         run: python jambase.py
 
+      # Shows read from venues' own calendar pages where JamBase misses things (Permanent Records Roadhouse:
+      # trivia, comedy, free nights), one request each, approved venue by venue. Used instead of JamBase there.
+      - name: Venue pages
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: fetchers
+        run: python venue_pages.py
+
       # Venue links, hand-entered (or Muse-found) music nights, and the JamBase shows above.
       - name: Live music
         continue-on-error: true

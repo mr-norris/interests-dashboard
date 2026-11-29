@@ -76,15 +76,13 @@
         "date_night"
       ],
       "priority": "core",
-      "muse": "skip",
+      "muse": "watch",
       "covered_by": [
-        "jambase"
+        "its own calendar page (venue_pages.py)"
       ],
       "area": "Cypress Park",
       "check_for": [
-        "shows",
-        "DJ nights",
-        "record store events"
+        "karaoke and other non-ticketed nights not on its calendar page"
       ],
       "source_basis": "Dashboard music venue."
     },

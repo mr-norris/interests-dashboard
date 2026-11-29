@@ -1,12 +1,12 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T21:57:37+00:00",
- "last_attempt_at": "2026-11-29T21:57:37+00:00",
+ "fetched_at": "2026-11-29T22:34:45+00:00",
+ "last_attempt_at": "2026-11-29T22:34:45+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
-   "shows": 158,
+   "shows": 145,
    "fetched_at": "2026-11-29T21:57:29+00:00",
    "error": null,
    "usage": {
@@ -33,6 +33,22 @@
     "tracked": [],
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Devyn Crimson",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-11-29T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Lucky Horse Red",
+     "Voice Memo"
+    ],
+    "link": "https://app.opendate.io/e/devyn-crimson-lucky-horse-red-voice-memo-november-29-2026-798197",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "Thoughts on Bowling",
@@ -421,20 +437,46 @@
     "source": "jambase"
    },
    {
-    "title": "bed bug guru",
+    "title": "Babe Ruthless",
     "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-02T21:00:00-08:00",
+    "start": "2026-12-02T21:30:00-08:00",
     "doors": null,
-    "cover": null,
-    "tz": null,
+    "cover": "$10 advance, $15 at the door",
     "performers": [
-     "Babe Ruthless"
+     "Bed Bug Guru",
+     "Ultrabed"
     ],
-    "link": "https://www.jambase.com/show/bed-bug-guru-permanent-records-roadhouse-20261202",
+    "link": "https://app.opendate.io/e/slouch-records-presents-babe-ruthless-i-hate-babe-ruthless-album-release-show-with-bed-bug-guru-and-ultrabed-december-02-2026-800283",
     "recurring": false,
     "tracked": [],
-    "status": null,
-    "source": "jambase"
+    "kind": null,
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-03T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "trivia",
+    "source": "venue page"
+   },
+   {
+    "title": "Cupid Comedy",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-03T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://app.opendate.io/e/cupid-comedy-singles-holiday-party-december-03-2026-797060",
+    "recurring": false,
+    "tracked": [],
+    "kind": "comedy",
+    "source": "venue page"
    },
    {
     "title": "Lil Tracy",
@@ -572,6 +614,22 @@
     "source": "jambase"
    },
    {
+    "title": "Jesse Detor",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-03T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Bloodsugar",
+     "Kit Major"
+    ],
+    "link": "https://app.opendate.io/e/jesse-detor-with-bloodsugar-kit-major-december-03-2026-788421",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Jalen Ngonda",
     "venue": "The Fonda Theatre",
     "start": "2026-12-03T21:00:00-08:00",
@@ -582,23 +640,6 @@
      "Brooke Combe"
     ],
     "link": "https://www.jambase.com/show/jalen-ngonda-the-fonda-theatre-20261203",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Jesse Detor",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-03T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Bloodsugar",
-     "Kit Major"
-    ],
-    "link": "https://www.jambase.com/show/jesse-detor-permanent-records-roadhouse-20261203",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -813,16 +854,15 @@
     "venue": "Permanent Records Roadhouse",
     "start": "2026-12-05T18:00:00-08:00",
     "doors": null,
-    "cover": null,
-    "tz": null,
+    "cover": "$15",
     "performers": [
      "Dana McCoy"
     ],
-    "link": "https://www.jambase.com/show/kids-in-america-permanent-records-roadhouse-20261205",
+    "link": "https://app.opendate.io/e/kids-in-america-october-05-2026-717504",
     "recurring": false,
     "tracked": [],
-    "status": null,
-    "source": "jambase"
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "Thundercat",
@@ -1002,6 +1042,21 @@
     "source": "jambase"
    },
    {
+    "title": "Dale Crover",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Sister Psycho"
+    ],
+    "link": "https://app.opendate.io/e/dale-crover-sister-psycho-december-05-2026-778518",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Emancipator",
     "venue": "El Rey Theatre",
     "start": "2026-12-05T21:00:00-08:00",
@@ -1046,18 +1101,17 @@
     "source": "jambase"
    },
    {
-    "title": "Dale Crover",
+    "title": "Permanent Damage",
     "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-05T21:00:00-08:00",
+    "start": "2026-12-06T12:00:00-08:00",
     "doors": null,
-    "cover": null,
-    "tz": null,
+    "cover": "Free",
     "performers": [],
-    "link": "https://www.jambase.com/show/dale-crover-permanent-records-roadhouse-20261205",
+    "link": "https://app.opendate.io/e/permanent-damage-9-december-06-2026-800288",
     "recurring": false,
     "tracked": [],
-    "status": null,
-    "source": "jambase"
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "The Kinison",
@@ -1150,6 +1204,21 @@
     "source": "jambase"
    },
    {
+    "title": "LANNDS",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-06T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Small Shake"
+    ],
+    "link": "https://app.opendate.io/e/laands-small-shake-december-06-2026-758579",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Jonathan Richman",
     "venue": "Lodge Room",
     "start": "2026-12-06T21:00:00-08:00",
@@ -1166,34 +1235,17 @@
     "source": "jambase"
    },
    {
-    "title": "LANNDS",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-06T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Small Shake"
-    ],
-    "link": "https://www.jambase.com/show/lannds-permanent-records-roadhouse-20261206",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
     "title": "Tommy Stinson",
     "venue": "Permanent Records Roadhouse",
     "start": "2026-12-07T18:00:00-08:00",
     "doors": null,
-    "cover": null,
-    "tz": null,
+    "cover": "$25",
     "performers": [],
-    "link": "https://www.jambase.com/show/tommy-stinson-permanent-records-roadhouse-20261207",
+    "link": "https://app.opendate.io/e/tommy-stinson-december-07-2026-795250",
     "recurring": false,
     "tracked": [],
-    "status": null,
-    "source": "jambase"
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "Sasha Alex Sloan",
@@ -1385,18 +1437,19 @@
     "source": "jambase"
    },
    {
-    "title": "Coffin Prick",
+    "title": "Basic",
     "venue": "Permanent Records Roadhouse",
     "start": "2026-12-09T18:00:00-08:00",
     "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.jambase.com/show/coffin-prick-permanent-records-roadhouse-20261209",
+    "cover": "$20",
+    "performers": [
+     "Coffin Prick"
+    ],
+    "link": "https://app.opendate.io/e/basic-december-09-2026-730423",
     "recurring": false,
     "tracked": [],
-    "status": null,
-    "source": "jambase"
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "David Bisbal",
@@ -1473,6 +1526,19 @@
     "source": "jambase"
    },
    {
+    "title": "Tiger Le Flor",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://link.dice.fm/N5120577da9e",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "The String Cheese Incident",
     "venue": "The Wiltern",
     "start": "2026-12-10T18:00:00-08:00",
@@ -1481,20 +1547,6 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/the-string-cheese-incident-the-wiltern-20261210",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Tiger La Flor",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-10T18:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.jambase.com/show/tiger-la-flor-permanent-records-roadhouse-20261210",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -1633,6 +1685,19 @@
     "source": "jambase"
    },
    {
+    "title": "The Technicolors",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-10T21:00:00-08:00",
+    "doors": null,
+    "cover": "$20",
+    "performers": [],
+    "link": "https://app.opendate.io/e/the-technicolors-december-10-2026-799725",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Frost Children",
     "venue": "The Fonda Theatre",
     "start": "2026-12-10T21:00:00-08:00",
@@ -1643,20 +1708,6 @@
      "kuru"
     ],
     "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261210",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "The Technicolors",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-10T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.jambase.com/show/the-technicolors-permanent-records-roadhouse-20261210",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -1696,18 +1747,20 @@
     "source": "jambase"
    },
    {
-    "title": "Drauve",
+    "title": "Lia Juno",
     "venue": "Permanent Records Roadhouse",
     "start": "2026-12-11T18:00:00-08:00",
     "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.jambase.com/show/drauve-permanent-records-roadhouse-20261211",
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Drauve",
+     "Riley Polanski"
+    ],
+    "link": "https://app.opendate.io/e/lia-juno-drauve-riley-polanski-december-11-2026-794128",
     "recurring": false,
     "tracked": [],
-    "status": null,
-    "source": "jambase"
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "Strawberry Guy",
@@ -1857,6 +1910,19 @@
     "source": "jambase"
    },
    {
+    "title": "noise dept.",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-11T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://app.opendate.io/e/noise-dept-ep-release-show-december-11-2026-786047",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Frost Children",
     "venue": "The Fonda Theatre",
     "start": "2026-12-11T21:00:00-08:00",
@@ -1933,6 +1999,22 @@
     "source": "jambase"
    },
    {
+    "title": "Exploding Flowers",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-12T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Imaad Wasif (solo)",
+     "Rebecca Schiffman"
+    ],
+    "link": "https://app.opendate.io/e/exploding-flowers-rebecca-schiffman-imaad-wasif-solo-december-12-2026-778830",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Johnnie Guilbert",
     "venue": "Echoplex",
     "start": "2026-12-12T18:00:00-08:00",
@@ -1941,20 +2023,6 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/johnnie-guilbert-echoplex-20261212",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Exploding Flowers",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-12T18:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.jambase.com/show/exploding-flowers-permanent-records-roadhouse-20261212",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -2070,6 +2138,21 @@
     "source": "jambase"
    },
    {
+    "title": "Tracey Nelson",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-12T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Hercules"
+    ],
+    "link": "https://link.dice.fm/L83d2594b709",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "feeble little horse",
     "venue": "The Fonda Theatre",
     "start": "2026-12-12T21:00:00-08:00",
@@ -2078,20 +2161,6 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/feeble-little-horse-the-fonda-theatre-20261212",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Tracey Nelson",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-12T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.jambase.com/show/tracey-nelson-permanent-records-roadhouse-20261212",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -2157,6 +2226,21 @@
     "source": "jambase"
    },
    {
+    "title": "The Heeters",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Motenko"
+    ],
+    "link": "https://app.opendate.io/e/the-heeters-december-13-2026-751109",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
+   },
+   {
     "title": "Emmure",
     "venue": "1720",
     "start": "2026-12-13T18:00:00-08:00",
@@ -2167,22 +2251,6 @@
      "Suicide Silence"
     ],
     "link": "https://www.jambase.com/show/emmure-1720-20261213",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "The Heeters",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-13T18:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Motenko"
-    ],
-    "link": "https://www.jambase.com/show/the-heeters-permanent-records-roadhouse-20261213",
     "recurring": false,
     "tracked": [],
     "status": null,
