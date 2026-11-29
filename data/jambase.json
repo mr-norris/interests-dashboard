@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-11-29T08:41:07+00:00",
- "last_attempt_at": "2026-11-29T08:41:07+00:00",
+ "fetched_at": "2026-11-29T08:45:09+00:00",
+ "last_attempt_at": "2026-11-29T08:45:09+00:00",
  "error": null,
  "data": {
   "events": [
@@ -270,6 +270,34 @@
      "jambase:2002193"
     ],
     "link": "https://www.jambase.com/show/dave-harrington-club-tee-gee-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17233409",
+    "type": "Concert",
+    "title": "Babyfxce E",
+    "start": "2026-12-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Babyfxce E"
+    ],
+    "performer_ids": [
+     "jambase:10160357"
+    ],
+    "headliner_ids": [
+     "jambase:10160357"
+    ],
+    "link": "https://www.jambase.com/show/babyfxce-e-belasco-theater-20261201",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -622,6 +650,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17012801",
+    "type": "Concert",
+    "title": "Lil Tracy",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "postponed",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lil Tracy"
+    ],
+    "performer_ids": [
+     "jambase:3464540"
+    ],
+    "headliner_ids": [
+     "jambase:3464540"
+    ],
+    "link": "https://www.jambase.com/show/lil-tracy-belasco-theater-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17048806",
     "type": "Concert",
     "title": "Reel Big Fish",
@@ -788,6 +844,34 @@
      "jambase:244621"
     ],
     "link": "https://www.jambase.com/show/squirrel-nut-zippers-the-bellwether-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16997524",
+    "type": "Concert",
+    "title": "Mr Cutts",
+    "start": "2026-12-03T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mr Cutts"
+    ],
+    "performer_ids": [
+     "jambase:15737519"
+    ],
+    "headliner_ids": [
+     "jambase:15737519"
+    ],
+    "link": "https://www.jambase.com/show/mr-cutts-regent-theatre-20261203",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -1050,6 +1134,34 @@
      "jambase:7995928"
     ],
     "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16955684",
+    "type": "Concert",
+    "title": "Ripe",
+    "start": "2026-12-04T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ripe"
+    ],
+    "performer_ids": [
+     "jambase:49705"
+    ],
+    "headliner_ids": [
+     "jambase:49705"
+    ],
+    "link": "https://www.jambase.com/show/ripe-regent-theatre-20261204",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -1404,6 +1516,38 @@
     "tracked": [
      "Grateful Shred"
     ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16978370",
+    "type": "Concert",
+    "title": "Insomnium",
+    "start": "2026-12-05T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Insomnium",
+     "Amorphis",
+     "Hinayana"
+    ],
+    "performer_ids": [
+     "jambase:44964",
+     "jambase:255541",
+     "jambase:4753211"
+    ],
+    "headliner_ids": [
+     "jambase:44964"
+    ],
+    "link": "https://www.jambase.com/show/insomnium-regent-theatre-20261205",
+    "why": "venue",
+    "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
    },
@@ -2638,6 +2782,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17175472",
+    "type": "Concert",
+    "title": "Full Crate",
+    "start": "2026-12-10T20:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Full Crate"
+    ],
+    "performer_ids": [
+     "jambase:5344942"
+    ],
+    "headliner_ids": [
+     "jambase:5344942"
+    ],
+    "link": "https://www.jambase.com/show/full-crate-regent-theatre-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:16879133",
     "type": "Concert",
     "title": "Frost Children",
@@ -2754,6 +2926,34 @@
      "jambase:5704671"
     ],
     "link": "https://www.jambase.com/show/drauve-permanent-records-roadhouse-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16391101",
+    "type": "Concert",
+    "title": "Strawberry Guy",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Strawberry Guy"
+    ],
+    "performer_ids": [
+     "jambase:8360449"
+    ],
+    "headliner_ids": [
+     "jambase:8360449"
+    ],
+    "link": "https://www.jambase.com/show/strawberry-guy-belasco-theater-20261211",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -2932,6 +3132,38 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17206666",
+    "type": "Concert",
+    "title": "Together Pangea",
+    "start": "2026-12-11T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Together Pangea",
+     "Sad Park",
+     "Healing Gems"
+    ],
+    "performer_ids": [
+     "jambase:51715",
+     "jambase:5895154",
+     "jambase:4611663"
+    ],
+    "headliner_ids": [
+     "jambase:51715"
+    ],
+    "link": "https://www.jambase.com/show/together-pangea-regent-theatre-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17324298",
     "type": "Concert",
     "title": "the olllam",
@@ -3012,6 +3244,36 @@
      "jambase:12579535"
     ],
     "link": "https://www.jambase.com/show/virgin-miri-gold-diggers-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17026467",
+    "type": "Concert",
+    "title": "Dying Fetus",
+    "start": "2026-12-12T00:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dying Fetus",
+     "Cro-Mags"
+    ],
+    "performer_ids": [
+     "jambase:243409",
+     "jambase:47846"
+    ],
+    "headliner_ids": [
+     "jambase:243409"
+    ],
+    "link": "https://www.jambase.com/show/dying-fetus-belasco-theater-20261212",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -3360,6 +3622,66 @@
      "jambase:9304758"
     ],
     "link": "https://www.jambase.com/show/dj-chaotic-ugly-1720-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17364071",
+    "type": "Concert",
+    "title": "Dying Fetus",
+    "start": "2026-12-13T12:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dying Fetus",
+     "Cro-Mags",
+     "Fury"
+    ],
+    "performer_ids": [
+     "jambase:243409",
+     "jambase:47846",
+     "jambase:42254"
+    ],
+    "headliner_ids": [
+     "jambase:243409"
+    ],
+    "link": "https://www.jambase.com/show/dying-fetus-belasco-theater-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16680880",
+    "type": "Concert",
+    "title": "Crush 40",
+    "start": "2026-12-13T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Crush 40"
+    ],
+    "performer_ids": [
+     "jambase:16088764"
+    ],
+    "headliner_ids": [
+     "jambase:16088764"
+    ],
+    "link": "https://www.jambase.com/show/crush-40-regent-theatre-20261213",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -3750,24 +4072,21 @@
    }
   ],
   "quota": {
-   "used_before_run": 64,
-   "calls_this_run": 26,
+   "used_before_run": 83,
+   "calls_this_run": 9,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-11-29T08:41:49+00:00"
+   "checked_at": "2026-11-29T08:45:20+00:00"
   },
   "unresolved_artists": [
-   "El-P",
    "Johnny Blue Skies"
   ],
   "unresolved_venues": [
    "Nico's",
-   "Solarc Brewing",
-   "The Belasco",
-   "The Regent Theater"
+   "Solarc Brewing"
   ],
   "dropped_cities": {
    "San Francisco": 8,
