@@ -188,6 +188,38 @@
       "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view",
       "jambase_search": "Blue Note",
       "ticketing": "Jazz club next to the Cinerama Dome, opened August 2025; tickets through TicketWeb (Ticketmaster). Added by the owner on 2026-11-29; shows come from JamBase. JamBase also has Blue Note Napa, so only a name starting 'Blue Note' in LA County is accepted."
+    },
+    {
+      "name": "The High Low",
+      "neighborhood": "Atwater Village",
+      "address": "3000 Los Feliz Blvd",
+      "calendar_url": "https://thehighlowbar.com/",
+      "ticketing": "Neighborhood bar with karaoke, pool and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "The Goldfish",
+      "neighborhood": "Highland Park",
+      "address": "5043 York Blvd",
+      "calendar_url": "https://www.thegoldfishla.com/events",
+      "ticketing": "Bar and event space with live events; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "Verdugo Bar",
+      "neighborhood": "Glassell Park",
+      "address": "3408 Verdugo Rd",
+      "calendar_url": "https://www.instagram.com/verdugobar",
+      "ticketing": "Craft-beer bar with DJs and food pop-ups; its own site does not load over HTTPS, so the card links to Instagram. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "Bigfoot Lodge",
+      "neighborhood": "Atwater Village",
+      "address": "3172 Los Feliz Blvd",
+      "calendar_url": "https://www.bigfootlodge.com/",
+      "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
     }
   ]
 }
