@@ -19,7 +19,9 @@ Built so far (November 28, 2026):
 - Stations, points, and thresholds for both marine tiles live in `config/marine.json`. Shared NOAA parsing is in `fetchers/noaa.py`.
 - **Word of the day**, end to end (`fetchers/word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, `data/word_of_day.json`), run by the daily workflow (`.github/workflows/daily.yml`). See "Word of the day" below for the source change.
 
-Next: the S&P 500 widget, then album release dates.
+- **S&P 500 tile**, using TradingView widgets for SPY (code in `assets/app.js`, no fetcher). See "S&P 500" below for what was checked and the gaps.
+
+Next: album release dates.
 
 **Station checks, November 28, 2026** (see the marine tile sections for details):
 
@@ -72,7 +74,7 @@ Five tiles is a lot for the top of a phone screen. Lay them out as a compact gri
 - Keep API keys, tokens, and the owner's home location out of the repo and out of anything published. Store them as GitHub Actions secrets, with a `.env.example` for local runs. See Hosting below.
 - Put the owner's choices in config files, not code: the two artist lists, the comedian list, the director and studio lists, Eastside neighborhoods, comedy venues, date-night candidates, weather stations and coordinates.
 - Hosting is decided (GitHub Pages, see below). **Stack confirmed by the owner on November 28, 2026:** plain HTML, CSS, and JavaScript reading JSON files from `data/`, with Python fetch scripts (standard library only) run by GitHub Actions.
-- The page uses system fonts only, so opening it makes no third-party requests. Do not add web fonts from a font host.
+- The page uses system fonts only. Do not add web fonts from a font host. The only third-party requests when the page opens are the S&P 500 tile's TradingView widgets, which the owner chose (decision 3).
 
 ## Hosting: GitHub Pages
 
@@ -220,6 +222,16 @@ The owner wants a chart or small area near the top showing the status of the S&P
   - For: fast, private, and consistent with every other tile.
   - Against: it updates once a day after the close, and the source's terms must explicitly allow showing the data on a public page.
   - Use an S&P 500 ETF (SPY or VOO) as a stand-in for the index, label it as the ETF, and confirm the provider's display terms before building. A free key is likely needed. Confirm no payment details are required.
+
+**As built (November 28, 2026)**
+
+- **The S&P 500 index is not available in TradingView's free widgets.** Their "Available markets" pages list NASDAQ, NYSE, and NYSE Arca stocks (delayed, via Cboe One) but no S&P Dow Jones Indices data; the only "S&P 500" symbols offered are broker CFDs, which are not the index. So the tile shows **SPY (`AMEX:SPY`)**, labeled "S&P 500 (SPY ETF)".
+- Two classic embeds from `s3.tradingview.com/external-embedding/`: the **Single Ticker** widget (`embed-widget-single-quote.js`) for price and the day's change in dollars and percent, and the **Mini Chart** (`embed-widget-mini-symbol-overview.js`, `chartOnly: true`, `dateRange: "1M"`) for the month. TradingView's newer web-component versions require a TradingView account to copy the embed code, so they are not used.
+- The Symbol Overview widget was tried and dropped: at tile width it truncates, and its change figure covers the chart's date range (the month), not the day.
+- Loading: after the window `load` event and an idle callback, into a box with reserved height (190 px). If either embed's script fails, or two iframes haven't appeared within 12 seconds, the box is replaced by a plain "SPY on TradingView" link.
+- The widget theme follows `prefers-color-scheme` at load. The iframes get `color-scheme: light` so the browser doesn't paint an opaque white box behind them in dark mode.
+- On screens under 1000 px wide the tile spans the full row so the quote is readable; the tile grid uses dense packing so the word tile moves up beside the weather.
+- **Gaps against "Either way" below**, because the data is inside TradingView's cross-origin frames and can't be restyled: the dollar change has no "+" sign (the percent does), there is no arrow (direction is shown by sign and color), and there is no "as of" time (the widget shows its own delayed-data marker, and the tile says "delayed"). Option B would close these gaps if they matter.
 
 **Either way**
 
