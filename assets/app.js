@@ -210,9 +210,17 @@ function renderTeam(t) {
   const h3 = el("h3");
   h3.append(safeLink(t.link, t.title));
   head.append(h3);
-  if (t.record) head.append(el("span", "record", t.record));
-  const sub = [t.record_note, t.standing].filter(Boolean).join(" · ");
-  if (sub) head.append(el("span", "meta", sub));
+
+  // Overall win–loss record (wins–losses, plus ties when there are any), on its own labeled line.
+  const rec = el("div", "team-record");
+  if (t.record) {
+    rec.append(el("span", "record", t.record.replace(/-/g, "–")));
+    rec.append(el("span", "record-label", t.record_note ? t.record_note.replace(/record$/, "W–L") : "Overall W–L"));
+  } else {
+    rec.append(el("span", "record-label", "No record yet"));
+  }
+  if (t.standing) rec.append(el("span", "meta", t.standing));
+  head.append(rec);
   sec.append(head);
   if (t.error) sec.append(el("p", "err", "This team's last update failed; showing older data."));
 

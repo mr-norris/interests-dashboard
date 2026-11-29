@@ -112,14 +112,19 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 /* Sports: teams side by side, wrapping to one column when narrow. */
 .teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px 40px; align-items: start; }
 .team { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.team-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 3px solid var(--team, var(--fg)); padding-bottom: 5px; }
+.team-head { display: flex; flex-direction: column; gap: 4px; border-bottom: 3px solid var(--team, var(--fg)); padding-bottom: 6px; }
+.team-record { display: flex; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; }
+.record-label {
+  font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+.team-record .meta::before { content: "· "; }
 .team-head h3 {
   font: 700 1.4rem/1.1 var(--font-display); font-stretch: condensed;
   text-transform: uppercase; margin: 0; text-wrap: balance;
 }
 .team-head h3 a { color: inherit; text-decoration: none; }
 .team-head h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.record { font: 700 1.25rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.record { font: 700 1.5rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
 
 ul.games { list-style: none; margin: 0; padding: 0; }
 ul.games li {
