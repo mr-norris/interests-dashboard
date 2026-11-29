@@ -37,7 +37,7 @@ These are glanceable. Each shows a handful of numbers or words and, where it app
 
 Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
-**Below: the sports section, then the six sections**
+**Below: the sports section, then the six sections** (on the page, comedy sits above album releases at the owner's request, November 28, 2026)
 
 0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
 
