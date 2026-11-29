@@ -1,7 +1,7 @@
 {
  "source": "weather",
- "fetched_at": "2026-11-29T00:58:58+00:00",
- "last_attempt_at": "2026-11-29T00:58:58+00:00",
+ "fetched_at": "2026-11-29T00:59:30+00:00",
+ "last_attempt_at": "2026-11-29T00:59:30+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
