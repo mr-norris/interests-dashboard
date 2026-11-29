@@ -34,7 +34,7 @@ jobs:
         working-directory: fetchers
         run: python word_of_day.py
 
-      # Builds the two-week comedy list from hand-entered shows; no outside calls yet.
+      # Venue calendar links for comedy; no outside calls.
       - name: Comedy
         continue-on-error: true
         working-directory: fetchers
@@ -63,4 +63,3 @@ jobs:
   deploy:
     needs: fetch
     uses: ./.github/workflows/deploy.yml
-    secrets: inherit

@@ -17,8 +17,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
 | Album releases | `albums.py` (MusicBrainz; manual additions) | `config/album-artists.json`, `config/manual-releases.json` | Daily |
-| Comedy (next two weeks, venue link cards) | `comedy.py` (hand-entered shows; no outside source yet) | `config/comedy-venues.json`, `config/manual-shows.json`, `config/comedians.json` | Daily |
-| Comedy from Eventbrite (Lyric Hyperion, Peacock) | `eventbrite_comedy.py`, run in the deploy step and never committed | `config/comedy-venues.json`; secret `EVENTBRITE_TOKEN` | Every deploy |
+| Comedy (links to venue calendars) | `comedy.py` (no outside calls) | `config/comedy-venues.json` | Daily |
 
 ## Running it locally
 

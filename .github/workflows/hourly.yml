@@ -55,4 +55,3 @@ jobs:
   deploy:
     needs: fetch
     uses: ./.github/workflows/deploy.yml
-    secrets: inherit

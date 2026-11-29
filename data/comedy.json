@@ -1,89 +1,64 @@
 {
  "source": "comedy",
- "fetched_at": "2026-11-29T03:33:53+00:00",
- "last_attempt_at": "2026-11-29T03:33:53+00:00",
+ "fetched_at": "2026-11-29T03:49:33+00:00",
+ "last_attempt_at": "2026-11-29T03:49:33+00:00",
  "error": null,
  "data": {
-  "window_days": 14,
-  "shows": [
-   {
-    "title": "Peacock: A Comedy Show",
-    "venue": "Club Tee Gee",
-    "start": "2026-12-03T20:00:00-08:00",
-    "doors": "2026-12-03T19:30:00-08:00",
-    "performers": [],
-    "price": "Suggested $10 donation",
-    "link": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
-    "source": "manual",
-    "recurring": true,
-    "tracked": [],
-    "tracked_by": null
-   },
-   {
-    "title": "Peacock: A Comedy Show",
-    "venue": "Club Tee Gee",
-    "start": "2026-12-10T20:00:00-08:00",
-    "doors": "2026-12-10T19:30:00-08:00",
-    "performers": [],
-    "price": "Suggested $10 donation",
-    "link": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
-    "source": "manual",
-    "recurring": true,
-    "tracked": [],
-    "tracked_by": null
-   }
-  ],
   "venues": [
    {
     "name": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "calendar_url": "https://thecomedystore.com/calendar",
-    "only_show": null,
-    "automated": false
+    "only_show": null
    },
    {
     "name": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "calendar_url": "https://improv.com/hollywood/calendar/",
-    "only_show": null,
-    "automated": false
+    "only_show": null
    },
    {
     "name": "Laugh Factory",
     "neighborhood": "Hollywood",
     "calendar_url": "https://www.laughfactory.com/clubs/hollywood/shows",
-    "only_show": null,
-    "automated": false
+    "only_show": null
+   },
+   {
+    "name": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "calendar_url": "https://theupstairsla.com/",
+    "only_show": null
+   },
+   {
+    "name": "The Ice House",
+    "neighborhood": "Pasadena",
+    "calendar_url": "https://icehousecomedy.com/",
+    "only_show": null
    },
    {
     "name": "Dynasty Typewriter",
     "neighborhood": "Westlake",
     "calendar_url": "https://calendar.dynastytypewriter.com/",
-    "only_show": null,
-    "automated": false
+    "only_show": null
    },
    {
     "name": "The Elysian",
     "neighborhood": "Elysian Valley",
     "calendar_url": "https://www.elysiantheater.com/",
-    "only_show": null,
-    "automated": false
+    "only_show": null
    },
    {
     "name": "Lyric Hyperion",
     "neighborhood": "Silver Lake",
     "calendar_url": "https://lyrichyperion.com/tickets",
-    "only_show": null,
-    "automated": false
+    "only_show": null
    },
    {
     "name": "Club Tee Gee",
     "neighborhood": "Atwater Village",
     "calendar_url": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
-    "only_show": "Peacock: A Comedy Show",
-    "automated": false
+    "only_show": "Peacock: A Comedy Show"
    }
-  ],
-  "tracked_comedians": 0
+  ]
  }
 }

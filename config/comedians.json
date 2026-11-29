@@ -1,4 +1,0 @@
-{
-  "_help": "Comedians you follow. One name per entry, e.g. { \"name\": \"Maria Bamford\" }. Optional: 'note' (for you). A show at your venues is marked when a tracked comedian is in its lineup (names compared exactly, ignoring case and punctuation); where a source gives only a title, the title is matched instead. The list can stay empty.",
-  "comedians": []
-}

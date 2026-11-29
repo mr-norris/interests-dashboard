@@ -1,6 +1,4 @@
 .DS_Store
 .claude/settings.local.json
 .env
-# Eventbrite's API terms bar storing past events, so this is built at deploy time and never committed.
-data/comedy_eventbrite.json
 __pycache__/

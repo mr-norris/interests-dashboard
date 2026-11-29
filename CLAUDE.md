@@ -18,9 +18,9 @@ Built so far (November 28, 2026):
 
 - **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
 
-- **Comedy (section 4), first pass**: venue audit done; the section shows the next two weeks of hand-entered shows (Peacock every Thursday) and a link card per venue (`fetchers/comedy.py`, `config/comedy-venues.json`, `config/manual-shows.json`, `config/comedians.json`, `data/comedy.json`), in the daily workflow. See "Venue audit" under section 4. Wrestling is not built yet.
+- **Comedy (section 4)**: links only, at the owner's request: a card per venue pointing at its own calendar (`fetchers/comedy.py`, `config/comedy-venues.json`, `data/comedy.json`), nine venues including The Upstairs Comedy Club and The Ice House (added November 28, 2026). No show list, no tracked comedians, no Eventbrite. Wrestling is not built yet.
 
-Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5). Comedy: Eventbrite is built and waits for the owner's token (GitHub secret `EVENTBRITE_TOKEN`). After that: new restaurants on the Eastside.
+Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5).  After that: new restaurants on the Eastside.
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
@@ -355,6 +355,8 @@ Two complementary sources:
 
 ### 4. Comedy and wrestling in LA
 
+**Owner's decision, November 28, 2026: comedy is links only.** The page shows a card per venue linking to its own calendar, with no show list and no tracked comedians. The owner added **The Upstairs Comedy Club** (1415 S Los Angeles St, Downtown LA; tickets through Tixr; calendar on its homepage, theupstairsla.com) and **The Ice House** (24 N Mentor Ave, Pasadena; Shopify store, some tickets through ShowClix; calendar on its homepage, icehousecomedy.com). The rest of this subsection is the original plan and the audit, kept for reference in case shows are ever pulled in automatically; the two-week list, tracked comedians and the Eventbrite integration that were built from it were removed the same day (in git history at commit `9c9e141`). The Game Changer Wrestling list below is still planned.
+
 The owner wants shows at these six venues, plus one weekly show at a seventh. Keep them in a config file (for example `config/comedy-venues.json`).
 
 | Venue | Address | Ticketing lead (unverified) |
@@ -394,16 +396,9 @@ Club Tee Gee is a music venue covered in section 5. In this section, include onl
 
 - No venue qualifies under options 1–3 without a key from the owner. Two sources would add shows automatically: **Eventbrite's API** (Lyric Hyperion and Peacock, plus the Peacock lineup; needs a free personal token from an Eventbrite account) and **Ticketmaster's** (Laugh Factory, possibly the Improv; needs a company email, see section 5). Ask the owner before adding either.
 - Option 4 (fetching venue pages) was not used anywhere. Ask the owner before trying it; Lyric Hyperion's `robots.txt` (Squarespace's default) blocks many AI crawlers by name.
-- `fetchers/comedy.py` makes no outside calls: it expands `config/manual-shows.json` (weekly or one-off shows, with optional `skip` dates) into the 14-day window, marks tracked comedians (exact names in the lineup, else in the title), and passes the venue link cards through. The page lists the shows, then the link cards.
-- `config/comedians.json` starts empty, as the plan says.
+- `fetchers/comedy.py` makes no outside calls: it validates `config/comedy-venues.json` and writes the link cards.
 
-**Eventbrite (approved by the owner on November 28, 2026)**
-
-- Covers Lyric Hyperion (organizer `58553675543`) and Peacock at Club Tee Gee (organizer `19355816876`), set in each venue's `eventbrite` entry in `config/comedy-venues.json`. Peacock keeps only titles with "peacock"; Lyric Hyperion drops titles with "mic", "workshop", "zine", "open screen" or "writer's block" (its organizer page also lists open mics, story nights, a music open mic and a zine workshop). Both lists are whole-word, editable defaults.
-- `fetchers/eventbrite_comedy.py` lists each organizer's live, future events (`/v3/organizers/{id}/events/`), keeps the 14-day window, and reads Peacock's weekly lineup from the event description ("LINEUP THURSDAY NOVEMBER 19TH:" then "Name - credit" lines), attaching it only to the show on that date.
-- **API Terms of Use (last updated May 30, 2025):** 3.1 bars storing content about past events, so this output is **never committed**: `data/comedy_eventbrite.json` is in `.gitignore`, and the deploy workflow runs the script and copies the file straight into the published site (every hourly and daily deploy, plus pushes). 3.2 requires each listing's title and a direct, crawlable link to its Eventbrite page (the page links titles there, without `nofollow`). 3.3 bars using Eventbrite's name or logo, so there is no Eventbrite credit; the footer says the page collects no visitor data and isn't affiliated with the services it links to. 3.5: 1,000 calls an hour per token; each deploy makes a handful.
-- The page merges Eventbrite shows over hand-entered ones at the same venue on the same day (keeping the hand-entered doors time and price), so the weekly Peacock entry stays as the fallback.
-- Without the `EVENTBRITE_TOKEN` secret the step skips quietly. The token is a personal OAuth token from the owner's Eventbrite account (Account settings → Developer links → API keys); the owner adds it with `gh secret set EVENTBRITE_TOKEN`. Not tested against the live API until the token exists.
+**Eventbrite (built, then removed on November 28, 2026).** It covered Lyric Hyperion (organizer `58553675543`) and Peacock (organizer `19355816876`, with the weekly lineup read from its description). Kept for reference: Eventbrite's API Terms (May 30, 2025) bar storing content about past events (so its data couldn't be committed), require each listing's title and a direct crawlable link, bar using Eventbrite's name or logo, and allow 1,000 calls an hour per token.
 
 **Step 3: fall back to a link.** For any venue with nothing usable, show a card with a link to its calendar. A partly automated section is acceptable.
 
