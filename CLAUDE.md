@@ -568,7 +568,7 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Bill Frisell | Plays in many line-ups (trios, duos, guest spots). Include shows billed under his name. |
 | Kaytranada | |
 | King Gizzard & the Lizard Wizard | Added for live shows only. |
-| Fuzz | Added for live shows only. The California rock trio. Very common word, so confirm the match by ID. |
+| Fuzz | Added for live shows only. Ty Segall's band (with Charles Moothart and Chad Ubovich), confirmed by the owner. MusicBrainz has 17 artists named Fuzz; the hint "rock 2012" picks this one (USA rock band, formed 2012, members confirmed). |
 | Soulwax | Added for live shows only. Its members also perform as 2manydjs and as part of Despacio, which the owner tracks as separate entries below. |
 | Surprise Chef | Added for live shows only. The Australian instrumental band. |
 | OutKast | Inactive. The owner wants it tracked in case of a reunion, so expect no results for now. |
@@ -595,7 +595,7 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Four Tet | Mostly DJ and club sets, often sold through platforms Ticketmaster does not cover, so expect gaps. |
 | Theo Parrish | Mostly DJ and club sets. Expect gaps. |
 | Floating Points | DJ sets and live shows. Expect gaps for club nights. |
-| Pentagram | The American doom metal band. Several unrelated bands share the name, so confirm the match by ID. |
+| Pentagram | The American doom metal band with Bobby Liebling, confirmed by the owner. MusicBrainz has 7 artists named Pentagram; the hint "doom metal" picks this one (formed 1971, Liebling listed as a member). |
 | Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
 | Moodymann | Kenny Dixon Jr., the Detroit house producer and DJ. Added by the owner on November 28, 2026, for both lists (written "Moodyman"; MusicBrainz has that as an alias of Moodymann, and both resolve to the same artist). DJ sets are often sold outside Ticketmaster, so expect gaps for live shows. |
 

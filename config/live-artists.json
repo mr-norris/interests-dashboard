@@ -18,7 +18,7 @@
     { "name": "Bill Frisell", "note": "Include shows billed under his name." },
     { "name": "Kaytranada" },
     { "name": "King Gizzard & the Lizard Wizard" },
-    { "name": "Fuzz", "note": "The California rock trio. Very common word; needs a hint or mbid." },
+    { "name": "Fuzz", "hint": "rock 2012", "note": "Ty Segall's band (with Charles Moothart and Chad Ubovich); MusicBrainz lists it as a USA rock band formed in 2012." },
     { "name": "Soulwax" },
     { "name": "Surprise Chef", "note": "The Australian instrumental band." },
     { "name": "OutKast", "note": "Inactive; tracked in case of a reunion." },
@@ -45,7 +45,7 @@
     { "name": "Four Tet", "note": "Mostly DJ and club sets; expect gaps." },
     { "name": "Theo Parrish", "note": "Mostly DJ and club sets; expect gaps." },
     { "name": "Floating Points", "note": "DJ sets and live shows; expect gaps for club nights." },
-    { "name": "Pentagram", "note": "The American doom metal band. Several bands share the name; needs a hint or mbid." },
+    { "name": "Pentagram", "hint": "doom metal", "note": "The American doom metal band with Bobby Liebling." },
     { "name": "Darkside", "hint": "electronic NYC", "note": "Nicolas Jaar & Dave Harrington (MusicBrainz lists it as DARKSIDE)." },
     { "name": "Moodymann", "note": "Kenny Dixon Jr., the Detroit house producer and DJ. Also listed in MusicBrainz as Moodyman." }
   ]
