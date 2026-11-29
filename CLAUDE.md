@@ -16,7 +16,7 @@ Built so far (November 28, 2026):
 - **Word of the day**, end to end (`fetchers/word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, `data/word_of_day.json`), run by the daily workflow (`.github/workflows/daily.yml`). See "Word of the day" below for the source change.
 
 
-- **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
+- ~~**Album release dates**~~ (removed November 29, 2026; see Removed below), end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
 
 - **Comedy (section 4)**: links only, at the owner's request: a card per venue pointing at its own calendar (`fetchers/comedy.py`, `config/comedy-venues.json`, `data/comedy.json`), nine venues including The Upstairs Comedy Club and The Ice House (added November 28, 2026). No show list, no tracked comedians, no Eventbrite. Wrestling is not built yet.
 - **New restaurants (section 3), first pass**: Eater LA headlines, Eastside highlighted (`fetchers/restaurants.py`, `config/restaurants.json`, `config/eastside.json`, `data/restaurants.json`), in the daily workflow. See "How it's built" under section 3. The City of LA "newly registered" list is not built yet.
@@ -26,6 +26,8 @@ Built so far (November 28, 2026):
 JamBase is live (November 29, 2026) on JamBase's **14-day trial**, which ends December 13, 2026 and stops at 1,000 calls with no card, so it can't cost anything. When it ends, the job's quota check fails, it makes no calls, and the page says the JamBase update failed. The owner asked to switch to the Developer plan without giving a card (November 29, 2026), but JamBase's pricing page says to "Add a card on file at checkout" for Developer (the card covers usage above the free 1,000), so it wasn't switched. **Open question for the owner:** add a card himself before December 13 (the code still stops at 600 calls a month), or let JamBase lapse; the venue calendar links and hand-entered shows keep working either way. The account's MCP page only connects AI assistants to JamBase and isn't a plan the dashboard can use. Next after that: new restaurants on the Eastside.
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
+
+**Removed:** The owner removed the **Album releases** section on November 29, 2026; he tracks albums outside the dashboard. `fetchers/albums.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json` and `data/album_artist_ids.json`, the page section and the daily step were deleted; the working code is in git history at commit `a6cb8bb` if it comes back. `fetchers/musicbrainz.py` stays: `jambase.py` uses it to resolve the live-artist list. Section 1 below is kept for reference.
 
 **Removed:** The owner removed the S&P 500 tile on November 28, 2026. Its code (two TradingView widgets for SPY) is in git history at commit `99c03ee` if it comes back. Findings worth keeping: the S&P 500 index itself is not offered in TradingView's free widgets (only US stock exchanges such as NYSE Arca, so SPY stood in for it), TradingView's newer web-component widgets need an account to copy the embed code, and FRED's S&P 500 series may not be republished without S&P's permission.
 
@@ -44,7 +46,7 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 
 0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
 
-1. **Album release dates** for artists and albums the owner follows
+1. ~~**Album release dates**~~ (removed November 29, 2026; the owner tracks albums elsewhere)
 2. **Date night restaurant of the week**: one pick per week
 3. **New restaurants on the Eastside of LA**
 4. **Comedy and wrestling in LA**: upcoming comedy at six venues the owner chose, plus one weekly show, with comedians he follows highlighted, and announced Game Changer Wrestling shows in Los Angeles
@@ -64,7 +66,7 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 - If a fetch fails, keep the previous data and record the error. The page shows the last good data with its age, so one broken source never blanks the dashboard.
 - Run fetchers on a schedule, at a rate that fits the data:
   - Weather and sports: hourly
-  - Album releases, comedy, live music, wrestling, films, and the English word of the day: daily
+  - Comedy, live music, wrestling, films, and the English word of the day: daily (album releases were removed November 29, 2026)
   - New restaurants: daily (the plan said weekly, but Eater LA's feed holds only about four days of stories)
   - Date night: picks once a week (Monday), from a step in the daily workflow that keeps the week's picks on later runs
 - Do not fetch on page load.
@@ -215,7 +217,9 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 
 ## Data sources by section
 
-### 1. Album release dates
+### 1. Album release dates (removed November 29, 2026)
+
+**Removed at the owner's request; kept for reference.** The live-artist list described here (`config/live-artists.json`) is still in use for Live music.
 
 **Tracked artists: two hand-edited files in the repo.** The owner wants album releases and live shows kept separate, so there are two lists that he edits himself:
 

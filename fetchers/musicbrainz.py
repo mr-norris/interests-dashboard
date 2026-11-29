@@ -1,4 +1,7 @@
-"""MusicBrainz helpers shared by the album releases fetcher (and later the live-shows fetcher).
+"""MusicBrainz helpers for jambase.py: resolving the live-artist list to MusicBrainz IDs.
+
+The album releases section that also used them was removed on November 29, 2026 (the owner tracks
+albums elsewhere); its code is in git history at commit a6cb8bb.
 
 - API root https://musicbrainz.org/ws/2/, JSON via fmt=json, no key.
 - Hard limit of one request per second per IP: every call goes through throttle().
@@ -100,18 +103,3 @@ def resolve_artist(name: str, hint: str | None = None) -> dict:
 def artist_by_id(mbid: str) -> dict:
     a = mb_get(f"artist/{mbid}", {})
     return {"status": "resolved", "mbid": a["id"], "mb_name": a["name"], "description": describe(a)}
-
-
-def release_groups_since(mbid: str, since: str) -> list[dict]:
-    """Release groups credited to the artist (alone or with others) whose first release date is on or after `since`."""
-    out, offset = [], 0
-    while True:
-        d = mb_get("release-group/", {
-            "query": f"arid:{mbid} AND firstreleasedate:[{since} TO 2100-12-31]",
-            "limit": 100, "offset": offset,
-        })
-        groups = d.get("release-groups", [])
-        out.extend(groups)
-        offset += len(groups)
-        if not groups or offset >= d.get("count", 0) or offset >= 500:
-            return out

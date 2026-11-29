@@ -16,7 +16,6 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
-| Album releases | `albums.py` (MusicBrainz; manual additions) | `config/album-artists.json`, `config/manual-releases.json` | Daily |
 | Comedy (links to venue calendars) | `comedy.py` (no outside calls) | `config/comedy-venues.json` | Daily |
 | New restaurants (Eastside highlighted) | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Date night (three Eastside picks a week) | `date_night.py` (no outside calls) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
@@ -47,7 +46,7 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy art restaurants date_night jambase live_music albums eventbrite_shows; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy art restaurants date_night jambase live_music eventbrite_shows; do python3 $f.py; done && cd ..
 ```
 
 ```bash
@@ -68,4 +67,4 @@ GitHub turns off scheduled workflows in a public repo after 60 days with no acti
 
 ## Credits
 
-Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN. Release data from MusicBrainz. Restaurant headlines from Eater LA. Concert data by [JamBase](https://www.jambase.com). Small-venue and wrestling listings from each organizer's Eventbrite page.
+Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN. Restaurant headlines from Eater LA. Concert data by [JamBase](https://www.jambase.com). Small-venue and wrestling listings from each organizer's Eventbrite page.

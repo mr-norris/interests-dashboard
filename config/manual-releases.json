@@ -1,4 +1,0 @@
-{
-  "_help": "Albums announced but not yet in MusicBrainz. These take priority over MusicBrainz data; the daily job notes when MusicBrainz has caught up so you can remove the entry. Required: artist, title, date (YYYY, YYYY-MM or YYYY-MM-DD). Optional: type (e.g. \"Studio album\", \"Live album\", \"EP\", \"Mixtape\"), link (https only), note. Example: { \"artist\": \"Freddie Gibbs\", \"title\": \"Example Album\", \"date\": \"2027-02-14\", \"type\": \"Studio album\", \"link\": \"https://example.com\" }",
-  "releases": []
-}

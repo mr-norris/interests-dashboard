@@ -11,7 +11,6 @@ Muse watches Instagram for the dashboard's owner and adds what it finds to this 
 | **JamBase** (daily) | Every LA County show by the artists in `config/live-artists.json` (except entries marked `title_only`), up to six months ahead, and the next two weeks at every venue in `config/music-venues.json` that JamBase lists | `data/jambase.json` (`events`); venue and artist IDs in `data/jambase_ids.json` |
 | **Eventbrite** (each publish) | Comedy and music at Nico's (Baby Battista @ Nico's) and Club Tee Gee's Peacock comedy show; Game Changer Wrestling's Los Angeles shows | The published site's `data/eventbrite_shows.json` (it is never committed to the repo) |
 | **Eater LA feed** (daily) | Restaurant openings, Eastside reviews, guides | `data/restaurants.json` |
-| **MusicBrainz** (daily) | Album releases by the artists in `config/album-artists.json` | `data/albums.json` |
 
 `config/instagram-watchlist.json` marks each account with `muse`: **`watch`** (Muse's job), **`skip`** (already covered, or nowhere on the dashboard to put it) or **`hold`** (not used yet). `covered_by` says which source covers it.
 
@@ -27,7 +26,6 @@ Muse watches Instagram for the dashboard's owner and adds what it finds to this 
    { "title": "Opening: Example show", "gallery": "Example Gallery", "date": "2027-01-09", "time": "18:00", "ends": "2027-02-20", "kind": "opening", "link": "https://example.com/show", "note": "Free; checked on the gallery's site 2026-12-01." }
    ```
 
-5. **New-album announcements** by artists in `config/album-artists.json` that MusicBrainz doesn't have yet (check `data/albums.json`): add them to `config/manual-releases.json`. Remove an entry once MusicBrainz has it; the daily job says so in its log.
 
 Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, Permanent Records Roadhouse, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA), Nico's and Peacock (Eventbrite), and Game Changer Wrestling (Eventbrite). Comedy clubs are also not Muse's job: the comedy section is links only, so comedy shows have nowhere to go unless they're at Nico's or Club Tee Gee, which Eventbrite covers. Restaurant and event accounts are on hold until the owner decides what they're for.
 
@@ -46,7 +44,7 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, Per
    - `link` must start with `https://`. Prefer the ticket or venue page over an Instagram post.
 3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". The owner merges it, and the next daily run puts the shows on the page. The job checks the file's format and keeps the last good data if an entry is malformed.
 
-Don't edit other files. The dashboard reads only `config/music-shows.json`, `config/galleries.json` and `config/manual-releases.json` from Muse's work.
+Don't edit other files. The dashboard reads only `config/music-shows.json` and `config/galleries.json` from Muse's work. (Album releases were removed from the dashboard on 2026-11-29; the owner tracks them elsewhere.)
 
 ## Sources not to use automatically
 

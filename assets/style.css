@@ -181,10 +181,6 @@ details.schedule li.next { font-weight: 600; }
 
 /* Album releases: upcoming and recent side by side, one column when narrow. */
 /* One column: Upcoming on top, then the recent window. */
-.albums { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }
-.albums h3 {
-  margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
-}
 .rel-list { list-style: none; margin: 0; padding: 0; }
 .rel-list > li {
   display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 2px 12px; padding: 7px 0;
@@ -208,8 +204,6 @@ details.schedule li.next { font-weight: 600; }
 .rel-group ul { list-style: none; margin: 6px 0 0; padding: 0 0 0 10px; border-left: 2px solid var(--line); font-size: 0.8125rem; }
 .rel-group ul li { padding: 2px 0; display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 8px; }
 .rel-group ul a { color: inherit; }
-.albums details.schedule { margin-top: 8px; }
-.albums details.schedule .rel-list { padding: 0 12px 6px; }
 /* Date night (left) and New restaurants (right) side by side above Sports; one column when narrow. */
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 40px; align-items: start; }
 .split > .section { min-width: 0; }

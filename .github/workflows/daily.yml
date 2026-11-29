@@ -1,6 +1,6 @@
 name: Daily fetch
 
-# Word of the day, comedy, art, new restaurants, date night, JamBase, live music and album releases (and later wrestling and films).
+# Word of the day, comedy, art, new restaurants, date night, JamBase and live music (and later wrestling and films).
 # 08:23 UTC is just after midnight in Los Angeles. Odd minute because top-of-the-hour
 # runs are often delayed or skipped.
 on:
@@ -75,13 +75,6 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python live_music.py
-
-      # MusicBrainz allows one request per second, so this takes a minute or more.
-      - name: Album releases (MusicBrainz)
-        continue-on-error: true
-        timeout-minutes: 20
-        working-directory: fetchers
-        run: python albums.py
 
       - name: Commit data
         run: |
