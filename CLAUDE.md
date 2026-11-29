@@ -13,10 +13,6 @@ Built so far (November 28, 2026):
 - Scaffold: page shell (`index.html`, `assets/`), shared fetch helper (`fetchers/common.py`), Pages deploy workflow, hourly fetch workflow.
 - **Los Angeles weather tile**, end to end (`fetchers/weather.py`, `config/weather.json`, `data/weather.json`).
 - **Sports section**, moved from view-time ESPN calls to the hourly fetch (`fetchers/sports.py`, `config/teams.json`, `data/sports.json`). See "Sports section" below.
-- **Marine zone PZZ655**, fetched once for both marine tiles (`fetchers/marine_zone.py`, `data/marine_zone.json`).
-- **Sailing conditions in San Pedro**, end to end (`fetchers/sailing.py`, `data/sailing.json`).
-- **Surfing conditions at County Line**, end to end (`fetchers/surfing.py`, `data/surfing.json`).
-- Stations, points, and thresholds for both marine tiles live in `config/marine.json`. Shared NOAA parsing is in `fetchers/noaa.py`.
 - **Word of the day**, end to end (`fetchers/word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, `data/word_of_day.json`), run by the daily workflow (`.github/workflows/daily.yml`). See "Word of the day" below for the source change.
 
 - **S&P 500 tile**, using TradingView widgets for SPY (code in `assets/app.js`, no fetcher). See "S&P 500" below for what was checked and the gaps.
@@ -25,25 +21,19 @@ Built so far (November 28, 2026):
 
 Next: live music by tracked artist (reuses `fetchers/musicbrainz.py`; separate `config/live-artists.json`).
 
-**Station checks, November 28, 2026** (see the marine tile sections for details):
-
-- Angels Gate (AGXC1 / CO-OPS 9410647) is listed but has reported nothing since November 19, 2026. All the Port of LA and Long Beach harbor stations (PFXC1, PRJC1, PSXC1, PFDC1) stopped at the same time, so it looks like a harbor-wide outage. The sailing tile shows a dash with "offline since" until it returns. No other nearby station has wind; Santa Monica (ICAC1) does but is 25 miles away, so it was not substituted.
-- Buoy 46217 (Anacapa Passage) is no longer active at NDBC. The surf tile uses **46268, Topanga Nearshore** (CDIP 103, 34.022, -118.578) in its place, alongside 46025, which works.
-- Confirmed: 46222 and 46253 (San Pedro), 46025, tide stations 9410660 (Los Angeles) and 9410840 (Santa Monica), the PZZ655 forecast text and alerts, and Open-Meteo Marine data at the County Line point (it snaps to 34.042, -118.958).
+**Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
 ## Page layout
 
-**Top of the page: five compact tiles**
+**Top of the page: three compact tiles** (sailing and surfing were removed; see Status)
 
 - **Los Angeles weather**: current conditions, expandable to a seven-day forecast
 - **S&P 500**: a small chart or status area
 - **Word of the day**: one English word and one Mexican Spanish word
-- **Sailing conditions in San Pedro**
-- **Surfing conditions at County Line**
 
 These are glanceable. Each shows a handful of numbers or words and, where it applies, the time of the reading. Put the weather tile first. The order of the rest is a default the owner can change.
 
-Five tiles is a lot for the top of a phone screen. Lay them out as a compact grid that wraps (for example two across on a phone and five across on a desktop), keep each tile to a few lines, and put detail behind an expand control, so the six sections below are still reachable without long scrolling.
+Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`, so three tiles are a third each); on a phone, weather and word of the day sit two across and the S&P 500 tile takes the full width. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
 **Below: the sports section, then the six sections**
 
@@ -68,7 +58,7 @@ Five tiles is a lot for the top of a phone screen. Lay them out as a compact gri
 - One fetcher module per source, each writing the same normalized shape (for example `data/<source>.json`) with a `fetched_at` timestamp.
 - If a fetch fails, keep the previous data and record the error. The page shows the last good data with its age, so one broken source never blanks the dashboard.
 - Run fetchers on a schedule, at a rate that fits the data:
-  - Weather, sailing, and surfing conditions: hourly
+  - Weather and sports: hourly
   - Album releases, comedy, live music, wrestling, films, and the English word of the day: daily
   - S&P 500: no scheduled fetch, because the embedded widget supplies its own data
   - Restaurant sections: weekly
@@ -118,24 +108,9 @@ The owner will host the dashboard on GitHub Pages for now and set it as his brow
 
 ## Top-of-page tiles
 
-The weather, sailing, and surfing tiles use free public weather data. No scraping is needed. The S&P 500 and word of the day tiles have their own subsections at the end of this part.
+The weather tile uses free public weather data. The S&P 500 and word of the day tiles have their own subsections below.
 
-**Shared rules for the sailing and surfing tiles**
-
-The Los Angeles weather tile has its own rules in its subsection below.
-
-- Show raw numbers, not a verdict. Never label conditions "good" or "bad" unless the owner has given thresholds for that tile.
-- **Sailing: measurements only.** The owner is new to sailing and wants to read the numbers and judge for himself. Do not add a rating, a color-coded verdict, or advice to the sailing tile. An active National Weather Service alert is an official warning, not a verdict, so still show it prominently.
-- **Surfing: measurements only.** The owner chose the same approach for County Line. Show swell height, period, and direction, plus wind and tide, with no rating or "worth the drive" verdict.
-- Optional idea, not approved: show the standard Beaufort description next to the wind speed (for example "12 kn, moderate breeze") as a plain reference label. Ask the owner before adding it.
-- Show the observation time on each tile. Conditions go stale quickly, so flag any reading older than three hours.
-- Units: wind in knots, wave and swell height in feet, period in seconds, direction as a compass point. NOAA data files are metric and in UTC, so convert both.
-- Buoys and stations go offline for maintenance. Treat missing values as normal and show a dash, not an error.
-- The National Weather Service API (`api.weather.gov`) requires a descriptive `User-Agent` header.
-- One NWS marine zone covers both marine locations: **PZZ655**, "Inner waters from Point Mugu to San Mateo Point". Fetch it once and use it for the sailing and surfing tiles.
-  - Zone forecast text: `https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pz/pzz655.txt`
-  - Active alerts such as Small Craft Advisories: `https://api.weather.gov/alerts/active?zone=PZZ655`
-  - The forecast is free text with sub-areas (it names the San Pedro Channel separately). Show the current period's text as is. Do not try to parse numbers out of it.
+The National Weather Service API (`api.weather.gov`) requires a descriptive `User-Agent` header.
 
 ### Los Angeles weather
 
@@ -153,7 +128,7 @@ A general weather tile for Los Angeles, first in the top row.
 
 | Data | Source | Notes |
 |---|---|---|
-| Current conditions and seven-day forecast | Open-Meteo forecast API | Already used for wind in the marine tiles, so one more request to the same service. Free for non-commercial use, no key. Request current temperature, weather code, and wind, plus daily high, low, weather code, and precipitation probability for seven days. Confirm the parameter names in its docs. |
+| Current conditions and seven-day forecast | Open-Meteo forecast API | Free for non-commercial use, no key. Request current temperature, weather code, and wind, plus daily high, low, weather code, and precipitation probability for seven days. Confirm the parameter names in its docs. |
 | Weather alerts | National Weather Service, `https://api.weather.gov/alerts/active` filtered to the Los Angeles point or zone | Heat advisories, wind warnings, red flag warnings, flood watches. Show an active alert on the collapsed tile so it is never hidden. |
 
 - A second option for the forecast is the National Weather Service forecast API, which is public domain and gives plain-language text for each period. Use it if Open-Meteo's terms or reliability become a problem.
@@ -163,50 +138,14 @@ A general weather tile for Los Angeles, first in the top row.
 
 - **Location:** use a fixed public point for Downtown Los Angeles (about `34.05, -118.24`), kept in config. Never use the owner's home location for this tile, because the site is public.
 - Los Angeles weather varies a lot between the coast, the basin, and the valleys. Label the tile "Downtown LA" so the reading is not mistaken for the whole city.
-- **Units:** Fahrenheit, and miles per hour for wind. This differs from the marine tiles, which use knots.
-- **Refresh:** hourly, with the other conditions tiles. "Current" therefore means the last hourly reading, which can be more than an hour old when a scheduled run is late. Show the reading time, and flag it when it is older than three hours.
+- **Units:** Fahrenheit, and miles per hour for wind.
+- **Refresh:** hourly. "Current" therefore means the last hourly reading, which can be more than an hour old when a scheduled run is late. Show the reading time, and flag it when it is older than three hours.
 - Convert times to Los Angeles local time, including the day boundaries in the seven-day list.
-- Credit Open-Meteo on the page, as the surf tile already requires.
+- Credit Open-Meteo on the page (CC BY 4.0).
 
-### Sailing conditions in San Pedro
+### Sailing and surfing (removed)
 
-Show: wind speed, gusts, and direction now; wind forecast for the rest of the day; wave height; next high and low tide; any active marine alert.
-
-| Data | Source | Notes |
-|---|---|---|
-| Wind now | NOAA station **AGXC1**, Angels Gate (CO-OPS station `9410647`) | At the harbor entrance. Wind speed, gusts, direction, pressure, air temperature. Available from NDBC (`https://www.ndbc.noaa.gov/data/realtime2/AGXC1.txt`) or the CO-OPS API (`https://tidesandcurrents.noaa.gov/api/`). |
-| Waves now | NDBC buoy **46222**, San Pedro (CDIP 092) | Wave height, period, direction, water temperature. `https://www.ndbc.noaa.gov/data/realtime2/46222.txt`. Buoy 46253 (San Pedro South) is a backup. |
-| Wind forecast | Open-Meteo forecast API, hourly wind speed, gusts, direction | Free for non-commercial use, no key. Request knots. Confirm the parameter names in its docs. |
-| Tides | NOAA CO-OPS tide predictions, Los Angeles station `9410660` | Confirmed November 28, 2026. Predictions can be fetched for a week at a time. |
-| Forecast text and alerts | NWS zone PZZ655 | See shared rules. |
-
-### Surfing conditions at County Line
-
-County Line is the beach break at the Los Angeles and Ventura county line on Pacific Coast Highway, at about `34.0517, -118.9600`.
-
-Show: swell height, period, and direction; local wind speed and direction; next high and low tide; sunrise and sunset; water temperature if available.
-
-| Data | Source | Notes |
-|---|---|---|
-| Swell forecast | Open-Meteo Marine API, `https://marine-api.open-meteo.com/v1/marine` | Free for non-commercial use, no key. Hourly `swell_wave_height`, `swell_wave_period`, `swell_wave_direction`, plus `wave_height` and `wind_wave_height`. Points on the coast can return nulls, so use a point just offshore of the break and confirm it returns data. Credit Open-Meteo on the page (CC BY 4.0). |
-| Swell observed | NDBC buoys **46268** Topanga Nearshore (CDIP 103) and **46025** Santa Monica Basin | 46217 (Anacapa Passage) was the first choice but is no longer active (checked November 28, 2026); 46268 replaced it. Each is roughly 20 to 30 miles from the break. Use as a reality check on the forecast. |
-| Wind | Open-Meteo forecast API at the break's coordinates | Wind direction matters as much as speed for surf. Show both. |
-| Tides | NOAA CO-OPS tide predictions, Santa Monica station `9410840` | Confirmed November 28, 2026. |
-| Sunrise and sunset | Open-Meteo daily values | |
-| Forecast text and alerts | NWS zone PZZ655 | See shared rules. |
-
-**How the tiles are built (November 28, 2026)**
-
-- Sailing, collapsed: wind now from Angels Gate (a dash and "offline since" when the station is down), waves from buoy 46222 (46253 if 46222 has no recent reading), the next tide, the reading time, and any active PZZ655 alert. Expanded: the station wind, the Open-Meteo wind forecast for the rest of the day, buoy detail with water temperature, the next four tides, and the zone forecast's headlines and current period as written.
-- Surfing, collapsed: this hour's forecast swell (height, period, direction) and wind at the break, the next tide, water temperature, and any alert. Expanded: today and the next two days at 7 AM, 10 AM, 1 PM and 4 PM, with sunrise, sunset and that day's tides, then the two buoys and the zone forecast.
-- A reading older than `stale_after_hours` (3) gets an age flag. One older than `offline_after_hours` (24) is treated as a station outage and shown as a dash. Both are in `config/marine.json`.
-- Wind is written direction first ("SW 8 kn, gusts 12") so the direction isn't read as belonging to the gusts.
-
-Limits to be upfront about on the tile:
-
-- Offshore swell height is not the same as wave height at the break. Label the number "swell", not "surf height".
-- Surfline has no official public API. Its undocumented endpoints and scraping services are off limits. A static link to County Line's Surfline page is fine.
-- One surf guide lists the spot's best conditions as a west swell with offshore wind from the north-northeast. Treat that as background for a later rating feature, not as a rule to code now.
+The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
 ### S&P 500
 
@@ -233,7 +172,7 @@ The owner wants a chart or small area near the top showing the status of the S&P
 - The Symbol Overview widget was tried and dropped: at tile width it truncates, and its change figure covers the chart's date range (the month), not the day.
 - Loading: after the window `load` event and an idle callback, into a box with reserved height (190 px). If either embed's script fails, or two iframes haven't appeared within 12 seconds, the box is replaced by a plain "SPY on TradingView" link.
 - The widget theme follows `prefers-color-scheme` at load. The iframes get `color-scheme: light` so the browser doesn't paint an opaque white box behind them in dark mode.
-- On screens under 1000 px wide the tile spans the full row so the quote is readable; the tile grid uses dense packing so the word tile moves up beside the weather.
+- On a desktop the three tiles share the row evenly, which gives the quote widget about 390 px; at a fifth of the row (the original five-tile layout) it truncated the fund name and squeezed the numbers. On screens under 1000 px wide the tile spans the full row; dense packing moves the word tile up beside the weather. The widget box is 178 px (quote 78, chart 100).
 - **Gaps against "Either way" below**, because the data is inside TradingView's cross-origin frames and can't be restyled: the dollar change has no "+" sign (the percent does), there is no arrow (direction is shown by sign and color), and there is no "as of" time (the widget shows its own delayed-data marker, and the tile says "delayed"). Option B would close these gaps if they matter.
 
 **Either way**
@@ -345,7 +284,7 @@ Collaborations matter for this list. Freddie Gibbs, The Alchemist, and Madlib of
 
 Several of these artists put out far more archival and live material than new studio albums, so the section needs a rule.
 
-- **Confirmed by the owner:** include live albums and archival sets in the album list. Label each release by type so a new studio album still stands out.
+- **Confirmed by the owner:** include live albums and archival sets in the album list. On November 28, 2026 the owner said they don't want each release labeled by type, so the page shows no type labels (the data file still records the type).
 - The remaining points are defaults the owner has seen but not explicitly confirmed:
 - Include albums and EPs with MusicBrainz status "Official". Leave out singles, bootlegs, and promotional releases.
 - Include compilations, labeled by type.
@@ -363,11 +302,11 @@ Several of these artists put out far more archival and live material than new st
 
 - `config/album-artists.json` holds the 33 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (60) is at the top of the file.
 - **Resolving names without guessing** (`fetchers/musicbrainz.py`): an artist search, then only exact name matches (compared on letters and digits, so "El‐P" matches "El-P"). One match resolves. With several, the entry's `hint` must leave exactly one; hint words are matched against MusicBrainz's description, type, country, area and life-span years. Otherwise the name is reported and not tracked. Hints were taken from the owner's notes above: The Alchemist ("hip hop producer"), Natural Child ("Nashville"), Prince ("2016"), Harvey Sutherland ("Australia"), Boris ("Japanese"). Results are cached in `data/album_artist_ids.json`; only unresolved names are retried.
-- **Not yet matched (first run):** Danny Brown (a US rapper, a US R&B singer, a band member and an engineer share the name), Juicy J (the rapper and a "4/22 Compilation Alias"), DJ Paul (the Three 6 Mafia DJ and three others). Each needs a `hint` or `mbid` from the owner. The page lists them under the section.
+- The first run left Danny Brown, Juicy J and DJ Paul unmatched (several artists share each name). The owner confirmed Danny Brown and Juicy J are the rappers and DJ Paul is from Three 6 Mafia, so they got the hints "rapper", "rapper" and "Three 6 Mafia", and all 33 now resolve. Any future unmatched names are listed under the section on the page.
 - **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − 60 days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.
-- **Kept:** primary type Album or EP; at least one release with status Official (drops bootleg-only, promo-only, withdrawn and cancelled groups); secondary types labeled ("Live album", "Compilation", "Mixtape", "Live compilation"…), and Interview, Audiobook, Audio drama, Spokenword and Field recording dropped. Studio albums (no secondary type) are highlighted on the page.
+- **Kept:** primary type Album or EP; at least one release with status Official (drops bootleg-only, promo-only, withdrawn and cancelled groups); Interview, Audiobook, Audio drama, Spokenword and Field recording dropped. The data records a type label ("Live album", "Mixtape"…) but the page doesn't show it, at the owner's request.
 - **Manual entries** in `config/manual-releases.json` win over MusicBrainz. When MusicBrainz has the same title by the same artist, the job says so, so the entry can be removed.
-- **Page:** two lists, Upcoming and Last 60 days. An artist with four or more non-studio releases in a list (Grateful Dead's archival series, for example) collapses into one expandable row, so studio albums stay visible without dropping any releases.
+- **Page:** two lists, Upcoming and Last 60 days. An artist with four or more non-studio releases in a list (Grateful Dead's archival series, for example) collapses into one expandable row with its date range, so it doesn't crowd out everything else.
 - **Run time:** the first run took about five minutes because MusicBrainz was slow to answer; later runs skip name resolution. The daily workflow gives the step 20 minutes.
 
 **Use MusicBrainz as the primary source.**
@@ -743,15 +682,13 @@ The owner answered the main questions on November 28, 2026. These are open. New 
 
 These were chosen to keep things moving. Each is easy to change, so build them as config settings and mention them to the owner when the relevant section is first shown.
 
-- **Surf tile:** shows today plus the next two days.
 - **Album releases:** no singles, no plain reissues, and a look-back of 60 days.
 - **Festivals:** small one-day local festivals are excluded along with the big ones.
 - **Justine's Wine Bar:** starts as a link card with hand-entered nights, because no music schedule was found.
 - **Comedy:** no general "other LA comedy" list.
 - **Stack:** plain HTML, CSS, and JavaScript for the page, with Python fetch scripts. Confirmed by the owner on November 28, 2026.
-- **Beaufort wind labels:** off.
 - **Films:** upcoming releases plus the last 60 days, US release dates, director credits only, no posters.
-- **Top tiles:** order is weather, S&P 500, word of the day, sailing, surfing.
+- **Top tiles:** order is weather, S&P 500, word of the day.
 - **Album releases:** mixtapes are included and labeled.
 - **Word of the day:** vulgar Mexican Spanish words are included but marked, with a switch to turn them off.
 

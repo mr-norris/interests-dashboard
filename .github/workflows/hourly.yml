@@ -1,6 +1,6 @@
 name: Hourly fetch
 
-# Weather, marine zone, sailing and surfing conditions, plus sports schedules.
+# Los Angeles weather and sports schedules.
 # Scheduled at an odd minute because top-of-the-hour runs are often delayed or skipped.
 on:
   schedule:
@@ -34,18 +34,6 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python weather.py
-      - name: Marine zone PZZ655 (shared by sailing and surfing)
-        continue-on-error: true
-        working-directory: fetchers
-        run: python marine_zone.py
-      - name: San Pedro sailing
-        continue-on-error: true
-        working-directory: fetchers
-        run: python sailing.py
-      - name: County Line surfing
-        continue-on-error: true
-        working-directory: fetchers
-        run: python surfing.py
       - name: Sports schedules
         continue-on-error: true
         working-directory: fetchers

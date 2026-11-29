@@ -15,9 +15,6 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 |---|---|---|---|
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
-| Marine zone forecast and alerts (shared) | `marine_zone.py` (NWS, zone PZZ655) | `config/marine.json` | Hourly |
-| San Pedro sailing tile | `sailing.py` (NDBC, Open-Meteo, CO-OPS tides) | `config/marine.json` | Hourly |
-| County Line surf tile | `surfing.py` (Open-Meteo Marine, NDBC, CO-OPS tides) | `config/marine.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
 | S&P 500 tile (SPY ETF) | none: TradingView widgets load in the browser | `assets/app.js` (`SPX`) | Live, delayed |
 | Album releases | `albums.py` (MusicBrainz; manual additions) | `config/album-artists.json`, `config/manual-releases.json` | Daily |
@@ -25,7 +22,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather marine_zone sailing surfing sports word_of_day albums; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day albums; do python3 $f.py; done && cd ..
 ```
 
 ```bash
@@ -44,4 +41,4 @@ GitHub turns off scheduled workflows in a public repo after 60 days with no acti
 
 ## Credits
 
-Weather and marine forecasts by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts and the marine zone forecast from the National Weather Service. Buoy observations from NOAA NDBC; tide predictions from NOAA CO-OPS. English word of the day from Wiktionary (CC BY-SA 4.0). SPY quote and chart by TradingView. Schedules from ESPN. Release data from MusicBrainz.
+Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). SPY quote and chart by TradingView. Schedules from ESPN. Release data from MusicBrainz.

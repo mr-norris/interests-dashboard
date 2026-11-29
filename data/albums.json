@@ -1,7 +1,7 @@
 {
  "source": "albums",
- "fetched_at": "2026-11-29T01:32:20+00:00",
- "last_attempt_at": "2026-11-29T01:32:20+00:00",
+ "fetched_at": "2026-11-29T01:38:54+00:00",
+ "last_attempt_at": "2026-11-29T01:38:54+00:00",
  "error": null,
  "data": {
   "lookback_days": 60,
@@ -411,39 +411,8 @@
     "source": "musicbrainz"
    }
   ],
-  "tracked_count": 31,
-  "needs_attention": [
-   {
-    "name": "Danny Brown",
-    "status": "ambiguous",
-    "candidates": [
-     "Danny Brown (US rapper, Person, US) 960afc67-9c21-46dd-9c7f-ff2b509e3150",
-     "Danny Brown (US R&B singer, Person, Los Angeles) 5386edcb-2038-4ed2-ae39-8d8c2a6af175",
-     "Danny Brown (Mega City Four member, Person) dad820ff-863b-4665-b303-659a5ec2812d",
-     "Danny Brown (engineer, Person, Dallas) 485aafec-d2b9-4eae-9ebe-97e90928a59a",
-     "Danny Brown (UK singer, Person, GB) a3a438eb-31d9-47e5-bd6b-f17accb68b56"
-    ]
-   },
-   {
-    "name": "Juicy J",
-    "status": "ambiguous",
-    "candidates": [
-     "Juicy J (US rapper, Person, US) c45d161f-83ce-4464-ba41-44202e6916d9",
-     "juicy j (4/22 Compilation Alias) 9b7d2516-acd9-41d8-a11f-343a373db21e"
-    ]
-   },
-   {
-    "name": "DJ Paul",
-    "status": "ambiguous",
-    "candidates": [
-     "DJ Paul (US rap & Three 6 Mafia DJ, Person, US) 43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
-     "DJ Paul (Pablo De Mattei, from Buenos Aires, Person, AR) 890cbd39-9c9c-4f5b-a2c9-4af5679c9526",
-     "DJ Paul (Paul Santoni; house / deep house / garage house, Person) 2d7ae14b-df6c-4aee-9224-2fc6abd03446",
-     "DJ Paul (South African DJ Paul Almeida, Person) 64eb2c9f-647d-418b-8cab-48870f0b4bf0",
-     "DJ Paul (Romanian hip hop DJ, Person, RO) c28219e0-2b0b-4969-b450-5ea8c5205c48"
-    ]
-   }
-  ],
+  "tracked_count": 34,
+  "needs_attention": [],
   "manual_in_musicbrainz": [],
   "errors": []
  }

@@ -63,7 +63,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 
 /* ---------- Tiles ---------- */
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
-@media (min-width: 1000px) { .tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .tiles { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
 @media (max-width: 999px) { .tile[open] { grid-column: 1 / -1; } }
 
 .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
@@ -105,7 +105,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .spx { display: flex; flex-direction: column; padding: 10px 12px 6px; gap: 2px; }
 .spx-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .tile-label-plain { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-.spx-widget { height: 190px; min-width: 0; }
+.spx-widget { height: 178px; min-width: 0; }
 /* The widget's own document is light-scheme; matching it keeps the browser from painting an opaque white box in dark mode. */
 .spx-widget iframe { display: block; color-scheme: light; }
 /* On narrow screens the quote needs the full row; dense packing pulls the next tile up beside the weather. */
@@ -131,22 +131,11 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .mx-text i { color: var(--muted); }
 .links { display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.8125rem; }
 
-/* Marine tiles: label/value lines, measurements only. */
-@media (min-width: 1000px) { .tile.wide[open] { grid-column: span 2; } }
-.kv { display: grid; grid-template-columns: 2.9rem minmax(0, 1fr); gap: 6px; font-size: 0.8125rem; font-variant-numeric: tabular-nums; align-items: baseline; }
-.kv .k { color: var(--muted); font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
-.kv .v { min-width: 0; }
-.kv .v .sub { display: block; font-size: 0.75rem; }
+/* Expanded tile detail blocks (word of the day). */
 .mx-block { display: flex; flex-direction: column; gap: 3px; padding-top: 10px; }
 .mx-block h4 {
   margin: 0; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted);
 }
-.mx-rows { list-style: none; margin: 0; padding: 0; font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
-.mx-rows li { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--line); }
-.mx-rows li:last-child { border-bottom: 0; }
-.mx-rows .t { color: var(--muted); }
-.mx-day { font-weight: 600; font-size: 0.8125rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding-top: 6px; }
-.mx-day .meta { font-weight: 400; }
 .mx-text { margin: 0; font-size: 0.8125rem; line-height: 1.45; }
 .mx-text b { font-weight: 600; }
 
@@ -224,9 +213,6 @@ details.schedule li.next { font-weight: 600; }
 .rel-title a:hover { text-decoration: underline; text-underline-offset: 2px; }
 .rel-artist { font-size: 0.875rem; }
 .rel-type { font-size: 0.75rem; color: var(--muted); }
-.rel-type.studio {
-  color: var(--accent); font-weight: 600;
-}
 .rel-group summary { cursor: pointer; list-style: none; }
 .rel-group summary::-webkit-details-marker { display: none; }
 .rel-group summary .rel-type::after { content: " · show"; }

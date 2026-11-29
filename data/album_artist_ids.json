@@ -162,16 +162,11 @@
    "description": "Sleaford Mods (English post‐punk duo, Group, GB) 09d8290b-6ada-422f-8ce3-19349fb1c15d",
    "checked": "2026-11-28"
   },
-  "Danny Brown||": {
-   "status": "ambiguous",
-   "candidates": [
-    "Danny Brown (US rapper, Person, US) 960afc67-9c21-46dd-9c7f-ff2b509e3150",
-    "Danny Brown (US R&B singer, Person, Los Angeles) 5386edcb-2038-4ed2-ae39-8d8c2a6af175",
-    "Danny Brown (Mega City Four member, Person) dad820ff-863b-4665-b303-659a5ec2812d",
-    "Danny Brown (engineer, Person, Dallas) 485aafec-d2b9-4eae-9ebe-97e90928a59a",
-    "Danny Brown (UK singer, Person, GB) a3a438eb-31d9-47e5-bd6b-f17accb68b56",
-    "Danny Brown (American bass player, played with Kevin Coyne, Person, US) e75adf86-3a72-4630-855c-486693f13c1c"
-   ],
+  "Danny Brown|rapper|": {
+   "status": "resolved",
+   "mbid": "960afc67-9c21-46dd-9c7f-ff2b509e3150",
+   "mb_name": "Danny Brown",
+   "description": "Danny Brown (US rapper, Person, US) 960afc67-9c21-46dd-9c7f-ff2b509e3150",
    "checked": "2026-11-28"
   },
   "El-P||": {
@@ -188,12 +183,11 @@
    "description": "Run the Jewels (Group, US) a80c5dc5-b12e-4667-9f5a-b568961f3839",
    "checked": "2026-11-28"
   },
-  "Juicy J||": {
-   "status": "ambiguous",
-   "candidates": [
-    "Juicy J (US rapper, Person, US) c45d161f-83ce-4464-ba41-44202e6916d9",
-    "juicy j (4/22 Compilation Alias) 9b7d2516-acd9-41d8-a11f-343a373db21e"
-   ],
+  "Juicy J|rapper|": {
+   "status": "resolved",
+   "mbid": "c45d161f-83ce-4464-ba41-44202e6916d9",
+   "mb_name": "Juicy J",
+   "description": "Juicy J (US rapper, Person, US) c45d161f-83ce-4464-ba41-44202e6916d9",
    "checked": "2026-11-28"
   },
   "Project Pat||": {
@@ -203,18 +197,11 @@
    "description": "Project Pat (US rapper, Person, US) 8b8985eb-f71f-4229-9f11-171a7aac98c1",
    "checked": "2026-11-28"
   },
-  "DJ Paul||": {
-   "status": "ambiguous",
-   "candidates": [
-    "DJ Paul (US rap & Three 6 Mafia DJ, Person, US) 43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
-    "DJ Paul (Pablo De Mattei, from Buenos Aires, Person, AR) 890cbd39-9c9c-4f5b-a2c9-4af5679c9526",
-    "DJ Paul (Paul Santoni; house / deep house / garage house, Person) 2d7ae14b-df6c-4aee-9224-2fc6abd03446",
-    "DJ Paul (South African DJ Paul Almeida, Person) 64eb2c9f-647d-418b-8cab-48870f0b4bf0",
-    "DJ Paul (Romanian hip hop DJ, Person, RO) c28219e0-2b0b-4969-b450-5ea8c5205c48",
-    "DJ Paul (house, song “Beadhead”, Person) 7da6fd05-0265-4d0b-9842-5598bb6824f5",
-    "DJ Paul (Hardcore / Gabber artist by 5th Gear, not Paul Elstak., Person) 467aea2c-567c-4b80-904b-4f4c04b328ab",
-    "DJ Paul (artist on song \"Egal\") 03047ee3-5c71-48ea-a502-b9a829788f5a"
-   ],
+  "DJ Paul|Three 6 Mafia|": {
+   "status": "resolved",
+   "mbid": "43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
+   "mb_name": "DJ Paul",
+   "description": "DJ Paul (US rap & Three 6 Mafia DJ, Person, US) 43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
    "checked": "2026-11-28"
   },
   "Moistboyz||": {
