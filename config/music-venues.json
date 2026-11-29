@@ -63,7 +63,8 @@
       "neighborhood": "Glassell Park",
       "address": "3505 Eagle Rock Blvd",
       "calendar_url": "https://www.solarcbrewing.com/new-events-1",
-      "ticketing": "Squarespace events page (improvised music most nights); its iCal export isn't turned on"
+      "ticketing": "Squarespace events page (improvised music most nights); its iCal export isn't turned on",
+      "pop_in": true
     },
     {
       "name": "Old Towne Pub",
