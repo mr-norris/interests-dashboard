@@ -224,7 +224,7 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 **Tracked artists: two hand-edited files in the repo.** The owner wants album releases and live shows kept separate, so there are two lists that he edits himself:
 
 - `config/album-artists.json` (example name): artists whose album releases he follows. Section 1 reads this.
-- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 52 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
+- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 54 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
 
 An artist can appear in one list or both. Never merge the lists or copy entries between them. The rules below apply to both files.
 
@@ -604,7 +604,7 @@ Upcoming shows by specific artists, at any venue in Greater Los Angeles.
 
 - **Artist list:** the live-shows file described in section 1 (for example `config/live-artists.json`), which is separate from the album list. Resolve its names to MusicBrainz IDs the same way and use the IDs to match artists across sources.
 
-**Starting live-shows list (52 entries, from the owner)**
+**Starting live-shows list (54 entries, from the owner)**
 
 The owner asked for the album list minus acts that no longer perform, plus four additions.
 
@@ -662,8 +662,10 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Wheeler Walker Jr. | Ben Hoffman's outlaw-country persona. Added for live shows by the owner on November 29, 2026. |
 | Gibby Haynes | The Butthole Surfers singer. Added for live shows by the owner on November 29, 2026. |
 | Dave Harrington | Half of Darkside with Nicolas Jaar. Added for live shows by the owner on November 29, 2026. MusicBrainz also has a modern classical composer by this name; the hint "Jaar" picks this one. |
+| Game Changer Wrestling | Added by the owner on November 29, 2026: announced Los Angeles County shows only, from GCW's Eventbrite page (see "Game Changer Wrestling in Your artists" above). |
+| Nu Genea | The Naples duo, formerly Nu Guinea (both names matched). Added by the owner on November 29, 2026. |
 
-That makes 52 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+That makes 54 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
 
 An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
