@@ -881,6 +881,203 @@
       "booking": "https://www.opentable.com/r/momed-atwater-village",
       "note": "Shared spreads with house-made sourdough pita, a full bar and a patio, in a long-running Atwater Village favorite.",
       "checked": "2026-11-28: own site shows current hours (dinner nightly) and a Thanksgiving 2026 to-go menu; spreads $19-24, mains up to about $40. Added at the owner's request."
+    },
+    {
+      "name": "A Tí",
+      "address": "1498 W Sunset Blvd #2",
+      "neighborhood": "Echo Park",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Modern Mexican",
+      "website": "https://www.atilosangeles.com",
+      "note": "A small, candlelit room in a quiet plaza off Sunset, with music low enough to talk over chef-driven plates.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site Thanksgiving 2026 notice; Resy guide Aug 2026; Infatuation Oct 2026"
+    },
+    {
+      "name": "Bacetti",
+      "address": "1509 Echo Park Ave",
+      "neighborhood": "Echo Park",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Roman-style Italian trattoria",
+      "website": "https://bacetti-la.com",
+      "note": "A handsome trattoria with handmade pasta, a deep Italian wine list and an aperitivo bar next door.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site (moved to bacetti-la.com) Aug 2026 menu; Resy guide Aug 2026"
+    },
+    {
+      "name": "Quarter Sheets Pizza Club",
+      "address": "1305 Portia St",
+      "neighborhood": "Echo Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Pizza and natural wine",
+      "website": "https://www.quartersheetspizza.com",
+      "note": "A cozy throwback pizza parlor with natural wine and famous cakes; book a table ahead.",
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation Oct 2026; Resy guide Aug 2026; own site full-service dine-in"
+    },
+    {
+      "name": "The Hummingbird",
+      "address": "1600 N Alvarado St",
+      "neighborhood": "Echo Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Peruvian-Nikkei ceviche",
+      "website": "https://thehummingbirdla.com",
+      "note": "Ricardo Zarate's lively little ceviche house, with live music and a counter view of the cooks.",
+      "checked": "2026-11-28 (neighborhood sweep): Yelp Sep 2026 and OpenTable Nov 2026 listings (weakest proof of this round); own site Tue-Sun hours"
+    },
+    {
+      "name": "El Compadre",
+      "address": "1449 W Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Classic Mexican",
+      "website": "https://elcompadrerestaurant.com",
+      "note": "Dark leather booths, flaming margaritas and mariachi for a festive old-school night.",
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation Oct 2026; OpenTable reviews Sep 2026; own site hours"
+    },
+    {
+      "name": "Tane Vegan Izakaya",
+      "address": "5805 York Blvd, Unit B",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Vegan Japanese izakaya",
+      "website": "https://www.tanevegan.com/locations/highland-park",
+      "note": "A small, buzzy room with an open sushi bar and creative plant-based rolls.",
+      "checked": "2026-11-28 (neighborhood sweep): Reviews Nov 2026; New on Resy LA Nov 2026 (opened about Jul 2025)"
+    },
+    {
+      "name": "Sōgo Roll Bar",
+      "address": "5535 York Blvd",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Japanese hand rolls",
+      "website": "https://sogorollbar.com",
+      "note": "Side-by-side bar seats to watch each hand roll get made, with sake flights and a relaxed patio.",
+      "checked": "2026-11-28 (neighborhood sweep): Time Out Jun 2026; jazz night Dec 2 2026 (opened Jun 2025 in the former Holcomb space)"
+    },
+    {
+      "name": "Kiez Küche & Beer Garden",
+      "address": "4939 York Blvd",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "German beer garden",
+      "website": "https://www.kiezla.com/",
+      "note": "A lively biergarten with a heated patio, for sharing schnitzel and steins on a playful night out.",
+      "checked": "2026-11-28 (neighborhood sweep): Time Out Sep 2026; own site hours. Most sources say Highland Park; one says Eagle Rock"
+    },
+    {
+      "name": "Cow Belly Modern Dining",
+      "address": "6101 York Blvd",
+      "neighborhood": "Highland Park",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Modern American comfort",
+      "website": "https://cow-belly.com/",
+      "note": "Velvet chairs, warm lighting and a patio for a cozy, dressed-up dinner.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site Christmas and New Year's Eve 2026 hours; reviews Nov 2026. Opening year not confirmed"
+    },
+    {
+      "name": "Botanica",
+      "address": "1620 Silver Lake Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Vegetable-forward Californian",
+      "website": "https://www.botanicarestaurant.com",
+      "note": "A bright, plant-filled room with a garden patio and natural wine, for an unhurried dinner.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site Nov 2026 dinner menu"
+    },
+    {
+      "name": "Night + Market Song",
+      "address": "3322 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Thai",
+      "website": "https://www.nightmarketsong.com",
+      "note": "Loud, fun and spicy, with a good natural-wine list, for a playful date.",
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation Silver Lake guide Oct 2026; own site hours"
+    },
+    {
+      "name": "Marco Polo",
+      "address": "4141 Santa Monica Blvd (Silver Lake Pool & Inn)",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Coastal Italian",
+      "website": "https://www.marcopolola.com",
+      "note": "Pasta and cocktails on a poolside terrace with umbrellas, like a small getaway.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site menus dated Oct 2026; holiday pop-up through Dec 27 2026"
+    },
+    {
+      "name": "Sonmari",
+      "address": "3503 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Korean-leaning sushi and hand rolls",
+      "booking": "https://www.opentable.com/r/sonmari-los-angeles",
+      "note": "A sleek sushi bar for sharing uni toast and hand rolls side by side at the counter.",
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation review Jul 2026 (opened about Dec 2025)"
+    },
+    {
+      "name": "Izakaya Osen",
+      "address": "2861 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Japanese izakaya",
+      "website": "https://www.izakayaosen.com",
+      "note": "A larger, more polished space with a patio for sake, sashimi and small hot plates.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site Nov 2026 promotion; moved to 2861 Sunset Jun 2026"
+    },
+    {
+      "name": "Greekman's",
+      "address": "2619 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Greek",
+      "website": "https://www.greekmansla.com",
+      "note": "A vine-covered patio and a small speakeasy-style bar, with shared Greek plates and grilled fish.",
+      "checked": "2026-11-28 (neighborhood sweep): Resy guide Aug 2026. Near the Echo Park line; Infatuation and Resy call it Silver Lake"
+    },
+    {
+      "name": "Seco",
+      "address": "3820 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Natural wine bar with dinner",
+      "note": "A small, lively wine bar at Sunset Junction with crudos and pastas; more fun night out than quiet talk.",
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation review Sep 2026; Resy guide Aug 2026. Booking link not confirmed"
+    },
+    {
+      "name": "Doto",
+      "address": "654 N Hoover St",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Japanese-Californian",
+      "website": "https://www.dotorestaurant.com",
+      "note": "Table service at night on a quiet hillside back patio, with sake, natural wine and shared plates.",
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation Silver Lake guide Oct 2026; Resy guide Aug 2026. On the East Hollywood line (east side of Hoover); opening year not confirmed"
+    },
+    {
+      "name": "Red Lion Tavern",
+      "address": "2366 Glendale Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "German tavern",
+      "website": "https://www.redliontavern.net",
+      "note": "A dark, wood-paneled beer hall with an upstairs patio and full German plates, for a casual, offbeat date.",
+      "checked": "2026-11-28 (neighborhood sweep): Own site updated Nov 2026. On the casual end"
     }
   ]
 }

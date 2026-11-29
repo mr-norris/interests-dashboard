@@ -1,7 +1,7 @@
 {
  "source": "date_night",
- "fetched_at": "2026-11-29T05:17:30+00:00",
- "last_attempt_at": "2026-11-29T05:17:30+00:00",
+ "fetched_at": "2026-11-29T07:00:05+00:00",
+ "last_attempt_at": "2026-11-29T07:00:05+00:00",
  "error": null,
  "data": {
   "week": "2026-11-23",
@@ -43,8 +43,8 @@
     "map": "https://www.google.com/maps/search/?api=1&query=Tsubaki%2C%201356%20Allison%20Ave%2C%20Los%20Angeles%2C%20CA"
    }
   ],
-  "pool_size": 77,
-  "left_this_cycle": 74,
+  "pool_size": 95,
+  "left_this_cycle": 92,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
