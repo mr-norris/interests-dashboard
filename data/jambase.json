@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-11-29T19:57:59+00:00",
- "last_attempt_at": "2026-11-29T19:57:59+00:00",
+ "fetched_at": "2026-11-29T20:34:10+00:00",
+ "last_attempt_at": "2026-11-29T20:34:10+00:00",
  "error": null,
  "data": {
   "events": [
@@ -66,6 +66,34 @@
      "jambase:13866083"
     ],
     "link": "https://www.jambase.com/show/thoughts-on-bowling-the-echo-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16020424",
+    "type": "Concert",
+    "title": "Kenny Garrett",
+    "start": "2026-11-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Kenny Garrett"
+    ],
+    "performer_ids": [
+     "jambase:236035"
+    ],
+    "headliner_ids": [
+     "jambase:236035"
+    ],
+    "link": "https://www.jambase.com/show/kenny-garrett-blue-note-los-angeles-20261129-2",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -158,6 +186,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:16020421",
+    "type": "Concert",
+    "title": "Kenny Garrett",
+    "start": "2026-11-29T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Kenny Garrett"
+    ],
+    "performer_ids": [
+     "jambase:236035"
+    ],
+    "headliner_ids": [
+     "jambase:236035"
+    ],
+    "link": "https://www.jambase.com/show/kenny-garrett-blue-note-los-angeles-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17003927",
     "type": "Concert",
     "title": "Alyssa Grace",
@@ -208,6 +264,34 @@
      "jambase:3962020"
     ],
     "link": "https://www.jambase.com/show/joseph-solomon-the-echo-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286823",
+    "type": "Concert",
+    "title": "BTTRFLY",
+    "start": "2026-11-30T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "BTTRFLY"
+    ],
+    "performer_ids": [
+     "jambase:9236336"
+    ],
+    "headliner_ids": [
+     "jambase:9236336"
+    ],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261130-2",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -272,6 +356,34 @@
      "jambase:43925"
     ],
     "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17285023",
+    "type": "Concert",
+    "title": "BTTRFLY",
+    "start": "2026-11-30T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "BTTRFLY"
+    ],
+    "performer_ids": [
+     "jambase:9236336"
+    ],
+    "headliner_ids": [
+     "jambase:9236336"
+    ],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261130",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -347,15 +459,45 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Rita Wilson"
+     "Rita Wilson",
+     "Tara Beier"
     ],
     "performer_ids": [
-     "jambase:287632"
+     "jambase:287632",
+     "jambase:13885437"
     ],
     "headliner_ids": [
      "jambase:287632"
     ],
     "link": "https://www.jambase.com/show/rita-wilson-the-troubadour-20261201",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286820",
+    "type": "Concert",
+    "title": "BTTRFLY",
+    "start": "2026-12-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "BTTRFLY"
+    ],
+    "performer_ids": [
+     "jambase:9236336"
+    ],
+    "headliner_ids": [
+     "jambase:9236336"
+    ],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261201-2",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -444,6 +586,34 @@
      "jambase:11887234"
     ],
     "link": "https://www.jambase.com/show/darla-hawn-club-tee-gee-20261201",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17285020",
+    "type": "Concert",
+    "title": "BTTRFLY",
+    "start": "2026-12-01T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "BTTRFLY"
+    ],
+    "performer_ids": [
+     "jambase:9236336"
+    ],
+    "headliner_ids": [
+     "jambase:9236336"
+    ],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261201",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -712,6 +882,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17021747",
+    "type": "Concert",
+    "title": "Inayah",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Inayah"
+    ],
+    "performer_ids": [
+     "jambase:8627143"
+    ],
+    "headliner_ids": [
+     "jambase:8627143"
+    ],
+    "link": "https://www.jambase.com/show/inayah-blue-note-los-angeles-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:16846234",
     "type": "Concert",
     "title": "Deap Vally",
@@ -725,10 +923,14 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Deap Vally"
+     "Deap Vally",
+     "Midnight Cowgirls",
+     "Child Seat"
     ],
     "performer_ids": [
-     "jambase:290814"
+     "jambase:290814",
+     "jambase:11919380",
+     "jambase:12046366"
     ],
     "headliner_ids": [
      "jambase:290814"
@@ -946,6 +1148,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17021750",
+    "type": "Concert",
+    "title": "Inayah",
+    "start": "2026-12-03T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Inayah"
+    ],
+    "performer_ids": [
+     "jambase:8627143"
+    ],
+    "headliner_ids": [
+     "jambase:8627143"
+    ],
+    "link": "https://www.jambase.com/show/inayah-blue-note-los-angeles-20261203-2",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17482910",
     "type": "Concert",
     "title": "Baby G",
@@ -1084,6 +1314,34 @@
      "jambase:12450457"
     ],
     "link": "https://www.jambase.com/show/alisons-halo-seko-teragram-ballroom-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17284873",
+    "type": "Concert",
+    "title": "GENA",
+    "start": "2026-12-04T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "GENA"
+    ],
+    "performer_ids": [
+     "jambase:7735160"
+    ],
+    "headliner_ids": [
+     "jambase:7735160"
+    ],
+    "link": "https://www.jambase.com/show/gena-blue-note-los-angeles-20261204-2",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -1256,6 +1514,34 @@
      "jambase:6161487"
     ],
     "link": "https://www.jambase.com/show/space-wizard-1720-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17284867",
+    "type": "Concert",
+    "title": "GENA",
+    "start": "2026-12-04T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "GENA"
+    ],
+    "performer_ids": [
+     "jambase:7735160"
+    ],
+    "headliner_ids": [
+     "jambase:7735160"
+    ],
+    "link": "https://www.jambase.com/show/gena-blue-note-los-angeles-20261204",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -1753,10 +2039,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "The Kinison"
+     "The Kinison",
+     "UGHH"
     ],
     "performer_ids": [
-     "jambase:15598454"
+     "jambase:15598454",
+     "jambase:11493087"
     ],
     "headliner_ids": [
      "jambase:15598454"
@@ -2600,6 +2888,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17111991",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210-2",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17286505",
     "type": "Concert",
     "title": "The Frights",
@@ -2888,6 +3204,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17111988",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-10T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17328929",
     "type": "Concert",
     "title": "Fatal Realm",
@@ -3004,6 +3348,34 @@
      "jambase:9411568"
     ],
     "link": "https://www.jambase.com/show/matt-hansen-the-troubadour-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17111966",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261211-2",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -3242,6 +3614,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17111963",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-11T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17455848",
     "type": "Concert",
     "title": "Virgin Miri",
@@ -3378,6 +3778,34 @@
      "jambase:16084265"
     ],
     "link": "https://www.jambase.com/show/exploding-flowers-permanent-records-roadhouse-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17111972",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-12T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261212-2",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -3650,6 +4078,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17111960",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-12T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17364071",
     "type": "Concert",
     "title": "Dying Fetus",
@@ -3802,6 +4258,34 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17111969",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:16579873",
     "type": "Concert",
     "title": "Victor Wooten and The Wooten Brothers",
@@ -3874,10 +4358,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Mondo Cozmo"
+     "Mondo Cozmo",
+     "Bitch Camp"
     ],
     "performer_ids": [
-     "jambase:2789703"
+     "jambase:2789703",
+     "jambase:17325406"
     ],
     "headliner_ids": [
      "jambase:2789703"
@@ -4124,14 +4610,14 @@
    }
   ],
   "quota": {
-   "used_before_run": 109,
-   "calls_this_run": 11,
+   "used_before_run": 120,
+   "calls_this_run": 8,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-11-29T19:58:45+00:00"
+   "checked_at": "2026-11-29T20:34:20+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"

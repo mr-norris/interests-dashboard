@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T19:58:45+00:00",
- "last_attempt_at": "2026-11-29T19:58:45+00:00",
+ "fetched_at": "2026-11-29T20:34:20+00:00",
+ "last_attempt_at": "2026-11-29T20:34:20+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
-   "shows": 141,
-   "fetched_at": "2026-11-29T19:57:59+00:00",
+   "shows": 158,
+   "fetched_at": "2026-11-29T20:34:10+00:00",
    "error": null,
    "usage": {
-    "used": 120,
+    "used": 128,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -47,6 +47,20 @@
      "HummusVacuum"
     ],
     "link": "https://www.jambase.com/show/thoughts-on-bowling-the-echo-20261129",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Kenny Garrett",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-11-29T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/kenny-garrett-blue-note-los-angeles-20261129-2",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -97,6 +111,20 @@
     "source": "jambase"
    },
    {
+    "title": "Kenny Garrett",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-11-29T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/kenny-garrett-blue-note-los-angeles-20261129",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Alyssa Grace",
     "venue": "Troubadour",
     "start": "2026-11-30T19:00:00-08:00",
@@ -119,6 +147,20 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/joseph-solomon-the-echo-20261130",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "BTTRFLY",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-11-30T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261130-2",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -160,6 +202,20 @@
     "source": "jambase"
    },
    {
+    "title": "BTTRFLY",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-11-30T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261130",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Babyfxce E",
     "venue": "The Belasco",
     "start": "2026-12-01T19:00:00-08:00",
@@ -194,8 +250,24 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Tara Beier"
+    ],
     "link": "https://www.jambase.com/show/rita-wilson-the-troubadour-20261201",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "BTTRFLY",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-01T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261201-2",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -241,6 +313,20 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/darla-hawn-club-tee-gee-20261201",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "BTTRFLY",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-01T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261201",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -382,13 +468,30 @@
     "source": "jambase"
    },
    {
+    "title": "Inayah",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/inayah-blue-note-los-angeles-20261203",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Deap Vally",
     "venue": "Troubadour",
     "start": "2026-12-03T19:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Midnight Cowgirls",
+     "Child Seat"
+    ],
     "link": "https://www.jambase.com/show/deap-vally-the-troubadour-20261203",
     "recurring": false,
     "tracked": [],
@@ -502,6 +605,20 @@
     "source": "jambase"
    },
    {
+    "title": "Inayah",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-03T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/inayah-blue-note-los-angeles-20261203-2",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Baby G",
     "venue": "Gold-Diggers",
     "start": "2026-12-03T22:30:00-08:00",
@@ -570,6 +687,20 @@
      "Seko"
     ],
     "link": "https://www.jambase.com/show/alisons-halo-seko-teragram-ballroom-20261204",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "GENA",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-04T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/gena-blue-note-los-angeles-20261204-2",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -658,6 +789,20 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/space-wizard-1720-20261204",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "GENA",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-04T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/gena-blue-note-los-angeles-20261204",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -921,7 +1066,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "UGHH"
+    ],
     "link": "https://www.jambase.com/show/the-kinison-zebulon-20261206",
     "recurring": false,
     "tracked": [],
@@ -1354,6 +1501,20 @@
     "source": "jambase"
    },
    {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210-2",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "The Frights",
     "venue": "Echoplex",
     "start": "2026-12-10T19:00:00-08:00",
@@ -1502,6 +1663,20 @@
     "source": "jambase"
    },
    {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-10T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Fatal Realm",
     "venue": "1720",
     "start": "2026-12-11T17:00:00-08:00",
@@ -1559,6 +1734,20 @@
      "Ashley Singh"
     ],
     "link": "https://www.jambase.com/show/matt-hansen-the-troubadour-20261211",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261211-2",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -1684,6 +1873,20 @@
     "source": "jambase"
    },
    {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-11T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261211",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Virgin Miri",
     "venue": "Gold-Diggers",
     "start": "2026-12-11T22:30:00-08:00",
@@ -1752,6 +1955,20 @@
     "tz": null,
     "performers": [],
     "link": "https://www.jambase.com/show/exploding-flowers-permanent-records-roadhouse-20261212",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-12T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261212-2",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -1895,6 +2112,20 @@
     "source": "jambase"
    },
    {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-12T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261212",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Dying Fetus",
     "venue": "The Belasco",
     "start": "2026-12-13T12:00:00-08:00",
@@ -1975,6 +2206,20 @@
     "source": "jambase"
    },
    {
+    "title": "Robert Glasper",
+    "venue": "Blue Note Los Angeles",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261213",
+    "recurring": false,
+    "tracked": [],
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Victor Wooten and The Wooten Brothers",
     "venue": "Teragram Ballroom",
     "start": "2026-12-13T19:00:00-08:00",
@@ -2012,7 +2257,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Bitch Camp"
+    ],
     "link": "https://www.jambase.com/show/mondo-cozmo-the-troubadour-20261213",
     "recurring": false,
     "tracked": [],
@@ -2270,6 +2517,11 @@
     "name": "The Baked Potato",
     "neighborhood": "Studio City",
     "calendar_url": "https://www.thebakedpotato.com/events-calendar/"
+   },
+   {
+    "name": "Blue Note Los Angeles",
+    "neighborhood": "Hollywood",
+    "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view"
    }
   ]
  }

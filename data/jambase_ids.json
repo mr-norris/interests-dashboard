@@ -607,6 +607,13 @@
    "city": "Studio City",
    "status": "resolved",
    "checked": "2026-11-29"
+  },
+  "Blue Note Los Angeles": {
+   "jambase": "jambase:14311623",
+   "jambase_name": "Blue Note Los Angeles",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-11-29"
   }
  }
 }
