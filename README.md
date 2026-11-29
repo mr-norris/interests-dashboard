@@ -35,7 +35,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 
 - `hourly.yml`: runs at 17 minutes past each hour, or by hand from the Actions tab.
 - `daily.yml`: runs at 08:23 UTC (just after midnight in Los Angeles), or by hand.
-- `deploy.yml`: publishes the site. It runs on pushes to `main`, by hand, and at the end of each fetch run.
+- `deploy.yml`: publishes the site. If a deploy fails on a temporary GitHub error, start a new run from the Actions tab (Run workflow) rather than re-running the failed one. It runs on pushes to `main`, by hand, and at the end of each fetch run.
 
 GitHub turns off scheduled workflows in a public repo after 60 days with no activity. If the data stops updating, check the Actions tab and re-enable the workflow.
 
