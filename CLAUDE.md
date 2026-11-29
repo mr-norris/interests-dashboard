@@ -714,7 +714,7 @@ The owner wants to track new films and documentaries by following directors and 
 The owner had a sports section before this plan was written and chose to keep it (November 28, 2026). It sits below the top tiles and above the six sections.
 
 - Teams: Kansas Jayhawks men's basketball, Kansas City Chiefs, Los Angeles Dodgers. Kept in `config/teams.json`.
-- Each team shows its overall record (and standing), the next two games (the owner changed this from three on November 28, 2026) with day, date, and time in Los Angeles time, and an expander with the full schedule including results.
+- Each team shows its overall record (and standing), the next game only (the owner changed this from three to two, then to one, on November 28, 2026, to save space) with day, date, and time in Los Angeles time, and an expander with the full schedule including results.
 - Teams are laid out side by side, wrapping to one column on narrow screens. The owner asked for this layout.
 - **Source:** ESPN's public site API (`site.api.espn.com/apis/site/v2/sports/<sport>/<league>/teams/<id>/schedule`, plus `?seasontype=3` for the postseason). No key. It is undocumented and has no published terms, which the owner accepted. If it breaks, look for an official league feed rather than scraping.
 - **Fetched hourly** in the hourly workflow. The page no longer calls ESPN. Live scores are not shown, because hourly data would make them misleading; a game in progress shows "In progress".
