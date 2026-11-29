@@ -508,9 +508,9 @@ if (window.ResizeObserver) {
 // ---------- Comedy ----------
 
 // One list of comedy for the next two weeks (owner, November 29, 2026): shows read from the clubs' own
-// calendar pages (data/comedy_shows.json: The Comedy Store, Improv, The Upstairs, Dynasty Typewriter, The Elysian) and comedy
-// from Eventbrite (Laugh Factory, Lyric Hyperion, Nico's, Peacock at Club Tee Gee). Clubs with no readable
-// calendar (The Ice House) stay as links under the list.
+// calendars (data/comedy_shows.json: The Comedy Store, The Ice House, Improv, The Upstairs, Dynasty Typewriter, The Elysian) and comedy
+// from Eventbrite (Laugh Factory, Lyric Hyperion, Nico's, Peacock at Club Tee Gee). A club with no readable
+// calendar would stay as a link under the list.
 function renderComedy(venuesFile, showsFile, ebFile) {
   const root = document.getElementById("comedy-body");
   const venues = (venuesFile && venuesFile.data && venuesFile.data.venues) || [];

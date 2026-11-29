@@ -8,8 +8,10 @@ each site's robots.txt and terms (CLAUDE.md, section 4):
   - Dynasty Typewriter calendar.dynastytypewriter.com        robots allows all; no terms found
   - The Elysian        calendar.elysiantheater.com           robots allows all on the calendar subdomain; no terms found
   - The Comedy Store   thecomedystore.com/calendar/by-week/  no robots.txt (404); no terms found (added November 29, 2026)
+  - The Ice House      Tockify's iCal feed for its calendar   robots.txt disallows /api/; the owner chose the feed anyway
+                                                             (added November 29, 2026)
 Laugh Factory, Lyric Hyperion, Nico's and Peacock come through the Eventbrite API instead
-(eventbrite_shows.py). The Ice House builds its calendar with JavaScript, so it stays as a calendar link.
+(eventbrite_shows.py).
 
 Each club is read separately. A club whose page fails or no longer parses keeps its last good shows, and its
 error is recorded, so one redesign never blanks the list. One request per club per run (two or three for The Comedy Store, one per
@@ -162,7 +164,42 @@ def comedy_store(today: date) -> list[dict]:
     return out
 
 
-READERS = {"The Comedy Store": comedy_store, "Hollywood Improv": improv, "The Upstairs Comedy Club": upstairs, "Dynasty Typewriter": dynasty, "The Elysian": elysian}
+def ice_house(today: date) -> list[dict]:
+    """The Ice House's calendar is a Tockify widget; Tockify publishes it as an iCal feed for calendar apps
+    (one request). Tockify's robots.txt disallows /api/, where the feed lives; the owner chose to use the feed
+    anyway (November 29, 2026). Social Hour and trivia on the bar and patio aren't comedy, so they're left out."""
+    s = get("https://tockify.com/api/feeds/ics/theicehouse").replace("\r\n", "\n")
+    s = re.sub(r"\n[ \t]", "", s)  # unfold continued lines
+    unescape = lambda v: re.sub(r"\\([,;\\])", r"\1", v).replace("\\n", " ").replace("\\N", " ").strip()  # noqa: E731
+    out = []
+    for ev in s.split("BEGIN:VEVENT")[1:]:
+        f = {}
+        for line in ev.split("\n"):
+            m = re.match(r"([A-Z-]+)((?:;[^:]*)?):(.*)", line)
+            if m and m.group(1) not in f:
+                f[m.group(1)] = (m.group(2), m.group(3))
+        title = re.sub(r":(?=[A-Za-z])", ": ", unescape(f.get("SUMMARY", ("", ""))[1]))  # "Presents:Francisco"
+        cat = f.get("CATEGORIES", ("", ""))[1].upper()
+        if not title or "PATIO" in cat or re.match(r"(social hour|trivia)\b", title, re.I):
+            continue
+        params, value = f.get("DTSTART", ("", ""))
+        m = re.match(r"(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?", value)
+        if not m:
+            continue
+        y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if m.group(4) is None:  # all-day entry
+            start = at(date(y, mo, d), None)
+        else:
+            zone = ZoneInfo("UTC") if value.endswith("Z") else LA
+            start = datetime(y, mo, d, int(m.group(4)), int(m.group(5)), tzinfo=zone).astimezone(LA).isoformat()
+        room = "Legendary Room" if "LEGENDARY" in cat else "California Room" if "CALIFORNIA" in cat else None
+        link = (f.get("X-TKF-PROMOTION-BUTTON") or f.get("URL") or ("", ""))[1].strip()
+        out.append({"title": title, "start": start, "room": room, "performers": [],
+                    "link": link if link.startswith("https://") else "https://tockify.com/theicehouse/"})
+    return out
+
+
+READERS = {"The Comedy Store": comedy_store, "The Ice House": ice_house, "Hollywood Improv": improv, "The Upstairs Comedy Club": upstairs, "Dynasty Typewriter": dynasty, "The Elysian": elysian}
 
 
 def fetch() -> dict:

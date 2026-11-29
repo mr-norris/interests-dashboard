@@ -1,7 +1,7 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-11-29T23:33:12+00:00",
- "last_attempt_at": "2026-11-29T23:33:12+00:00",
+ "fetched_at": "2026-11-29T23:55:01+00:00",
+ "last_attempt_at": "2026-11-29T23:55:01+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -188,9 +188,10 @@
      "James Sommers",
      "Nathan Spina",
      "Emily Powers",
-     "Misty Dawn"
+     "Misty Dawn",
+     "Zane Helberg"
     ],
-    "link": "https://improv.com/hollywood/event/john+campanelli+%26+special+guests+ft.+john+campanelli%2c+james+sommers%2c+nathan+spina%2c+emily+powers%2c+misty+dawn+and+more+tba/15010433/",
+    "link": "https://improv.com/hollywood/event/john+campanelli+%26+special+guests+ft.+john+campanelli%2c+james+sommers%2c+nathan+spina%2c+emily+powers%2c+misty+dawn%2c+zane+helberg+and+more+tba/15010433/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -658,6 +659,17 @@
     "source": "venue page"
    },
    {
+    "title": "Ed Larson & Friends",
+    "start": "2026-12-03T20:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Ed-Larson-And-Friends-12-03-26-8-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Upstairs Comedy Showcase",
     "start": "2026-12-03T20:00:00-08:00",
     "room": null,
@@ -783,6 +795,28 @@
     "source": "venue page"
    },
    {
+    "title": "Jack Assadourian Jr.",
+    "start": "2026-12-04T19:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Jack-Assadourian-Jr-12-04-26-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sisa Grey",
+    "start": "2026-12-04T19:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Sisa-Grey-12-04-26-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "At the Lab: Trios",
     "start": "2026-12-04T19:30:00-08:00",
     "room": "The Lab",
@@ -899,6 +933,28 @@
     "source": "venue page"
    },
    {
+    "title": "Cat Ce",
+    "start": "2026-12-04T21:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/cat-ce-12-04-26-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Loudest Comedy Show Ever",
+    "start": "2026-12-04T21:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/The-Loudest-Comedy-Show-Ever-12-04-26-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "BILL BURR AND FRIENDS",
     "start": "2026-12-04T21:30:00-08:00",
     "room": null,
@@ -943,6 +999,17 @@
     "source": "venue page"
    },
    {
+    "title": "Deez Nutz",
+    "start": "2026-12-05T17:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/deez-nutz-12-5-26-5pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Grace Bahler Experience",
     "start": "2026-12-05T18:30:00-08:00",
     "room": "The Vault",
@@ -965,6 +1032,17 @@
     "source": "venue page"
    },
    {
+    "title": "The Ice House Presents: Francisco Ramos, Nika King, Justin Hires & More!",
+    "start": "2026-12-05T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/IHP-12-05-26-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Special Event: Kerwin Claiborne",
     "start": "2026-12-05T19:00:00-08:00",
     "room": null,
@@ -983,6 +1061,17 @@
     "link": "https://calendar.dynastytypewriter.com/shows/we-re-all-gonna-die-season-2-episode-3-psychic-break-05-dec",
     "venue": "Dynasty Typewriter",
     "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Spotlight: Cristela, Millhouse, Collings & More!",
+    "start": "2026-12-05T19:15:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/the-comedy-spotlight-12-05-26-7-15-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1027,6 +1116,17 @@
     "link": "https://calendar.elysiantheater.com/shows/duo-duel-december-05-2026-752957",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "LYT Comedy Show",
+    "start": "2026-12-05T21:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/lYt-comedy-show-12-5-26-9PM",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1124,6 +1224,17 @@
     "source": "venue page"
    },
    {
+    "title": "Cool Beans Comedy Family-Friendly Showcase",
+    "start": "2026-12-06T15:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/cool-beans-showcase-12-6-26-3pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Ryan Schreiber's Weird Era L.A. Launch Event ft Fred Armisen!",
     "start": "2026-12-06T15:00:00-08:00",
     "room": null,
@@ -1135,6 +1246,28 @@
     "source": "venue page"
    },
    {
+    "title": "Joe Wong (黄西脱口秀：AI咋咋地)",
+    "start": "2026-12-06T17:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Joe-Wong-Chinese-12-06-26-5-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cool Beans Comedy 5:30pm Showcase",
+    "start": "2026-12-06T17:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/cool-beans-showcase-12-6-26-530PM",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "CU L8r",
     "start": "2026-12-06T18:30:00-08:00",
     "room": "The Vault",
@@ -1142,6 +1275,17 @@
     "link": "https://calendar.elysiantheater.com/shows/cu-l8r-december-06-2026-795052",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Joe Wong (English)",
+    "start": "2026-12-06T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/joe-wong-chinese-12-06-26-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1164,6 +1308,17 @@
     "link": "https://calendar.elysiantheater.com/shows/yeti-or-not-december-06-2026-752961",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cool Beans Comedy 8pm Showcase",
+    "start": "2026-12-06T20:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/cool-beans-showcase-12-6-26-8PM",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1691,6 +1846,17 @@
     "source": "venue page"
    },
    {
+    "title": "Adam Carolla",
+    "start": "2026-12-10T19:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Adam-Corolla-12-10-26-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Scannell / Booster",
     "start": "2026-12-10T19:30:00-08:00",
     "room": "Main Stage",
@@ -1709,6 +1875,17 @@
     "link": "https://thecomedystore.com/calendar/show/4151/2026-12-10t200000-0800-joe-dombrowski",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ice House Presents: Jackie Fabulous, Jack Jr, Jackson Banks & More!",
+    "start": "2026-12-10T20:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/IHP-12-10-26-8-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1878,6 +2055,17 @@
     "source": "venue page"
    },
    {
+    "title": "Mob Comics",
+    "start": "2026-12-11T21:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mob-comics-12-11-26-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Comedy Grind",
     "start": "2026-12-11T21:30:00-08:00",
     "room": "The Lab",
@@ -1894,6 +2082,17 @@
     "link": "https://improv.com/hollywood/event/comedy+grind+ft.+quincy+weekley%2c+mark+gonzales%2c+jim+gallagher%2c+elyssa+phillips%2c+nishy+acsell%2c+mike+muratore%2c+willie+krisztal%2c+amanda+cohen%2c+remy+kessineer%2c+rob+darocha+and+more+tba/14279184/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Renegades",
+    "start": "2026-12-11T21:45:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/The-Renegades-12-11-26-9-45-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1970,6 +2169,17 @@
     "source": "venue page"
    },
    {
+    "title": "Deez Nutz",
+    "start": "2026-12-12T17:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/deez-nutz-12-12-26-5pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Grace Bahler Experience",
     "start": "2026-12-12T18:30:00-08:00",
     "room": "The Vault",
@@ -1992,6 +2202,17 @@
     "source": "venue page"
    },
    {
+    "title": "New World Disorder w/ Francesca Fiorentini",
+    "start": "2026-12-12T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/new-world-disorder-12-12-26-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Steve Furey & Cronies",
     "start": "2026-12-12T19:30:00-08:00",
     "room": "Belly Room",
@@ -2001,6 +2222,17 @@
     "link": "https://thecomedystore.com/calendar/show/4376/2026-12-12t193000-0800-comedy-confidential-with-stephen-furey",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mas Locos",
+    "start": "2026-12-12T19:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mas-locos-12-12-26-730pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -2034,6 +2266,17 @@
     "link": "https://calendar.elysiantheater.com/shows/greatest-woman-ever-wip-december-12-2026-755122",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "All Things Must Laugh",
+    "start": "2026-12-12T21:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/all-things-must-laugh-12-12-26-9-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -2150,6 +2393,17 @@
     "source": "venue page"
    },
    {
+    "title": "Heatwave Comedy",
+    "start": "2026-12-13T17:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Heatwave-Comedy-12-13-26-5-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "HOW TO NOT BE A MOTHER",
     "start": "2026-12-13T17:00:00-08:00",
     "room": "Skunk Room",
@@ -2179,6 +2433,28 @@
     "link": "https://calendar.elysiantheater.com/shows/reuben-solo-tapes-a-set-for-jfl-the-day-before-submissions-are-due-december-13-2026-805752",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ray Lau",
+    "start": "2026-12-13T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Ray-Lau-12-13-26-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Big Bad Bo Show",
+    "start": "2026-12-13T19:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/The-Big-Bad-Bo-Show-12-13-26-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -2283,36 +2559,43 @@
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-11-29T23:33:17+00:00",
-    "last_ok": "2026-11-29T23:33:17+00:00",
+    "checked": "2026-11-29T23:55:08+00:00",
+    "last_ok": "2026-11-29T23:55:08+00:00",
     "shows": 73,
+    "error": null
+   },
+   "The Ice House": {
+    "ok": true,
+    "checked": "2026-11-29T23:55:09+00:00",
+    "last_ok": "2026-11-29T23:55:09+00:00",
+    "shows": 25,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-11-29T23:33:18+00:00",
-    "last_ok": "2026-11-29T23:33:18+00:00",
+    "checked": "2026-11-29T23:55:10+00:00",
+    "last_ok": "2026-11-29T23:55:10+00:00",
     "shows": 26,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-11-29T23:33:19+00:00",
-    "last_ok": "2026-11-29T23:33:19+00:00",
+    "checked": "2026-11-29T23:55:11+00:00",
+    "last_ok": "2026-11-29T23:55:11+00:00",
     "shows": 3,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-11-29T23:33:19+00:00",
-    "last_ok": "2026-11-29T23:33:19+00:00",
+    "checked": "2026-11-29T23:55:11+00:00",
+    "last_ok": "2026-11-29T23:55:11+00:00",
     "shows": 21,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-11-29T23:33:20+00:00",
-    "last_ok": "2026-11-29T23:33:20+00:00",
+    "checked": "2026-11-29T23:55:12+00:00",
+    "last_ok": "2026-11-29T23:55:12+00:00",
     "shows": 64,
     "error": null
    }
