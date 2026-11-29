@@ -1,5 +1,252 @@
 {
   "_help": "Art galleries and their openings, for the Out tonight section (supports date night). Muse, the owner's Instagram agent, adds to this file by pull request (see MUSE.md); the owner can too. 'galleries': name (required), neighborhood, address, link (https: the gallery's own site), instagram (handle, no @), note. 'events': title, gallery (a name from 'galleries', or any venue), date (YYYY-MM-DD; the opening or first day), optional time (24-hour, Los Angeles), ends (YYYY-MM-DD, last day on view), kind ('opening', 'exhibition', 'talk', 'event'), link (https), note. An opening shows from a week before its date; an exhibition with 'ends' shows as on view until then. Verify every date on the gallery's own site or an official listing before adding it.",
-  "galleries": [],
+  "galleries": [
+    {
+      "name": "ALLGORITHIM",
+      "instagram": "allgorithim",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Authorized Dealer Gallery",
+      "instagram": "authorizeddealergallery",
+      "neighborhood": "Silver Lake",
+      "address": "1741 Silver Lake Blvd, Los Angeles, CA 90026",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "BEYOND THE STREETS",
+      "instagram": "beyondthestreetsart",
+      "address": "434 N La Brea Ave, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "BLUM",
+      "instagram": "blum_gallery",
+      "link": "https://www.blum-gallery.com",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Charlie James Gallery",
+      "instagram": "charliejamesgallery",
+      "neighborhood": "Chinatown",
+      "address": "969 Chung King Rd, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Danziger Gallery",
+      "instagram": "danzigergallery",
+      "note": "New York and Los Angeles; LA openings only."
+    },
+    {
+      "name": "David Kordansky Gallery",
+      "instagram": "davidkordanskygallery",
+      "address": "5130 W Edgewood Pl, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "David Zwirner – Art Gallery",
+      "instagram": "davidzwirner",
+      "note": "Global account with a Los Angeles location; LA openings only."
+    },
+    {
+      "name": "Fahey/Klein Gallery",
+      "instagram": "faheykleingallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Fellowship Gallery",
+      "instagram": "fellowship.xyz",
+      "note": "LA space on Sunset Blvd; LA openings only."
+    },
+    {
+      "name": "FERNBERGER",
+      "instagram": "fernbergergallery",
+      "address": "747 N Western Avenue, Los Angeles, CA 90029",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "François Ghebaly",
+      "instagram": "francoisghebaly",
+      "note": "Los Angeles, New York and Beverly Hills; LA openings only."
+    },
+    {
+      "name": "Gagosian",
+      "instagram": "gagosian",
+      "note": "Global account; LA openings only."
+    },
+    {
+      "name": "Gemini G.E.L.",
+      "instagram": "geminigel",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Good Mother Gallery",
+      "instagram": "goodmothergallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "GGLA (Guerrero Gallery)",
+      "instagram": "guerrerogallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Hauser & Wirth Los Angeles",
+      "instagram": "hauserwirthlosangeles",
+      "neighborhood": "Downtown LA and West Hollywood",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "House of Seiko",
+      "instagram": "houseofseiko",
+      "address": "4850 Santa Monica Blvd, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "HVW8 Gallery",
+      "instagram": "hvw8gallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Jeffrey Deitch",
+      "instagram": "jeffreydeitchgallery",
+      "note": "New York and Los Angeles; LA openings only."
+    },
+    {
+      "name": "John Doe Gallery",
+      "instagram": "johndoegallery",
+      "neighborhood": "Downtown LA",
+      "address": "107 E 11th St, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Keystone Art Space",
+      "instagram": "keystoneartla",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Michael Kohn Gallery",
+      "instagram": "kohngallery",
+      "neighborhood": "Hollywood",
+      "address": "1227 N Highland Ave, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "la BEAST gallery",
+      "instagram": "la_beast_gallery",
+      "address": "831 Cypress Ave, Los Angeles, CA",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "La Sena Gallery",
+      "instagram": "la_sena_gallery",
+      "note": "Photography gallery at The Reef LA; viewing by appointment."
+    },
+    {
+      "name": "La Loma",
+      "instagram": "lalomagallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Matthew Brown Gallery",
+      "instagram": "matthewbrowngallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Moskowitz Bayse",
+      "instagram": "moskowitzbayse",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "MutMuz Gallery",
+      "instagram": "mutmuzgallery",
+      "neighborhood": "Chinatown",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "NIGHT GALLERY",
+      "instagram": "nightgallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "OCHI",
+      "instagram": "ochigallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "One Trick Pony Gallery",
+      "instagram": "onetrickponygallery",
+      "address": "1187 N Western Ave, Los Angeles",
+      "link": "https://www.onetrickponygallery.com/",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Parker Gallery",
+      "instagram": "parker.gallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Philip Martin Gallery",
+      "instagram": "philipmartingallery",
+      "address": "3342 Verdugo Road, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Regen Projects",
+      "instagram": "regenprojects",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Roberts Projects",
+      "instagram": "robertsprojects",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Gallery SADE Los Angeles",
+      "instagram": "sadelosangeles",
+      "address": "204 S Ave 19, Los Angeles, CA 90031",
+      "link": "https://sade-la.com/",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Sebastian Gladstone Gallery",
+      "instagram": "sebastiangladstone",
+      "note": "Los Angeles and New York; LA openings only."
+    },
+    {
+      "name": "The Box LA",
+      "instagram": "theboxla",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "The Middle Room",
+      "instagram": "themiddleroomgallery",
+      "neighborhood": "Atwater Village",
+      "address": "3229 Glendale Blvd, Los Angeles, CA 90039",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "THESE DAYS",
+      "instagram": "thesedays.la",
+      "neighborhood": "Downtown LA",
+      "address": "118 Winston St, 2nd Fl, Los Angeles",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "Various Small Fires",
+      "instagram": "vsf",
+      "note": "Los Angeles and Orange County; LA openings only."
+    },
+    {
+      "name": "WEBBER",
+      "instagram": "webber_gallery",
+      "link": "https://www.webberrepresents.com/exhibitions",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    },
+    {
+      "name": "WILDING CRAN GALLERY",
+      "instagram": "wildingcrangallery",
+      "note": "From Andy Instagram following (Nov 2, 2026 data); verify the official site before adding events."
+    }
+  ],
   "events": []
 }
