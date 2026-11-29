@@ -364,7 +364,7 @@
       "cuisine": "French bistro",
       "website": "https://cafestella.com",
       "note": "A classic, slightly scruffy Sunset Junction bistro whose courtyard is made for a long dinner.",
-      "checked": "2026-11-28: Infatuation review Jul 2026 (reopened after a 2024 closure)",
+      "checked": "2026-11-28: Infatuation review Jul 2026 (reopened after a 2024 closure) 2026-11-29: reopened spring 2026 (Infatuation review, July 20, 2026).",
       "booking": "https://www.opentable.com/r/cafe-stella-los-angeles"
     },
     {
@@ -652,13 +652,13 @@
       "name": "Kar Son",
       "address": "777 S Alameda St, ROW M1, Suite 134",
       "neighborhood": "Downtown LA",
-      "area": "Arts District (Row DTLA)",
+      "area": "ROW DTLA (Arts District edge)",
       "price": "$$",
       "tag": "new",
       "cuisine": "Regional Chinese",
       "website": "https://karsondining.com",
       "note": "A calm, good-looking room and some of the city's best Chinese cooking; tea only until its liquor license comes through.",
-      "checked": "2026-11-28 (second round): Infatuation review Sep 2026; Best New Restaurants of 2026, Nov 2026",
+      "checked": "2026-11-28 (second round): Infatuation review Sep 2026; Best New Restaurants of 2026, Nov 2026 2026-11-29: at ROW DTLA (777 S Alameda St), not Chinatown; dinner Tue–Sun, still tea only (no liquor license as of Sept 2026).",
       "booking": "https://www.opentable.com/restref/client/?restref=1487635"
     },
     {
@@ -684,7 +684,7 @@
       "cuisine": "Pizza / Italian",
       "website": "https://pizzeriabianco.com/los-angeles",
       "note": "Chris Bianco's dinner-only pies and a short wine list for a laid-back date; book ahead.",
-      "checked": "2026-11-28 (second round): Infatuation DTLA guide Oct 2026; own site hours",
+      "checked": "2026-11-28 (second round): Infatuation DTLA guide Oct 2026; own site hours 2026-11-29: The Infatuation lists it as $; kept at $$ (pizza plus drinks runs over $25), worth a look.",
       "booking": "https://www.opentable.com/r/pizzeria-bianco-la-los-angeles"
     },
     {
@@ -873,7 +873,7 @@
       "tag": "new",
       "cuisine": "Mexican-Lebanese",
       "note": "Silver Lake's only rooftop, with olive trees, an indoor-outdoor room and floral cocktails.",
-      "checked": "2026-11-28 (second round): Infatuation new openings Nov 19 2026 (preview; only link is Instagram)",
+      "checked": "2026-11-28 (second round): Infatuation new openings Nov 19 2026 (preview; only link is Instagram) 2026-11-29: open since Nov 11, 2026 (The Eastsider); still no full review.",
       "booking": "https://www.doordash.com/reservations/r/saaderooftop"
     },
     {
@@ -907,8 +907,9 @@
       "tag": "new",
       "cuisine": "Thai",
       "booking": "https://www.opentable.com/r/bobo-thai-los-angeles",
-      "note": "A casual sit-down dinner on a leafy back patio under a cherry tree.",
-      "checked": "2026-11-28 (second round): Time Out Oct 2026; Infatuation Aug 2026"
+      "note": "A casual sit-down dinner on a leafy back patio under a cherry tree. Paused 2026-11-29: The Infatuation lists it as $ and OpenTable as \"$30 and under\", below the $$ floor.",
+      "checked": "2026-11-28 (second round): Time Out Oct 2026; Infatuation Aug 2026",
+      "paused": true
     },
     {
       "name": "Pijja Palace",
@@ -919,7 +920,7 @@
       "cuisine": "Indian / Italian-American",
       "website": "https://www.pijjapalace.com/",
       "note": "A playful, offbeat sit-down spot for a first date, known for saag pizza and malai rigatoni.",
-      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026",
+      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026 2026-11-29: The Infatuation lists it as $; kept at $$ (pizza plus drinks runs over $25), worth a look.",
       "booking": "https://www.sevenrooms.com/explore/pijjapalacemrktingcrm/reservations/create/search/"
     },
     {
@@ -1185,6 +1186,133 @@
       "note": "Big, generous plates of Filipino barbecue and coconut beef for a casual, friendly night out.",
       "checked": "2026-11-28: Infatuation guide Oct 5 2026. On the casual end (TVs in the room). Added after the owner included Historic Filipinotown.",
       "booking": "https://www.google.com/maps/reserve/v/dine/c/yWWkTKPo2tM"
+    },
+    {
+      "name": "715 Sushi",
+      "address": "738 E 3rd St",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District",
+      "price": "$$$$",
+      "tag": "proven",
+      "cuisine": "Sushi omakase",
+      "website": "https://www.715sushi.com/",
+      "booking": "https://www.exploretock.com/715-sushi",
+      "note": "Chef Seigo Tamura's eight-seat counter: a relaxed, music-on omakase (about $350 a head) that suits a splurge date more than a hushed temple.",
+      "checked": "2026-11-29: LAmag best omakase guide (Oct 20, 2026); The Infatuation Arts District guide (Sep 11, 2026); own site lists Aug 13/20/27 and Aug 16 events, which fall on 2026 weekdays; Michelin Guide listing (footer 2026). Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Bar Sawa",
+      "address": "111 S San Pedro St",
+      "neighborhood": "Downtown LA",
+      "area": "Little Tokyo",
+      "price": "$$$$",
+      "tag": "proven",
+      "cuisine": "Sushi omakase and cocktails",
+      "website": "https://restaurants.kaneyoshi.us/sawa.html",
+      "booking": "https://www.sevenrooms.com/explore/barsawa/reservations/create/search/?venues=barsawa,sushikaneyoshi,maisonkanatha,restaurantki",
+      "note": "Sushi Kaneyoshi's sister bar: an unmarked, eight-seat basement counter pairing Edomae nigiri with serious cocktails, and much easier to book than Kaneyoshi.",
+      "checked": "2026-11-29: LAmag best omakase guide (Oct 20, 2026); Kaneyoshi group site with current hours and SevenRooms booking (footer 2026). Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Joint Seafood Butcher's Counter",
+      "address": "600 E 1st St",
+      "neighborhood": "Downtown LA",
+      "area": "Little Tokyo",
+      "price": "$$$$",
+      "tag": "new",
+      "cuisine": "Dry-aged seafood tasting menu",
+      "website": "https://www.jointseafood.com/",
+      "booking": "https://www.sevenrooms.com/app/reservations/thebutcherscounterjointseafood/create/search/",
+      "note": "Liwei Liao's 11-course dry-aged fish tasting ($280) for up to eight guests at the butcher's counter of his new flagship; Fridays and Saturdays at 7pm, BYOB until the liquor license arrives.",
+      "checked": "2026-11-29: Time Out LA best new restaurants (updated Nov 5, 2026); NBC LA on the flagship opening (Apr 2026); own site with SevenRooms link. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Le Dräq",
+      "address": "118 W 4th St",
+      "neighborhood": "Downtown LA",
+      "area": "Historic Core",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Mexican-American, Centeno greatest hits",
+      "website": "https://www.bar-ama.com/",
+      "booking": "https://www.opentable.com/r/le-draq-los-angeles",
+      "note": "Josef Centeno's reboot of Bar Amá, reviving Bäco Mercat and Bar Amá favorites; one of downtown's hardest reservations, lively rather than quiet.",
+      "checked": "2026-11-29: LA Times 101 Best Restaurants 2026 (#43, ranking posted Oct 24, 2026 on Food Talk Central); The Infatuation review (Mar 2, 2026); Discover LA What's New Spring 2026. Previously ruled out as unconfirmed; the LA Times 101 listing is the new proof. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Hojokban",
+      "address": "734 E 3rd St",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Modern Korean",
+      "booking": "https://www.opentable.co.uk/r/hojokban-la-los-angeles",
+      "note": "Seoul import (opened Nov 2025) with a stylish room, soju cocktails and creative shared Korean plates; The Infatuation calls it a splashy night out.",
+      "checked": "2026-11-29: The Infatuation Arts District guide (Sep 11, 2026); Infatuation review (Mar 13, 2026); OpenTable listing. Previously ruled out as unconfirmed; the September 2026 guide is the new proof. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "De La Nonna",
+      "address": "710 E 4th Pl",
+      "neighborhood": "Downtown LA",
+      "area": "Arts District",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Pizza and natural wine",
+      "website": "https://www.delanonna.com/",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/de-la-nonna",
+      "note": "String-lit patio with Sicilian-style pan pizza, oysters and natural wine, plus a Tue-Thu 'Nonna Pack' dinner for two; lively, with a DJ on busy nights.",
+      "checked": "2026-11-29: The Infatuation Arts District guide (Sep 11, 2026, table service); own site with current hours, happy hour and Resy link. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Blair's Eagle Rock",
+      "address": "1948 Colorado Blvd",
+      "neighborhood": "Eagle Rock",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Italian-leaning Californian, house pasta",
+      "website": "https://blairsrestaurant.com/",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/blairs-eagle-rock",
+      "note": "Eagle Rock branch of the Silver Lake standby (since 2003): pasta and bread made daily, good wine and a nice patio for an easy grown-up dinner.",
+      "checked": "2026-11-29: own site (blairsrestaurant.com/eagle-rock: dinner daily 5:30-9, book with Resy); Yelp listing 'Updated November 2026'; Instagram post Aug 27, 2026 (new menu item); Toast menu with mains $24-36. Opening year of the full-dinner Eagle Rock room not found (an Eater 2017 item announced a casual Blair's spinoff at this address), so 'proven' rests on the Blair's name. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Wildcrust",
+      "address": "4705 York Blvd",
+      "neighborhood": "Eagle Rock",
+      "area": "York Blvd, Eagle Rock / Highland Park line",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "Wood-fired sourdough pizza and grill",
+      "website": "https://www.wildcrustla.com/",
+      "booking": "https://www.sevenrooms.com/explore/wildcrust/reservations/create/search/",
+      "note": "Live-fire pizzeria and grill with 48-hour sourdough and a sit-down dining room; a relaxed, low-key date.",
+      "checked": "2026-11-29: Yelp 'Updated November 2026' (dinner Tue-Sun from 5); own site with reservations and dine-in specials; Resy page (c) 2026; The Infatuation post Dec 23, 2024 (filed under Eagle Rock). Edge case: ZIP 90042 and its own Instagram say Highland Park; Resy and Dim Hour say Eagle Rock; it's next door to Queen's (4701 York). Casual end of the list. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "All'Acqua",
+      "address": "3280 Glendale Blvd",
+      "neighborhood": "Atwater Village",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Italian, wood-fired pizza and pasta",
+      "website": "https://www.allacquarestaurant.com/",
+      "booking": "https://www.exploretock.com/allacqua-los-angeles",
+      "note": "Warm neighborhood Italian (open since 2014) with wood-fired pizza, house pastas and good Negronis, with indoor and outdoor tables on Glendale Blvd.",
+      "checked": "2026-11-29: Trevino Properties neighborhood article Nov 12, 2026 ('Open for indoor and outdoor dining'); own site with current dinner hours (Sun-Thu 5-9:30, Fri-Sat 5-10) and Tock reservations. A previous round marked it 'not confirmed open in mid-2026'; the Nov 2026 article settles that. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Rasarumah",
+      "address": "3107 Beverly Blvd",
+      "neighborhood": "Historic Filipinotown",
+      "area": "Beverly Blvd, western edge",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Malaysian (Chinese-Malaysian)",
+      "website": "https://rasarumah.com/",
+      "booking": "https://www.opentable.com/r/rasarumah-los-angeles",
+      "note": "38-seat retro tiki-tinged room from chef Johnny Lee (ex-Pearl River Deli) with bold sambals, curries, shareable plates and rum drinks; Michelin-listed.",
+      "checked": "2026-11-29: Roadbook LA restaurant guide updated Nov 27, 2026 (lists it in Historic Filipinotown); Michelin Guide listing ($$$, hours Tue-Sat 5-10, Sun-Mon 5-9); own site live with OpenTable booking; opened Dec 2024 (LA Times, Dec 27, 2024). Edge case: 3107 Beverly is likely just west of Hoover St, the neighborhood's official west edge (one ZIP listed as 90057); Michelin, Roadbook and LA Times all call it Historic Filipinotown. Michelin links Resy, own site links OpenTable; used the own-site one. Added in the November 29, 2026 neighborhood sweep (issue #5)."
     }
   ]
 }
