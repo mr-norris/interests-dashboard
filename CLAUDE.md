@@ -284,13 +284,13 @@ Collaborations matter for this list. Freddie Gibbs, The Alchemist, and Madlib of
 
 Several of these artists put out far more archival and live material than new studio albums, so the section needs a rule.
 
-- **Confirmed by the owner:** include live albums and archival sets in the album list. On November 28, 2026 the owner said they don't want each release labeled by type, so the page shows no type labels (the data file still records the type).
+- **Confirmed by the owner:** include live albums and archival sets in the album list. Each release is labeled by type and studio albums are highlighted. (The owner briefly asked to drop the labels on November 28, 2026, then asked for them back the same day.)
 - The remaining points are defaults the owner has seen but not explicitly confirmed:
 - Include albums and EPs with MusicBrainz status "Official". Leave out singles, bootlegs, and promotional releases.
 - Include compilations, labeled by type.
 - Include mixtapes, labeled as such. Several artists on this list release them often, and MusicBrainz records them as a release type of their own.
 - Leave out plain reissues and remasters of an album already released, unless it is a new release group in MusicBrainz (for example an expanded box set).
-- Show upcoming releases plus anything released in the last 60 days. Keep the number of days in config.
+- Show upcoming releases plus anything released in the last 30 days (the owner changed this from 60 on November 28, 2026). Keep the number of days in config.
 - Add an optional per-artist setting in the file to limit an artist to studio albums only, in case one artist floods the list.
 
 - Keep the file simple enough to edit in GitHub's web editor from a phone: one entry per artist, with the name required and everything else optional.
@@ -300,13 +300,14 @@ Several of these artists put out far more archival and live material than new st
 
 **How it's built (November 28, 2026)**
 
-- `config/album-artists.json` holds the 33 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (60) is at the top of the file.
+- `config/album-artists.json` holds the 33 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (30) is at the top of the file.
 - **Resolving names without guessing** (`fetchers/musicbrainz.py`): an artist search, then only exact name matches (compared on letters and digits, so "El‐P" matches "El-P"). One match resolves. With several, the entry's `hint` must leave exactly one; hint words are matched against MusicBrainz's description, type, country, area and life-span years. Otherwise the name is reported and not tracked. Hints were taken from the owner's notes above: The Alchemist ("hip hop producer"), Natural Child ("Nashville"), Prince ("2016"), Harvey Sutherland ("Australia"), Boris ("Japanese"). Results are cached in `data/album_artist_ids.json`; only unresolved names are retried.
 - The first run left Danny Brown, Juicy J and DJ Paul unmatched (several artists share each name). The owner confirmed Danny Brown and Juicy J are the rappers and DJ Paul is from Three 6 Mafia, so they got the hints "rapper", "rapper" and "Three 6 Mafia", and all 33 now resolve. Any future unmatched names are listed under the section on the page.
-- **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − 60 days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.
-- **Kept:** primary type Album or EP; at least one release with status Official (drops bootleg-only, promo-only, withdrawn and cancelled groups); Interview, Audiobook, Audio drama, Spokenword and Field recording dropped. The data records a type label ("Live album", "Mixtape"…) but the page doesn't show it, at the owner's request.
+- **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − lookback_days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.
+- **Kept:** primary type Album or EP; at least one release with status Official (drops bootleg-only, promo-only, withdrawn and cancelled groups); Interview, Audiobook, Audio drama, Spokenword and Field recording dropped. Each release gets a type label ("Studio album", "Live album", "Compilation", "Mixtape", "Live compilation"…); studio albums are highlighted on the page.
+- **When MusicBrainz is busy:** it answers 503 under load (it did for three artists on November 28, 2026). Each call is retried after 10 and then 30 seconds; if an artist still fails, that artist's releases from the previous run are kept, so nothing silently drops off the page.
 - **Manual entries** in `config/manual-releases.json` win over MusicBrainz. When MusicBrainz has the same title by the same artist, the job says so, so the entry can be removed.
-- **Page:** two lists, Upcoming and Last 60 days. An artist with four or more non-studio releases in a list (Grateful Dead's archival series, for example) collapses into one expandable row with its date range, so it doesn't crowd out everything else.
+- **Page:** one column, as the owner asked: Upcoming on top, then Last 30 days. An artist with four or more non-studio releases in a list (Grateful Dead's archival series, for example) collapses into one expandable row showing the types and date range, so a new studio album still stands out.
 - **Run time:** the first run took about five minutes because MusicBrainz was slow to answer; later runs skip name resolution. The daily workflow gives the step 20 minutes.
 
 **Use MusicBrainz as the primary source.**
@@ -682,7 +683,7 @@ The owner answered the main questions on November 28, 2026. These are open. New 
 
 These were chosen to keep things moving. Each is easy to change, so build them as config settings and mention them to the owner when the relevant section is first shown.
 
-- **Album releases:** no singles, no plain reissues, and a look-back of 60 days.
+- **Album releases:** no singles, no plain reissues, and a look-back of 30 days (set by the owner).
 - **Festivals:** small one-day local festivals are excluded along with the big ones.
 - **Justine's Wine Bar:** starts as a link card with hand-entered nights, because no music schedule was found.
 - **Comedy:** no general "other LA comedy" list.

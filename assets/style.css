@@ -195,8 +195,8 @@ details.schedule li.past .when, details.schedule li.past .opp { color: var(--mut
 details.schedule li.next { font-weight: 600; }
 
 /* Album releases: upcoming and recent side by side, one column when narrow. */
-.albums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 40px; align-items: start; }
-@media (max-width: 760px) { .albums { grid-template-columns: minmax(0, 1fr); } }
+/* One column: Upcoming on top, then the recent window. */
+.albums { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }
 .albums h3 {
   margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
 }
@@ -213,6 +213,7 @@ details.schedule li.next { font-weight: 600; }
 .rel-title a:hover { text-decoration: underline; text-underline-offset: 2px; }
 .rel-artist { font-size: 0.875rem; }
 .rel-type { font-size: 0.75rem; color: var(--muted); }
+.rel-type.studio { color: var(--accent); font-weight: 600; }
 .rel-group summary { cursor: pointer; list-style: none; }
 .rel-group summary::-webkit-details-marker { display: none; }
 .rel-group summary .rel-type::after { content: " · show"; }

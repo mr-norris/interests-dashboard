@@ -29,8 +29,18 @@ def throttle() -> None:
 
 
 def mb_get(path: str, params: dict) -> dict:
-    throttle()
-    return get_json(API + path + "?" + urllib.parse.urlencode({**params, "fmt": "json"}), retries=3)
+    """GET with MusicBrainz's rate limit. A 503 means "slow down", so failed calls wait longer each time."""
+    url = API + path + "?" + urllib.parse.urlencode({**params, "fmt": "json"})
+    last: Exception | None = None
+    for pause in (0, 10, 30):
+        if pause:
+            time.sleep(pause)
+        throttle()
+        try:
+            return get_json(url, retries=2)
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise RuntimeError(str(last))
 
 
 def norm(s: str) -> str:

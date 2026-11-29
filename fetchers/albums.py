@@ -144,6 +144,12 @@ def fetch() -> dict:
     for p in problems:
         print(f"[albums] {p['status'].upper()}: {p['name']} -> " + "; ".join(p.get("candidates", [])[:4] or [p.get("error", "")]), file=sys.stderr)
 
+    # Last good releases, so an artist whose lookup fails this run keeps what it had.
+    try:
+        previous = (json.loads((DATA_DIR / "albums.json").read_text()).get("data") or {}).get("releases", [])
+    except (FileNotFoundError, json.JSONDecodeError):
+        previous = []
+
     found: dict[str, dict] = {}
     errors = []
     for t in tracked:
@@ -151,6 +157,11 @@ def fetch() -> dict:
             groups = release_groups_since(t["mbid"], since)
         except Exception as e:  # noqa: BLE001
             errors.append(f"{t['name']}: {e}")
+            kept = [r for r in previous if t["entry"] in r.get("matched", []) and r.get("source") == "musicbrainz"
+                    and latest_possible(r["date"]) >= since]
+            for r in kept:
+                found.setdefault(r["id"], r)
+            print(f"[albums] {t['name']}: lookup failed, kept {len(kept)} release(s) from the last run", file=sys.stderr)
             continue
         for g in groups:
             primary = g.get("primary-type")

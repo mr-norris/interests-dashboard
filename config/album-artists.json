@@ -1,6 +1,6 @@
 {
   "_help": "Artists whose album releases you follow (section 1). One entry per artist; only 'name' is required. Optional: 'also' (other names they release under), 'hint' (words that pick the right artist when several share the name, matched against MusicBrainz's description, country and dates), 'mbid' (a MusicBrainz artist ID, which wins over everything), 'studio_only' (true to show only studio albums and EPs), 'note' (for you; not used by the code). Live-show artists live in a separate file.",
-  "lookback_days": 60,
+  "lookback_days": 30,
   "artists": [
     { "name": "Freddie Gibbs" },
     { "name": "The Alchemist", "hint": "hip hop producer", "note": "The hip-hop producer." },

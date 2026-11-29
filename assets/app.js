@@ -338,12 +338,12 @@ function releaseMain(r) {
   const t = el("span", "rel-title");
   t.append(safeLink(r.link, r.title));
   main.append(t, el("span", "rel-artist", r.artists));
-  if (r.source === "manual") main.append(el("span", "rel-type", "added by hand"));
+  main.append(el("span", "rel-type" + (r.studio ? " studio" : ""), r.type + (r.source === "manual" ? " · added by hand" : "")));
   return main;
 }
 
 // Archival runs (Grateful Dead's daily show releases, for example) collapse into one row per artist
-// so they don't crowd out everything else.
+// so a new studio album still stands out.
 const GROUP_AT = 4;
 function releaseRows(list, newestFirst) {
   const rows = [];
@@ -381,7 +381,7 @@ function releaseRows(list, newestFirst) {
     main.append(
       el("span", "rel-title", `${items.length} releases`),
       el("span", "rel-artist", group.artists),
-      el("span", "rel-type", range),
+      el("span", "rel-type", `${[...new Set(items.map((x) => x.type))].join(", ")}, ${range}`),
     );
     sum.append(main);
     const ul = el("ul");
