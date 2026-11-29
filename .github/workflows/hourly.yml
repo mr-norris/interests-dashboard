@@ -58,3 +58,5 @@ jobs:
   deploy:
     needs: fetch
     uses: ./.github/workflows/deploy.yml
+    # Pass the repo's secrets along: the deploy step fetches Eventbrite shows with EVENTBRITE_TOKEN.
+    secrets: inherit
