@@ -1,0 +1,8 @@
+{
+  "label": "Downtown LA",
+  "latitude": 34.05,
+  "longitude": -118.24,
+  "timezone": "America/Los_Angeles",
+  "forecast_days": 7,
+  "stale_after_hours": 3
+}

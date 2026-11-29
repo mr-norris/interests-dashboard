@@ -1,0 +1,57 @@
+name: Hourly fetch
+
+# Weather (and later sailing and surfing) plus sports schedules.
+# Scheduled at an odd minute because top-of-the-hour runs are often delayed or skipped.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Shared with the other fetch workflows so data commits never race each other.
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    env:
+      UA_CONTACT: ${{ secrets.UA_CONTACT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Each fetcher keeps its last good data on failure; continue-on-error keeps
+      # one broken source from blocking the others.
+      - name: Los Angeles weather
+        continue-on-error: true
+        working-directory: fetchers
+        run: python weather.py
+      - name: Sports schedules
+        continue-on-error: true
+        working-directory: fetchers
+        run: python sports.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "Update hourly data"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+  deploy:
+    needs: fetch
+    uses: ./.github/workflows/deploy.yml

@@ -1,0 +1,114 @@
+"""Shared helpers for every fetcher.
+
+Each fetcher writes data/<source>.json in the same shape:
+
+    {
+      "source": "<source>",
+      "fetched_at": "<ISO time of the last successful fetch>",
+      "last_attempt_at": "<ISO time of the most recent attempt>",
+      "error": null | "<message from the most recent attempt>",
+      "data": { ... source-specific ... }
+    }
+
+If a fetch fails, the previous "data" and "fetched_at" are kept and only
+"last_attempt_at" and "error" change, so the page keeps showing the last
+good data with its age.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+import traceback
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Callable
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+CONFIG_DIR = ROOT / "config"
+
+# Generic contact so no personal details go out in requests.
+# Override with the UA_CONTACT environment variable (an Actions secret) if needed.
+USER_AGENT = "InterestsDashboard/0.1 ({})".format(
+    os.environ.get("UA_CONTACT") or "https://github.com/mr-norris/interests-dashboard"
+)
+
+
+def now_iso() -> str:
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+
+
+def get_json(url: str, *, headers: dict[str, str] | None = None, timeout: int = 20, retries: int = 2) -> Any:
+    """GET a URL and parse JSON, retrying briefly on network errors and 429/5xx."""
+    h = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    if headers:
+        h.update(headers)
+    last: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=h)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in (429, 500, 502, 503, 504):
+                break
+        except (urllib.error.URLError, TimeoutError) as e:
+            last = e
+        if attempt < retries:
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"GET {url.split('?')[0]} failed: {last}")
+
+
+def load_config(name: str) -> Any:
+    path = CONFIG_DIR / name
+    try:
+        return json.loads(path.read_text())
+    except FileNotFoundError:
+        raise SystemExit(f"Config file missing: config/{name}")
+    except json.JSONDecodeError as e:
+        raise SystemExit(f"config/{name} is not valid JSON (line {e.lineno}, column {e.colno}): {e.msg}")
+
+
+def run(source: str, fetch: Callable[[], Any]) -> int:
+    """Run one fetcher and write data/<source>.json. Never raises; returns an exit code.
+
+    Returns 0 on success and 1 on failure. The workflow treats a failure as a
+    warning for that source only, so other fetchers still run.
+    """
+    path = DATA_DIR / f"{source}.json"
+    previous: dict[str, Any] = {}
+    if path.exists():
+        try:
+            previous = json.loads(path.read_text())
+        except json.JSONDecodeError:
+            previous = {}
+
+    attempt = now_iso()
+    try:
+        data = fetch()
+        out = {"source": source, "fetched_at": attempt, "last_attempt_at": attempt, "error": None, "data": data}
+        code = 0
+    except SystemExit as e:  # config validation messages
+        out = {**previous, "source": source, "last_attempt_at": attempt, "error": str(e)}
+        out.setdefault("fetched_at", None)
+        out.setdefault("data", None)
+        print(f"[{source}] {e}", file=sys.stderr)
+        code = 1
+    except Exception as e:  # keep last good data
+        out = {**previous, "source": source, "last_attempt_at": attempt, "error": f"{type(e).__name__}: {e}"}
+        out.setdefault("fetched_at", None)
+        out.setdefault("data", None)
+        traceback.print_exc()
+        code = 1
+
+    DATA_DIR.mkdir(exist_ok=True)
+    path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    status = "ok" if code == 0 else f"FAILED ({out['error']})"
+    print(f"[{source}] {status}")
+    return code

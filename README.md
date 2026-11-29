@@ -1,21 +1,40 @@
 # Interests Dashboard
 
-A single-page dashboard of things I follow. Each section is a heading with a few lines underneath.
+A personal dashboard page: compact conditions tiles at the top, then sections for the things I follow. The full plan, decisions and build order are in [CLAUDE.md](CLAUDE.md).
 
-## Sections
+## How it works
 
-- **Kansas Jayhawks Men's Basketball**, **Kansas City Chiefs**, **Los Angeles Dodgers**: overall record, next 3 games (day, date, time in Pacific), and an expander with the full schedule. Data comes live from ESPN's public site API each time the page loads or **Refresh** is clicked.
+- **The page** (`index.html`, `assets/`) is plain HTML, CSS and JavaScript. It only reads the JSON files in `data/`. Opening it never calls an outside service.
+- **Fetchers** (`fetchers/*.py`, Python standard library only) each get data from one source and write `data/<source>.json` with a `fetched_at` time. If a fetch fails, the previous data is kept and the error is recorded, and the page shows the last good data with its age.
+- **GitHub Actions** runs the fetchers on a schedule, commits the updated data files, and publishes the site to GitHub Pages.
+- **Settings** you're likely to change live in `config/`, not in code.
 
-## Running it
+## What's built
 
-Open `index.html` in a browser. Or serve the folder locally:
+| Piece | Fetcher | Config | Schedule |
+|---|---|---|---|
+| Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
+| Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
+
+## Running it locally
+
+```bash
+cd fetchers && python3 weather.py && python3 sports.py && cd ..
+```
 
 ```bash
 python3 -m http.server 8765
 ```
 
-then visit http://localhost:8765.
+Then open http://localhost:8765. Opening `index.html` directly from disk won't work, because browsers block reading the data files from a `file://` page.
 
-## Adding a team
+## Workflows
 
-Add an entry to the `TEAMS` array near the top of the script in `index.html`. `path` is the ESPN sport/league (e.g. `basketball/nba`) and `id` is ESPN's team id or abbreviation.
+- `hourly.yml`: runs at 17 minutes past each hour, or by hand from the Actions tab.
+- `deploy.yml`: publishes the site. It runs on pushes to `main`, by hand, and at the end of each fetch run.
+
+GitHub turns off scheduled workflows in a public repo after 60 days with no activity. If the data stops updating, check the Actions tab and re-enable the workflow.
+
+## Credits
+
+Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. Schedules from ESPN.

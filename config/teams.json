@@ -1,0 +1,8 @@
+{
+  "_help": "Teams shown in the Sports section. 'path' is the ESPN sport/league, 'id' is ESPN's team id or abbreviation, 'color' is the heading underline.",
+  "teams": [
+    { "title": "Kansas Jayhawks Men's Basketball", "path": "basketball/mens-college-basketball", "id": "2305", "color": "#0051ba" },
+    { "title": "Kansas City Chiefs", "path": "football/nfl", "id": "kc", "color": "#e31837" },
+    { "title": "Los Angeles Dodgers", "path": "baseball/mlb", "id": "lad", "color": "#005a9c" }
+  ]
+}
