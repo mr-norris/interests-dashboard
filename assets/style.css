@@ -210,6 +210,13 @@ details.schedule li.next { font-weight: 600; }
 .rel-group ul a { color: inherit; }
 .albums details.schedule { margin-top: 8px; }
 .albums details.schedule .rel-list { padding: 0 12px 6px; }
+/* New restaurants (left) and Date night (right) side by side above Sports; one column when narrow. */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 40px; align-items: start; }
+.split > .section { min-width: 0; }
+.split .restaurants { max-width: none; }
+.split .dn-cards { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+@media (max-width: 899px) { .split { grid-template-columns: minmax(0, 1fr); } }
+
 /* Date night: three picks a week, as cards. */
 .dn-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .dn-card { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
