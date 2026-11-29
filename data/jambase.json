@@ -1,0 +1,3159 @@
+{
+ "source": "jambase",
+ "fetched_at": "2026-11-29T08:32:57+00:00",
+ "last_attempt_at": "2026-11-29T08:32:57+00:00",
+ "error": null,
+ "data": {
+  "events": [
+   {
+    "id": "jambase:17298268",
+    "type": "Concert",
+    "title": "KnuckleSandwich at 1720",
+    "start": "2026-11-29T14:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "KnuckleSandwich",
+     "Disfigured",
+     "dont fear the end"
+    ],
+    "performer_ids": [
+     "jambase:219303",
+     "jambase:4667462",
+     "jambase:13784915"
+    ],
+    "headliner_ids": [
+     "jambase:219303"
+    ],
+    "link": "https://www.jambase.com/show/knucklesandwich-1720-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16893908",
+    "type": "Concert",
+    "title": "Thoughts on Bowling at The Echo",
+    "start": "2026-11-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Thoughts on Bowling",
+     "MooseCreek Park",
+     "Softly",
+     "HummusVacuum"
+    ],
+    "performer_ids": [
+     "jambase:13866083",
+     "jambase:9834724",
+     "jambase:12482560",
+     "jambase:9151870"
+    ],
+    "headliner_ids": [
+     "jambase:13866083"
+    ],
+    "link": "https://www.jambase.com/show/thoughts-on-bowling-the-echo-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17214585",
+    "type": "Concert",
+    "title": "Tombstones in Their Eyes at Gold Diggers",
+    "start": "2026-11-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tombstones in Their Eyes"
+    ],
+    "performer_ids": [
+     "jambase:13792883"
+    ],
+    "headliner_ids": [
+     "jambase:13792883"
+    ],
+    "link": "https://www.jambase.com/show/tombstones-in-their-eyes-gold-diggers-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16988275",
+    "type": "Concert",
+    "title": "Jeremiah Chiu at Zebulon",
+    "start": "2026-11-29T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jeremiah Chiu"
+    ],
+    "performer_ids": [
+     "jambase:9641751"
+    ],
+    "headliner_ids": [
+     "jambase:9641751"
+    ],
+    "link": "https://www.jambase.com/show/jeremiah-chiu-zebulon-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324269",
+    "type": "Concert",
+    "title": "Malibu at Lodge Room",
+    "start": "2026-11-29T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Malibu",
+     "Two Abyss"
+    ],
+    "performer_ids": [
+     "jambase:5803589",
+     "jambase:17324271"
+    ],
+    "headliner_ids": [
+     "jambase:5803589"
+    ],
+    "link": "https://www.jambase.com/show/malibu-lodge-room-20261129",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17003927",
+    "type": "Concert",
+    "title": "Alyssa Grace at The Troubadour",
+    "start": "2026-11-30T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Alyssa Grace"
+    ],
+    "performer_ids": [
+     "jambase:16844072"
+    ],
+    "headliner_ids": [
+     "jambase:16844072"
+    ],
+    "link": "https://www.jambase.com/show/alyssa-grace-the-troubadour-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17240005",
+    "type": "Concert",
+    "title": "Joseph Solomon at The Echo",
+    "start": "2026-11-30T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Joseph Solomon"
+    ],
+    "performer_ids": [
+     "jambase:3962020"
+    ],
+    "headliner_ids": [
+     "jambase:3962020"
+    ],
+    "link": "https://www.jambase.com/show/joseph-solomon-the-echo-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17376340",
+    "type": "Concert",
+    "title": "Gary Wilson at Zebulon",
+    "start": "2026-11-30T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Gary Wilson",
+     "Good Dog Nigel"
+    ],
+    "performer_ids": [
+     "jambase:43925",
+     "jambase:4702670"
+    ],
+    "headliner_ids": [
+     "jambase:43925"
+    ],
+    "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17446257",
+    "type": "Concert",
+    "title": "Dave Harrington at Club Tee Gee",
+    "start": "2026-11-30T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Club Tee Gee",
+    "venue_id": "jambase:8432087",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dave Harrington",
+     "Jay Bellerose",
+     "Billy Mohler"
+    ],
+    "performer_ids": [
+     "jambase:2002193",
+     "jambase:11642608",
+     "jambase:9934315"
+    ],
+    "headliner_ids": [
+     "jambase:2002193"
+    ],
+    "link": "https://www.jambase.com/show/dave-harrington-club-tee-gee-20261130",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17129382",
+    "type": "Concert",
+    "title": "Ovrkast. at The Echo",
+    "start": "2026-12-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ovrkast."
+    ],
+    "performer_ids": [
+     "jambase:6448204"
+    ],
+    "headliner_ids": [
+     "jambase:6448204"
+    ],
+    "link": "https://www.jambase.com/show/ovrkast-the-echo-20261201",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16869745",
+    "type": "Concert",
+    "title": "Rita Wilson at The Troubadour",
+    "start": "2026-12-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Rita Wilson"
+    ],
+    "performer_ids": [
+     "jambase:287632"
+    ],
+    "headliner_ids": [
+     "jambase:287632"
+    ],
+    "link": "https://www.jambase.com/show/rita-wilson-the-troubadour-20261201",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17030831",
+    "type": "Concert",
+    "title": "MoRuf at Gold Diggers",
+    "start": "2026-12-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "MoRuf",
+     "Devin Tracy",
+     "Silas Short"
+    ],
+    "performer_ids": [
+     "jambase:5566320",
+     "jambase:4106357",
+     "jambase:10726285"
+    ],
+    "headliner_ids": [
+     "jambase:5566320"
+    ],
+    "link": "https://www.jambase.com/show/moruf-gold-diggers-20261201",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17446582",
+    "type": "Concert",
+    "title": "Darla Hawn at Club Tee Gee",
+    "start": "2026-12-01T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Club Tee Gee",
+    "venue_id": "jambase:8432087",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Darla Hawn"
+    ],
+    "performer_ids": [
+     "jambase:11887234"
+    ],
+    "headliner_ids": [
+     "jambase:11887234"
+    ],
+    "link": "https://www.jambase.com/show/darla-hawn-club-tee-gee-20261201",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17028408",
+    "type": "Concert",
+    "title": "Alyssa Grace at The Troubadour",
+    "start": "2026-12-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Alyssa Grace"
+    ],
+    "performer_ids": [
+     "jambase:16844072"
+    ],
+    "headliner_ids": [
+     "jambase:16844072"
+    ],
+    "link": "https://www.jambase.com/show/alyssa-grace-the-troubadour-20261202",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17314924",
+    "type": "Concert",
+    "title": "Madeleine Mayi at Gold Diggers",
+    "start": "2026-12-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Madeleine Mayi",
+     "Florrie"
+    ],
+    "performer_ids": [
+     "jambase:5929266",
+     "jambase:6941078"
+    ],
+    "headliner_ids": [
+     "jambase:5929266"
+    ],
+    "link": "https://www.jambase.com/show/madeleine-mayi-gold-diggers-20261202",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17129369",
+    "type": "Concert",
+    "title": "campthehills at The Echo",
+    "start": "2026-12-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "campthehills",
+     "Babe Dylan"
+    ],
+    "performer_ids": [
+     "jambase:17075677",
+     "jambase:16717150"
+    ],
+    "headliner_ids": [
+     "jambase:17075677"
+    ],
+    "link": "https://www.jambase.com/show/campthehills-the-echo-20261202",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324274",
+    "type": "Concert",
+    "title": "UNKLE at Lodge Room",
+    "start": "2026-12-02T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "UNKLE"
+    ],
+    "performer_ids": [
+     "jambase:248527"
+    ],
+    "headliner_ids": [
+     "jambase:248527"
+    ],
+    "link": "https://www.jambase.com/show/unkle-lodge-room-20261202",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17418370",
+    "type": "Concert",
+    "title": "Devon Ross at Zebulon",
+    "start": "2026-12-02T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Devon Ross"
+    ],
+    "performer_ids": [
+     "jambase:11641661"
+    ],
+    "headliner_ids": [
+     "jambase:11641661"
+    ],
+    "link": "https://www.jambase.com/show/devon-ross-zebulon-20261202",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17048806",
+    "type": "Concert",
+    "title": "Reel Big Fish at The Wiltern",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Reel Big Fish",
+     "The Goodwin Club",
+     "The Originals"
+    ],
+    "performer_ids": [
+     "jambase:41767",
+     "jambase:12946031",
+     "jambase:4864122"
+    ],
+    "headliner_ids": [
+     "jambase:41767"
+    ],
+    "link": "https://www.jambase.com/show/reel-big-fish-the-wiltern-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16846234",
+    "type": "Concert",
+    "title": "Deap Vally at The Troubadour",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Deap Vally"
+    ],
+    "performer_ids": [
+     "jambase:290814"
+    ],
+    "headliner_ids": [
+     "jambase:290814"
+    ],
+    "link": "https://www.jambase.com/show/deap-vally-the-troubadour-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17022140",
+    "type": "Concert",
+    "title": "Sunday Cruise at The Echo",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Sunday Cruise"
+    ],
+    "performer_ids": [
+     "jambase:8294246"
+    ],
+    "headliner_ids": [
+     "jambase:8294246"
+    ],
+    "link": "https://www.jambase.com/show/sunday-cruise-the-echo-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16990014",
+    "type": "Concert",
+    "title": "Ben Dunnill at Gold Diggers",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ben Dunnill"
+    ],
+    "performer_ids": [
+     "jambase:16027796"
+    ],
+    "headliner_ids": [
+     "jambase:16027796"
+    ],
+    "link": "https://www.jambase.com/show/ben-dunnill-gold-diggers-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324277",
+    "type": "Concert",
+    "title": "Twin Shadow at Lodge Room",
+    "start": "2026-12-03T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Twin Shadow"
+    ],
+    "performer_ids": [
+     "jambase:47960"
+    ],
+    "headliner_ids": [
+     "jambase:47960"
+    ],
+    "link": "https://www.jambase.com/show/twin-shadow-lodge-room-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16580332",
+    "type": "Concert",
+    "title": "Squirrel Nut Zippers at The Bellwether",
+    "start": "2026-12-03T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Squirrel Nut Zippers"
+    ],
+    "performer_ids": [
+     "jambase:244621"
+    ],
+    "headliner_ids": [
+     "jambase:244621"
+    ],
+    "link": "https://www.jambase.com/show/squirrel-nut-zippers-the-bellwether-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16465191",
+    "type": "Concert",
+    "title": "Jalen Ngonda at The Fonda Theatre",
+    "start": "2026-12-03T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jalen Ngonda",
+     "Brooke Combe"
+    ],
+    "performer_ids": [
+     "jambase:3373546",
+     "jambase:7276124"
+    ],
+    "headliner_ids": [
+     "jambase:3373546"
+    ],
+    "link": "https://www.jambase.com/show/jalen-ngonda-the-fonda-theatre-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17482910",
+    "type": "Concert",
+    "title": "Baby G at Gold Diggers",
+    "start": "2026-12-03T22:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Baby G"
+    ],
+    "performer_ids": [
+     "jambase:4121364"
+    ],
+    "headliner_ids": [
+     "jambase:4121364"
+    ],
+    "link": "https://www.jambase.com/show/baby-g-gold-diggers-20261203",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16297010",
+    "type": "Concert",
+    "title": "Angine de Poitrine at The Wiltern",
+    "start": "2026-12-04T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Angine de Poitrine"
+    ],
+    "performer_ids": [
+     "jambase:13819899"
+    ],
+    "headliner_ids": [
+     "jambase:13819899"
+    ],
+    "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16941959",
+    "type": "Concert",
+    "title": "Khantrast at The Echo",
+    "start": "2026-12-04T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Khantrast"
+    ],
+    "performer_ids": [
+     "jambase:9107717"
+    ],
+    "headliner_ids": [
+     "jambase:9107717"
+    ],
+    "link": "https://www.jambase.com/show/khantrast-the-echo-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17018400",
+    "type": "Concert",
+    "title": "Red Leather at The Troubadour",
+    "start": "2026-12-04T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Red Leather"
+    ],
+    "performer_ids": [
+     "jambase:4149909"
+    ],
+    "headliner_ids": [
+     "jambase:4149909"
+    ],
+    "link": "https://www.jambase.com/show/red-leather-the-troubadour-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17049454",
+    "type": "Concert",
+    "title": "Alison's Halo at Teragram Ballroom",
+    "start": "2026-12-04T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Alison’s Halo",
+     "Seko"
+    ],
+    "performer_ids": [
+     "jambase:12450457",
+     "jambase:7168147"
+    ],
+    "headliner_ids": [
+     "jambase:12450457"
+    ],
+    "link": "https://www.jambase.com/show/alisons-halo-seko-teragram-ballroom-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16917709",
+    "type": "Concert",
+    "title": "Grateful Shred at The Bellwether",
+    "start": "2026-12-04T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Grateful Shred"
+    ],
+    "performer_ids": [
+     "jambase:3151302"
+    ],
+    "headliner_ids": [
+     "jambase:3151302"
+    ],
+    "link": "https://www.jambase.com/show/grateful-shred-the-bellwether-20261204",
+    "why": "venue",
+    "tracked": [
+     "Grateful Shred"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16606944",
+    "type": "Concert",
+    "title": "The Hellp at The Fonda Theatre",
+    "start": "2026-12-04T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Hellp"
+    ],
+    "performer_ids": [
+     "jambase:7995928"
+    ],
+    "headliner_ids": [
+     "jambase:7995928"
+    ],
+    "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324281",
+    "type": "Concert",
+    "title": "Jonathan Richman at Lodge Room",
+    "start": "2026-12-04T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jonathan Richman",
+     "Tommy Larkins"
+    ],
+    "performer_ids": [
+     "jambase:42054",
+     "jambase:47667"
+    ],
+    "headliner_ids": [
+     "jambase:42054"
+    ],
+    "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17243767",
+    "type": "Concert",
+    "title": "Space Wizard at 1720",
+    "start": "2026-12-04T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Space Wizard"
+    ],
+    "performer_ids": [
+     "jambase:6161487"
+    ],
+    "headliner_ids": [
+     "jambase:6161487"
+    ],
+    "link": "https://www.jambase.com/show/space-wizard-1720-20261204",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16732827",
+    "type": "Concert",
+    "title": "Thundercat at Hollywood Palladium",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Hollywood Palladium",
+    "venue_id": "jambase:62932",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Thundercat",
+     "fera"
+    ],
+    "performer_ids": [
+     "jambase:286258",
+     "jambase:8482978"
+    ],
+    "headliner_ids": [
+     "jambase:286258"
+    ],
+    "link": "https://www.jambase.com/show/thundercat-hollywood-palladium-20261205",
+    "why": "artist",
+    "tracked": [
+     "Thundercat"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16332267",
+    "type": "Concert",
+    "title": "Angine de Poitrine at The Wiltern",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Angine de Poitrine"
+    ],
+    "performer_ids": [
+     "jambase:13819899"
+    ],
+    "headliner_ids": [
+     "jambase:13819899"
+    ],
+    "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16120910",
+    "type": "Concert",
+    "title": "Book Of Love at Teragram Ballroom",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Book Of Love"
+    ],
+    "performer_ids": [
+     "jambase:53072"
+    ],
+    "headliner_ids": [
+     "jambase:53072"
+    ],
+    "link": "https://www.jambase.com/show/book-of-love-teragram-ballroom-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17144759",
+    "type": "Concert",
+    "title": "COOL HEAT at Gold Diggers",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "COOL HEAT",
+     "BOYO",
+     "Sunder"
+    ],
+    "performer_ids": [
+     "jambase:10980021",
+     "jambase:4026980",
+     "jambase:233021"
+    ],
+    "headliner_ids": [
+     "jambase:10980021"
+    ],
+    "link": "https://www.jambase.com/show/cool-heat-gold-diggers-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16987409",
+    "type": "Concert",
+    "title": "Omni at Zebulon",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Omni"
+    ],
+    "performer_ids": [
+     "jambase:2437571"
+    ],
+    "headliner_ids": [
+     "jambase:2437571"
+    ],
+    "link": "https://www.jambase.com/show/omni-zebulon-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16743261",
+    "type": "Concert",
+    "title": "Fireworks at Echoplex",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Fireworks"
+    ],
+    "performer_ids": [
+     "jambase:46089"
+    ],
+    "headliner_ids": [
+     "jambase:46089"
+    ],
+    "link": "https://www.jambase.com/show/fireworks-echoplex-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16948762",
+    "type": "Concert",
+    "title": "Nightmare Of You at The Echo",
+    "start": "2026-12-05T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Nightmare Of You",
+     "Anthony Family"
+    ],
+    "performer_ids": [
+     "jambase:246180",
+     "jambase:13742916"
+    ],
+    "headliner_ids": [
+     "jambase:246180"
+    ],
+    "link": "https://www.jambase.com/show/nightmare-of-you-the-echo-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16917706",
+    "type": "Concert",
+    "title": "Grateful Shred at The Bellwether",
+    "start": "2026-12-05T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Grateful Shred"
+    ],
+    "performer_ids": [
+     "jambase:3151302"
+    ],
+    "headliner_ids": [
+     "jambase:3151302"
+    ],
+    "link": "https://www.jambase.com/show/grateful-shred-the-bellwether-20261205",
+    "why": "venue",
+    "tracked": [
+     "Grateful Shred"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17012755",
+    "type": "Concert",
+    "title": "Dwight Yoakam at Terrace Theatre",
+    "start": "2026-12-05T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Terrace Theatre",
+    "venue_id": "jambase:63931",
+    "city": "Long Beach",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dwight Yoakam",
+     "Wynn Williams"
+    ],
+    "performer_ids": [
+     "jambase:43711",
+     "jambase:4291310"
+    ],
+    "headliner_ids": [
+     "jambase:43711"
+    ],
+    "link": "https://www.jambase.com/show/dwight-yoakam-terrace-theatre-20261205",
+    "why": "artist",
+    "tracked": [
+     "Dwight Yoakam"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16586467",
+    "type": "Concert",
+    "title": "The Hellp at The Fonda Theatre",
+    "start": "2026-12-05T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Hellp"
+    ],
+    "performer_ids": [
+     "jambase:7995928"
+    ],
+    "headliner_ids": [
+     "jambase:7995928"
+    ],
+    "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324285",
+    "type": "Concert",
+    "title": "Jonathan Richman at Lodge Room",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jonathan Richman",
+     "Tommy Larkins"
+    ],
+    "performer_ids": [
+     "jambase:42054",
+     "jambase:47667"
+    ],
+    "headliner_ids": [
+     "jambase:42054"
+    ],
+    "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17301874",
+    "type": "Concert",
+    "title": "OMAKS at 1720",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "OMAKS"
+    ],
+    "performer_ids": [
+     "jambase:9492635"
+    ],
+    "headliner_ids": [
+     "jambase:9492635"
+    ],
+    "link": "https://www.jambase.com/show/omaks-1720-20261205",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16993407",
+    "type": "Concert",
+    "title": "The Kinison at Zebulon",
+    "start": "2026-12-06T14:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Kinison"
+    ],
+    "performer_ids": [
+     "jambase:15598454"
+    ],
+    "headliner_ids": [
+     "jambase:15598454"
+    ],
+    "link": "https://www.jambase.com/show/the-kinison-zebulon-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17058015",
+    "type": "Concert",
+    "title": "Elijah Fox at Echoplex",
+    "start": "2026-12-06T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Elijah Fox"
+    ],
+    "performer_ids": [
+     "jambase:8332012"
+    ],
+    "headliner_ids": [
+     "jambase:8332012"
+    ],
+    "link": "https://www.jambase.com/show/elijah-fox-echoplex-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16455647",
+    "type": "Concert",
+    "title": "Lee DeWyze at The Troubadour",
+    "start": "2026-12-06T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lee DeWyze"
+    ],
+    "performer_ids": [
+     "jambase:48145"
+    ],
+    "headliner_ids": [
+     "jambase:48145"
+    ],
+    "link": "https://www.jambase.com/show/lee-dewyze-the-troubadour-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17081054",
+    "type": "Concert",
+    "title": "P.E.E. at Teragram Ballroom",
+    "start": "2026-12-06T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "P.E.E."
+    ],
+    "performer_ids": [
+     "jambase:272910"
+    ],
+    "headliner_ids": [
+     "jambase:272910"
+    ],
+    "link": "https://www.jambase.com/show/p-e-e-teragram-ballroom-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16581214",
+    "type": "Concert",
+    "title": "The Hellp at The Fonda Theatre",
+    "start": "2026-12-06T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Hellp"
+    ],
+    "performer_ids": [
+     "jambase:7995928"
+    ],
+    "headliner_ids": [
+     "jambase:7995928"
+    ],
+    "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17340283",
+    "type": "Concert",
+    "title": "Stolen Nova at Zebulon",
+    "start": "2026-12-06T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Stolen Nova",
+     "DAISY WORLD"
+    ],
+    "performer_ids": [
+     "jambase:8605059",
+     "jambase:10944534"
+    ],
+    "headliner_ids": [
+     "jambase:8605059"
+    ],
+    "link": "https://www.jambase.com/show/stolen-nova-zebulon-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324289",
+    "type": "Concert",
+    "title": "Jonathan Richman at Lodge Room",
+    "start": "2026-12-06T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jonathan Richman",
+     "Tommy Larkins"
+    ],
+    "performer_ids": [
+     "jambase:42054",
+     "jambase:47667"
+    ],
+    "headliner_ids": [
+     "jambase:42054"
+    ],
+    "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261206",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17184661",
+    "type": "Concert",
+    "title": "Sasha Alex Sloan at The Troubadour",
+    "start": "2026-12-07T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Sasha Alex Sloan",
+     "Macy Todd"
+    ],
+    "performer_ids": [
+     "jambase:7820365",
+     "jambase:4246598"
+    ],
+    "headliner_ids": [
+     "jambase:7820365"
+    ],
+    "link": "https://www.jambase.com/show/sasha-alex-sloan-the-troubadour-20261207",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17206627",
+    "type": "Concert",
+    "title": "Midwxst at Echoplex",
+    "start": "2026-12-07T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Midwxst"
+    ],
+    "performer_ids": [
+     "jambase:7674382"
+    ],
+    "headliner_ids": [
+     "jambase:7674382"
+    ],
+    "link": "https://www.jambase.com/show/midwxst-echoplex-20261207",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17100827",
+    "type": "Concert",
+    "title": "Gabriela Bee at The Echo",
+    "start": "2026-12-07T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Gabriela Bee"
+    ],
+    "performer_ids": [
+     "jambase:5398244"
+    ],
+    "headliner_ids": [
+     "jambase:5398244"
+    ],
+    "link": "https://www.jambase.com/show/gabriela-bee-the-echo-20261207",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17227631",
+    "type": "Concert",
+    "title": "Nirosta Steel at Zebulon",
+    "start": "2026-12-07T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Nirosta Steel"
+    ],
+    "performer_ids": [
+     "jambase:16808837"
+    ],
+    "headliner_ids": [
+     "jambase:16808837"
+    ],
+    "link": "https://www.jambase.com/show/nirosta-steel-zebulon-20261207",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16798669",
+    "type": "Concert",
+    "title": "seeTrees at The Troubadour",
+    "start": "2026-12-08T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "seeTrees"
+    ],
+    "performer_ids": [
+     "jambase:14761393"
+    ],
+    "headliner_ids": [
+     "jambase:14761393"
+    ],
+    "link": "https://www.jambase.com/show/seetrees-the-troubadour-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16865460",
+    "type": "Concert",
+    "title": "Genevieve Artadi at The Echo",
+    "start": "2026-12-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Genevieve Artadi",
+     "Louis Cole",
+     "Chiquita Magic"
+    ],
+    "performer_ids": [
+     "jambase:5185365",
+     "jambase:4057159",
+     "jambase:8485338"
+    ],
+    "headliner_ids": [
+     "jambase:5185365"
+    ],
+    "link": "https://www.jambase.com/show/genevieve-artadi-the-echo-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17058414",
+    "type": "Concert",
+    "title": "Renee Christine at Gold Diggers",
+    "start": "2026-12-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Renee Christine"
+    ],
+    "performer_ids": [
+     "jambase:1490256"
+    ],
+    "headliner_ids": [
+     "jambase:1490256"
+    ],
+    "link": "https://www.jambase.com/show/renee-christine-gold-diggers-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17197922",
+    "type": "Concert",
+    "title": "Demola at Teragram Ballroom",
+    "start": "2026-12-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Demola"
+    ],
+    "performer_ids": [
+     "jambase:10390605"
+    ],
+    "headliner_ids": [
+     "jambase:10390605"
+    ],
+    "link": "https://www.jambase.com/show/demola-teragram-ballroom-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16074265",
+    "type": "Concert",
+    "title": "The Pineapple Thief at The Bellwether",
+    "start": "2026-12-08T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Pineapple Thief"
+    ],
+    "performer_ids": [
+     "jambase:290644"
+    ],
+    "headliner_ids": [
+     "jambase:290644"
+    ],
+    "link": "https://www.jambase.com/show/the-pineapple-thief-the-bellwether-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324293",
+    "type": "Concert",
+    "title": "Mark Guiliana's Beat Music at Lodge Room",
+    "start": "2026-12-08T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mark Guiliana’s Beat Music"
+    ],
+    "performer_ids": [
+     "jambase:1481283"
+    ],
+    "headliner_ids": [
+     "jambase:1481283"
+    ],
+    "link": "https://www.jambase.com/show/mark-guilianas-beat-music-lodge-room-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17340603",
+    "type": "Concert",
+    "title": "Phi-Psonics at Zebulon",
+    "start": "2026-12-08T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Phi-Psonics"
+    ],
+    "performer_ids": [
+     "jambase:11553398"
+    ],
+    "headliner_ids": [
+     "jambase:11553398"
+    ],
+    "link": "https://www.jambase.com/show/phi-psonics-zebulon-20261208",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16428995",
+    "type": "Concert",
+    "title": "David Bisbal at The Wiltern",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "David Bisbal"
+    ],
+    "performer_ids": [
+     "jambase:271857"
+    ],
+    "headliner_ids": [
+     "jambase:271857"
+    ],
+    "link": "https://www.jambase.com/show/david-bisbal-the-wiltern-20261209",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17354885",
+    "type": "Concert",
+    "title": "Carter Vail at Gold Diggers",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Carter Vail"
+    ],
+    "performer_ids": [
+     "jambase:8277918"
+    ],
+    "headliner_ids": [
+     "jambase:8277918"
+    ],
+    "link": "https://www.jambase.com/show/carter-vail-gold-diggers-20261209",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17060454",
+    "type": "Concert",
+    "title": "Adanna Duru at The Echo",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Adanna Duru"
+    ],
+    "performer_ids": [
+     "jambase:5300763"
+    ],
+    "headliner_ids": [
+     "jambase:5300763"
+    ],
+    "link": "https://www.jambase.com/show/adanna-duru-the-echo-20261209",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16887283",
+    "type": "Concert",
+    "title": "Frost Children at The Fonda Theatre",
+    "start": "2026-12-09T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Frost Children",
+     "kuru"
+    ],
+    "performer_ids": [
+     "jambase:8680344",
+     "jambase:8905768"
+    ],
+    "headliner_ids": [
+     "jambase:8680344"
+    ],
+    "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261209",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16917664",
+    "type": "Concert",
+    "title": "Graham Hunt at Zebulon",
+    "start": "2026-12-09T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Graham Hunt",
+     "9Million"
+    ],
+    "performer_ids": [
+     "jambase:4052386",
+     "jambase:10483790"
+    ],
+    "headliner_ids": [
+     "jambase:4052386"
+    ],
+    "link": "https://www.jambase.com/show/graham-hunt-zebulon-20261209",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16867801",
+    "type": "Concert",
+    "title": "The String Cheese Incident at The Wiltern",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The String Cheese Incident"
+    ],
+    "performer_ids": [
+     "jambase:41115"
+    ],
+    "headliner_ids": [
+     "jambase:41115"
+    ],
+    "link": "https://www.jambase.com/show/the-string-cheese-incident-the-wiltern-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286505",
+    "type": "Concert",
+    "title": "The Frights at Echoplex",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Frights"
+    ],
+    "performer_ids": [
+     "jambase:2072700"
+    ],
+    "headliner_ids": [
+     "jambase:2072700"
+    ],
+    "link": "https://www.jambase.com/show/the-frights-echoplex-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16833984",
+    "type": "Concert",
+    "title": "June McDoom at The Echo",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "June McDoom"
+    ],
+    "performer_ids": [
+     "jambase:9128264"
+    ],
+    "headliner_ids": [
+     "jambase:9128264"
+    ],
+    "link": "https://www.jambase.com/show/june-mcdoom-the-echo-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17176968",
+    "type": "Concert",
+    "title": "The Rescues at The Troubadour",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Rescues",
+     "Garrison Starr"
+    ],
+    "performer_ids": [
+     "jambase:257728",
+     "jambase:42808"
+    ],
+    "headliner_ids": [
+     "jambase:257728"
+    ],
+    "link": "https://www.jambase.com/show/the-rescues-the-troubadour-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17065839",
+    "type": "Concert",
+    "title": "Labiahead (Tribute to Radiohead) at Teragram Ballroom",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Labiahead (Tribute to Radiohead)"
+    ],
+    "performer_ids": [
+     "jambase:15181325"
+    ],
+    "headliner_ids": [
+     "jambase:15181325"
+    ],
+    "link": "https://www.jambase.com/show/labiahead-tribute-to-radiohead-teragram-ballroom-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16951232",
+    "type": "Concert",
+    "title": "Wishy at Lodge Room",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Wishy",
+     "The Umbrellas"
+    ],
+    "performer_ids": [
+     "jambase:11449389",
+     "jambase:5945457"
+    ],
+    "headliner_ids": [
+     "jambase:11449389"
+    ],
+    "link": "https://www.jambase.com/show/wishy-lodge-room-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17383528",
+    "type": "Concert",
+    "title": "Leafblower at Zebulon",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Leafblower"
+    ],
+    "performer_ids": [
+     "jambase:13355442"
+    ],
+    "headliner_ids": [
+     "jambase:13355442"
+    ],
+    "link": "https://www.jambase.com/show/leafblower-zebulon-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16879133",
+    "type": "Concert",
+    "title": "Frost Children at The Fonda Theatre",
+    "start": "2026-12-10T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Frost Children",
+     "kuru"
+    ],
+    "performer_ids": [
+     "jambase:8680344",
+     "jambase:8905768"
+    ],
+    "headliner_ids": [
+     "jambase:8680344"
+    ],
+    "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261210",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17328929",
+    "type": "Concert",
+    "title": "Fatal Realm at 1720",
+    "start": "2026-12-11T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Fatal Realm",
+     "Piece By Piece",
+     "Criminal Instinct",
+     "Sin Against Sin",
+     "DARE"
+    ],
+    "performer_ids": [
+     "jambase:13601813",
+     "jambase:15382885",
+     "jambase:5659155",
+     "jambase:14976338",
+     "jambase:4516027"
+    ],
+    "headliner_ids": [
+     "jambase:13601813"
+    ],
+    "link": "https://www.jambase.com/show/fatal-realm-1720-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16383548",
+    "type": "Concert",
+    "title": "Matt Hansen at The Troubadour",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Matt Hansen",
+     "Ashley Singh"
+    ],
+    "performer_ids": [
+     "jambase:9411568",
+     "jambase:9804146"
+    ],
+    "headliner_ids": [
+     "jambase:9411568"
+    ],
+    "link": "https://www.jambase.com/show/matt-hansen-the-troubadour-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17274289",
+    "type": "Concert",
+    "title": "Maz at The Echo",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Maz"
+    ],
+    "performer_ids": [
+     "jambase:2829298"
+    ],
+    "headliner_ids": [
+     "jambase:2829298"
+    ],
+    "link": "https://www.jambase.com/show/maz-the-echo-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17243925",
+    "type": "Concert",
+    "title": "Fat, Evil Children at Zebulon",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Fat, Evil Children"
+    ],
+    "performer_ids": [
+     "jambase:12473771"
+    ],
+    "headliner_ids": [
+     "jambase:12473771"
+    ],
+    "link": "https://www.jambase.com/show/fat-evil-children-zebulon-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16872782",
+    "type": "Concert",
+    "title": "Yachtley Crew at The Wiltern",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yachtley Crew"
+    ],
+    "performer_ids": [
+     "jambase:3913109"
+    ],
+    "headliner_ids": [
+     "jambase:3913109"
+    ],
+    "link": "https://www.jambase.com/show/yachtley-crew-the-wiltern-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17439675",
+    "type": "Concert",
+    "title": "STUNTDRIVER at Gold Diggers",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "STUNTDRIVER"
+    ],
+    "performer_ids": [
+     "jambase:6022535"
+    ],
+    "headliner_ids": [
+     "jambase:6022535"
+    ],
+    "link": "https://www.jambase.com/show/stuntdriver-gold-diggers-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17062398",
+    "type": "Concert",
+    "title": "Ramones X at Teragram Ballroom",
+    "start": "2026-12-11T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ramones X",
+     "Living Eyes"
+    ],
+    "performer_ids": [
+     "jambase:14933460",
+     "jambase:15496752"
+    ],
+    "headliner_ids": [
+     "jambase:14933460"
+    ],
+    "link": "https://www.jambase.com/show/ramones-x-teragram-ballroom-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324298",
+    "type": "Concert",
+    "title": "the olllam at Lodge Room",
+    "start": "2026-12-11T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "the olllam"
+    ],
+    "performer_ids": [
+     "jambase:9645922"
+    ],
+    "headliner_ids": [
+     "jambase:9645922"
+    ],
+    "link": "https://www.jambase.com/show/the-olllam-lodge-room-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16884453",
+    "type": "Concert",
+    "title": "Frost Children at The Fonda Theatre",
+    "start": "2026-12-11T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Frost Children",
+     "kuru"
+    ],
+    "performer_ids": [
+     "jambase:8680344",
+     "jambase:8905768"
+    ],
+    "headliner_ids": [
+     "jambase:8680344"
+    ],
+    "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17455848",
+    "type": "Concert",
+    "title": "Virgin Miri at Gold Diggers",
+    "start": "2026-12-11T22:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Virgin Miri"
+    ],
+    "performer_ids": [
+     "jambase:12579535"
+    ],
+    "headliner_ids": [
+     "jambase:12579535"
+    ],
+    "link": "https://www.jambase.com/show/virgin-miri-gold-diggers-20261211",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324157",
+    "type": "Concert",
+    "title": "Rock and Roll Playhouse Music of The Beatles",
+    "start": "2026-12-12T11:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Rock and Roll Playhouse"
+    ],
+    "performer_ids": [
+     "jambase:14707653"
+    ],
+    "headliner_ids": [
+     "jambase:14707653"
+    ],
+    "link": "https://www.jambase.com/show/the-rock-and-roll-playhouse-lodge-room-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17339053",
+    "type": "Concert",
+    "title": "Johnnie Guilbert at Echoplex",
+    "start": "2026-12-12T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Johnnie Guilbert"
+    ],
+    "performer_ids": [
+     "jambase:2072701"
+    ],
+    "headliner_ids": [
+     "jambase:2072701"
+    ],
+    "link": "https://www.jambase.com/show/johnnie-guilbert-echoplex-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16312769",
+    "type": "Concert",
+    "title": "Swervedriver at Teragram Ballroom",
+    "start": "2026-12-12T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Swervedriver",
+     "Bleary Eyed",
+     "Cadet A"
+    ],
+    "performer_ids": [
+     "jambase:45692",
+     "jambase:5089864",
+     "jambase:17275907"
+    ],
+    "headliner_ids": [
+     "jambase:45692"
+    ],
+    "link": "https://www.jambase.com/show/swervedriver-teragram-ballroom-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16751273",
+    "type": "Concert",
+    "title": "Sam Quealy at The Echo",
+    "start": "2026-12-12T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Sam Quealy"
+    ],
+    "performer_ids": [
+     "jambase:8760545"
+    ],
+    "headliner_ids": [
+     "jambase:8760545"
+    ],
+    "link": "https://www.jambase.com/show/sam-quealy-the-echo-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17377414",
+    "type": "Concert",
+    "title": "Henry Solomon at Zebulon",
+    "start": "2026-12-12T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Henry Solomon",
+     "Gene Perla",
+     "Nicole McCabe",
+     "Logan Kane"
+    ],
+    "performer_ids": [
+     "jambase:11470131",
+     "jambase:5645393",
+     "jambase:9914721",
+     "jambase:10697082"
+    ],
+    "headliner_ids": [
+     "jambase:11470131"
+    ],
+    "link": "https://www.jambase.com/show/henry-solomon-zebulon-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324301",
+    "type": "Concert",
+    "title": "Allah-Las at Lodge Room",
+    "start": "2026-12-12T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Allah-Las",
+     "Paycheque"
+    ],
+    "performer_ids": [
+     "jambase:49730",
+     "jambase:13412246"
+    ],
+    "headliner_ids": [
+     "jambase:49730"
+    ],
+    "link": "https://www.jambase.com/show/allah-las-lodge-room-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16580649",
+    "type": "Concert",
+    "title": "The Jayhawks at The Bellwether",
+    "start": "2026-12-12T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Jayhawks"
+    ],
+    "performer_ids": [
+     "jambase:42162"
+    ],
+    "headliner_ids": [
+     "jambase:42162"
+    ],
+    "link": "https://www.jambase.com/show/the-jayhawks-the-bellwether-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16381908",
+    "type": "Concert",
+    "title": "feeble little horse at The Fonda Theatre",
+    "start": "2026-12-12T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "feeble little horse"
+    ],
+    "performer_ids": [
+     "jambase:9654087"
+    ],
+    "headliner_ids": [
+     "jambase:9654087"
+    ],
+    "link": "https://www.jambase.com/show/feeble-little-horse-the-fonda-theatre-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17404739",
+    "type": "Concert",
+    "title": "DJ Chaotic Ugly at 1720",
+    "start": "2026-12-12T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJ Chaotic Ugly"
+    ],
+    "performer_ids": [
+     "jambase:9304758"
+    ],
+    "headliner_ids": [
+     "jambase:9304758"
+    ],
+    "link": "https://www.jambase.com/show/dj-chaotic-ugly-1720-20261212",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16770418",
+    "type": "Concert",
+    "title": "Emmure at 1720",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Emmure",
+     "Suicide Silence"
+    ],
+    "performer_ids": [
+     "jambase:249488",
+     "jambase:45190"
+    ],
+    "headliner_ids": [
+     "jambase:249488"
+    ],
+    "link": "https://www.jambase.com/show/emmure-1720-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16379335",
+    "type": "Concert",
+    "title": "DragonForce at The Wiltern",
+    "start": "2026-12-13T18:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DragonForce",
+     "Ensiferum",
+     "Rhapsody of Fire"
+    ],
+    "performer_ids": [
+     "jambase:43949",
+     "jambase:252826",
+     "jambase:284355"
+    ],
+    "headliner_ids": [
+     "jambase:43949"
+    ],
+    "link": "https://www.jambase.com/show/dragonforce-the-wiltern-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16579873",
+    "type": "Concert",
+    "title": "Victor Wooten and The Wooten Brothers at Teragram Ballroom",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Victor Wooten",
+     "The Wooten Brothers"
+    ],
+    "performer_ids": [
+     "jambase:41185",
+     "jambase:221722"
+    ],
+    "headliner_ids": [
+     "jambase:41185",
+     "jambase:221722"
+    ],
+    "link": "https://www.jambase.com/show/victor-wooten-teragram-ballroom-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17019342",
+    "type": "Concert",
+    "title": "Mondo Cozmo at The Troubadour",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mondo Cozmo"
+    ],
+    "performer_ids": [
+     "jambase:2789703"
+    ],
+    "headliner_ids": [
+     "jambase:2789703"
+    ],
+    "link": "https://www.jambase.com/show/mondo-cozmo-the-troubadour-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17117283",
+    "type": "Concert",
+    "title": "Chris Farren at The Echo",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Chris Farren"
+    ],
+    "performer_ids": [
+     "jambase:53630"
+    ],
+    "headliner_ids": [
+     "jambase:53630"
+    ],
+    "link": "https://www.jambase.com/show/chris-farren-the-echo-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17346324",
+    "type": "Concert",
+    "title": "The Mastersons at Gold Diggers",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Mastersons"
+    ],
+    "performer_ids": [
+     "jambase:49468"
+    ],
+    "headliner_ids": [
+     "jambase:49468"
+    ],
+    "link": "https://www.jambase.com/show/the-mastersons-gold-diggers-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324305",
+    "type": "Concert",
+    "title": "Allah-Las at Lodge Room",
+    "start": "2026-12-13T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Allah-Las",
+     "Sepe"
+    ],
+    "performer_ids": [
+     "jambase:49730",
+     "jambase:14255365"
+    ],
+    "headliner_ids": [
+     "jambase:49730"
+    ],
+    "link": "https://www.jambase.com/show/allah-las-lodge-room-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16557283",
+    "type": "Concert",
+    "title": "Tiny Habits at The Fonda Theatre",
+    "start": "2026-12-13T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tiny Habits"
+    ],
+    "performer_ids": [
+     "jambase:8849844"
+    ],
+    "headliner_ids": [
+     "jambase:8849844"
+    ],
+    "link": "https://www.jambase.com/show/tiny-habits-the-fonda-theatre-20261213",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17482375",
+    "type": "Concert",
+    "title": "Dwight Yoakam at The Roxy Theatre",
+    "start": "2027-02-03T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Roxy Theatre",
+    "venue_id": "jambase:62438",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dwight Yoakam"
+    ],
+    "performer_ids": [
+     "jambase:43711"
+    ],
+    "headliner_ids": [
+     "jambase:43711"
+    ],
+    "link": "https://www.jambase.com/show/dwight-yoakam-the-roxy-theatre-20270203",
+    "why": "artist",
+    "tracked": [
+     "Dwight Yoakam"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17269590",
+    "type": "Concert",
+    "title": "Daniel Donato at The Bellwether",
+    "start": "2027-03-13T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Daniel Donato"
+    ],
+    "performer_ids": [
+     "jambase:1554699"
+    ],
+    "headliner_ids": [
+     "jambase:1554699"
+    ],
+    "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
+    "why": "artist",
+    "tracked": [
+     "Daniel Donato"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16464686",
+    "type": "Concert",
+    "title": "Wheeler Walker, Jr. at The Troubadour",
+    "start": "2027-03-16T19:00:00-07:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Wheeler Walker, Jr."
+    ],
+    "performer_ids": [
+     "jambase:2362592"
+    ],
+    "headliner_ids": [
+     "jambase:2362592"
+    ],
+    "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
+    "why": "artist",
+    "tracked": [
+     "Wheeler Walker Jr."
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   }
+  ],
+  "quota": {
+   "used_before_run": 0,
+   "calls_this_run": 71,
+   "stop_at": 600,
+   "free_quota": 1000,
+   "period_start": "2026-11-29T08:30:20.310Z",
+   "period_end": "2026-12-13T23:59:59.999Z",
+   "plan": "trial",
+   "checked_at": "2026-11-29T08:36:24+00:00"
+  },
+  "unresolved_artists": [
+   "Darkside",
+   "Dean Ween",
+   "Despacio",
+   "El-P",
+   "Johnny Blue Skies",
+   "Madlib",
+   "Pentagram",
+   "Soulwax",
+   "Tommy Wright III"
+  ],
+  "unresolved_venues": [
+   "El Rey Theatre",
+   "Nico's",
+   "Solarc Brewing",
+   "The Regent Theater"
+  ],
+  "dropped_cities": {
+   "San Francisco": 8,
+   "Felton": 1,
+   "Solana Beach": 1,
+   "Del Mar": 1,
+   "Napa": 1
+  }
+ }
+}
