@@ -35,6 +35,8 @@
     { "name": "Denzel Curry" },
     { "name": "Tyler, the Creator" },
     { "name": "Kendrick Lamar" },
-    { "name": "Darkside", "hint": "electronic NYC", "note": "Nicolas Jaar & Dave Harrington (MusicBrainz lists it as DARKSIDE)." }
+    { "name": "Darkside", "hint": "electronic NYC", "note": "Nicolas Jaar & Dave Harrington (MusicBrainz lists it as DARKSIDE)." },
+    { "name": "Funkadelic", "hint": "original", "note": "The original George Clinton band, not the later offshoot." },
+    { "name": "D'Angelo", "hint": "soul singer", "note": "The US soul singer." }
   ]
 }

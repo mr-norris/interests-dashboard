@@ -240,7 +240,7 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 
 An artist can appear in one list or both. Never merge the lists or copy entries between them. The rules below apply to both files.
 
-**Starting album list (34 artists, from the owner)**
+**Starting album list (36 artists, from the owner)**
 
 | Artist | Note for matching |
 |---|---|
@@ -278,6 +278,8 @@ An artist can appear in one list or both. Never merge the lists or copy entries 
 | Tyler, the Creator | The owner wrote "Tyler the Creator". |
 | Kendrick Lamar | |
 | Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
+| Funkadelic | Added by the owner on November 28, 2026 (album list only). MusicBrainz has the original funk band and a later offshoot "without George Clinton"; the hint "original" picks the original. |
+| D'Angelo | Added by the owner on November 28, 2026 (album list only). MusicBrainz also has a Brazilian group and a one-off credit by that name; the hint "soul singer" picks the US soul singer. |
 
 Collaborations matter for this list. Freddie Gibbs, The Alchemist, and Madlib often release joint albums credited to two artists, so match on any credited artist and show a joint album once.
 
@@ -301,7 +303,7 @@ Several of these artists put out far more archival and live material than new st
 
 **How it's built (November 28, 2026)**
 
-- `config/album-artists.json` holds the 34 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (30) is at the top of the file.
+- `config/album-artists.json` holds the 36 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (30) is at the top of the file.
 - **Resolving names without guessing** (`fetchers/musicbrainz.py`): an artist search, then only exact name matches (compared on letters and digits, so "El‐P" matches "El-P"). One match resolves. With several, the entry's `hint` must leave exactly one; hint words are matched against MusicBrainz's description, type, country, area and life-span years. Otherwise the name is reported and not tracked. Hints were taken from the owner's notes above: The Alchemist ("hip hop producer"), Natural Child ("Nashville"), Prince ("2016"), Harvey Sutherland ("Australia"), Boris ("Japanese"). Results are cached in `data/album_artist_ids.json`; only unresolved names are retried.
 - The first run left Danny Brown, Juicy J and DJ Paul unmatched (several artists share each name). The owner confirmed Danny Brown and Juicy J are the rappers and DJ Paul is from Three 6 Mafia, so they got the hints "rapper", "rapper" and "Three 6 Mafia", and all 33 now resolve. Any future unmatched names are listed under the section on the page.
 - **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − lookback_days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.

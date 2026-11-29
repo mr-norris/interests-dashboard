@@ -245,6 +245,20 @@
    "mb_name": "DARKSIDE",
    "description": "DARKSIDE (US electronic band from NYC, Group, US) 116b79ab-b049-4299-8fd8-17ac8a18b7f3",
    "checked": "2026-11-28"
+  },
+  "Funkadelic|original|": {
+   "status": "resolved",
+   "mbid": "cf042013-3edd-46c4-9b0e-a62faac98d0b",
+   "mb_name": "Funkadelic",
+   "description": "Funkadelic (original funk band, Group, US) cf042013-3edd-46c4-9b0e-a62faac98d0b",
+   "checked": "2026-11-28"
+  },
+  "D'Angelo|soul singer|": {
+   "status": "resolved",
+   "mbid": "b66771cc-45fa-4a32-b14f-5337d7223d7a",
+   "mb_name": "D’Angelo",
+   "description": "D’Angelo (US soul singer, songwriter & producer, Person, US) b66771cc-45fa-4a32-b14f-5337d7223d7a",
+   "checked": "2026-11-28"
   }
  }
 }
