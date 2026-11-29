@@ -186,14 +186,13 @@
       "name": "Baby Bistro",
       "address": "1027 Alpine St",
       "neighborhood": "Downtown LA",
-      "area": "Chinatown",
+      "area": "Victor Heights",
       "price": "$$$",
       "tag": "new",
       "cuisine": "Californian",
       "website": "https://babybistrola.com/",
       "note": "A cottage-like restored house with cozy nooks and a short menu built for sharing between two.",
-      "checked": "2026-11-28: Opened 2025; Infatuation date-night guide, Nov 18 2026. Paused 2026-11-28: two research passes place 1027 Alpine St in Victor Heights, outside the eight Eastside neighborhoods. Remove 'paused' to keep it.",
-      "paused": true
+      "checked": "2026-11-28: Opened 2025; Infatuation date-night guide, Nov 18 2026. 1027 Alpine St is in Victor Heights, which the owner added to the Eastside on 2026-11-28."
     },
     {
       "name": "Berenjak",
@@ -857,6 +856,19 @@
       "website": "https://www.pijjapalace.com/",
       "note": "A playful, offbeat sit-down spot for a first date, known for saag pizza and malai rigatoni.",
       "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026"
+    },
+    {
+      "name": "Morihiro",
+      "address": "1115 W Sunset Blvd, Suite 100",
+      "neighborhood": "Downtown LA",
+      "area": "Victor Heights",
+      "price": "$$$$",
+      "tag": "proven",
+      "cuisine": "Omakase sushi",
+      "website": "https://morionodera.com/",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/morihiro",
+      "note": "Chef Morihiro Onodera's Michelin-starred omakase, with rice he mills daily, in a sleek room on the Echo Park edge.",
+      "checked": "2026-11-28: own site menu page updated Nov 19 2026 (Tue-Sun dinner); moved here from Atwater Village Oct 2025. Added after the owner included Victor Heights."
     }
   ]
 }

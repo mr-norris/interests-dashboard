@@ -1,17 +1,98 @@
 {
-  "_help": "The owner's Eastside: eight neighborhoods, shared by the new-restaurants and date-night sections. 'names' are matched as whole words in a story's headline and web address (ignoring case and punctuation). Bare \"Downtown\" is left out on purpose so \"Downtown Santa Monica\" doesn't count. 'zips' are a starting list from general knowledge, not verified, for later use with address data.",
+  "_help": "The owner's Eastside: eight neighborhoods, shared by the new-restaurants and date-night sections. 'names' are matched as whole words in a story's headline and web address (ignoring case and punctuation). Bare \"Downtown\" is left out on purpose so \"Downtown Santa Monica\" doesn't count. 'zips' are a starting list from general knowledge, not verified, for later use with address data. Victor Heights (next to Chinatown) was added to Downtown LA by the owner on November 28, 2026.",
   "neighborhoods": [
-    { "name": "Silver Lake", "names": ["Silver Lake", "Silverlake"], "zips": ["90026", "90039"] },
-    { "name": "Echo Park", "names": ["Echo Park"], "zips": ["90026"] },
-    { "name": "Highland Park", "names": ["Highland Park"], "zips": ["90042"] },
-    { "name": "Eagle Rock", "names": ["Eagle Rock"], "zips": ["90041"] },
-    { "name": "Glassell Park", "names": ["Glassell Park"], "zips": ["90065"] },
-    { "name": "Cypress Park", "names": ["Cypress Park"], "zips": ["90065"] },
-    { "name": "Atwater Village", "names": ["Atwater Village", "Atwater"], "zips": ["90039"] },
+    {
+      "name": "Silver Lake",
+      "names": [
+        "Silver Lake",
+        "Silverlake"
+      ],
+      "zips": [
+        "90026",
+        "90039"
+      ]
+    },
+    {
+      "name": "Echo Park",
+      "names": [
+        "Echo Park"
+      ],
+      "zips": [
+        "90026"
+      ]
+    },
+    {
+      "name": "Highland Park",
+      "names": [
+        "Highland Park"
+      ],
+      "zips": [
+        "90042"
+      ]
+    },
+    {
+      "name": "Eagle Rock",
+      "names": [
+        "Eagle Rock"
+      ],
+      "zips": [
+        "90041"
+      ]
+    },
+    {
+      "name": "Glassell Park",
+      "names": [
+        "Glassell Park"
+      ],
+      "zips": [
+        "90065"
+      ]
+    },
+    {
+      "name": "Cypress Park",
+      "names": [
+        "Cypress Park"
+      ],
+      "zips": [
+        "90065"
+      ]
+    },
+    {
+      "name": "Atwater Village",
+      "names": [
+        "Atwater Village",
+        "Atwater"
+      ],
+      "zips": [
+        "90039"
+      ]
+    },
     {
       "name": "Downtown LA",
-      "names": ["Downtown LA", "Downtown L.A.", "Downtown Los Angeles", "DTLA", "Arts District", "Little Tokyo", "Chinatown", "Historic Core", "Fashion District", "South Park", "Bunker Hill", "Financial District"],
-      "zips": ["90012", "90013", "90014", "90015", "90017", "90021", "90071"]
+      "names": [
+        "Downtown LA",
+        "Downtown L.A.",
+        "Downtown Los Angeles",
+        "DTLA",
+        "Arts District",
+        "Little Tokyo",
+        "Chinatown",
+        "Historic Core",
+        "Fashion District",
+        "South Park",
+        "Bunker Hill",
+        "Financial District",
+        "Victor Heights"
+      ],
+      "zips": [
+        "90012",
+        "90013",
+        "90014",
+        "90015",
+        "90017",
+        "90021",
+        "90071"
+      ]
     }
   ]
 }
