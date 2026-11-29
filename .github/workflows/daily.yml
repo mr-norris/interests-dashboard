@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # the health check opens and closes its own issue
   pages: write
   id-token: write
 
@@ -92,6 +93,13 @@ jobs:
         working-directory: fetchers
         run: python live_music.py
 
+      # Is every source and page reader still working? Writes data/health.json (the page's notice line) and
+      # data/health_issue.md (text for the alert issue, empty when nothing has failed two runs in a row).
+      - name: Health check
+        continue-on-error: true
+        working-directory: fetchers
+        run: python health.py
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
@@ -107,6 +115,36 @@ jobs:
             sleep 5
           done
           exit 1
+
+  # One issue (label "data-health") for problems lasting two daily runs: opened, updated daily, closed on
+  # recovery. GitHub emails the owner about it.
+  health-issue:
+    needs: fetch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Open, update or close the data-health issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create data-health --color D93F0B --description "Opened by the daily health check" --force >/dev/null 2>&1 || true
+          num=$(gh issue list --label data-health --state open --json number --jq '.[0].number // empty')
+          if [ -s data/health_issue.md ]; then
+            if [ -n "$num" ]; then
+              gh issue edit "$num" --body-file data/health_issue.md
+            else
+              gh issue create --title "Dashboard data needs attention" --label data-health --body-file data/health_issue.md
+            fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Everything recovered on $(date -u +%Y-%m-%d); closing."
+          else
+            echo "No problems lasting two runs."
+          fi
 
   deploy:
     needs: fetch

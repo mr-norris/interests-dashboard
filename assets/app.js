@@ -769,6 +769,18 @@ function renderSports(file) {
   if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
+// ---------- Data health ----------
+
+// One line under the title when the daily health check (fetchers/health.py) finds a source that failed, went
+// stale, or suddenly found far fewer items than usual (a redesigned page). Nothing shows when all is well.
+function renderHealth(file) {
+  const note = document.getElementById("health-note");
+  const checks = ((file && file.data && file.data.checks) || []).filter((c) => c.status !== "ok");
+  if (!checks.length) return;
+  note.textContent = "Data check: " + checks.map((c) => `${c.label}: ${c.detail.replace(/; .*$/, "")}`).join(" · ");
+  note.hidden = false;
+}
+
 // ---------- Boot ----------
 
 function showLoadError(where, err) {
@@ -778,6 +790,7 @@ function showLoadError(where, err) {
 
 document.getElementById("today").textContent = fmtLongDay.format(new Date());
 
+loadData("health").then(renderHealth).catch(() => {});
 loadData("weather").then(renderWeather).catch((e) => {
   const body = document.querySelector("#weather-tile .tile-body");
   showLoadError(body, e);

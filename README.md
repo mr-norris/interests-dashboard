@@ -64,6 +64,8 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 - `daily.yml`: runs at 08:23 UTC (just after midnight in Los Angeles), or by hand.
 - `deploy.yml`: publishes the site. If a deploy fails on a temporary GitHub error, start a new run from the Actions tab (Run workflow) rather than re-running the failed one. It runs on pushes to `main`, by hand, and at the end of each fetch run.
 
+**Health check:** after the daily run, `health.py` checks every source for errors, stale data and sudden drops (a sign a venue's page was redesigned). Problems show as one line under the page title; anything lasting two daily runs opens a `data-health` issue that GitHub emails you about, and the workflow closes it when things recover.
+
 GitHub turns off scheduled workflows in a public repo after 60 days with no activity. If the data stops updating, check the Actions tab and re-enable the workflow.
 
 ## Credits
