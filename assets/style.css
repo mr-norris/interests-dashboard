@@ -168,14 +168,18 @@ ul.games li:last-child { border-bottom: 0; }
 
 details.schedule { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
 details.schedule summary {
-  cursor: pointer; padding: 8px 12px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em;
+  cursor: pointer; padding: 10px 14px; font-size: 0.75rem; line-height: 1.3; font-weight: 600; letter-spacing: 0.05em;
   text-transform: uppercase; color: var(--muted); list-style: none;
   display: flex; justify-content: space-between; align-items: center;
 }
 details.schedule summary::-webkit-details-marker { display: none; }
+/* Lists and day headings inside any expander get the same inside spacing as its button. */
+details.schedule[open] summary { border-bottom: 1px solid var(--line); }
+details.schedule > .rel-list { padding: 2px 14px 6px; }
+details.schedule > .sub-h { padding: 0 14px; margin-top: 12px; }
 details.schedule summary::after { content: "+"; font-size: 1.05rem; line-height: 1; }
 details.schedule[open] summary::after { content: "–"; }
-details.schedule ul.games { position: relative; padding: 0 12px 8px; max-height: 420px; overflow-y: auto; }
+details.schedule ul.games { position: relative; padding: 2px 14px 8px; max-height: 420px; overflow-y: auto; }
 details.schedule li.past .when, details.schedule li.past .opp { color: var(--muted); }
 details.schedule li.next { font-weight: 600; }
 
@@ -231,7 +235,6 @@ details.schedule li.next { font-weight: 600; }
 .restaurants h3 {
   margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
 }
-.restaurants details.schedule .rel-list { padding: 0 12px 6px; }
 .hood { color: var(--accent); font-weight: 600; }
 .more-link { font-size: 0.875rem; }
 

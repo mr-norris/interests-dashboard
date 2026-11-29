@@ -259,7 +259,7 @@ function renderWord(file) {
 
 // ---------- Live music ----------
 
-function showRows(list, withYear, timeOnly) {
+function showRows(list, withYear, timeOnly, noStar) {
   return list.map((s) => {
     const li = el("li");
     const d = new Date(s.start);
@@ -286,7 +286,8 @@ function showRows(list, withYear, timeOnly) {
     if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);
     if (s.performers && s.performers.length) bits.push(s.performers.join(", "));
     if (bits.length) main.append(el("span", "rel-type", bits.join(" · ")));
-    if (s.tracked && s.tracked.length) main.append(el("span", "star", `★ ${s.tracked.join(", ")}`));
+    // The star names the tracked artist; Coming up: your artists doesn't need it (owner, November 29, 2026).
+    if (!noStar && s.tracked && s.tracked.length) main.append(el("span", "star", `★ ${s.tracked.join(", ")}`));
     li.append(when, main);
     return li;
   });
@@ -294,15 +295,15 @@ function showRows(list, withYear, timeOnly) {
 
 // The next few shows, then the rest behind an expander (owner: three per list, November 29, 2026).
 const MUSIC_FIRST = 3;
-function appendShort(box, list, withYear, moreLabel) {
+function appendShort(box, list, withYear, moreLabel, noStar) {
   const ul = el("ul", "rel-list");
-  ul.append(...showRows(list.slice(0, MUSIC_FIRST), withYear));
+  ul.append(...showRows(list.slice(0, MUSIC_FIRST), withYear, false, noStar));
   box.append(ul);
   if (list.length > MUSIC_FIRST) {
     const more = el("details", "schedule");
     more.append(el("summary", null, moreLabel(list.length - MUSIC_FIRST)));
     const ul2 = el("ul", "rel-list");
-    ul2.append(...showRows(list.slice(MUSIC_FIRST), withYear));
+    ul2.append(...showRows(list.slice(MUSIC_FIRST), withYear, false, noStar));
     more.append(ul2);
     box.append(more);
   }
@@ -344,7 +345,7 @@ function renderMusic(file, ebFile) {
   const mine = el("div");
   mine.append(el("h3", null, "Coming up: your artists"));
   if (yours.length) {
-    appendShort(mine, yours, true, (n) => `${n} more by your artists`);
+    appendShort(mine, yours, true, (n) => `${n} more by your artists`, true);
   } else {
     mine.append(el("p", "note", "No dates announced yet."));
   }
