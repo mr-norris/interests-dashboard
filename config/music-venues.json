@@ -1,13 +1,141 @@
 {
-  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists.",
+  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists.",
   "window_days": 14,
   "venues": [
-    { "name": "Lodge Room", "neighborhood": "Highland Park", "address": "104 N Avenue 56, 2nd floor", "calendar_url": "https://www.lodgeroomhlp.com/", "ticketing": "Own ticket site (tickets.lodgeroomhlp.com); some shows via Ticketmaster" },
-    { "name": "Gold-Diggers", "neighborhood": "East Hollywood", "address": "5632 Santa Monica Blvd", "calendar_url": "https://gold-diggers.com/pages/drink#events", "ticketing": "DICE (no public API)" },
-    { "name": "Nico's", "neighborhood": "Atwater Village", "address": "3111 Glendale Blvd #2", "calendar_url": "https://nicosla.com/events", "ticketing": "Eventbrite (organizer \"Baby Battista at Nico's\"); also programs comedy and film, so filter to music" },
-    { "name": "Club Tee Gee", "neighborhood": "Atwater Village", "address": "3210 Glendale Blvd", "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee", "ticketing": "No own website; the card links to its Songkick venue page. Its Thursday comedy show is in the comedy section." },
-    { "name": "Justine's Wine Bar", "neighborhood": "Elysian Valley (Frogtown)", "address": "2029 Blake Ave #102", "calendar_url": "https://justineswinebar.com/", "ticketing": "No music schedule found; the site didn't respond on 2026-11-28" },
-    { "name": "Solarc Brewing", "neighborhood": "Glassell Park", "address": "3505 Eagle Rock Blvd", "calendar_url": "https://www.solarcbrewing.com/new-events-1", "ticketing": "Squarespace events page (improvised music most nights); its iCal export isn't turned on" },
-    { "name": "Old Towne Pub", "neighborhood": "Pasadena", "address": "66 N Fair Oaks Ave (down the alley at 22 E Holly St)", "calendar_url": "https://www.facebook.com/oldtownepubmusic/", "ticketing": "Facebook page only; home of LA Dead Night (Fridays, irregularly)" }
+    {
+      "name": "Lodge Room",
+      "neighborhood": "Highland Park",
+      "address": "104 N Avenue 56, 2nd floor",
+      "calendar_url": "https://www.lodgeroomhlp.com/",
+      "ticketing": "Own ticket site (tickets.lodgeroomhlp.com); some shows via Ticketmaster"
+    },
+    {
+      "name": "Gold-Diggers",
+      "neighborhood": "East Hollywood",
+      "address": "5632 Santa Monica Blvd",
+      "calendar_url": "https://gold-diggers.com/pages/drink#events",
+      "ticketing": "DICE (no public API)"
+    },
+    {
+      "name": "Nico's",
+      "neighborhood": "Atwater Village",
+      "address": "3111 Glendale Blvd #2",
+      "calendar_url": "https://nicosla.com/events",
+      "ticketing": "Eventbrite (organizer \"Baby Battista at Nico's\"); also programs comedy and film, so filter to music"
+    },
+    {
+      "name": "Club Tee Gee",
+      "neighborhood": "Atwater Village",
+      "address": "3210 Glendale Blvd",
+      "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee",
+      "ticketing": "No own website; the card links to its Songkick venue page. Its Thursday comedy show is in the comedy section."
+    },
+    {
+      "name": "Justine's Wine Bar",
+      "neighborhood": "Elysian Valley (Frogtown)",
+      "address": "2029 Blake Ave #102",
+      "calendar_url": "https://justineswinebar.com/",
+      "ticketing": "No music schedule found; the site didn't respond on 2026-11-28"
+    },
+    {
+      "name": "Solarc Brewing",
+      "neighborhood": "Glassell Park",
+      "address": "3505 Eagle Rock Blvd",
+      "calendar_url": "https://www.solarcbrewing.com/new-events-1",
+      "ticketing": "Squarespace events page (improvised music most nights); its iCal export isn't turned on"
+    },
+    {
+      "name": "Old Towne Pub",
+      "neighborhood": "Pasadena",
+      "address": "66 N Fair Oaks Ave (down the alley at 22 E Holly St)",
+      "calendar_url": "https://www.facebook.com/oldtownepubmusic/",
+      "ticketing": "Facebook page only; home of LA Dead Night (Fridays, irregularly)"
+    },
+    {
+      "name": "The Echo",
+      "neighborhood": "Echo Park",
+      "calendar_url": "https://www.theecho.com/",
+      "ticketing": "Live Nation (Ticketmaster)",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "Echoplex",
+      "neighborhood": "Echo Park",
+      "calendar_url": "https://www.theecho.com/",
+      "ticketing": "Live Nation (Ticketmaster); its own domain is for sale, so the card links to The Echo's site, which lists both",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "Zebulon",
+      "neighborhood": "Frogtown",
+      "calendar_url": "https://zebulon.la/",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "Teragram Ballroom",
+      "neighborhood": "Westlake",
+      "calendar_url": "https://teragramballroom.com/",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "The Bellwether",
+      "neighborhood": "Studio City",
+      "calendar_url": "https://thebellwetherla.com/",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "The Fonda Theatre",
+      "neighborhood": "Hollywood",
+      "calendar_url": "https://www.fondatheatre.com/",
+      "ticketing": "Goldenvoice",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "Troubadour",
+      "neighborhood": "West Hollywood",
+      "calendar_url": "https://www.troubadour.com/",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "1720",
+      "neighborhood": "Fashion District",
+      "calendar_url": "https://1720.la/",
+      "ticketing": "Listed on JamBase",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "The Wiltern",
+      "neighborhood": "Koreatown",
+      "calendar_url": "https://www.wiltern.com/",
+      "ticketing": "Live Nation (Ticketmaster)",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "The Regent Theater",
+      "neighborhood": "Downtown LA",
+      "calendar_url": "https://www.theregenttheater.com/",
+      "ticketing": "Spaceland Presents; redirects to its events page",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "El Rey Theatre",
+      "neighborhood": "Mid-Wilshire",
+      "calendar_url": "https://www.theelrey.com/",
+      "ticketing": "Goldenvoice",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "The Belasco",
+      "neighborhood": "Downtown LA",
+      "calendar_url": "https://www.thebelasco.com/",
+      "added": "2026-11-28 by the owner"
+    },
+    {
+      "name": "Permanent Records Roadhouse",
+      "neighborhood": "Cypress Park",
+      "calendar_url": "https://www.permanentrecordsroadhouse.com/",
+      "ticketing": "Redirects to roadhouse.permanentrecordsla.com",
+      "added": "2026-11-28 by the owner"
+    }
   ]
 }

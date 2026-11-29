@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T07:29:50+00:00",
- "last_attempt_at": "2026-11-29T07:29:50+00:00",
+ "fetched_at": "2026-11-29T07:37:57+00:00",
+ "last_attempt_at": "2026-11-29T07:37:57+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -60,6 +60,71 @@
     "name": "Old Towne Pub",
     "neighborhood": "Pasadena",
     "calendar_url": "https://www.facebook.com/oldtownepubmusic/"
+   },
+   {
+    "name": "The Echo",
+    "neighborhood": "Echo Park",
+    "calendar_url": "https://www.theecho.com/"
+   },
+   {
+    "name": "Echoplex",
+    "neighborhood": "Echo Park",
+    "calendar_url": "https://www.theecho.com/"
+   },
+   {
+    "name": "Zebulon",
+    "neighborhood": "Frogtown",
+    "calendar_url": "https://zebulon.la/"
+   },
+   {
+    "name": "Teragram Ballroom",
+    "neighborhood": "Westlake",
+    "calendar_url": "https://teragramballroom.com/"
+   },
+   {
+    "name": "The Bellwether",
+    "neighborhood": "Studio City",
+    "calendar_url": "https://thebellwetherla.com/"
+   },
+   {
+    "name": "The Fonda Theatre",
+    "neighborhood": "Hollywood",
+    "calendar_url": "https://www.fondatheatre.com/"
+   },
+   {
+    "name": "Troubadour",
+    "neighborhood": "West Hollywood",
+    "calendar_url": "https://www.troubadour.com/"
+   },
+   {
+    "name": "1720",
+    "neighborhood": "Fashion District",
+    "calendar_url": "https://1720.la/"
+   },
+   {
+    "name": "The Wiltern",
+    "neighborhood": "Koreatown",
+    "calendar_url": "https://www.wiltern.com/"
+   },
+   {
+    "name": "The Regent Theater",
+    "neighborhood": "Downtown LA",
+    "calendar_url": "https://www.theregenttheater.com/"
+   },
+   {
+    "name": "El Rey Theatre",
+    "neighborhood": "Mid-Wilshire",
+    "calendar_url": "https://www.theelrey.com/"
+   },
+   {
+    "name": "The Belasco",
+    "neighborhood": "Downtown LA",
+    "calendar_url": "https://www.thebelasco.com/"
+   },
+   {
+    "name": "Permanent Records Roadhouse",
+    "neighborhood": "Cypress Park",
+    "calendar_url": "https://www.permanentrecordsroadhouse.com/"
    }
   ]
  }

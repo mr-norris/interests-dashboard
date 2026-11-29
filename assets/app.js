@@ -288,37 +288,48 @@ function renderMusic(file) {
     root.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
     return;
   }
+  // One combined list across all venues: everything in the next two weeks (your artists starred),
+  // then your artists' shows further out. Venue links sit behind one expander.
   const now = Date.now() - 3 * 36e5;
+  const soonEnd = Date.now() + d.window_days * 864e5;
   const future = (d.shows || []).filter((s) => new Date(s.start).getTime() > now);
-  const mine = future.filter((s) => s.tracked && s.tracked.length);
-  const soon = future.filter((s) => !(s.tracked && s.tracked.length));
-  const block = (title, rows, empty) => {
-    const b = el("div");
-    b.append(el("h3", null, title));
-    if (rows.length) {
-      const ul = el("ul", "rel-list");
-      ul.append(...rows);
-      b.append(ul);
-    } else b.append(el("p", "note", empty));
-    return b;
-  };
-  const parts = [];
-  if (mine.length) parts.push(block("Your artists", showRows(mine, true), ""));
-  parts.push(block(`Next ${d.window_days} days`, showRows(soon, false),
-    "Nothing entered for the next two weeks. Add nights to config/music-shows.json (weekly ones only once)."));
+  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd);
+  const later = future.filter((s) => new Date(s.start).getTime() > soonEnd && s.tracked && s.tracked.length);
 
-  const cards = el("div");
-  cards.append(el("h3", null, "Venue calendars"));
+  const parts = [];
+  const whatsOn = el("div");
+  whatsOn.append(el("h3", null, "What's on"));
+  if (soon.length) {
+    const ul = el("ul", "rel-list");
+    ul.append(...showRows(soon, false));
+    whatsOn.append(ul);
+  } else {
+    whatsOn.append(el("p", "note", "Nothing listed for the next two weeks yet."));
+  }
+  parts.push(whatsOn);
+
+  if (later.length) {
+    const b = el("div");
+    b.append(el("h3", null, "Coming up: your artists"));
+    const ul = el("ul", "rel-list");
+    ul.append(...showRows(later, true));
+    b.append(ul);
+    parts.push(b);
+  }
+
+  const venues = d.venues || [];
+  const det = el("details", "schedule");
+  det.append(el("summary", null, `All venue calendars (${venues.length})`));
   const ul = el("ul", "venue-cards");
-  for (const v of d.venues || []) {
+  for (const v of venues) {
     const li = el("li");
     const a = safeLink(v.calendar_url, null);
     a.append(el("span", "vc-name", v.name), el("span", "vc-sub", v.neighborhood || ""));
     li.append(a);
     ul.append(li);
   }
-  cards.append(ul);
-  parts.push(cards);
+  det.append(ul);
+  parts.push(det);
 
   root.replaceChildren(...parts);
   const fail = failureNote(file);
