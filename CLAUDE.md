@@ -21,8 +21,9 @@ Built so far (November 28, 2026):
 - **Comedy (section 4)**: links only, at the owner's request: a card per venue pointing at its own calendar (`fetchers/comedy.py`, `config/comedy-venues.json`, `data/comedy.json`), nine venues including The Upstairs Comedy Club and The Ice House (added November 28, 2026). No show list, no tracked comedians, no Eventbrite. Wrestling is not built yet.
 - **New restaurants (section 3), first pass**: Eater LA headlines, Eastside highlighted (`fetchers/restaurants.py`, `config/restaurants.json`, `config/eastside.json`, `data/restaurants.json`), in the daily workflow. See "How it's built" under section 3. The City of LA "newly registered" list is not built yet.
 - **Date night (section 2)**: three Eastside picks each week from 97 active candidates (`fetchers/date_night.py`, `config/date-night-candidates.json`, `data/date_night.json`), in the daily workflow. See "How it's built" under section 2.
+- **Live music (section 5), first pass**: venue calendar links plus a hand-entered shows file (`fetchers/live_music.py`, `config/music-venues.json`, `config/music-shows.json`, `data/live_music.json`), in the daily workflow. Tracked-artist touring dates from JamBase are the planned second step. See "How it's built" under section 5.
 
-Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5).  After that: new restaurants on the Eastside.
+Next: JamBase for tracked artists' LA dates, once the owner signs up for its free Developer plan (see "Source check" under section 5).  After that: new restaurants on the Eastside.
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
@@ -489,6 +490,16 @@ Show two things: a list of announced upcoming LA dates, and recent headlines abo
 - Other wrestling promotions, unless the owner asks.
 
 ### 5. Live music
+
+**How it's built (November 28, 2026)** — the owner chose **both**: venues for casual nights ("catch a jazz band with a small cover") and tracked artists for touring acts.
+
+- **Venues** (`config/music-venues.json`), each a link card to its own calendar: Lodge Room (lodgeroomhlp.com; own ticket site), Gold-Diggers (gold-diggers.com/pages/drink#events; DICE), Nico's (nicosla.com/events; Eventbrite, mixed programming), Club Tee Gee (no own site; Songkick venue page), Justine's Wine Bar (justineswinebar.com; didn't respond when checked), Solarc Brewing (solarcbrewing.com/new-events-1; Squarespace, iCal export not turned on), Old Towne Pub in Pasadena (Facebook page only; LA Dead Night's home, irregular Fridays). None has a calendar feed.
+- **Shows file** (`config/music-shows.json`): one-off shows (`date`) or weekly nights (`weekly`, entered once), with optional cover, doors, performers, link, skip dates. This is where nights the owner hears about go, and **where findings from the owner's Muse agent go**: Muse (Meta's agent) watches venues' and artists' Instagram outside this project and the owner pastes what it finds. The dashboard never reads Instagram. If Muse can later write somewhere the daily job can read (a sheet, a doc, email), automating that step is worth revisiting.
+- `fetchers/live_music.py` expands weekly nights into the 14-day window and matches entries against `config/live-artists.json` (name and `also` names as whole words in the title or performers; performers containing "tribute" don't count, so "Peenus (Ween tribute)" isn't Ween). Shows by tracked artists go under **Your artists** however far ahead (one-off shows up to about 13 months); everything else under **Next 14 days**.
+- First entry: "A New Year's Eve Celebration with LA Dead Night Allstars" at Lodge Room, Thu Dec 31 2026, doors 7 PM, show 8 PM, with Peenus (Ween tribute) and Heads of Steele (Steely Dan tribute), all ages (checked on Lodge Room's site).
+- Page placement: after Comedy, before Album releases.
+- **Second step, not built:** JamBase (free Developer plan, 1,000 calls/month) for tracked artists' Greater LA dates, weekly, looked up by MusicBrainz ID, with a hard cap in code. About 47 artists × 4 weeks ≈ 190 calls a month. Needs the owner to sign up (it may ask for a card because calls over 1,000 cost $0.05).
+
 
 One date-sorted list of upcoming shows, built from three parts. Label each show with why it appears (venue, wine bar, or tracked artist).
 

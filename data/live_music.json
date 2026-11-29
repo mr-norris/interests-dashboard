@@ -1,0 +1,66 @@
+{
+ "source": "live_music",
+ "fetched_at": "2026-11-29T07:29:50+00:00",
+ "last_attempt_at": "2026-11-29T07:29:50+00:00",
+ "error": null,
+ "data": {
+  "window_days": 14,
+  "shows": [
+   {
+    "title": "A New Year's Eve Celebration with LA Dead Night Allstars",
+    "venue": "Lodge Room",
+    "start": "2026-12-31T20:00:00-08:00",
+    "doors": "2026-12-31T19:00:00-08:00",
+    "cover": null,
+    "performers": [
+     "LA Dead Night Allstars",
+     "Peenus (Ween tribute)",
+     "Heads of Steele (Steely Dan tribute)"
+    ],
+    "link": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
+    "recurring": false,
+    "tracked": [
+     "LA Dead Night"
+    ],
+    "source": "manual"
+   }
+  ],
+  "venues": [
+   {
+    "name": "Lodge Room",
+    "neighborhood": "Highland Park",
+    "calendar_url": "https://www.lodgeroomhlp.com/"
+   },
+   {
+    "name": "Gold-Diggers",
+    "neighborhood": "East Hollywood",
+    "calendar_url": "https://gold-diggers.com/pages/drink#events"
+   },
+   {
+    "name": "Nico's",
+    "neighborhood": "Atwater Village",
+    "calendar_url": "https://nicosla.com/events"
+   },
+   {
+    "name": "Club Tee Gee",
+    "neighborhood": "Atwater Village",
+    "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee"
+   },
+   {
+    "name": "Justine's Wine Bar",
+    "neighborhood": "Elysian Valley (Frogtown)",
+    "calendar_url": "https://justineswinebar.com/"
+   },
+   {
+    "name": "Solarc Brewing",
+    "neighborhood": "Glassell Park",
+    "calendar_url": "https://www.solarcbrewing.com/new-events-1"
+   },
+   {
+    "name": "Old Towne Pub",
+    "neighborhood": "Pasadena",
+    "calendar_url": "https://www.facebook.com/oldtownepubmusic/"
+   }
+  ]
+ }
+}

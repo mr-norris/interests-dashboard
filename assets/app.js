@@ -257,6 +257,75 @@ function renderWord(file) {
   detail.append(note);
 }
 
+// ---------- Live music ----------
+
+function showRows(list, withYear) {
+  return list.map((s) => {
+    const li = el("li");
+    const d = new Date(s.start);
+    const when = el("span", "rel-date", fmtDay.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
+    when.append(el("span", "sub", fmtTime.format(d).replace(/ (PST|PDT)$/, "")));
+    const main = el("span", "rel-main");
+    const t = el("span", "rel-title");
+    t.append(safeLink(s.link, s.title));
+    main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
+    const bits = [];
+    if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
+    if (s.doors) bits.push(`Doors ${fmtTime.format(new Date(s.doors)).replace(/ (PST|PDT)$/, "")}`);
+    if (s.performers && s.performers.length) bits.push(s.performers.join(", "));
+    if (bits.length) main.append(el("span", "rel-type", bits.join(" · ")));
+    if (s.tracked && s.tracked.length) main.append(el("span", "star", `★ ${s.tracked.join(", ")}`));
+    li.append(when, main);
+    return li;
+  });
+}
+
+function renderMusic(file) {
+  const root = document.getElementById("music-body");
+  const meta = document.getElementById("music-meta");
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
+    return;
+  }
+  const now = Date.now() - 3 * 36e5;
+  const future = (d.shows || []).filter((s) => new Date(s.start).getTime() > now);
+  const mine = future.filter((s) => s.tracked && s.tracked.length);
+  const soon = future.filter((s) => !(s.tracked && s.tracked.length));
+  const block = (title, rows, empty) => {
+    const b = el("div");
+    b.append(el("h3", null, title));
+    if (rows.length) {
+      const ul = el("ul", "rel-list");
+      ul.append(...rows);
+      b.append(ul);
+    } else b.append(el("p", "note", empty));
+    return b;
+  };
+  const parts = [];
+  if (mine.length) parts.push(block("Your artists", showRows(mine, true), ""));
+  parts.push(block(`Next ${d.window_days} days`, showRows(soon, false),
+    "Nothing entered for the next two weeks. Add nights to config/music-shows.json (weekly ones only once)."));
+
+  const cards = el("div");
+  cards.append(el("h3", null, "Venue calendars"));
+  const ul = el("ul", "venue-cards");
+  for (const v of d.venues || []) {
+    const li = el("li");
+    const a = safeLink(v.calendar_url, null);
+    a.append(el("span", "vc-name", v.name), el("span", "vc-sub", v.neighborhood || ""));
+    li.append(a);
+    ul.append(li);
+  }
+  cards.append(ul);
+  parts.push(cards);
+
+  root.replaceChildren(...parts);
+  const fail = failureNote(file);
+  if (fail) root.prepend(fail);
+  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
+}
+
 // ---------- Album releases ----------
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -637,5 +706,6 @@ loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.que
 loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
+loadData("live_music").then(renderMusic).catch((e) => showLoadError(document.getElementById("music-body"), e));
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));

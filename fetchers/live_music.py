@@ -1,0 +1,149 @@
+"""Live music (section 5): venue calendar links, plus shows from the hand-entered shows file.
+
+No outside service is called. None of the owner's venues has a calendar feed (checked November 28, 2026),
+so shows come from config/music-shows.json: nights the owner hears about, or what the owner's Muse agent
+finds on Instagram (Muse runs outside this project; the dashboard never reads Instagram). Touring-act
+dates for tracked artists will come from JamBase later, if the owner signs up.
+
+  - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
+  - Shows by artists in config/live-artists.json (name, 'also' names, matched as whole words in the title
+    or performers) go under "Your artists" however far ahead they are; the rest only in the next
+    `window_days` (14).
+
+Run daily. Writes data/live_music.json.
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+import unicodedata
+from datetime import date, datetime, time, timedelta
+from zoneinfo import ZoneInfo
+
+from common import load_config, run
+
+LA = ZoneInfo("America/Los_Angeles")
+DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+HHMM = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+HORIZON_DAYS = 400  # how far ahead one-off shows for tracked artists are kept
+
+
+def words(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).casefold()
+    return " " + " ".join("".join(ch if ch.isalnum() else " " for ch in s).split()) + " "
+
+
+def load_venues() -> tuple[list[dict], int]:
+    cfg = load_config("music-venues.json")
+    venues = cfg.get("venues") if isinstance(cfg, dict) else None
+    if not isinstance(venues, list) or not venues:
+        raise SystemExit("config/music-venues.json needs a non-empty 'venues' list")
+    for i, v in enumerate(venues, 1):
+        if not v.get("name"):
+            raise SystemExit(f"config/music-venues.json: venue {i} needs a 'name'")
+        if not str(v.get("calendar_url", "")).startswith("https://"):
+            raise SystemExit(f"config/music-venues.json: {v['name']} needs a 'calendar_url' starting with https://")
+    return venues, int(cfg.get("window_days", 14))
+
+
+def tracked_names() -> list[str]:
+    cfg = load_config("live-artists.json")
+    names = []
+    for a in cfg.get("artists", []):
+        names.append(a["name"])
+        names.extend(a.get("also", []))
+    return names
+
+
+def load_shows() -> list[dict]:
+    cfg = load_config("music-shows.json")
+    shows = cfg.get("shows") if isinstance(cfg, dict) else None
+    if not isinstance(shows, list):
+        raise SystemExit("config/music-shows.json needs a 'shows' list (it can be empty)")
+    for i, s in enumerate(shows, 1):
+        label = s.get("title") or f"entry {i}"
+        for k in ("title", "venue", "time"):
+            if not s.get(k):
+                raise SystemExit(f"config/music-shows.json: {label} is missing '{k}'")
+        if not HHMM.match(s["time"]) or (s.get("doors") and not HHMM.match(s["doors"])):
+            raise SystemExit(f"config/music-shows.json: {label} times must look like 20:00")
+        if bool(s.get("weekly")) == bool(s.get("date")):
+            raise SystemExit(f"config/music-shows.json: {label} needs either 'weekly' (a day name) or 'date', not both")
+        if s.get("weekly") and s["weekly"].lower() not in DAYS:
+            raise SystemExit(f"config/music-shows.json: {label} 'weekly' should be a day name like Thursday")
+        if s.get("link") and not str(s["link"]).startswith("https://"):
+            raise SystemExit(f"config/music-shows.json: {label} link must start with https://")
+        for k in ("date", "starts", "ends", *s.get("skip", [])):
+            v = s.get(k) if k in ("date", "starts", "ends") else k
+            if v:
+                try:
+                    date.fromisoformat(v)
+                except ValueError:
+                    raise SystemExit(f"config/music-shows.json: {label} has a date that isn't YYYY-MM-DD: {v}")
+    return shows
+
+
+def dates_for(show: dict, first: date, last: date) -> list[date]:
+    if show.get("date"):
+        d = date.fromisoformat(show["date"])
+        return [d] if first <= d <= last else []
+    target = DAYS.index(show["weekly"].lower())
+    starts = date.fromisoformat(show["starts"]) if show.get("starts") else first
+    ends = date.fromisoformat(show["ends"]) if show.get("ends") else last
+    skip = {date.fromisoformat(x) for x in show.get("skip", [])}
+    d = first + timedelta(days=(target - first.weekday()) % 7)
+    out = []
+    while d <= last:
+        if starts <= d <= ends and d not in skip:
+            out.append(d)
+        d += timedelta(days=7)
+    return out
+
+
+def at(day: date, hhmm: str) -> str:
+    h, m = map(int, hhmm.split(":"))
+    return datetime.combine(day, time(h, m), tzinfo=LA).isoformat()
+
+
+def fetch() -> dict:
+    venues, window = load_venues()
+    shows = load_shows()
+    names = tracked_names()
+    today = datetime.now(LA).date()
+    soon = today + timedelta(days=window)
+    horizon = today + timedelta(days=HORIZON_DAYS)
+    known = {v["name"] for v in venues}
+
+    out = []
+    for s in shows:
+        # Tribute acts ("Peenus (Ween tribute)") aren't the artist, so they don't count as a match.
+        performers = [p for p in s.get("performers", []) if " tribute " not in words(p)]
+        hay = words(" ".join([s["title"], *performers]))
+        hits = [n for n in names if words(n) in hay]
+        last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the window
+        if s["venue"] not in known:
+            print(f"[live_music] {s['title']}: venue '{s['venue']}' isn't in config/music-venues.json; shown anyway", file=sys.stderr)
+        for d in dates_for(s, today, last):
+            out.append({
+                "title": s["title"],
+                "venue": s["venue"],
+                "start": at(d, s["time"]),
+                "doors": at(d, s["doors"]) if s.get("doors") else None,
+                "cover": s.get("cover"),
+                "performers": s.get("performers", []),
+                "link": s.get("link"),
+                "recurring": bool(s.get("weekly")),
+                "tracked": hits,
+                "source": "manual",
+            })
+    out.sort(key=lambda x: x["start"])
+    return {
+        "window_days": window,
+        "shows": out,
+        "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"]} for v in venues],
+    }
+
+
+if __name__ == "__main__":
+    sys.exit(run("live_music", fetch))

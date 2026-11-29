@@ -20,11 +20,12 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Comedy (links to venue calendars) | `comedy.py` (no outside calls) | `config/comedy-venues.json` | Daily |
 | New restaurants (Eastside highlighted) | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Date night (three Eastside picks a week) | `date_night.py` (no outside calls) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
+| Live music (venue links, hand-entered nights) | `live_music.py` (no outside calls) | `config/music-venues.json`, `config/music-shows.json`, `config/live-artists.json` | Daily |
 
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy restaurants date_night albums; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy restaurants date_night live_music albums; do python3 $f.py; done && cd ..
 ```
 
 ```bash
