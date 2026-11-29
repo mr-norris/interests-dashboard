@@ -317,7 +317,9 @@ function allShows(d, ebFile) {
   const nightVenue = (s) => `${s.start.slice(0, 10)}|${s.venue}`;
   const listed = new Set((d.shows || []).map(key));
   const listedNights = new Set((d.shows || []).filter((s) => s.source === "manual").map(nightVenue));
-  const extra = ((ebFile && ebFile.data && ebFile.data.shows) || []).filter((s) => !listed.has(key(s)) && !listedNights.has(nightVenue(s)));
+  const extra = ((ebFile && ebFile.data && ebFile.data.shows) || [])
+    .filter((s) => s.section !== "comedy") // comedy clubs (Laugh Factory, Lyric Hyperion) belong to the Comedy list
+    .filter((s) => !listed.has(key(s)) && !listedNights.has(nightVenue(s)));
   return (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
@@ -504,24 +506,52 @@ if (window.ResizeObserver) {
 
 // ---------- Comedy ----------
 
-// Links only (owner's choice): one card per venue, pointing at its own calendar.
-function renderComedy(file) {
+// One list of comedy for the next two weeks (owner, November 29, 2026): shows read from the clubs' own
+// calendar pages (data/comedy_shows.json: Improv, The Upstairs, Dynasty Typewriter, The Elysian) and comedy
+// from Eventbrite (Laugh Factory, Lyric Hyperion, Nico's, Peacock at Club Tee Gee). Clubs with no readable
+// calendar (The Comedy Store, The Ice House) stay as links under the list.
+function renderComedy(venuesFile, showsFile, ebFile) {
   const root = document.getElementById("comedy-body");
-  const d = file.data;
-  if (!d) {
-    root.replaceChildren(failureNote(file) || el("p", "note", "No venues yet."));
-    return;
+  const venues = (venuesFile && venuesFile.data && venuesFile.data.venues) || [];
+  const read = (showsFile && showsFile.data) || {};
+  const now = Date.now() - 2 * 36e5;
+  const end = Date.now() + (read.window_days || 14) * 864e5;
+  const fromEb = ((ebFile && ebFile.data && ebFile.data.shows) || []).filter((s) => s.kind === "comedy");
+  const all = (read.shows || []).concat(fromEb)
+    .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
+    .sort((x, y) => new Date(x.start) - new Date(y.start))
+    // The section is all comedy, so no "Comedy" label; the room goes after the club's name.
+    .map((s) => ({ ...s, kind: null, venue: [s.venue, s.room].filter(Boolean).join(" · ") }));
+
+  const parts = [];
+  if (all.length) {
+    const box = el("div");
+    appendShort(box, all, false, (n) => `${n} more in the next two weeks`, true);
+    parts.push(box);
+  } else {
+    parts.push(el("p", "note", "No comedy listed for the next two weeks yet."));
   }
-  const ul = el("ul", "venue-cards");
-  for (const v of d.venues || []) {
-    const li = el("li");
-    const a = safeLink(v.calendar_url, null);
-    a.append(el("span", "vc-name", v.only_show || v.name));
-    a.append(el("span", "vc-sub", v.only_show ? `${v.name} · ${v.neighborhood || ""}` : v.neighborhood || ""));
-    li.append(a);
-    ul.append(li);
+
+  // Clubs whose calendar couldn't be read this time: say so, so a stale list is visible.
+  for (const [name, c] of Object.entries(read.clubs || {})) {
+    if (!c.ok) {
+      const since = c.last_ok ? `last read ${fmtStamp.format(new Date(c.last_ok))}` : "not read yet";
+      parts.push(el("p", "note", `Couldn't read ${name}'s calendar (${since}).`));
+    }
   }
-  root.replaceChildren(ul);
+
+  // Clubs with no list of their own here: link to their calendars.
+  const covered = new Set(Object.keys(read.clubs || {}).concat(fromEb.map((s) => s.venue), ["Club Tee Gee"]));
+  const others = venues.filter((v) => !covered.has(v.name));
+  if (others.length) {
+    const p = el("p", "note comedy-links", "Calendars: ");
+    others.forEach((v, i) => {
+      if (i) p.append(" · ");
+      p.append(safeLink(v.calendar_url, v.name));
+    });
+    parts.push(p);
+  }
+  root.replaceChildren(...parts);
 }
 
 // ---------- Date night ----------
@@ -753,7 +783,9 @@ loadData("weather").then(renderWeather).catch((e) => {
 });
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
-loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
+Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loadData("eventbrite_shows").catch(() => null)])
+  .then(([venues, shows, eb]) => renderComedy(venues, shows, eb))
+  .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;

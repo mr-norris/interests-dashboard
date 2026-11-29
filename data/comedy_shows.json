@@ -1,0 +1,1397 @@
+{
+ "source": "comedy_shows",
+ "fetched_at": "2026-11-29T21:44:12+00:00",
+ "last_attempt_at": "2026-11-29T21:44:12+00:00",
+ "error": null,
+ "data": {
+  "window_days": 14,
+  "shows": [
+   {
+    "title": "Never Ending Comedy with Devyn Perry and Avry Ross",
+    "start": "2026-11-29T19:00:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Peter Murphy",
+     "Daniel Alvarez",
+     "Sweet Dalai Lama",
+     "Chelsé Greaux",
+     "Mike Falzone",
+     "Greg Hoffman",
+     "Jonathan Kite",
+     "Herman Wrice"
+    ],
+    "link": "https://improv.com/hollywood/event/never+ending+comedy+with+devyn+perry+and+avry+ross+ft.+peter+murphy%2c+daniel+alvarez%2c+sweet+dalai+lama%2c+chels%c3%a9+greaux%2c+mike+falzone%2c+greg+hoffman%2c+jonathan+kite%2c+herman+wrice/14317364/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-11-29T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Ron Funches",
+     "Drew Lynch",
+     "Chris Estrada",
+     "Laura Peek",
+     "Erik Griffin",
+     "Nicole Aimee Schreiber",
+     "Justine Marino"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+ron+funches%2c+drew+lynch%2c+chris+estrada%2c+laura+peek%2c+erik+griffin%2c+nicole+aimee+schreiber%2c+justine+marino+and+more+tba/14435984/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "SMOKE",
+    "start": "2026-11-29T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/smoke-29-nov",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
+    "start": "2026-11-29T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-november-29-2026-752936",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CLOWN BROTHEL!",
+    "start": "2026-11-29T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/clown-brothel-november-29-2026-754132",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-11-30T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Iliza Shlesinger",
+     "Harland Williams",
+     "Cristela Alonzo",
+     "Donnell Rawlings",
+     "Craig Conant",
+     "Laurie Kilmartin",
+     "Gary Cannon"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+harland+williams%2c+cristela+alonzo%2c+donnell+rawlings%2c+craig+conant%2c+laurie+kilmartin%2c+gary+cannon+and+more+tba/14435734/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Jane Austen UnScripted ft Dan O'Connor, Edi Patterson, + More!",
+    "start": "2026-11-30T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/jane-austen-unscripted-ft-dan-o-connor-edi-patterson-more-30-nov",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "John Campanelli & Special Guests",
+    "start": "2026-11-30T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "John Campanelli",
+     "James Sommers",
+     "Nathan Spina",
+     "Emily Powers",
+     "Misty Dawn"
+    ],
+    "link": "https://improv.com/hollywood/event/john+campanelli+%26+special+guests+ft.+john+campanelli%2c+james+sommers%2c+nathan+spina%2c+emily+powers%2c+misty+dawn+and+more+tba/15010433/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Nigel, the Seabird",
+    "start": "2026-11-30T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/nigel-the-seabird-november-30-2026-752950",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2026-11-30T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-november-30-2026-752947",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2026-11-30T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/14366974/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Stand Up and Clown",
+    "start": "2026-11-30T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/stand-up-and-clown-november-30-2026-752948",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Lab Work hosted by Andy Benedetti",
+    "start": "2026-12-01T17:15:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Bailey Hardwick",
+     "Effie Meadows"
+    ],
+    "link": "https://improv.com/hollywood/event/lab+work+hosted+by+andy+benedetti++ft.+bailey+hardwick%2c+effie+meadows/14427074/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Benson Movie Interruption: Your Choice ft Paul Rust, Amy Miller, Jonathan Mangum and Bryan Fuller!",
+    "start": "2026-12-01T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Joke Night",
+    "start": "2026-12-01T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "J.F. Harris",
+     "Mike Falzone"
+    ],
+    "link": "https://improv.com/hollywood/event/new+joke+night+ft.+j.f.+harris%2c+mike+falzone+and+more+tba/15058623/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-01T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Sebastian Maniscalco",
+     "Jay Leno",
+     "Iliza Shlesinger",
+     "Andrew Santino",
+     "Brian Monarch",
+     "Eric Freedman",
+     "and Very Special Guests"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+sebastian+maniscalco%2c+jay+leno%2c+iliza+shlesinger%2c+andrew+santino%2c+brian+monarch%2c+eric+freedman%2c+and+very+special+guests/14390434/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Elysian Membership Drive Show!",
+    "start": "2026-12-01T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/elysian-membership-drive-show-december-01-2026-754778",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
+    "start": "2026-12-01T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/roomies-with-dylan-adler-sam-morrison-kylie-vincent-december-01-2026-755257",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "GREEN",
+    "start": "2026-12-01T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/green-december-01-2026-752952",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set Me Up",
+    "start": "2026-12-01T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Frankie Quinones",
+     "Erica Rhodes",
+     "Vinny Fasline",
+     "Kevin McNamara"
+    ],
+    "link": "https://improv.com/hollywood/event/set+me+up+ft.+frankie+quinones%2c+erica+rhodes%2c+vinny+fasline%2c+kevin+mcnamara+and+more+tba/15058643/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Download Comedy Show",
+    "start": "2026-12-01T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Kate Lav",
+     "OJ Stellar"
+    ],
+    "link": "https://improv.com/hollywood/event/the+download+comedy+show+ft.+kate+lav%2c+oj+stellar+and+more+tba/14407824/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TASKMISTRESS w/ Tony Rodriguez, Dylan McKeever, Meatball, and April Carrión!",
+    "start": "2026-12-02T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/taskmistress-w-amy-miller-jenny-yang-meatball-and-april-carrion-02-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Katie Folger's Getting in Bed with the Pizza Man",
+    "start": "2026-12-02T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/katie-folger-s-getting-in-bed-with-the-pizza-man-december-02-2026-788499",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Comedy and Cocktails",
+    "start": "2026-12-02T20:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Bill Devlin"
+    ],
+    "link": "https://improv.com/hollywood/event/comedy+and+cocktails+ft.+bill+devlin+and+more+tba/14422044/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Good Influence",
+    "start": "2026-12-02T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/good-influence-december-02-2026-778063",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Kevin Directed by John",
+    "start": "2026-12-02T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/kevin-directed-by-john-december-02-2026-796422",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mel McGlensey is Mucking Around",
+    "start": "2026-12-03T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/mel-mcglensey-is-mucking-around-december-03-2026-796511",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Half-Orphan (with a Special Presentation by Kristen Schaal & Matt Oberg)",
+    "start": "2026-12-03T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/half-orphan-03-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Spike Einbinder & Friends",
+    "start": "2026-12-03T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/spike-einbinder-friends-december-03-2026-779360",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Upstairs Comedy Showcase",
+    "start": "2026-12-03T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/216458",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "INSIDE VOICES - a Silent WIP with Chad and Ithamar",
+    "start": "2026-12-03T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/inside-voices-a-silent-wip-with-chad-and-ithamar-december-03-2026-752954",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Homegrown Comedy",
+    "start": "2026-12-03T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Jamario McClain",
+     "Jay Washington",
+     "Taquita Love",
+     "Wildcat",
+     "Sharelle Pierce",
+     "Dave Helem",
+     "Geoff Brown",
+     "Michael Vincent and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/homegrown+comedy+ft.+jamario+mcclain%2c+jay+washington%2c+taquita+love%2c+wildcat%2c+sharelle+pierce%2c+dave+helem%2c+geoff+brown%2c+michael+vincent+and+more+tba/14358784/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Denouement: An Improvised *HOLIDAY* Murder Mystery *IN-PERSON*",
+    "start": "2026-12-03T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/denouement-an-improvised-holiday-murder-mystery-in-person-december-03-2026-754853",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "SARAH SILVERMAN",
+    "start": "2026-12-04T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/sarah-silverman-04-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Live Art Auction 2",
+    "start": "2026-12-04T19:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/live-art-auction-2-december-04-2026-755242",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "At the Lab: Trios",
+    "start": "2026-12-04T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Angie Stroud",
+     "Daniel Moquin",
+     "Andy Benedetti"
+    ],
+    "link": "https://improv.com/hollywood/event/at+the+lab%3a+trios+ft.+angie+stroud%2c+daniel+moquin%2c+andy+benedetti/15058593/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-04T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Iliza Shlesinger",
+     "Adam Ray",
+     "Melissa Villasenor",
+     "Ron Funches",
+     "Brian Monarch",
+     "Leah Knauer and Very Special Guests"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+adam+ray%2c+melissa+villasenor%2c+ron+funches%2c+brian+monarch%2c+leah+knauer+and+very+special+guests/15054713/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Robot Karaoke",
+    "start": "2026-12-04T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/robot-karaoke-december-04-2026-752955",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Upstairs Comedy Showcase",
+    "start": "2026-12-04T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/216459",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Birthday Experience",
+    "start": "2026-12-04T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-birthday-experience-december-04-2026-752953",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Robot Karaoke: Sing Against The Machine",
+    "start": "2026-12-04T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/robot-karaoke-sing-against-the-machine-december-04-2026-752956",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "BILL BURR AND FRIENDS",
+    "start": "2026-12-04T21:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/bill-burr-and-friends-04-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "POV: Improv",
+    "start": "2026-12-04T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/pov-improv-december-04-2026-757777",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "SPOTS @ The Elysian",
+    "start": "2026-12-04T22:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/spots-the-elysian-december-04-2026-778564",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Grace Bahler Experience",
+    "start": "2026-12-05T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-grace-bahler-experience-december-05-2026-755047",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Special Event: Kerwin Claiborne",
+    "start": "2026-12-05T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/211431",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "We're All Gonna Die Season 2 Episode 3: Psychic Break",
+    "start": "2026-12-05T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/we-re-all-gonna-die-season-2-episode-3-psychic-break-05-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Puppet Sundae: An Experimental Puppet Slam",
+    "start": "2026-12-05T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/puppet-sundae-an-experimental-puppet-slam-december-05-2026-752958",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Duo Duel",
+    "start": "2026-12-05T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/duo-duel-december-05-2026-752957",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "BRIMAS",
+    "start": "2026-12-05T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/brimas-december-05-2026-761649",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "House Party",
+    "start": "2026-12-05T21:45:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Rocky Roberts"
+    ],
+    "link": "https://improv.com/hollywood/event/house+party+ft.+rocky+roberts+and+more+tba/14436634/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Five After 5",
+    "start": "2026-12-05T22:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/five-after-5-december-05-2026-798907",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TOMORROW! w/ Ron Lynch",
+    "start": "2026-12-05T23:59:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-december-05-2026-752959",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ryan Schreiber's Weird Era L.A. Launch Event ft Fred Armisen!",
+    "start": "2026-12-06T15:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/ryan-schreiber-s-weird-era-l-a-launch-event-ft-fred-armisen-06-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CU L8r",
+    "start": "2026-12-06T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/cu-l8r-december-06-2026-795052",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sam Sanders Show Live: Christmas Showdown",
+    "start": "2026-12-06T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/sam-sanders-show-live-christmas-showdown-06-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Yeti or Not!",
+    "start": "2026-12-06T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/yeti-or-not-december-06-2026-752961",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Overnight",
+    "start": "2026-12-06T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-overnight-december-06-2026-752964",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cruel Babes (Skunk Room)",
+    "start": "2026-12-06T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/cruel-babes-skunk-room-december-06-2026-752929",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
+    "start": "2026-12-06T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-december-06-2026-752962",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "AGITATOR - A WIP ENSEMBLE SHOW",
+    "start": "2026-12-07T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/agitator-a-wip-ensemble-show-december-07-2026-806055",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "NEVER LET GO",
+    "start": "2026-12-07T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/never-let-go-07-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Funny Games",
+    "start": "2026-12-07T19:00:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/funny-games-december-07-2026-757778",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Eagle Rock Clowns & MO",
+    "start": "2026-12-07T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-eagle-rock-clowns-mo-december-07-2026-752966",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2026-12-07T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-december-07-2026-752965",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/14435844/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CREEP SHOW",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/creep-show-december-07-2026-788098",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ania Magliano: Peach Fuzz",
+    "start": "2026-12-08T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/ania-magliano-peach-fuzz-08-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Just Pull Up",
+    "start": "2026-12-08T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Dulcé Sloan",
+     "Camille Waters"
+    ],
+    "link": "https://improv.com/hollywood/event/just+pull+up+ft.+dulc%c3%a9+sloan%2c+camille+waters%2c+and+more+tba/14360114/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Stiff Socks Live",
+    "start": "2026-12-08T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Trevor Wallace",
+     "Michael Blaustein"
+    ],
+    "link": "https://improv.com/hollywood/event/stiff+socks+live+ft.+trevor+wallace%2c+michael+blaustein+and+more+tba/14452044/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
+    "start": "2026-12-08T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/roomies-with-dylan-adler-sam-morrison-kylie-vincent-december-08-2026-755230",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tasting Menu Comedy",
+    "start": "2026-12-08T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tasting-menu-comedy-december-08-2026-752967",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Liz Blanc and Friends",
+    "start": "2026-12-08T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Liz Blanc and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/liz+blanc+and+friends+ft.+liz+blanc+and+more+tba/14371714/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mark Hayes & Friends",
+    "start": "2026-12-08T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Mark Hayes"
+    ],
+    "link": "https://improv.com/hollywood/event/mark+hayes+%26+friends+ft.+mark+hayes+and+more+tba/14445944/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Steady Holiday",
+    "start": "2026-12-09T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/steady-holiday-09-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "*JUST ADDED NIKKI GLASER & ILIZA* COMEDY CRUSH",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "JUSTINE MARINO",
+     "AVERY PEARSON + HUGE GUESTS"
+    ],
+    "link": "https://improv.com/hollywood/event/%2ajust+added+nikki+glaser+%26+iliza%2a+comedy+crush+ft.+justine+marino%2c+avery+pearson+%2b+huge+guests/14247844/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Martha's Umbra",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/martha-s-umbra-december-09-2026-752969",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "6 Great Terrific Acts",
+    "start": "2026-12-09T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/6-great-terrific-acts-december-09-2026-806081",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Polly Wolly and Friends",
+    "start": "2026-12-09T20:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Avital Ash",
+     "Eli Leonard",
+     "Zara Mizrahi",
+     "Ray Schiller",
+     "Miki Pigeon"
+    ],
+    "link": "https://improv.com/hollywood/event/polly+wolly+and+friends+ft.+avital+ash%2c+eli+leonard%2c+zara+mizrahi%2c+ray+schiller%2c+miki+pigeon/14414264/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Heat Wave",
+    "start": "2026-12-09T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/heat-wave-december-09-2026-752968",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "UNDERGROUND MONK SHOW",
+    "start": "2026-12-09T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/underground-monk-show-december-09-2026-795253",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Murder House",
+    "start": "2026-12-10T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/murder-house-december-10-2026-801719",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ania Magliano: Peach Fuzz",
+    "start": "2026-12-10T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/ania-magliano-peach-fuzz-10-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Scannell / Booster",
+    "start": "2026-12-10T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/scannell-booster-december-10-2026-754784",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "WRONG! A F*cked Up Game Show",
+    "start": "2026-12-10T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/wrong-a-f-cked-up-game-show-december-10-2026-752970",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "UNDERGROUND MONK SHOW",
+    "start": "2026-12-10T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/underground-monk-show-december-10-2026-795261",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ope! Hello! Show",
+    "start": "2026-12-11T19:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-ope-hello-show-december-11-2026-755323",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE ULTIMATE IMPROV SHOW",
+    "start": "2026-12-11T19:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/the-ultimate-improv-show-11-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Playhouse Masterpieces Presents: We Wish You a Silly Spoofmas",
+    "start": "2026-12-11T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/playhouse-masterpieces-presents-we-wish-you-a-silly-spoofmas-december-11-2026-754872",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "“Story Time\"",
+    "start": "2026-12-11T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/story-time-december-11-2026-801749",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Recital",
+    "start": "2026-12-11T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/recital-december-11-2026-755247",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "DRUNK THEATRE",
+    "start": "2026-12-11T22:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/drunk-theatre-11-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tape Guy Returns",
+    "start": "2026-12-11T22:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tape-guy-returns-december-11-2026-752971",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Helping Families Thrive",
+    "start": "2026-12-12T16:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Kevin Nealon",
+     "Rick Glassman",
+     "Malik B",
+     "Charles Greaves"
+    ],
+    "link": "https://improv.com/hollywood/event/helping+families+thrive+ft.+nikki+glaser%2c+kevin+nealon%2c+rick+glassman%2c+malik+b%2c+charles+greaves+and+more+tba/15064253/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Handsome Holibobs Extravaganza (In-Person Tickets)",
+    "start": "2026-12-12T16:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/handsome-holibobs-extravaganza-in-person-tickets-12-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Handsome Holibobs Extravaganza (Livestream Tickets)",
+    "start": "2026-12-12T16:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/handsome-holibobs-extravaganza-livestream-tickets-12-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Grace Bahler Experience",
+    "start": "2026-12-12T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-grace-bahler-experience-december-12-2026-755147",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Broadway Barbara’s Holiday Spectactular",
+    "start": "2026-12-12T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/broadway-barbara-live-12-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Greatest Woman Ever (WIP)",
+    "start": "2026-12-12T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/greatest-woman-ever-wip-december-12-2026-755122",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Three Sisters Not By Chekhov",
+    "start": "2026-12-12T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/three-sisters-not-by-chekhov-december-12-2026-752977",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ethan Edenburg: An Hour of Musical Comedy",
+    "start": "2026-12-12T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/ethan-edenburg-an-hour-of-musical-comedy-december-12-2026-752972",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Undiscovered Genius",
+    "start": "2026-12-12T21:45:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Josh Edelman & more TBA!"
+    ],
+    "link": "https://improv.com/hollywood/event/undiscovered+genius+ft.+josh+edelman+%26+more+tba%21/14429884/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Dan Ramos Presents:",
+    "start": "2026-12-12T22:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/dan-ramos-presents-december-12-2026-752975",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TOMORROW! w/ Ron Lynch",
+    "start": "2026-12-12T23:59:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-december-12-2026-752979",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE GATZ BENNY SHOW HOLIDAY SPECIAL",
+    "start": "2026-12-13T15:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/the-gatz-benny-holiday-special-13-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "HOW TO NOT BE A MOTHER",
+    "start": "2026-12-13T17:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/how-to-not-be-a-mother-december-13-2026-795314",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Reuben Solo tapes a set for JFL the day before submissions are due.",
+    "start": "2026-12-13T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/reuben-solo-tapes-a-set-for-jfl-the-day-before-submissions-are-due-december-13-2026-805752",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "A VERY SNAGGLE CHRISTMAS",
+    "start": "2026-12-13T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/a-very-snaggle-christmas-13-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Class Show: Sketchy Times",
+    "start": "2026-12-13T19:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/class-show-sketchy-times-december-13-2026-784372",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
+    "start": "2026-12-13T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-december-13-2026-752976",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CLOWN BROTHEL!",
+    "start": "2026-12-13T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/clown-brothel-december-13-2026-754133",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Funny Mill",
+    "start": "2026-12-13T21:00:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Biniam Bizuneh",
+     "Radu Bondar",
+     "Chris Keene",
+     "Rishi Arya",
+     "Zeo Niu",
+     "Brian Wiora",
+     "Becca Beberaggi",
+     "Katie Witteman"
+    ],
+    "link": "https://improv.com/hollywood/event/funny+mill+ft.+biniam+bizuneh%2c+radu+bondar%2c+chris+keene%2c+rishi+arya%2c+zeo+niu%2c+brian+wiora%2c+becca+beberaggi%2c+katie+witteman%2c+granville+davis/14384614/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "UNDERGROUND MONK SHOW",
+    "start": "2026-12-13T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/underground-monk-show-december-13-2026-795265",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   }
+  ],
+  "clubs": {
+   "Hollywood Improv": {
+    "ok": true,
+    "checked": "2026-11-29T21:44:13+00:00",
+    "last_ok": "2026-11-29T21:44:13+00:00",
+    "shows": 25,
+    "error": null
+   },
+   "The Upstairs Comedy Club": {
+    "ok": true,
+    "checked": "2026-11-29T21:44:14+00:00",
+    "last_ok": "2026-11-29T21:44:14+00:00",
+    "shows": 3,
+    "error": null
+   },
+   "Dynasty Typewriter": {
+    "ok": true,
+    "checked": "2026-11-29T21:44:14+00:00",
+    "last_ok": "2026-11-29T21:44:14+00:00",
+    "shows": 21,
+    "error": null
+   },
+   "The Elysian": {
+    "ok": true,
+    "checked": "2026-11-29T21:44:15+00:00",
+    "last_ok": "2026-11-29T21:44:15+00:00",
+    "shows": 64,
+    "error": null
+   }
+  }
+ }
+}

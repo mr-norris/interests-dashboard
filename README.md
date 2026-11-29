@@ -16,7 +16,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
-| Comedy (links to venue calendars) | `comedy.py` (no outside calls) | `config/comedy-venues.json` | Daily |
+| Comedy: one list of the next two weeks | `comedy_shows.py` (reads four clubs' own calendar pages), Eventbrite comedy via `eventbrite_shows.py`, `comedy.py` (venue links) | `config/comedy-venues.json` | Daily (Eventbrite at each deploy) |
 | New restaurants (Eastside highlighted) | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Date night (three Eastside picks a week) | `date_night.py` (no outside calls) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
 | Live music: your artists' LA shows and two weeks at your venues | `jambase.py` (JamBase Data), then `live_music.py` (merges hand-entered nights) | `config/live-artists.json`, `config/music-venues.json`, `config/music-shows.json`, `config/jambase.json`, `config/la-county.json` | Daily |
@@ -39,14 +39,14 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 - Docs: [API reference](https://www.eventbrite.com/platform/api), [API terms of use](https://www.eventbrite.com/help/en-us/articles/833731/eventbrite-api-terms-of-use/).
 - Free, about 1,000 calls an hour per token; this uses a few per deploy.
 - Terms: no storing content about past events, so `eventbrite_shows.py` runs in the deploy step and its file is never committed. Each listing shows its title and links to its Eventbrite page, and the page doesn't use Eventbrite's name or logo.
-- Organizers followed: Baby Battista @ Nico's (77451581323), Peacock at Club Tee Gee (19355816876), Game Changer Wrestling (16962477962).
+- Organizers followed: Baby Battista @ Nico's (77451581323), Peacock at Club Tee Gee (19355816876), Laugh Factory Hollywood (18525142576), Lyric Hyperion (58553675543), Game Changer Wrestling (16962477962).
 
 **Muse** (the owner's Instagram agent) covers what JamBase and Eventbrite can't see. Its guide is [MUSE.md](MUSE.md), and its account list is `config/instagram-watchlist.json`.
 
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy art restaurants date_night jambase live_music eventbrite_shows; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night jambase live_music eventbrite_shows; do python3 $f.py; done && cd ..
 ```
 
 ```bash

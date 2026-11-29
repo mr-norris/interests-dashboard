@@ -162,6 +162,37 @@ def fetch() -> dict:
                     "tracked": [],
                     "source": "eventbrite",
                 })
+    # Comedy clubs that sell on Eventbrite (Laugh Factory, Lyric Hyperion): every show in the comedy window, as
+    # comedy, for the Comedy list. They're marked section "comedy" so Live music leaves them out.
+    ccfg = load_config("comedy-venues.json")
+    clast = today + timedelta(days=int(ccfg.get("window_days", 14)))
+    for v in ccfg.get("venues", []):
+        for org in (v.get("eventbrite") or {}).get("organizers") or []:
+            try:
+                events = organizer_events(str(org), token, clast)
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{v['name']} (organizer {org}): {e}")
+                continue
+            kept = 0
+            for ev in events:
+                title = ((ev.get("name") or {}).get("text") or "").strip()
+                start_local = (ev.get("start") or {}).get("local")
+                url = ev.get("url") or ""
+                if not title or not start_local or not url.startswith("https://") or ev.get("id") in seen:
+                    continue
+                if not (today <= date.fromisoformat(start_local[:10]) <= clast):
+                    continue
+                seen.add(ev.get("id"))
+                kept += 1
+                shows.append({
+                    "title": title, "venue": v["name"], "neighborhood": v.get("neighborhood"),
+                    "start": datetime.fromisoformat(start_local).replace(tzinfo=LA).isoformat(),
+                    "doors": None, "cover": "Free" if ev.get("is_free") else None, "performers": [],
+                    "link": url, "kind": "comedy", "section": "comedy", "recurring": bool(ev.get("is_series")),
+                    "tracked": [], "source": "eventbrite",
+                })
+            print(f"[eventbrite] {v['name']}: {kept} comedy shows", file=sys.stderr)
+
     # Tracked acts that sell their own shows on Eventbrite (Game Changer Wrestling): every announced show in
     # Los Angeles County, however far ahead, under "Coming up: your artists". Shows elsewhere are dropped.
     la = load_config("la-county.json")

@@ -40,6 +40,14 @@ jobs:
         working-directory: fetchers
         run: python comedy.py
 
+      # Comedy shows read from four clubs' own calendar pages (Improv, The Upstairs, Dynasty Typewriter,
+      # The Elysian), one request each, approved club by club. Each club fails on its own.
+      - name: Comedy shows
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: fetchers
+        run: python comedy_shows.py
+
       # Galleries and openings from config/galleries.json (Muse adds them); no outside calls.
       - name: Art
         continue-on-error: true

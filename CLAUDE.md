@@ -399,7 +399,21 @@ Two complementary sources:
 
 ### 4. Comedy and wrestling in LA
 
-**Owner's decision, November 28, 2026: comedy is links only.** The page shows a card per venue linking to its own calendar, with no show list and no tracked comedians. The owner added **The Upstairs Comedy Club** (1415 S Los Angeles St, Downtown LA; tickets through Tixr; calendar on its homepage, theupstairsla.com) and **The Ice House** (24 N Mentor Ave, Pasadena; Shopify store, some tickets through ShowClix; calendar on its homepage, icehousecomedy.com). The rest of this subsection is the original plan and the audit, kept for reference in case shows are ever pulled in automatically; the two-week list, tracked comedians and the Eventbrite integration that were built from it were removed the same day (in git history at commit `9c9e141`). The Game Changer Wrestling list below is still planned.
+**Changed November 29, 2026: comedy is now one list**, at the owner's request ("save as much clicking as possible"): the next two weeks of shows, three visible and the rest behind an expander, like What's on. The owner approved reading clubs' own calendar pages after a check of each club on November 29, 2026:
+
+| Club | robots.txt | Terms | Calendar in plain HTML | Source now |
+|---|---|---|---|---|
+| Hollywood Improv | allows all | nothing on automated access | yes, with rooms and lineups | `fetchers/comedy_shows.py` reads improv.com/hollywood/calendar/ |
+| Laugh Factory | blocks only /api/, /admin/ | bans scraping "except as authorized … by instructions in a publicly available robots.txt" | yes | **Eventbrite API** instead: its tickets are Eventbrite events (organizer "Laugh Factory Hollywood", 18525142576) |
+| The Upstairs | blocks only /wp-admin/ | none found | yes, on the homepage | `comedy_shows.py` (links go to Tixr) |
+| Dynasty Typewriter | allows all | none found | yes, calendar.dynastytypewriter.com | `comedy_shows.py` |
+| The Elysian | main site blocks AI crawlers by name; calendar.elysiantheater.com allows all | none found | yes, on the calendar subdomain (Opendate) | `comedy_shows.py` (Livestream left out) |
+| The Comedy Store | none (404) | none found | only about two days; the rest loads with JavaScript | link only |
+| The Ice House | blocks cart/checkout only | Shopify terms, nothing on automated access | no; a ShowClix/Etix widget | link only |
+
+Lyric Hyperion (organizer 58553675543), Nico's and Peacock come through Eventbrite too. `comedy_shows.py` makes one request per club per day with the dashboard's generic User-Agent, keeps only name, date, time, room, lineup and link, and reads each club separately: a club whose page fails or stops parsing keeps its last good shows and the page says it couldn't be read. Eventbrite's comedy-club shows are marked `section: "comedy"` so Live music leaves them out. Firecrawl (a paid-tier service with a no-card free plan of 1,000 credits a month) was considered for The Comedy Store and The Ice House and left out for now. First run: Improv 25, Dynasty 21, The Elysian 64, The Upstairs 3 shows in two weeks.
+
+**Earlier decision, November 28, 2026: comedy is links only.** The page shows a card per venue linking to its own calendar, with no show list and no tracked comedians. The owner added **The Upstairs Comedy Club** (1415 S Los Angeles St, Downtown LA; tickets through Tixr; calendar on its homepage, theupstairsla.com) and **The Ice House** (24 N Mentor Ave, Pasadena; Shopify store, some tickets through ShowClix; calendar on its homepage, icehousecomedy.com). The rest of this subsection is the original plan and the audit, kept for reference in case shows are ever pulled in automatically; the two-week list, tracked comedians and the Eventbrite integration that were built from it were removed the same day (in git history at commit `9c9e141`). The Game Changer Wrestling list below is still planned.
 
 The owner wants shows at these six venues, plus one weekly show at a seventh. Keep them in a config file (for example `config/comedy-venues.json`).
 

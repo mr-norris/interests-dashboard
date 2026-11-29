@@ -1,0 +1,178 @@
+"""Comedy (section 4): the next two weeks of shows at the comedy clubs whose calendar pages can be read.
+
+The owner asked for comedy shows in one list (November 29, 2026). No club has a feed or open API, so this
+reads each club's own public calendar page once a day. The owner approved it club by club after a check of
+each site's robots.txt and terms (CLAUDE.md, section 4):
+  - Hollywood Improv   improv.com/hollywood/calendar/        robots allows all; terms say nothing on automated access
+  - The Upstairs       theupstairsla.com (homepage list)     robots blocks only /wp-admin/; no terms found
+  - Dynasty Typewriter calendar.dynastytypewriter.com        robots allows all; no terms found
+  - The Elysian        calendar.elysiantheater.com           robots allows all on the calendar subdomain; no terms found
+Laugh Factory, Lyric Hyperion, Nico's and Peacock come through the Eventbrite API instead
+(eventbrite_shows.py). The Comedy Store and The Ice House build their calendars with JavaScript, so they
+stay as calendar links.
+
+Each club is read separately. A club whose page fails or no longer parses keeps its last good shows, and its
+error is recorded, so one redesign never blanks the list. One request per club per run, with the dashboard's
+generic User-Agent. Only show name, date, time, room, lineup and link are kept.
+
+Run daily. Writes data/comedy_shows.json.
+"""
+
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+import urllib.request
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from common import DATA_DIR, USER_AGENT, load_config, now_iso, run
+
+LA = ZoneInfo("America/Los_Angeles")
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def get(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def clean(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def month_day(mon: str, day: int, today: date) -> date:
+    """A month and day with no year: the next one on or after yesterday."""
+    m = MONTHS[mon[:3].lower()]
+    d = date(today.year, m, day)
+    return d if d >= today - timedelta(days=1) else date(today.year + 1, m, day)
+
+
+def clock(s: str) -> tuple[int, int] | None:
+    m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m", s, re.I)
+    if not m:
+        return None
+    h, mi = int(m.group(1)) % 12, int(m.group(2) or 0)
+    return (h + 12 if m.group(3).lower() == "p" else h), mi
+
+
+def at(d: date, hm: tuple[int, int] | None) -> str:
+    h, m = hm or (20, 0)
+    return datetime(d.year, d.month, d.day, h, m, tzinfo=LA).isoformat()
+
+
+# ---------- one reader per club ----------
+
+def improv(today: date) -> list[dict]:
+    base = "https://improv.com"
+    s = get(base + "/hollywood/calendar/")
+    out = []
+    for href, body in re.findall(r'<a class="item[^"]*"\s+href="(/hollywood/event/[^"]+)"[^>]*>(.*?)</a>', s, re.S):
+        m = re.search(r"<dt>\s*([A-Za-z]{3})\s*</dt>\s*<dd>\s*(\d{1,2})", body)
+        title = clean((re.search(r'class="lt-main">(.*?)</span>', body, re.S) or [None, ""])[1])
+        rest = clean((re.search(r'class="lt-rest">(.*?)</span>', body, re.S) or [None, ""])[1])
+        room = clean((re.search(r'class="city">(.*?)</div>', body, re.S) or [None, ""])[1]).lstrip("@ ").strip()
+        times = [clock(t) for t in re.findall(r"<span>\s*(\d{1,2}:\d{2}\s*[ap]m)\s*</span>", body, re.I)]
+        if not (m and title):
+            continue
+        d = month_day(m.group(1), int(m.group(2)), today)
+        performers = [p.strip() for p in re.sub(r"^ft\.?\s*", "", rest).replace(" and more TBA", "").split(",") if p.strip()] if rest.startswith("ft") else []
+        for t in times or [None]:
+            out.append({"title": title, "start": at(d, t), "room": room or None, "performers": performers[:8],
+                        "link": base + href})
+    return out
+
+
+def upstairs(today: date) -> list[dict]:
+    s = get("https://theupstairsla.com/")
+    out = []
+    # Each show: a post title link, then "<i>Thu, Dec 3</i> at <var>08:00 PM PST</var>".
+    for href, title, rest in re.findall(r'<h2 class="elementor-heading-title[^"]*"><a href="(https://theupstairsla\.com/[^"]+)">(.*?)</a></h2>(.*?)(?=<h2 class="elementor-heading-title|$)', s, re.S):
+        m = re.search(r"<i>\s*[A-Za-z]{3},\s*([A-Za-z]{3})[a-z]*\s+(\d{1,2})\s*</i>\s*at\s*<var>\s*([^<]+)</var>", rest)
+        if not m:
+            continue
+        d = month_day(m.group(1), int(m.group(2)), today)
+        tix = re.search(r'href="(https://(?:www\.)?tixr\.com/[^"]+)"', rest)
+        out.append({"title": clean(title).title() if clean(title).isupper() else clean(title), "start": at(d, clock(m.group(3))),
+                    "room": None, "performers": [], "link": tix.group(1) if tix else href})
+    return out
+
+
+def dynasty(today: date) -> list[dict]:
+    base = "https://calendar.dynastytypewriter.com"
+    s = get(base + "/")
+    out = []
+    for href, title, body in re.findall(r'<a href="(/shows/[^"]+)"[^>]*>((?:(?!</a>).)*?class="uui-heading-xxsmall-2">[^<]+</h3>)((?:(?!</a>).)*?)</a>', s, re.S):
+        name = clean(re.search(r'class="uui-heading-xxsmall-2">([^<]+)</h3>', title).group(1))
+        dm = re.search(r'cal-start-date">([A-Z][a-z]+) (\d{1,2}), (\d{4})</div>', body)
+        show = re.search(r'Show:</div>\s*<div[^>]*>([^<]+)</div>', body)
+        if not dm:
+            continue
+        d = date(int(dm.group(3)), MONTHS[dm.group(1)[:3].lower()], int(dm.group(2)))
+        out.append({"title": name, "start": at(d, clock(show.group(1)) if show else None), "room": None,
+                    "performers": [], "link": base + href})
+    return out
+
+
+def elysian(today: date) -> list[dict]:
+    s = get("https://calendar.elysiantheater.com/")
+    out = []
+    for room, card in re.findall(r'<div data-room="([^"]*)"[^>]*>\s*<article class="card"(.*?)</article>', s, re.S):
+        if room.lower() == "livestream":
+            continue
+        a = re.search(r'<a href="(https://calendar\.elysiantheater\.com/shows/[^"]+)"[^>]*>(.*?)<span class="visually-hidden"[^>]*>\s*—\s*[A-Za-z]+, ([A-Za-z]+) (\d{1,2}), (\d{4})', card, re.S)
+        meta = clean((re.search(r'class="card__meta"[^>]*>(.*?)</p>', card, re.S) or [None, ""])[1])
+        if not a:
+            continue
+        d = date(int(a.group(5)), MONTHS[a.group(3)[:3].lower()], int(a.group(4)))
+        show = re.search(r"([\d:]+\s*[AP]M)\s*show", meta, re.I)
+        out.append({"title": clean(a.group(2)), "start": at(d, clock(show.group(1)) if show else clock(meta)),
+                    "room": room or None, "performers": [], "link": a.group(1)})
+    return out
+
+
+READERS = {"Hollywood Improv": improv, "The Upstairs Comedy Club": upstairs, "Dynasty Typewriter": dynasty, "The Elysian": elysian}
+
+
+def fetch() -> dict:
+    venues = {v["name"]: v for v in load_config("comedy-venues.json").get("venues", [])}
+    window = int(load_config("comedy-venues.json").get("window_days", 14))
+    today = datetime.now(LA).date()
+    last = today + timedelta(days=window)
+    try:
+        prev = json.loads((DATA_DIR / "comedy_shows.json").read_text()).get("data") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        prev = {}
+    prev_clubs = prev.get("clubs", {})
+
+    shows, clubs = [], {}
+    for name, reader in READERS.items():
+        v = venues.get(name, {})
+        try:
+            found = reader(today)
+            if not found:
+                raise ValueError("no shows found on the page; its layout may have changed")
+            kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last.isoformat()]
+            clubs[name] = {"ok": True, "checked": now_iso(), "last_ok": now_iso(), "shows": len(kept), "error": None}
+        except Exception as e:  # noqa: BLE001
+            kept = [s for s in prev.get("shows", []) if s.get("venue") == name and s["start"][:10] >= today.isoformat()]
+            clubs[name] = {"ok": False, "checked": now_iso(), "last_ok": (prev_clubs.get(name) or {}).get("last_ok"),
+                           "shows": len(kept), "error": f"{type(e).__name__}: {e}"[:200]}
+            print(f"[comedy_shows] {name}: {clubs[name]['error']}; keeping {len(kept)} shows from the last good read", file=sys.stderr)
+            shows.extend(kept)
+            continue
+        for s in kept:
+            shows.append({**s, "venue": name, "neighborhood": v.get("neighborhood"), "kind": "comedy", "source": "venue page"})
+        print(f"[comedy_shows] {name}: {len(kept)} shows in the next {window} days", file=sys.stderr)
+
+    if not any(c["ok"] for c in clubs.values()) and not shows:
+        raise RuntimeError("no club's calendar could be read")
+    shows.sort(key=lambda s: s["start"])
+    return {"window_days": window, "shows": shows, "clubs": clubs}
+
+
+if __name__ == "__main__":
+    sys.exit(run("comedy_shows", fetch))

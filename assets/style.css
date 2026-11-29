@@ -280,3 +280,6 @@ details.schedule li.next { font-weight: 600; }
 #tonight-body > .sub-h:first-child { margin-top: 0; }
 #tonight-body details.schedule > .sub-h { margin-top: 8px; }
 #tonight-body .rel-list > li { padding: 5px 0; }
+
+/* Comedy: links to the clubs whose calendars aren't in the list. */
+.comedy-links { font-size: 0.8125rem; }
