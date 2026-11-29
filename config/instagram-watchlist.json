@@ -1,77 +1,8 @@
 {
-  "_help": "Instagram accounts for the owner's Muse agent to check for Los Angeles announcements. This is a source list, not dashboard data: verify dates, times, venues, and ticket or reservation links against the official venue, restaurant, or organizer page before adding anything to the dashboard. Core accounts are the first pass; secondary accounts are for a slower weekly pass. Built 2026-11-29 from the dashboard venue and restaurant config and other Los Angeles accounts worth watching. Handles were verified on 2026-11-29 against Instagram profile details or an official site link; dashboard venues without a verified handle yet are listed under needs_handle_verification.",
+  "_help": "Gap-only Instagram source list for the owner Muse agent. The dashboard never reads Instagram. Check only the accounts in accounts: live-music gaps feed config/music-shows.json after details are verified on the official venue or organizer page, and art gaps feed config/galleries.json by pull request. Do not routinely check venues covered by JamBase or Eventbrite, comedy venues (the dashboard links to their calendars and keeps no comedy show list), or restaurants (the dashboard uses the Eater LA feed). Covered venue handles are kept under covered_by_existing_sources for reference if JamBase or Eventbrite coverage lapses.",
   "built": "2026-11-29",
-  "basis": "Dashboard config (config/music-venues.json, config/comedy-venues.json, config/restaurants.json, config/eastside.json) and Los Angeles venues, restaurants and event listings worth watching, plus a 2026-11-29 check of each account's public Instagram profile.",
+  "basis": "Repo parameters in CLAUDE.md, config/music-venues.json, config/music-shows.json, config/jambase.json, data/jambase_ids.json, fetchers/jambase.py, fetchers/eventbrite_shows.py, and fetchers/live_music.py. JamBase covers tracked artists and resolved venues; Eventbrite covers opted-in small-venue organizers; Instagram is only for gaps those sources do not cover.",
   "accounts": [
-    {
-      "username": "lodgeroom",
-      "name": "Lodge Room",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Highland Park",
-      "check_for": [
-        "show announcements",
-        "on-sale posts",
-        "schedule changes"
-      ],
-      "source_basis": "Dashboard music venue."
-    },
-    {
-      "username": "zebulonla",
-      "name": "Zebulon Cafe Concert",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Frogtown",
-      "check_for": [
-        "concerts",
-        "screenings",
-        "restaurant or cafe announcements"
-      ],
-      "source_basis": "Dashboard music venue."
-    },
-    {
-      "username": "golddiggersla",
-      "name": "Gold-Diggers",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "East Hollywood",
-      "check_for": [
-        "live music nights",
-        "DJ nights",
-        "ticket links"
-      ],
-      "source_basis": "Dashboard music venue."
-    },
-    {
-      "username": "permanentrecordsroadhouse",
-      "name": "Permanent Records Roadhouse",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Cypress Park",
-      "check_for": [
-        "shows",
-        "DJ nights",
-        "record store events"
-      ],
-      "source_basis": "Dashboard music venue."
-    },
     {
       "username": "solarcbrewing",
       "name": "Solarc Brewing",
@@ -83,64 +14,12 @@
       "priority": "core",
       "area": "Glassell Park",
       "check_for": [
-        "music nights",
-        "event announcements"
-      ],
-      "source_basis": "Dashboard music venue."
-    },
-    {
-      "username": "footsiesbar",
-      "name": "Footsies Bar",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Cypress Park",
-      "check_for": [
-        "DJ nights",
-        "shows",
+        "music nights not in JamBase or Eventbrite",
         "schedule changes"
       ],
-      "source_basis": "Dashboard music venue with no calendar of its own."
-    },
-    {
-      "username": "clubteegee",
-      "name": "Club Tee Gee",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "comedy",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Atwater Village",
-      "check_for": [
-        "music shows",
-        "comedy nights",
-        "schedule changes"
-      ],
-      "source_basis": "Dashboard music and comedy venue."
-    },
-    {
-      "username": "nicos.wines",
-      "name": "Nico Wines + Baby Battista",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music",
-        "comedy",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Atwater Village",
-      "check_for": [
-        "music nights",
-        "comedy shows",
-        "wine events",
-        "schedule changes"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile identifying the Nico bottle shop and Baby Battista bar in Atwater Village; official site homepage and events views checked did not show an Instagram link."
+      "source_basis": "Dashboard music venue.",
+      "feeds": "config/music-shows.json",
+      "coverage_gap": "Not on JamBase and no Eventbrite organizer block in config/music-venues.json; its events page has no iCal export turned on."
     },
     {
       "username": "justineswinebar",
@@ -153,814 +32,31 @@
       "priority": "core",
       "area": "Elysian Valley",
       "check_for": [
-        "music nights",
-        "hours changes",
-        "special events"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile address matching dashboard config."
-    },
-    {
-      "username": "oldtownepub",
-      "name": "Old Towne Pub",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "core",
-      "area": "Pasadena",
-      "check_for": [
-        "music nights",
-        "LA Dead Night changes",
+        "hand-entered music nights",
+        "pop-in tonight candidates",
         "schedule changes"
       ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile address matching dashboard config."
+      "source_basis": "Verified 2026-11-29 from Instagram profile address matching dashboard config.",
+      "feeds": "config/music-shows.json",
+      "coverage_gap": "Pop-in venue kept as a link card with hand-entered nights because no music schedule was found; check only for nights JamBase does not list."
     },
     {
-      "username": "theechola",
-      "name": "The Echo + Echoplex",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "core",
-      "area": "Echo Park",
-      "check_for": [
-        "show announcements",
-        "on-sale posts",
-        "schedule changes"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile identifying The Echo and Echoplex in Echo Park."
-    },
-    {
-      "username": "teragramla",
-      "name": "Teragram Ballroom",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "core",
-      "area": "Westlake",
-      "check_for": [
-        "show announcements",
-        "on-sale posts",
-        "schedule changes"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile website and address matching dashboard config."
-    },
-    {
-      "username": "thebellwetherla",
-      "name": "The Bellwether",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "333 S Boylston St, Los Angeles",
-      "check_for": [
-        "show announcements",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile website and address."
-    },
-    {
-      "username": "fondatheatre",
-      "name": "The Fonda Theatre",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Hollywood",
-      "check_for": [
-        "show announcements",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile website and address."
-    },
-    {
-      "username": "thetroubadour",
-      "name": "Troubadour",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "West Hollywood",
-      "check_for": [
-        "show announcements",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile address."
-    },
-    {
-      "username": "1720warehouse",
-      "name": "1720",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Fashion District",
-      "check_for": [
-        "show announcements",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram link on official 1720 site."
-    },
-    {
-      "username": "thewiltern",
-      "name": "The Wiltern",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Koreatown",
-      "check_for": [
-        "show announcements",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile address."
-    },
-    {
-      "username": "regenttheaterla",
-      "name": "The Regent Theater",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Downtown LA",
-      "check_for": [
-        "concerts",
-        "dance nights",
-        "screenings",
-        "special events"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile identifying a historic DTLA venue."
-    },
-    {
-      "username": "elreytheatre",
-      "name": "El Rey Theatre",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Mid-Wilshire",
-      "check_for": [
-        "show announcements",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile address matching dashboard config."
-    },
-    {
-      "username": "belascola",
-      "name": "The Belasco",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Downtown LA",
-      "check_for": [
-        "concerts",
-        "special events",
-        "on-sale posts"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile name and venue links."
-    },
-    {
-      "username": "bakedpotatojazzclub",
-      "name": "The Baked Potato Jazz Club",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Studio City",
-      "check_for": [
-        "jazz shows",
-        "schedule changes"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile website matching dashboard config."
-    },
-    {
-      "username": "bluenotelosangeles",
-      "name": "Blue Note LA",
+      "username": "footsiesbar",
+      "name": "Footsies Bar",
       "section": "live_music",
       "dashboard_sections": [
         "live_music",
         "date_night"
       ],
       "priority": "secondary",
-      "area": "Los Angeles",
+      "area": "Cypress Park",
       "check_for": [
-        "jazz shows",
-        "residencies",
-        "on-sale posts"
-      ],
-      "source_basis": "Not currently a dashboard venue card."
-    },
-    {
-      "username": "nicholscanyonmusic",
-      "name": "Nichols Canyon Music",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Hollywood Hills",
-      "check_for": [
-        "small venue shows",
-        "mailing list announcements"
-      ],
-      "source_basis": "Bio identifies a Hollywood Hills music venue."
-    },
-    {
-      "username": "bean.radio",
-      "name": "Bean Radio",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "house music events",
-        "party announcements"
-      ],
-      "source_basis": "LA music account."
-    },
-    {
-      "username": "tanayonas",
-      "name": "Tana Yonas",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "DJ sets",
-        "radio or listening events"
-      ],
-      "source_basis": "Bio lists LA, KCRW, NTS Radio, and In Sheep Clothing."
-    },
-    {
-      "username": "insheepsclothinghifi",
-      "name": "In Sheep Clothing",
-      "section": "live_music",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "listening events",
-        "record culture events"
-      ],
-      "source_basis": "Los Angeles source to watch."
-    },
-    {
-      "username": "thecomedystore",
-      "name": "The Comedy Store",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "core",
-      "area": "West Hollywood",
-      "check_for": [
-        "show announcements",
-        "special event posts"
-      ],
-      "source_basis": "Dashboard comedy venue."
-    },
-    {
-      "username": "hollywoodimprov",
-      "name": "Hollywood Improv",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "core",
-      "area": "Fairfax",
-      "check_for": [
-        "show announcements",
-        "ticket links"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile website matching dashboard config."
-    },
-    {
-      "username": "laughfactoryhw",
-      "name": "The Laugh Factory",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "core",
-      "area": "Hollywood",
-      "check_for": [
-        "show announcements",
-        "ticket links"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile identifying the Hollywood club and linking to the official site."
-    },
-    {
-      "username": "theicehousecc",
-      "name": "The Ice House Comedy Club",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "core",
-      "area": "Pasadena",
-      "check_for": [
-        "show announcements",
-        "club info"
-      ],
-      "source_basis": "Verified 2026-11-29 from Instagram profile address matching dashboard config."
-    },
-    {
-      "username": "theupstairsla",
-      "name": "The Upstairs LA",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "core",
-      "area": "Downtown LA",
-      "check_for": [
-        "show announcements",
-        "weekly stream or lineup posts"
-      ],
-      "source_basis": "Dashboard comedy venue."
-    },
-    {
-      "username": "elysiantheater",
-      "name": "The Elysian",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Echo Park",
-      "check_for": [
-        "comedy shows",
-        "classes",
-        "ticket links"
-      ],
-      "source_basis": "Dashboard comedy venue."
-    },
-    {
-      "username": "lyrichyperion",
-      "name": "The Lyric Hyperion",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy",
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Silver Lake",
-      "check_for": [
-        "comedy shows",
-        "music",
-        "screenings"
-      ],
-      "source_basis": "Dashboard comedy venue."
-    },
-    {
-      "username": "dynastytypewriter",
-      "name": "Dynasty Typewriter",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "core",
-      "area": "Westlake",
-      "check_for": [
-        "show announcements",
-        "ticket links"
-      ],
-      "source_basis": "Dashboard comedy venue."
-    },
-    {
-      "username": "peacockshowla",
-      "name": "Peacock Show LA",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy",
-        "live_music"
-      ],
-      "priority": "core",
-      "area": "Atwater Village",
-      "check_for": [
-        "Thursday comedy lineups",
-        "venue changes"
-      ],
-      "source_basis": "Bio lists live stand up at Club Tee Gee."
-    },
-    {
-      "username": "crimetime.official",
-      "name": "CRIME TIME Show",
-      "section": "comedy",
-      "dashboard_sections": [
-        "comedy"
-      ],
-      "priority": "secondary",
-      "check_for": [
-        "live show announcements"
-      ],
-      "source_basis": "Bio identifies a comedy talk show but does not state a location, so verify LA relevance before use."
-    },
-    {
-      "username": "eater_la",
-      "name": "Eater LA",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Los Angeles",
-      "check_for": [
-        "restaurant openings",
-        "closings",
-        "guides"
-      ],
-      "source_basis": "Dashboard already reads the Eater LA feed, so use Instagram as a supplement."
-    },
-    {
-      "username": "latimesfood",
-      "name": "Los Angeles Times Food",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Los Angeles",
-      "check_for": [
-        "restaurant openings",
-        "dining reports",
-        "food events"
-      ],
-      "source_basis": "Los Angeles source to watch."
-    },
-    {
-      "username": "infatuation_la",
-      "name": "Infatuation Los Angeles",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Los Angeles",
-      "check_for": [
-        "new restaurant recommendations",
-        "guides"
-      ],
-      "source_basis": "Bio identifies LA restaurant recommendations."
-    },
-    {
-      "username": "secret.losangeles",
-      "name": "Secret Los Angeles",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "comedy",
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Los Angeles",
-      "check_for": [
-        "new openings",
-        "events",
-        "food and drink guides"
-      ],
-      "source_basis": "Bio lists LA events, openings, guides, food and drink."
-    },
-    {
-      "username": "timeoutla",
-      "name": "Time Out Los Angeles",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "comedy",
-        "live_music",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Los Angeles",
-      "check_for": [
-        "things to do",
-        "openings",
-        "event roundups"
-      ],
-      "source_basis": "Los Angeles source to watch."
-    },
-    {
-      "username": "checkerhall",
-      "name": "Checker Hall",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night",
-        "live_music"
-      ],
-      "priority": "core",
-      "area": "Highland Park",
-      "check_for": [
-        "menu or hours changes",
-        "events",
-        "Lodge Room adjacent announcements"
-      ],
-      "source_basis": "Bio identifies a Highland Park spot next to Lodge Room."
-    },
-    {
-      "username": "capriclubla",
-      "name": "Capri Club",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Eagle Rock",
-      "check_for": [
-        "events",
-        "menu changes",
-        "hours changes"
-      ],
-      "source_basis": "Bio lists an Eagle Rock aperitivo bar."
-    },
-    {
-      "username": "taqueriafrontera",
-      "name": "Taqueria Tijuanense",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Cypress Park and Silver Lake",
-      "check_for": [
-        "location changes",
-        "specials",
-        "events"
-      ],
-      "source_basis": "Bio lists Cypress Park and Silverlake."
-    },
-    {
-      "username": "villastacoslosangeles",
-      "name": "Villas Tacos",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "core",
-      "area": "Highland Park and Downtown LA",
-      "check_for": [
-        "location changes",
-        "specials",
-        "events"
-      ],
-      "source_basis": "Bio lists Highland Park and DTLA."
-    },
-    {
-      "username": "smorgasburgla",
-      "name": "Smorgasburg LA",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "vendor announcements",
-        "market dates",
-        "food events"
-      ],
-      "source_basis": "Bio identifies an LA food market."
-    },
-    {
-      "username": "waltsbar",
-      "name": "Walt Bar",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Eagle Rock",
-      "check_for": [
-        "events",
-        "hours changes"
-      ],
-      "source_basis": "Bio lists 4680 Eagle Rock Blvd."
-    },
-    {
-      "username": "zizou_losangeles",
-      "name": "Zizou",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "2425 Daly St, Los Angeles",
-      "check_for": [
-        "events",
-        "menu changes",
-        "hours changes"
-      ],
-      "source_basis": "Bio lists a Moroccan French bar and restaurant on Daly St."
-    },
-    {
-      "username": "evil_cooks",
-      "name": "Evil Cooks Food Co.",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "El Sereno",
-      "check_for": [
-        "reservation announcements",
-        "pop-ups",
-        "menu changes"
-      ],
-      "source_basis": "Bio lists 3333 N Eastern Ave."
-    },
-    {
-      "username": "mooscraftbarbecue",
-      "name": "Moo Craft Barbecue and Taproom",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "2118 N. Broadway, Los Angeles",
-      "check_for": [
-        "specials",
-        "events",
-        "hours changes"
-      ],
-      "source_basis": "Bio lists an LA barbecue restaurant and taproom."
-    },
-    {
-      "username": "chifa_la",
-      "name": "CHIFA Restaurant",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "check_for": [
-        "events",
-        "special menus"
-      ],
-      "source_basis": "Bio mentions 2026 events but does not state a neighborhood."
-    },
-    {
-      "username": "casaleo.la",
-      "name": "CASA LEO",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "check_for": [
-        "events",
-        "menu changes"
-      ],
-      "source_basis": "Location not stated in its bio."
-    },
-    {
-      "username": "northernthaifoodclub",
-      "name": "Amphai Northern Thai Food",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "pickup or delivery changes",
-        "specials"
-      ],
-      "source_basis": "Bio identifies an LA Thai restaurant."
-    },
-    {
-      "username": "atwatervillagefm",
-      "name": "Atwater Village Farmers Market",
-      "section": "restaurants",
-      "dashboard_sections": [
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Atwater Village",
-      "check_for": [
-        "market changes",
-        "vendor announcements",
-        "food events"
-      ],
-      "source_basis": "Bio lists a Sunday Atwater Village market."
-    },
-    {
-      "username": "lall__o",
-      "name": "Lallo",
-      "section": "events",
-      "dashboard_sections": [
-        "comedy",
-        "live_music",
-        "restaurants",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "event discoveries"
-      ],
-      "source_basis": "Bio says discover events in Los Angeles."
-    },
-    {
-      "username": "lamag",
-      "name": "Los Angeles Magazine",
-      "section": "events",
-      "dashboard_sections": [
-        "restaurants",
-        "comedy",
-        "live_music",
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "city guides",
-        "openings",
-        "event coverage"
-      ],
-      "source_basis": "Los Angeles source to watch."
-    },
-    {
-      "username": "beyondfest",
-      "name": "Beyond Fest",
-      "section": "events",
-      "dashboard_sections": [
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Los Feliz",
-      "check_for": [
-        "festival announcements",
-        "screenings",
-        "ticket links"
-      ],
-      "source_basis": "Bio lists Egyptian Theatre, Aero Theatre, and Los Feliz 3."
-    },
-    {
-      "username": "vistatheaterhollywood",
-      "name": "Vista Theater Hollywood",
-      "section": "events",
-      "dashboard_sections": [
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Hollywood",
-      "check_for": [
-        "screenings",
-        "special events"
-      ],
-      "source_basis": "Los Angeles source to watch."
-    },
-    {
-      "username": "lafilmforum",
-      "name": "Los Angeles Filmforum",
-      "section": "events",
-      "dashboard_sections": [
-        "date_night"
-      ],
-      "priority": "secondary",
-      "area": "Los Angeles",
-      "check_for": [
-        "screenings",
-        "media art events"
-      ],
-      "source_basis": "Los Angeles source to watch."
+        "DJ nights not in JamBase",
+        "shows not in JamBase"
+      ],
+      "source_basis": "Dashboard music venue with no calendar of its own.",
+      "feeds": "config/music-shows.json",
+      "coverage_gap": "No calendar of its own; JamBase has the venue, so check only for DJ nights or shows JamBase does not list."
     },
     {
       "username": "artopenings.la",
@@ -972,10 +68,12 @@
       "priority": "secondary",
       "area": "Los Angeles",
       "check_for": [
-        "art openings",
-        "art events"
+        "art openings in the next seven days",
+        "exhibitions on view now"
       ],
-      "source_basis": "Bio gathers LA area art events."
+      "source_basis": "Bio gathers LA area art events.",
+      "feeds": "config/galleries.json",
+      "coverage_gap": "Art section is filled by Muse finding galleries and openings by pull request; no fetcher covers openings."
     },
     {
       "username": "heavymannerslibrary",
@@ -991,7 +89,125 @@
         "classes",
         "events"
       ],
-      "source_basis": "Bio lists 2115 Sunset Blvd, Los Angeles."
+      "source_basis": "Bio lists 2115 Sunset Blvd, Los Angeles.",
+      "feeds": "config/galleries.json",
+      "coverage_gap": "Art section is filled by Muse finding galleries and openings by pull request; no fetcher covers exhibits or classes."
+    }
+  ],
+  "covered_by_existing_sources": [
+    {
+      "username": "lodgeroom",
+      "name": "Lodge Room",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "zebulonla",
+      "name": "Zebulon Cafe Concert",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "golddiggersla",
+      "name": "Gold-Diggers",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "permanentrecordsroadhouse",
+      "name": "Permanent Records Roadhouse",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "clubteegee",
+      "name": "Club Tee Gee",
+      "covered_by": "JamBase venue coverage and Eventbrite organizer coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "nicos.wines",
+      "name": "Nico Wines + Baby Battista",
+      "covered_by": "Eventbrite organizer coverage; not on JamBase",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "oldtownepub",
+      "name": "Old Towne Pub",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "theechola",
+      "name": "The Echo + Echoplex",
+      "covered_by": "JamBase venue coverage for The Echo and Echoplex",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "teragramla",
+      "name": "Teragram Ballroom",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "thebellwetherla",
+      "name": "The Bellwether",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "fondatheatre",
+      "name": "The Fonda Theatre",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "thetroubadour",
+      "name": "Troubadour",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "1720warehouse",
+      "name": "1720",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "thewiltern",
+      "name": "The Wiltern",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "regenttheaterla",
+      "name": "The Regent Theater",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "elreytheatre",
+      "name": "El Rey Theatre",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "belascola",
+      "name": "The Belasco",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "bakedpotatojazzclub",
+      "name": "The Baked Potato Jazz Club",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
+    },
+    {
+      "username": "bluenotelosangeles",
+      "name": "Blue Note LA",
+      "covered_by": "JamBase venue coverage",
+      "note": "Reference only. Do not routinely check on Instagram while JamBase or Eventbrite coverage is active; revisit only if that coverage lapses or a specific gap is suspected."
     }
   ],
   "needs_handle_verification": []
