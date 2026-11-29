@@ -454,7 +454,7 @@ def fetch() -> dict:
                 events[e["id"]] = e
 
     if dropped:
-        print("[jambase] California shows dropped as outside LA County (add a city to config/la-county.json if it's wrong): "
+        print("[jambase] California shows dropped as outside greater LA and Long Beach (add a city to config/la-county.json if it's wrong): "
               + ", ".join(f"{c} ({k})" for c, k in sorted(dropped.items())), file=sys.stderr)
     for line in notes:
         print(f"[jambase] {line}", file=sys.stderr)
