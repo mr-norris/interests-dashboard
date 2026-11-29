@@ -1,7 +1,7 @@
 {
  "source": "date_night",
- "fetched_at": "2026-11-29T16:58:48+00:00",
- "last_attempt_at": "2026-11-29T16:58:48+00:00",
+ "fetched_at": "2026-11-29T19:35:50+00:00",
+ "last_attempt_at": "2026-11-29T19:35:50+00:00",
  "error": null,
  "data": {
   "week": "2026-11-23",
@@ -15,7 +15,9 @@
     "cuisine": "Italian-Brazilian wine bar",
     "note": "A tiny candlelit room made up mostly of two-tops, with a natural-leaning wine list.",
     "website": "https://briciolasilverlake.com/",
-    "booking": null,
+    "booking": "https://reserve.spoton.com/restaurant/78263",
+    "reservations": null,
+    "phone": null,
     "map": "https://www.google.com/maps/search/?api=1&query=Briciola%2C%203131%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
@@ -27,7 +29,9 @@
     "cuisine": "Wine bar and seasonal American",
     "note": "A husband-and-wife wine bar with dozens of pours by the glass and a seasonal tasting menu.",
     "website": "https://www.wifeandthesomm.com/",
-    "booking": null,
+    "booking": "https://www.opentable.com/restref/client/?restref=1285594",
+    "reservations": null,
+    "phone": null,
     "map": "https://www.google.com/maps/search/?api=1&query=Wife%20and%20the%20Somm%2C%203416%20Verdugo%20Rd%2C%20Los%20Angeles%2C%20CA"
    },
    {
@@ -39,7 +43,9 @@
     "cuisine": "Japanese izakaya",
     "note": "An intimate izakaya with a deep sake list and a menu that rewards ordering course by course.",
     "website": "https://tsubakila.com",
-    "booking": null,
+    "booking": "https://www.opentable.com/restref/client/?restref=346870",
+    "reservations": null,
+    "phone": null,
     "map": "https://www.google.com/maps/search/?api=1&query=Tsubaki%2C%201356%20Allison%20Ave%2C%20Los%20Angeles%2C%20CA"
    }
   ],

@@ -227,7 +227,9 @@ details.schedule li.next { font-weight: 600; }
 .dn-meta .hood { color: var(--accent); font-weight: 600; }
 .dn-new { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: var(--warn-bg); color: var(--warn-fg); vertical-align: 2px; }
 .dn-note { font-size: 0.875rem; margin: 2px 0 0; }
-.dn-links { display: flex; gap: 14px; font-size: 0.8125rem; margin-top: auto; padding-top: 6px; }
+.dn-links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.8125rem; margin-top: auto; padding-top: 6px; }
+.dn-links > :first-child:not(.dn-walkin) { font-weight: 600; }
+.dn-walkin { color: var(--muted); }
 .dn-foot { font-size: 0.8125rem; color: var(--muted); margin: 8px 0 0; display: flex; flex-direction: column; gap: 2px; }
 
 /* New restaurants: Eastside first, other LA openings behind an expander. */

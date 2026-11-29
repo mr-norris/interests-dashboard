@@ -12,7 +12,8 @@
       "cuisine": "Middle Eastern",
       "website": "https://baveldtla.com/",
       "note": "A buzzy, plant-filled warehouse room where sharing mezze, flatbreads and slow-roasted lamb sets a relaxed, flirty pace.",
-      "checked": "2026-11-28: Own site nightly hours; Infatuation DTLA guide, Oct 2026"
+      "checked": "2026-11-28: Own site nightly hours; Infatuation DTLA guide, Oct 2026",
+      "booking": "https://www.opentable.com/r/bavel-reservations-los-angeles"
     },
     {
       "name": "Bestia",
@@ -24,7 +25,8 @@
       "cuisine": "Italian",
       "website": "https://bestiala.com/",
       "note": "A loud, glowing industrial room with house charcuterie and pastas, a classic special-occasion splurge.",
-      "checked": "2026-11-28: Own site; Infatuation DTLA guide, Oct 2026"
+      "checked": "2026-11-28: Own site; Infatuation DTLA guide, Oct 2026",
+      "booking": "https://www.opentable.com/r/bestia-reservations-los-angeles"
     },
     {
       "name": "Damian",
@@ -36,7 +38,8 @@
       "cuisine": "Modern Mexican",
       "website": "https://www.damiandtla.com/",
       "note": "A sleek, airy space with a leafy patio and Enrique Olvera's refined Mexican cooking that works well for a polished night out.",
-      "checked": "2026-11-28: Own site hours; Infatuation DTLA guide, Oct 2026"
+      "checked": "2026-11-28: Own site hours; Infatuation DTLA guide, Oct 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/damian"
     },
     {
       "name": "Camphor",
@@ -48,7 +51,8 @@
       "cuisine": "French",
       "website": "https://www.camphor.la/",
       "note": "A Michelin-starred French bistro with an elegant but unfussy room, ideal for a steak-frites and wine kind of evening.",
-      "checked": "2026-11-28: Infatuation date-night guide, Nov 18 2026"
+      "checked": "2026-11-28: Infatuation date-night guide, Nov 18 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/camphor-la"
     },
     {
       "name": "Camélia",
@@ -60,7 +64,8 @@
       "cuisine": "French-Japanese bistro",
       "website": "https://cameliadtla.com/",
       "note": "A wood-paneled, orb-lit brasserie from the Tsubaki team that feels upscale but fun.",
-      "checked": "2026-11-28: Infatuation date-night guide, Nov 18 2026"
+      "checked": "2026-11-28: Infatuation date-night guide, Nov 18 2026",
+      "booking": "https://www.opentable.com/restref/client/?restref=1361119"
     },
     {
       "name": "Redbird",
@@ -72,7 +77,8 @@
       "cuisine": "New American",
       "website": "https://www.redbird.la/",
       "note": "Dinner beneath the soaring ceiling of a former cathedral rectory makes for one of Downtown's most dramatic dining rooms.",
-      "checked": "2026-11-28: Own site Thanksgiving 2026 menus"
+      "checked": "2026-11-28: Own site Thanksgiving 2026 menus",
+      "booking": "https://www.opentable.com/restref/client/?restref=157219"
     },
     {
       "name": "Majordōmo",
@@ -84,7 +90,8 @@
       "cuisine": "Korean-American",
       "website": "https://momofuku.com/restaurants/majordomo/",
       "note": "A big, high-ceilinged room with shareable showpiece dishes like bing and short rib, great for an indulgent night.",
-      "checked": "2026-11-28: Momofuku site, Thanksgiving 2026 pickup and current hours"
+      "checked": "2026-11-28: Momofuku site, Thanksgiving 2026 pickup and current hours",
+      "booking": "https://www.opentable.com/restref/client/?restref=991372"
     },
     {
       "name": "Girl & the Goat",
@@ -96,7 +103,8 @@
       "cuisine": "New American",
       "website": "https://www.girlandthegoat.com/los-angeles",
       "note": "A lively, plant-filled dining room and a playful menu of small plates that gives you plenty to talk about.",
-      "checked": "2026-11-28: Own site with current hours, 2026"
+      "checked": "2026-11-28: Own site with current hours, 2026",
+      "booking": "https://www.opentable.com/r/girl-and-the-goat-la-reservations-los-angeles"
     },
     {
       "name": "Manuela",
@@ -108,7 +116,8 @@
       "cuisine": "Southern-inspired American",
       "website": "https://www.manuela-la.com/",
       "note": "Set inside the Hauser & Wirth gallery complex, it pairs a dinner with a stroll through the art and courtyard.",
-      "checked": "2026-11-28: Own site with current hours, 2026"
+      "checked": "2026-11-28: Own site with current hours, 2026",
+      "booking": "https://www.sevenrooms.com/explore/manuela/reservations/create/search/"
     },
     {
       "name": "Baroo",
@@ -132,7 +141,8 @@
       "cuisine": "Taiwanese-American tasting menu",
       "website": "https://www.katorestaurant.com/",
       "note": "A two-Michelin-star tasting menu with a strong cocktail program, made for anniversaries and big celebrations.",
-      "checked": "2026-11-28: Two Michelin stars 2026; own site current hours"
+      "checked": "2026-11-28: Two Michelin stars 2026; own site current hours",
+      "booking": "https://www.katorestaurant.com/reservations"
     },
     {
       "name": "Kinjiro",
@@ -156,7 +166,8 @@
       "cuisine": "Edomae omakase",
       "website": "https://restaurants.kaneyoshi.us/kaneyoshi.html",
       "note": "A hidden basement sushi counter with a Michelin star, an intimate and memorable splurge for two.",
-      "checked": "2026-11-28: Group site 2026, booking via SevenRooms; Infatuation DTLA guide, Oct 2026"
+      "checked": "2026-11-28: Group site 2026, booking via SevenRooms; Infatuation DTLA guide, Oct 2026",
+      "booking": "https://www.sevenrooms.com/explore/sushikaneyoshi/reservations/create/search/"
     },
     {
       "name": "Perch",
@@ -168,7 +179,8 @@
       "cuisine": "French bistro",
       "website": "https://www.perchla.com/",
       "note": "A rooftop bistro with fire pits and skyline views, good for dinner followed by a nightcap upstairs.",
-      "checked": "2026-11-28: Own site with current hours and holiday menus, 2026"
+      "checked": "2026-11-28: Own site with current hours and holiday menus, 2026",
+      "booking": "https://www.opentable.com/restref/client/?restref=350023"
     },
     {
       "name": "Restaurant Ki",
@@ -180,7 +192,8 @@
       "cuisine": "Korean tasting menu",
       "website": "https://restaurants.kaneyoshi.us/ki.html",
       "note": "A ten-seat Michelin-starred counter where watching the chef work up close adds to the occasion.",
-      "checked": "2026-11-28: Opened Jan 2025; own site 2026 hours; Infatuation DTLA guide, Oct 2026"
+      "checked": "2026-11-28: Opened Jan 2025; own site 2026 hours; Infatuation DTLA guide, Oct 2026",
+      "booking": "https://www.sevenrooms.com/explore/restaurantki/reservations/create/search/"
     },
     {
       "name": "Baby Bistro",
@@ -192,7 +205,8 @@
       "cuisine": "Californian",
       "website": "https://babybistrola.com/",
       "note": "A cottage-like restored house with cozy nooks and a short menu built for sharing between two.",
-      "checked": "2026-11-28: Opened 2025; Infatuation date-night guide, Nov 18 2026. 1027 Alpine St is in Victor Heights, which the owner added to the Eastside on 2026-11-28."
+      "checked": "2026-11-28: Opened 2025; Infatuation date-night guide, Nov 18 2026. 1027 Alpine St is in Victor Heights, which the owner added to the Eastside on 2026-11-28.",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/baby-bistro"
     },
     {
       "name": "Berenjak",
@@ -216,7 +230,8 @@
       "cuisine": "Spanish",
       "website": "https://vacarestaurant.com/los-angeles/",
       "note": "Polished Spanish tapas, paella and dry-aged steaks for a dress-up night.",
-      "checked": "2026-11-28: Opened late 2025; Infatuation DTLA guide, Oct 2026"
+      "checked": "2026-11-28: Opened late 2025; Infatuation DTLA guide, Oct 2026",
+      "booking": "https://vacarestaurant.com/reserve-los-angeles/"
     },
     {
       "name": "Bengara",
@@ -252,7 +267,8 @@
       "cuisine": "Steakhouse",
       "website": "https://www.luckys-steakhouse.com/locations/los-angeles-arts-district/",
       "note": "An old-school white-tablecloth steakhouse under warehouse skylights, a classic date move.",
-      "checked": "2026-11-28: Opened Sep 2026; own site nightly hours"
+      "checked": "2026-11-28: Opened Sep 2026; own site nightly hours",
+      "booking": "https://www.opentable.com/r/luckys-dtla-reservations-los-angeles"
     },
     {
       "name": "Votana",
@@ -264,7 +280,8 @@
       "cuisine": "Californian-Mediterranean",
       "website": "https://www.votanala.com/",
       "note": "A new hotel restaurant with a second-floor poolside deck, a stylish setting for crudo and a bottle of wine.",
-      "checked": "2026-11-28: Opened Oct 2026; Infatuation preview Oct 2026"
+      "checked": "2026-11-28: Opened Oct 2026; Infatuation preview Oct 2026",
+      "booking": "https://www.opentable.com/r/votana-los-angeles"
     },
     {
       "name": "Sous Sous",
@@ -275,7 +292,8 @@
       "cuisine": "French-Southern",
       "website": "https://www.soussous.la/",
       "note": "Dinner in the stained-glass nave of a restored 1931 church, with a bouillabaisse built for two.",
-      "checked": "2026-11-28: Resy feature Oct 2026; Eater LA review Nov 25 2026; own site hours"
+      "checked": "2026-11-28: Resy feature Oct 2026; Eater LA review Nov 25 2026; own site hours",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/sous-sous-hotel-lucile"
     },
     {
       "name": "Briciola",
@@ -286,7 +304,8 @@
       "cuisine": "Italian-Brazilian wine bar",
       "website": "https://briciolasilverlake.com/",
       "note": "A tiny candlelit room made up mostly of two-tops, with a natural-leaning wine list.",
-      "checked": "2026-11-28: Infatuation review Oct 2026 and Hit List Nov 18 2026"
+      "checked": "2026-11-28: Infatuation review Oct 2026 and Hit List Nov 18 2026",
+      "booking": "https://reserve.spoton.com/restaurant/78263"
     },
     {
       "name": "Josephine",
@@ -297,7 +316,8 @@
       "cuisine": "French-Italian bistro",
       "website": "https://josephinesilverlake.com",
       "note": "A dim yellow bungalow with a string-lit gazebo and a menu that changes monthly.",
-      "checked": "2026-11-28: Own site Nov 2026 menu; Infatuation Hit List Nov 18 2026"
+      "checked": "2026-11-28: Own site Nov 2026 menu; Infatuation Hit List Nov 18 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/josephine-ca"
     },
     {
       "name": "Bar Besito",
@@ -330,7 +350,8 @@
       "cuisine": "Mexican seafood",
       "website": "https://www.cevicheproject.com/",
       "note": "Small, bright seafood spot where sharing crudos and tostadas at the counter feels festive.",
-      "checked": "2026-11-28: Infatuation review May 2026; Silver Lake guide Oct 2026"
+      "checked": "2026-11-28: Infatuation review May 2026; Silver Lake guide Oct 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/ceviche-project"
     },
     {
       "name": "Cafe Stella",
@@ -341,7 +362,8 @@
       "cuisine": "French bistro",
       "website": "https://cafestella.com",
       "note": "A classic, slightly scruffy Sunset Junction bistro whose courtyard is made for a long dinner.",
-      "checked": "2026-11-28: Infatuation review Jul 2026 (reopened after a 2024 closure)"
+      "checked": "2026-11-28: Infatuation review Jul 2026 (reopened after a 2024 closure)",
+      "booking": "https://www.opentable.com/r/cafe-stella-los-angeles"
     },
     {
       "name": "Donna's",
@@ -352,7 +374,8 @@
       "cuisine": "Italian-American red sauce",
       "website": "https://www.donnasla.com/",
       "note": "A retro red-sauce room with warm lighting and generous plates, good for a classic date.",
-      "checked": "2026-11-28: Own site nightly dinner, 2026 events"
+      "checked": "2026-11-28: Own site nightly dinner, 2026 events",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/donnas"
     },
     {
       "name": "Tsubaki",
@@ -363,7 +386,8 @@
       "cuisine": "Japanese izakaya",
       "website": "https://tsubakila.com",
       "note": "An intimate izakaya with a deep sake list and a menu that rewards ordering course by course.",
-      "checked": "2026-11-28: Michelin Bib Gourmand 2026; Infatuation Echo Park guide Jan 2026"
+      "checked": "2026-11-28: Michelin Bib Gourmand 2026; Infatuation Echo Park guide Jan 2026",
+      "booking": "https://www.opentable.com/restref/client/?restref=346870"
     },
     {
       "name": "Henrietta",
@@ -374,7 +398,8 @@
       "cuisine": "New American bistro",
       "website": "https://henriettala.com/",
       "note": "A deli by day that becomes an eight-table candlelit bistro at night, known for its roast chicken.",
-      "checked": "2026-11-28: Own site Oct 2026 wine list; Infatuation date-night guide Nov 18 2026. Kept by the owner on 2026-11-28."
+      "checked": "2026-11-28: Own site Oct 2026 wine list; Infatuation date-night guide Nov 18 2026. Kept by the owner on 2026-11-28.",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/henrietta-ca"
     },
     {
       "name": "Dada Echo Park",
@@ -396,7 +421,8 @@
       "cuisine": "Mexican-Italian",
       "website": "https://www.amigaamorela.com/",
       "note": "A tiny hacienda-style room serving playful Mexican-Italian pastas, with a small patio.",
-      "checked": "2026-11-28: Infatuation Highland Park guide Mar 2026; own site hours (no late-2026 source). Kept by the owner on 2026-11-28."
+      "checked": "2026-11-28: Infatuation Highland Park guide Mar 2026; own site hours (no late-2026 source). Kept by the owner on 2026-11-28.",
+      "booking": "https://www.opentable.com/r/amiga-amore-reservations-los-angeles"
     },
     {
       "name": "Hippo",
@@ -407,7 +433,8 @@
       "cuisine": "Italian-leaning Californian",
       "website": "https://www.hipporestaurant.com/",
       "note": "A relaxed, dinner-party-feeling room for pasta and wine before drinks on Figueroa.",
-      "checked": "2026-11-28: Own site menus Aug 2026; Infatuation Highland Park guide Mar 2026"
+      "checked": "2026-11-28: Own site menus Aug 2026; Infatuation Highland Park guide Mar 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/hippo"
     },
     {
       "name": "Little Beast",
@@ -418,7 +445,8 @@
       "cuisine": "New American",
       "website": "https://www.littlebeastrestaurant.com",
       "note": "A string-lit Craftsman bungalow that's romantic without feeling stuffy.",
-      "checked": "2026-11-28: Infatuation Eagle Rock guide Nov 4 2026"
+      "checked": "2026-11-28: Infatuation Eagle Rock guide Nov 4 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/4631"
     },
     {
       "name": "Chifa",
@@ -429,7 +457,8 @@
       "cuisine": "Peruvian-Chinese",
       "website": "https://www.chifa-la.com/",
       "note": "A stylish, buzzy dining room with family recipes and strong cocktails.",
-      "checked": "2026-11-28: Infatuation Eagle Rock guide Nov 4 2026; own site hours"
+      "checked": "2026-11-28: Infatuation Eagle Rock guide Nov 4 2026; own site hours",
+      "booking": "https://www.opentable.com/restref/client/?restref=1063021"
     },
     {
       "name": "Queen's Raw Bar & Grill",
@@ -440,7 +469,8 @@
       "cuisine": "Southern-leaning seafood",
       "website": "https://queensrawbar.com/",
       "note": "Oysters, martinis and a slightly dressed-up feel for a nicer night out.",
-      "checked": "2026-11-28: Infatuation review May 2026; Eagle Rock guide Nov 4 2026 (on the Highland Park line). Kept by the owner on 2026-11-28."
+      "checked": "2026-11-28: Infatuation review May 2026; Eagle Rock guide Nov 4 2026 (on the Highland Park line). Kept by the owner on 2026-11-28.",
+      "booking": "https://www.opentable.com/restref/client/?restref=1363024"
     },
     {
       "name": "Colombo's Italian Steakhouse & Jazz Club",
@@ -462,7 +492,8 @@
       "cuisine": "Wine bar and seasonal American",
       "website": "https://www.wifeandthesomm.com/",
       "note": "A husband-and-wife wine bar with dozens of pours by the glass and a seasonal tasting menu.",
-      "checked": "2026-11-28: Own site Thanksgiving 2026 banner; Nov 2026 OpenTable link"
+      "checked": "2026-11-28: Own site Thanksgiving 2026 banner; Nov 2026 OpenTable link",
+      "booking": "https://www.opentable.com/restref/client/?restref=1285594"
     },
     {
       "name": "Dunsmoor",
@@ -473,7 +504,8 @@
       "cuisine": "Wood-fired Southern American",
       "website": "https://www.dunsmoor.la/",
       "note": "An ambitious, hearth-centered dinner that feels like a special-occasion splurge.",
-      "checked": "2026-11-28: Own site dinner menu dated Nov 27 2026"
+      "checked": "2026-11-28: Own site dinner menu dated Nov 27 2026",
+      "booking": "https://www.opentable.com/r/dunsmoor-los-angeles"
     },
     {
       "name": "Barra Santos",
@@ -484,7 +516,8 @@
       "cuisine": "Portuguese",
       "website": "https://www.barrasantosla.com/",
       "note": "A small, warm room where the kitchen-facing bar seats are the ones to get.",
-      "checked": "2026-11-28: Infatuation review Apr 2026; Michelin Guide 2026; own site hours"
+      "checked": "2026-11-28: Infatuation review Apr 2026; Michelin Guide 2026; own site hours",
+      "booking": "https://www.opentable.com/restref/client/?restref=1305016"
     },
     {
       "name": "Bar Sinizki",
@@ -495,7 +528,8 @@
       "cuisine": "Eastern European brasserie",
       "website": "https://sinizki.com/",
       "note": "A handsome brasserie for spritzes, pierogies and a burger that's easy to settle into.",
-      "checked": "2026-11-28: Infatuation date-night guide Nov 18 2026; own site menus"
+      "checked": "2026-11-28: Infatuation date-night guide Nov 18 2026; own site menus",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/bar-sinizki"
     },
     {
       "name": "Osusume Fumio",
@@ -529,7 +563,8 @@
       "cuisine": "Latin / Caribbean",
       "website": "https://damafashiondistrict.com/",
       "note": "A leafy, Havana-style patio in an old banana warehouse, with shareable plates and strong cocktails.",
-      "checked": "2026-11-28 (second round): OpenTable Dine LA Aug 2026; Infatuation DTLA guide Oct 2026"
+      "checked": "2026-11-28 (second round): OpenTable Dine LA Aug 2026; Infatuation DTLA guide Oct 2026",
+      "booking": "https://www.opentable.com/r/dama-los-angeles"
     },
     {
       "name": "Firstborn",
@@ -541,7 +576,8 @@
       "cuisine": "Chinese-American prix fixe",
       "website": "https://firstborn.la",
       "note": "A seasonal prix fixe with choices at each course, served in an art-deco room.",
-      "checked": "2026-11-28 (second round): Time Out Sep 2026; Michelin Guide Mar 2026"
+      "checked": "2026-11-28 (second round): Time Out Sep 2026; Michelin Guide Mar 2026",
+      "booking": "https://www.opentable.com/r/first-born-reservations-los-angeles"
     },
     {
       "name": "Hayato",
@@ -565,7 +601,8 @@
       "cuisine": "Italian-Japanese tasting menu",
       "website": "https://www.orsaandwinston.com",
       "note": "A calm room and a nightly-changing tasting menu, one of the gentler-priced Michelin-starred evenings.",
-      "checked": "2026-11-28 (second round): Michelin Guide 2026 (one star); OpenTable 2026 reviews"
+      "checked": "2026-11-28 (second round): Michelin Guide 2026 (one star); OpenTable 2026 reviews",
+      "booking": "https://www.opentable.com/r/orsa-and-winston-los-angeles"
     },
     {
       "name": "Florence by the Water",
@@ -611,7 +648,8 @@
       "cuisine": "Regional Chinese",
       "website": "https://karsondining.com",
       "note": "A calm, good-looking room and some of the city's best Chinese cooking; tea only until its liquor license comes through.",
-      "checked": "2026-11-28 (second round): Infatuation review Sep 2026; Best New Restaurants of 2026, Nov 2026"
+      "checked": "2026-11-28 (second round): Infatuation review Sep 2026; Best New Restaurants of 2026, Nov 2026",
+      "booking": "https://www.opentable.com/restref/client/?restref=1487635"
     },
     {
       "name": "The Factory Kitchen",
@@ -623,7 +661,8 @@
       "cuisine": "Northern Italian",
       "website": "https://www.thefactorykitchen.com",
       "note": "Handmade pasta in a warm converted-factory room, a dependable cozy Italian dinner.",
-      "checked": "2026-11-28 (second round): Michelin 2026 Bib Gourmand; own site current hours"
+      "checked": "2026-11-28 (second round): Michelin 2026 Bib Gourmand; own site current hours",
+      "booking": "https://www.doordash.com/reservations/r/thefactorykitchen"
     },
     {
       "name": "Pizzeria Bianco",
@@ -714,7 +753,8 @@
       "cuisine": "Japanese bistro, handrolls",
       "website": "https://inerestaurant.com/",
       "note": "About 15 seats around an open counter, with sake to share over small plates.",
-      "checked": "2026-11-28 (second round): Infatuation review Jul 2026; Resy Jul 2026"
+      "checked": "2026-11-28 (second round): Infatuation review Jul 2026; Resy Jul 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/ine-bistro"
     },
     {
       "name": "Checker Hall",
@@ -725,7 +765,8 @@
       "cuisine": "Mediterranean",
       "website": "https://www.checkerhall.com/",
       "note": "Booths and cocktails in an old upstairs Masonic lodge, easy to pair with a show at the Lodge Room.",
-      "checked": "2026-11-28 (second round): Own site menus Nov 2026"
+      "checked": "2026-11-28 (second round): Own site menus Nov 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/checker-hall"
     },
     {
       "name": "Little Ripper",
@@ -736,7 +777,8 @@
       "cuisine": "Australian / natural wine bar",
       "website": "https://www.littleripper.la/",
       "note": "A bungalow cafe that turns into a relaxed natural-wine bar with dinner most evenings, plus a patio.",
-      "checked": "2026-11-28 (second round): Own site (dinner Wed-Sun); Yelp Nov 2026"
+      "checked": "2026-11-28 (second round): Own site (dinner Wed-Sun); Yelp Nov 2026",
+      "booking": "https://www.sevenrooms.com/explore/littleripperla/reservations/create/search/"
     },
     {
       "name": "Holy Basil Atwater Village",
@@ -790,7 +832,8 @@
       "cuisine": "Steak and wine bar",
       "website": "https://www.butchr.bar/",
       "note": "A pink-walled wine bar serving dry-aged wagyu and charcuterie well below steakhouse prices.",
-      "checked": "2026-11-28 (second round): Own site dinner menu Oct 2026. On the Echo Park / Westlake edge"
+      "checked": "2026-11-28 (second round): Own site dinner menu Oct 2026. On the Echo Park / Westlake edge",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/butchr-bar"
     },
     {
       "name": "Men & Beasts",
@@ -801,7 +844,8 @@
       "cuisine": "Vegan Chinese, dim sum",
       "website": "https://menandbeasts.com/",
       "note": "Plant-based dumplings and small plates in a room that works for a date.",
-      "checked": "2026-11-28 (second round): Infatuation review Sep 2026"
+      "checked": "2026-11-28 (second round): Infatuation review Sep 2026",
+      "booking": "https://www.opentable.com/r/men-and-beasts-los-angeles"
     },
     {
       "name": "Saade",
@@ -833,7 +877,8 @@
       "cuisine": "Afro-Caribbean wine bar",
       "website": "https://www.amiguitala.com/",
       "note": "A calm 34-seat wine bar away from the Sunset Junction crowds; share a few plates and the flan.",
-      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026 (opened Mar 2026). Resy lists it as $"
+      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026 (opened Mar 2026). Resy lists it as $",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/amiguita"
     },
     {
       "name": "Bobo Thai",
@@ -855,7 +900,8 @@
       "cuisine": "Indian / Italian-American",
       "website": "https://www.pijjapalace.com/",
       "note": "A playful, offbeat sit-down spot for a first date, known for saag pizza and malai rigatoni.",
-      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026"
+      "checked": "2026-11-28 (second round): Infatuation Silver Lake guide Oct 2026",
+      "booking": "https://www.sevenrooms.com/explore/pijjapalacemrktingcrm/reservations/create/search/"
     },
     {
       "name": "Morihiro",
@@ -891,7 +937,8 @@
       "cuisine": "Modern Mexican",
       "website": "https://www.atilosangeles.com",
       "note": "A small, candlelit room in a quiet plaza off Sunset, with music low enough to talk over chef-driven plates.",
-      "checked": "2026-11-28 (neighborhood sweep): Own site Thanksgiving 2026 notice; Resy guide Aug 2026; Infatuation Oct 2026"
+      "checked": "2026-11-28 (neighborhood sweep): Own site Thanksgiving 2026 notice; Resy guide Aug 2026; Infatuation Oct 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/a-ti"
     },
     {
       "name": "Bacetti",
@@ -902,7 +949,8 @@
       "cuisine": "Roman-style Italian trattoria",
       "website": "https://bacetti-la.com",
       "note": "A handsome trattoria with handmade pasta, a deep Italian wine list and an aperitivo bar next door.",
-      "checked": "2026-11-28 (neighborhood sweep): Own site (moved to bacetti-la.com) Aug 2026 menu; Resy guide Aug 2026"
+      "checked": "2026-11-28 (neighborhood sweep): Own site (moved to bacetti-la.com) Aug 2026 menu; Resy guide Aug 2026",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/bacetti"
     },
     {
       "name": "Quarter Sheets Pizza Club",
@@ -946,7 +994,8 @@
       "cuisine": "Vegan Japanese izakaya",
       "website": "https://www.tanevegan.com/locations/highland-park",
       "note": "A small, buzzy room with an open sushi bar and creative plant-based rolls.",
-      "checked": "2026-11-28 (neighborhood sweep): Reviews Nov 2026; New on Resy LA Nov 2026 (opened about Jul 2025)"
+      "checked": "2026-11-28 (neighborhood sweep): Reviews Nov 2026; New on Resy LA Nov 2026 (opened about Jul 2025)",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/tane-highland-park"
     },
     {
       "name": "Sōgo Roll Bar",
@@ -957,7 +1006,8 @@
       "cuisine": "Japanese hand rolls",
       "website": "https://sogorollbar.com",
       "note": "Side-by-side bar seats to watch each hand roll get made, with sake flights and a relaxed patio.",
-      "checked": "2026-11-28 (neighborhood sweep): Time Out Jun 2026; jazz night Dec 2 2026 (opened Jun 2025 in the former Holcomb space)"
+      "checked": "2026-11-28 (neighborhood sweep): Time Out Jun 2026; jazz night Dec 2 2026 (opened Jun 2025 in the former Holcomb space)",
+      "booking": "https://sogorollbar.com/reservations"
     },
     {
       "name": "Kiez Küche & Beer Garden",
@@ -979,7 +1029,8 @@
       "cuisine": "Modern American comfort",
       "website": "https://cow-belly.com/",
       "note": "Velvet chairs, warm lighting and a patio for a cozy, dressed-up dinner.",
-      "checked": "2026-11-28 (neighborhood sweep): Own site Christmas and New Year's Eve 2026 hours; reviews Nov 2026. Opening year not confirmed"
+      "checked": "2026-11-28 (neighborhood sweep): Own site Christmas and New Year's Eve 2026 hours; reviews Nov 2026. Opening year not confirmed",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/cow-belly"
     },
     {
       "name": "Botanica",
@@ -990,7 +1041,8 @@
       "cuisine": "Vegetable-forward Californian",
       "website": "https://www.botanicarestaurant.com",
       "note": "A bright, plant-filled room with a garden patio and natural wine, for an unhurried dinner.",
-      "checked": "2026-11-28 (neighborhood sweep): Own site Nov 2026 dinner menu"
+      "checked": "2026-11-28 (neighborhood sweep): Own site Nov 2026 dinner menu",
+      "booking": "https://www.opentable.com/r/botanica-reservations-los-angeles"
     },
     {
       "name": "Night + Market Song",
@@ -1001,7 +1053,8 @@
       "cuisine": "Thai",
       "website": "https://www.nightmarketsong.com",
       "note": "Loud, fun and spicy, with a good natural-wine list, for a playful date.",
-      "checked": "2026-11-28 (neighborhood sweep): Infatuation Silver Lake guide Oct 2026; own site hours"
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation Silver Lake guide Oct 2026; own site hours",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/night-and-market-song-silverlake"
     },
     {
       "name": "Marco Polo",
@@ -1012,7 +1065,8 @@
       "cuisine": "Coastal Italian",
       "website": "https://www.marcopolola.com",
       "note": "Pasta and cocktails on a poolside terrace with umbrellas, like a small getaway.",
-      "checked": "2026-11-28 (neighborhood sweep): Own site menus dated Oct 2026; holiday pop-up through Dec 27 2026"
+      "checked": "2026-11-28 (neighborhood sweep): Own site menus dated Oct 2026; holiday pop-up through Dec 27 2026",
+      "booking": "https://www.opentable.com/r/marco-polo-at-silver-lake-pool-and-inn-los-angeles"
     },
     {
       "name": "Sonmari",
@@ -1034,7 +1088,8 @@
       "cuisine": "Japanese izakaya",
       "website": "https://www.izakayaosen.com",
       "note": "A larger, more polished space with a patio for sake, sashimi and small hot plates.",
-      "checked": "2026-11-28 (neighborhood sweep): Own site Nov 2026 promotion; moved to 2861 Sunset Jun 2026"
+      "checked": "2026-11-28 (neighborhood sweep): Own site Nov 2026 promotion; moved to 2861 Sunset Jun 2026",
+      "booking": "https://www.izakayaosen.com/reservations"
     },
     {
       "name": "Greekman's",
@@ -1045,7 +1100,8 @@
       "cuisine": "Greek",
       "website": "https://www.greekmansla.com",
       "note": "A vine-covered patio and a small speakeasy-style bar, with shared Greek plates and grilled fish.",
-      "checked": "2026-11-28 (neighborhood sweep): Resy guide Aug 2026. Near the Echo Park line; Infatuation and Resy call it Silver Lake"
+      "checked": "2026-11-28 (neighborhood sweep): Resy guide Aug 2026. Near the Echo Park line; Infatuation and Resy call it Silver Lake",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/greekmans"
     },
     {
       "name": "Seco",
@@ -1066,7 +1122,8 @@
       "cuisine": "Japanese-Californian",
       "website": "https://www.dotorestaurant.com",
       "note": "Table service at night on a quiet hillside back patio, with sake, natural wine and shared plates.",
-      "checked": "2026-11-28 (neighborhood sweep): Infatuation Silver Lake guide Oct 2026; Resy guide Aug 2026. On the East Hollywood line (east side of Hoover); opening year not confirmed"
+      "checked": "2026-11-28 (neighborhood sweep): Infatuation Silver Lake guide Oct 2026; Resy guide Aug 2026. On the East Hollywood line (east side of Hoover); opening year not confirmed",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/doto"
     },
     {
       "name": "Red Lion Tavern",
@@ -1088,7 +1145,8 @@
       "cuisine": "Sourdough pizza and natural wine",
       "website": "https://xn--gr-nia.com/",
       "note": "Blistered sourdough pies, seasonal ferments and natural wine in a small room that gets lively with DJs on weekends.",
-      "checked": "2026-11-28: own site (grá.com) with current hours Wed-Sun; Michelin-listed; Resy bookings. Added after the owner included Historic Filipinotown."
+      "checked": "2026-11-28: own site (grá.com) with current hours Wed-Sun; Michelin-listed; Resy bookings. Added after the owner included Historic Filipinotown.",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/gra-la"
     },
     {
       "name": "The Park's Finest",

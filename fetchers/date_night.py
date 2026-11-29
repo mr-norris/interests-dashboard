@@ -55,6 +55,8 @@ def load_candidates() -> tuple[list[dict], int]:
             problems.append(f"{label}: price must be $$, $$$ or $$$$ (never $)")
         if c.get("tag") and c["tag"] not in TAGS:
             problems.append(f"{label}: tag must be new or proven")
+        if c.get("reservations") and c["reservations"] not in ("walk-in", "phone"):
+            problems.append(f"{label}: reservations must be walk-in or phone (or leave it out and give a booking link)")
         for k in ("website", "booking"):
             if c.get(k) and not str(c[k]).startswith("https://"):
                 problems.append(f"{label}: {k} must start with https://")
@@ -173,6 +175,8 @@ def fetch() -> dict:
             "note": c.get("note"),
             "website": c.get("website"),
             "booking": c.get("booking"),
+            "reservations": c.get("reservations"),
+            "phone": c.get("phone"),
             "map": map_url(c),
         })
     if repicked:

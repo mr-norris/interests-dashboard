@@ -1,0 +1,157 @@
+"""Live music (section 5): the next two weeks of music and comedy at small venues that sell on Eventbrite.
+
+The owner, November 29, 2026: for small rooms such as Nico's and Club Tee Gee, list both the comedy and the
+music in What's on. Neither is on JamBase as a music venue, and both sell on Eventbrite, so this reads each
+venue's Eventbrite organizer page through the Eventbrite API ("list events by organizer").
+
+  - Venues opt in with an "eventbrite" block in config/music-venues.json:
+      {"organizers": ["77451581323"], "kinds": ["music", "comedy"]}
+    'kinds' says which shows to keep. A show counts as comedy when its title or Eventbrite category says
+    comedy, stand-up or open mic; as music when Eventbrite files it under Music or its title names music
+    (jazz, live band, DJ…). Anything else (wine tastings, private events) is left out.
+  - Needs a free personal token from the owner's Eventbrite account, in the EVENTBRITE_TOKEN secret.
+    Without it the script does nothing.
+
+Eventbrite's API Terms (May 30, 2025) shape how this runs:
+  - 3.1: no storing content about past events. So this output is NEVER committed to the repo
+    (data/eventbrite_shows.json is in .gitignore). The deploy workflow runs this script and puts the file
+    straight into the published site, which only ever holds the latest deployment. The page reads it
+    separately from data/live_music.json.
+  - 3.2: every listing shows its title and a direct link to its Eventbrite page.
+  - 3.3: no Eventbrite name or logo on the page.
+  - 3.5: 1,000 calls an hour per token; this makes a few calls per deploy (one or two per organizer).
+Eventbrite's API is free; nothing here can cost money.
+
+Writes data/eventbrite_shows.json.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import sys
+import unicodedata
+import urllib.parse
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from common import get_json, load_config, run
+
+LA = ZoneInfo("America/Los_Angeles")
+API = "https://www.eventbriteapi.com/v3/"
+MUSIC_CATEGORY = "103"  # Eventbrite's "Music" category
+COMEDY_WORDS = ["comedy", "comedian", "comedians", "stand up", "standup", "open mic", "improv", "sketch"]
+MUSIC_WORDS = ["jazz", "live music", "band", "concert", "dj", "djs", "quartet", "trio", "quintet", "songwriter",
+               "songwriters", "orchestra", "performed live", "live performance", "soul", "funk", "blues", "folk",
+               "country", "punk", "rock", "hip hop", "record release", "residency", "vinyl", "listening party"]
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "").casefold()
+    return " " + " ".join("".join(ch if ch.isalnum() else " " for ch in s).split()) + " "
+
+
+def has_word(text: str, words: list[str]) -> bool:
+    t = norm(text)
+    return any(norm(w) in t for w in words)
+
+
+def eb_get(path: str, token: str, params: dict | None = None) -> dict:
+    url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    return get_json(url, headers={"Authorization": f"Bearer {token}"}, retries=1)
+
+
+def organizer_events(org_id: str, token: str, last: date) -> list[dict]:
+    out, page = [], 1
+    while page <= 4:
+        d = eb_get(f"organizers/{org_id}/events/", token, {
+            "status": "live", "order_by": "start_asc", "time_filter": "current_future",
+            "expand": "venue,category,subcategory", "page_size": 50, "page": page,
+        })
+        events = d.get("events", [])
+        out.extend(events)
+        if not events or not (d.get("pagination") or {}).get("has_more_items"):
+            break
+        if (events[-1].get("start") or {}).get("local", "9999")[:10] > last.isoformat():
+            break
+        page += 1
+    return out
+
+
+def kind_of(ev: dict) -> str | None:
+    title = (ev.get("name") or {}).get("text") or ""
+    cat = " ".join(filter(None, [(ev.get("category") or {}).get("name"), (ev.get("subcategory") or {}).get("name")]))
+    if has_word(f"{title} {cat}", COMEDY_WORDS):
+        return "comedy"
+    if str(ev.get("category_id")) == MUSIC_CATEGORY or has_word(title, MUSIC_WORDS):
+        return "music"
+    return None
+
+
+def same_place(ev: dict, venue: dict) -> bool:
+    """An organizer can list events elsewhere; when both addresses are known, the street numbers must match."""
+    want = (venue.get("address") or "").split()
+    have = ((ev.get("venue") or {}).get("address") or {}).get("address_1") or ""
+    if not want or not have or not want[0].isdigit():
+        return True
+    return have.split()[0] == want[0] if have.split() else True
+
+
+def fetch() -> dict:
+    token = os.environ.get("EVENTBRITE_TOKEN", "").strip()
+    cfg = load_config("music-venues.json")
+    window = int(cfg.get("window_days", 14))
+    today = datetime.now(LA).date()
+    last = today + timedelta(days=window)
+
+    shows, errors, seen = [], [], set()
+    for v in cfg.get("venues", []):
+        eb = v.get("eventbrite")
+        if not eb:
+            continue
+        kinds = set(eb.get("kinds") or ["music"])
+        for org in eb.get("organizers") or []:
+            try:
+                events = organizer_events(str(org), token, last)
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{v['name']} (organizer {org}): {e}")
+                continue
+            for ev in events:
+                title = ((ev.get("name") or {}).get("text") or "").strip()
+                start_local = (ev.get("start") or {}).get("local")  # "2026-12-03T20:00:00", venue time
+                url = ev.get("url") or ""
+                if not title or not start_local or not url.startswith("https://"):
+                    continue
+                if not (today <= date.fromisoformat(start_local[:10]) <= last) or ev.get("id") in seen:
+                    continue
+                kind = kind_of(ev)
+                if kind not in kinds or not same_place(ev, v):
+                    continue
+                seen.add(ev.get("id"))
+                shows.append({
+                    "title": title,
+                    "venue": v["name"],
+                    "start": datetime.fromisoformat(start_local).replace(tzinfo=LA).isoformat(),
+                    "doors": None,
+                    "cover": "Free" if ev.get("is_free") else None,
+                    "performers": [],
+                    "link": url,
+                    "kind": kind,
+                    "recurring": bool(ev.get("is_series")),
+                    "tracked": [],
+                    "source": "eventbrite",
+                })
+    if errors and not shows:
+        raise RuntimeError("; ".join(errors))
+    for e in errors:
+        print(f"[eventbrite] {e}", file=sys.stderr)
+    shows.sort(key=lambda s: s["start"])
+    print(f"[eventbrite] {len(shows)} shows kept", file=sys.stderr)
+    return {"window_days": window, "shows": shows}
+
+
+if __name__ == "__main__":
+    if not os.environ.get("EVENTBRITE_TOKEN", "").strip():
+        print("[eventbrite] no EVENTBRITE_TOKEN set; skipped (nothing written)")
+        sys.exit(0)
+    sys.exit(run("eventbrite_shows", fetch))

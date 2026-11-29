@@ -2,3 +2,5 @@
 .claude/settings.local.json
 .env
 __pycache__/
+# Eventbrite's API terms bar storing past events: built in the deploy step, never committed.
+data/eventbrite_shows.json

@@ -1,5 +1,5 @@
 {
-  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name.",
+  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set.",
   "window_days": 14,
   "venues": [
     {
@@ -21,14 +21,32 @@
       "neighborhood": "Atwater Village",
       "address": "3111 Glendale Blvd #2",
       "calendar_url": "https://nicosla.com/events",
-      "ticketing": "Eventbrite (organizer \"Baby Battista at Nico's\"); also programs comedy and film, so filter to music"
+      "ticketing": "Eventbrite (organizer \"Baby Battista @ Nico's\", 77451581323): music and comedy both listed in What's on; not on JamBase",
+      "eventbrite": {
+        "organizers": [
+          "77451581323"
+        ],
+        "kinds": [
+          "music",
+          "comedy"
+        ]
+      }
     },
     {
       "name": "Club Tee Gee",
       "neighborhood": "Atwater Village",
       "address": "3210 Glendale Blvd",
       "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee",
-      "ticketing": "No own website; the card links to its Songkick venue page. Its Thursday comedy show is in the comedy section."
+      "ticketing": "No own website; the card links to its Songkick venue page. Music shows come from JamBase; Peacock (Thursday comedy) from its Eventbrite organizer 19355816876",
+      "eventbrite": {
+        "organizers": [
+          "19355816876"
+        ],
+        "kinds": [
+          "music",
+          "comedy"
+        ]
+      }
     },
     {
       "name": "Justine's Wine Bar",

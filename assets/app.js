@@ -277,6 +277,7 @@ function showRows(list, withYear) {
     if (s.status) t.append(el("span", "dn-new", s.status));
     main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
     const bits = [];
+    if (s.kind === "comedy") bits.push("Comedy");
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
     const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });
     if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);
@@ -288,7 +289,23 @@ function showRows(list, withYear) {
   });
 }
 
-function renderMusic(file) {
+// The next few shows, then the rest behind an expander (owner: three per list, November 29, 2026).
+const MUSIC_FIRST = 3;
+function appendShort(box, list, withYear, moreLabel) {
+  const ul = el("ul", "rel-list");
+  ul.append(...showRows(list.slice(0, MUSIC_FIRST), withYear));
+  box.append(ul);
+  if (list.length > MUSIC_FIRST) {
+    const more = el("details", "schedule");
+    more.append(el("summary", null, moreLabel(list.length - MUSIC_FIRST)));
+    const ul2 = el("ul", "rel-list");
+    ul2.append(...showRows(list.slice(MUSIC_FIRST), withYear));
+    more.append(ul2);
+    box.append(more);
+  }
+}
+
+function renderMusic(file, ebFile) {
   const root = document.getElementById("music-body");
   const meta = document.getElementById("music-meta");
   const d = file.data;
@@ -302,7 +319,14 @@ function renderMusic(file) {
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
   const starred = (s) => s.tracked && s.tracked.length;
-  const future = (d.shows || []).filter((s) => new Date(s.start).getTime() > now);
+  // Merge in Eventbrite's small-venue shows, skipping any already listed that night at that venue.
+  const key = (s) => `${s.start.slice(0, 10)}|${s.venue}|${s.title.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
+  const nightVenue = (s) => `${s.start.slice(0, 10)}|${s.venue}`;
+  const listed = new Set((d.shows || []).map(key));
+  const listedNights = new Set((d.shows || []).filter((s) => s.source === "manual").map(nightVenue));
+  const extra = ((ebFile && ebFile.data && ebFile.data.shows) || []).filter((s) => !listed.has(key(s)) && !listedNights.has(nightVenue(s)));
+  const all = (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
+  const future = all.filter((s) => new Date(s.start).getTime() > now);
   const yours = future.filter(starred);
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s));
 
@@ -312,9 +336,7 @@ function renderMusic(file) {
   const mine = el("div");
   mine.append(el("h3", null, "Coming up: your artists"));
   if (yours.length) {
-    const ul = el("ul", "rel-list");
-    ul.append(...showRows(yours, true));
-    mine.append(ul);
+    appendShort(mine, yours, true, (n) => `${n} more by your artists`);
   } else {
     mine.append(el("p", "note", "No dates announced yet."));
   }
@@ -322,19 +344,7 @@ function renderMusic(file) {
   const whatsOn = el("div");
   whatsOn.append(el("h3", null, "What's on"));
   if (soon.length) {
-    // Keep the list short: the first rows, then the rest of the two weeks behind an expander.
-    const FIRST = 10;
-    const ul = el("ul", "rel-list");
-    ul.append(...showRows(soon.slice(0, FIRST), false));
-    whatsOn.append(ul);
-    if (soon.length > FIRST) {
-      const more = el("details", "schedule");
-      more.append(el("summary", null, `${soon.length - FIRST} more in the next two weeks`));
-      const ul2 = el("ul", "rel-list");
-      ul2.append(...showRows(soon.slice(FIRST), false));
-      more.append(ul2);
-      whatsOn.append(more);
-    }
+    appendShort(whatsOn, soon, false, (n) => `${n} more in the next two weeks`);
   } else {
     whatsOn.append(el("p", "note", "Nothing listed for the next two weeks yet."));
   }
@@ -558,9 +568,16 @@ function renderDateNight(file) {
     li.append(name, metaLine);
     if (p.note) li.append(el("p", "dn-note", p.note));
     const links = el("span", "dn-links");
-    links.append(safeLink(p.map, "Map"));
+    // How to book: a Reserve link where there is one, a phone number for call-only places,
+    // or "Walk-ins only"; the website too when it isn't the booking page.
     if (p.booking) links.append(safeLink(p.booking, "Reserve"));
-    else if (p.website) links.append(safeLink(p.website, "Website"));
+    else if (p.phone) {
+      const tel = el("a", null, `Call ${p.phone}`);
+      tel.href = "tel:" + p.phone.replace(/[^\d+]/g, "");
+      links.append(tel);
+    } else if (p.reservations === "walk-in") links.append(el("span", "dn-walkin", "Walk-ins only"));
+    links.append(safeLink(p.map, "Map"));
+    if (p.website && p.website !== p.booking) links.append(safeLink(p.website, "Website"));
     li.append(links);
     ul.append(li);
   }
@@ -761,6 +778,10 @@ loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.que
 loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
-loadData("live_music").then(renderMusic).catch((e) => showLoadError(document.getElementById("music-body"), e));
+// Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;
+// it may not exist, and the section works without it.
+Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null)])
+  .then(([music, eb]) => renderMusic(music, eb))
+  .catch((e) => showLoadError(document.getElementById("music-body"), e));
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));
