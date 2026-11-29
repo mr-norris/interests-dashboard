@@ -117,6 +117,15 @@ def load_jambase() -> tuple[list[dict], dict]:
     return (f.get("data") or {}).get("events", []), f
 
 
+def jambase_usage(f: dict) -> dict | None:
+    """Calls used this JamBase billing period (as of the last run) against this dashboard's stop, for the page."""
+    q = (f.get("data") or {}).get("quota") or {}
+    if not isinstance(q.get("used_before_run"), int):
+        return None
+    return {"used": q["used_before_run"] + int(q.get("calls_this_run") or 0), "stop_at": q.get("stop_at"),
+            "period_end": q.get("period_end"), "plan": q.get("plan")}
+
+
 def fetch() -> dict:
     venues, window = load_venues()
     shows = load_shows()
@@ -184,7 +193,8 @@ def fetch() -> dict:
     out.sort(key=lambda x: datetime.fromisoformat(x["start"]))
     return {
         "window_days": window,
-        "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error")} if jb_file else None,
+        "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error"),
+                    "usage": jambase_usage(jb_file)} if jb_file else None,
         "shows": out,
         "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"]} for v in venues],
     }

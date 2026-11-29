@@ -358,6 +358,12 @@ function renderMusic(file) {
     const a = safeLink("https://www.jambase.com", "JamBase");
     a.rel = "noopener nofollow";
     credit.append(a);
+    const u = d.jambase.usage;
+    if (u && u.stop_at) {
+      // The owner's no-cost rule: the job stops at stop_at calls a period, well under JamBase's free 1,000.
+      const resets = u.period_end ? ` (resets ${fmtDay.format(new Date(u.period_end))})` : "";
+      credit.append(` · ${u.used} of ${u.stop_at} calls used${resets}`);
+    }
     if (d.jambase.error) {
       // e.g. the trial ended or the monthly stop was reached: say so rather than let the list go quietly stale.
       const since = d.jambase.fetched_at ? `last updated ${fmtStamp.format(new Date(d.jambase.fetched_at))}` : "no data yet";

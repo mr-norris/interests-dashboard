@@ -1,14 +1,20 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T16:58:57+00:00",
- "last_attempt_at": "2026-11-29T16:58:57+00:00",
+ "fetched_at": "2026-11-29T19:10:32+00:00",
+ "last_attempt_at": "2026-11-29T19:10:32+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
    "shows": 140,
    "fetched_at": "2026-11-29T16:58:48+00:00",
-   "error": null
+   "error": null,
+   "usage": {
+    "used": 99,
+    "stop_at": 600,
+    "period_end": "2026-12-13T23:59:59.999Z",
+    "plan": "trial"
+   }
   },
   "shows": [
    {

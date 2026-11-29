@@ -524,6 +524,7 @@ Show two things: a list of announced upcoming LA dates, and recent headlines abo
       - Venues: 17 of 20. El Rey Theatre is pinned (JamBase also has one in Chico). The Regent and The Belasco are listed on JamBase as "Regent Theatre" (448 S. Main St) and "Belasco Theater" (1050 S. Hill St), matched by the close-name rule with `jambase_search`. Nico's and Solarc Brewing aren't on JamBase; their link cards stay.
       - Dropped as outside LA County on the first run: San Francisco, Napa, Del Mar, Solana Beach, Felton.
     - On the page, What's on shows the first ten rows plus every show by a tracked artist; the rest are behind an expander.
+    - **Call count on the page** (owner's request, November 29, 2026): the JamBase credit line also shows calls used this billing period against the 600 stop and when the count resets, e.g. "99 of 600 calls used (resets Sun, Dec 13)". JamBase's own usage emails exist as settings but its Notifications page says delivery "is not enabled yet", and those alerts aren't a spend cap, so this line and the code's cap are the warning.
 
 
 One date-sorted list of upcoming shows, built from three parts. Label each show with why it appears (venue, wine bar, or tracked artist).
