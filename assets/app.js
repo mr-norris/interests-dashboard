@@ -259,7 +259,7 @@ function renderWord(file) {
 
 // ---------- Live music ----------
 
-function showRows(list, withYear) {
+function showRows(list, withYear, timeOnly) {
   return list.map((s) => {
     const li = el("li");
     const d = new Date(s.start);
@@ -267,7 +267,8 @@ function showRows(list, withYear) {
     const zone = s.tz && s.tz !== TZ ? { timeZone: s.tz } : null;
     const day = zone ? new Intl.DateTimeFormat("en-US", { ...zone, weekday: "short", month: "short", day: "numeric" }) : fmtDay;
     const time = zone ? new Intl.DateTimeFormat("en-US", { ...zone, hour: "numeric", minute: "2-digit", timeZoneName: "short" }) : fmtTime;
-    const when = el("span", "rel-date", day.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
+    // timeOnly: the day is already given by a heading above the rows (Before/After Dinner).
+    const when = el("span", "rel-date", timeOnly ? "" : day.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
     if (!s.noTime) when.append(el("span", "sub", zone ? time.format(d) + " local" : time.format(d).replace(/ (PST|PDT)$/, "")));
     const main = el("span", "rel-main");
     const t = el("span", "rel-title");
@@ -392,9 +393,9 @@ const laDate = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(
 const fmtShortDay = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
 const dayLabel = (iso) => fmtShortDay.format(new Date(`${iso}T12:00:00Z`));
 
-// Before/After Dinner (next to Date night): one list of tonight's drop-in options, in time order: shows at
-// the venues marked pop_in (from the same merged data as Live music) and art openings, talks and events
-// from config/galleries.json. If nothing is on tonight, the next three appear under "Next up".
+// Before/After Dinner (next to Date night): the next seven nights of drop-in options, grouped by day and in
+// time order: shows at the venues marked pop_in (from the same merged data as Live music) and art openings,
+// talks and events from config/galleries.json.
 function artAsShows(artFile) {
   const ART = { opening: "Art opening", talk: "Art talk", event: "Art event", exhibition: "Art show opens" };
   return ((artFile && artFile.data && artFile.data.events) || []).map((e) => ({
@@ -422,29 +423,28 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   const root = document.getElementById("tonight-body");
   const d = musicFile && musicFile.data;
   const spots = ((d && d.venues) || []).filter((v) => v.pop_in).map((v) => v.name);
-  const today = laDate(new Date());
   const now = Date.now() - 3 * 36e5;
+  // The next seven nights in Los Angeles, tonight first (owner, November 29, 2026).
+  const days = [];
+  for (let i = 0; i < 7; i++) days.push(laDate(new Date(Date.now() + i * 864e5)));
   const shows = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue)) : [];
   const items = shows.concat(artAsShows(artFile))
-    .filter((s) => new Date(s.start).getTime() > now)
+    .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
-  const tonight = items.filter((s) => laDate(new Date(s.start)) === today);
 
-  const parts = [];
-  if (tonight.length) {
-    const ul = el("ul", "rel-list");
-    ul.append(...showRows(tonight, false));
-    parts.push(ul);
-  } else {
-    parts.push(el("p", "note", "Nothing listed tonight."));
-    const next = items.slice(0, 3);
-    if (next.length) {
-      parts.push(el("h4", "sub-h", "Next up"));
-      const ul = el("ul", "rel-list");
-      ul.append(...showRows(next, false));
-      parts.push(ul);
-    }
+  if (!items.length) {
+    root.replaceChildren(el("p", "note", "Nothing listed this week."));
+    return;
   }
+  const parts = [];
+  days.forEach((day, i) => {
+    const onDay = items.filter((s) => laDate(new Date(s.start)) === day);
+    if (!onDay.length) return;
+    parts.push(el("h4", "sub-h", i === 0 ? "Tonight" : i === 1 ? "Tomorrow" : dayLabel(day)));
+    const ul = el("ul", "rel-list");
+    ul.append(...showRows(onDay, false, true));
+    parts.push(ul);
+  });
   root.replaceChildren(...parts);
 }
 
