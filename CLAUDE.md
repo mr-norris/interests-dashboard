@@ -236,11 +236,11 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 **Tracked artists: two hand-edited files in the repo.** The owner wants album releases and live shows kept separate, so there are two lists that he edits himself:
 
 - `config/album-artists.json` (example name): artists whose album releases he follows. Section 1 reads this.
-- `config/live-artists.json` (example name): artists whose LA shows he wants to see. Section 5 reads this.
+- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 46 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
 
 An artist can appear in one list or both. Never merge the lists or copy entries between them. The rules below apply to both files.
 
-**Starting album list (33 artists, from the owner)**
+**Starting album list (34 artists, from the owner)**
 
 | Artist | Note for matching |
 |---|---|
@@ -277,6 +277,7 @@ An artist can appear in one list or both. Never merge the lists or copy entries 
 | Denzel Curry | |
 | Tyler, the Creator | The owner wrote "Tyler the Creator". |
 | Kendrick Lamar | |
+| Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
 
 Collaborations matter for this list. Freddie Gibbs, The Alchemist, and Madlib often release joint albums credited to two artists, so match on any credited artist and show a joint album once.
 
@@ -300,7 +301,7 @@ Several of these artists put out far more archival and live material than new st
 
 **How it's built (November 28, 2026)**
 
-- `config/album-artists.json` holds the 33 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (30) is at the top of the file.
+- `config/album-artists.json` holds the 34 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (30) is at the top of the file.
 - **Resolving names without guessing** (`fetchers/musicbrainz.py`): an artist search, then only exact name matches (compared on letters and digits, so "El‐P" matches "El-P"). One match resolves. With several, the entry's `hint` must leave exactly one; hint words are matched against MusicBrainz's description, type, country, area and life-span years. Otherwise the name is reported and not tracked. Hints were taken from the owner's notes above: The Alchemist ("hip hop producer"), Natural Child ("Nashville"), Prince ("2016"), Harvey Sutherland ("Australia"), Boris ("Japanese"). Results are cached in `data/album_artist_ids.json`; only unresolved names are retried.
 - The first run left Danny Brown, Juicy J and DJ Paul unmatched (several artists share each name). The owner confirmed Danny Brown and Juicy J are the rappers and DJ Paul is from Three 6 Mafia, so they got the hints "rapper", "rapper" and "Three 6 Mafia", and all 33 now resolve. Any future unmatched names are listed under the section on the page.
 - **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − lookback_days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.
@@ -503,7 +504,7 @@ Upcoming shows by specific artists, at any venue in Greater Los Angeles.
 
 - **Artist list:** the live-shows file described in section 1 (for example `config/live-artists.json`), which is separate from the album list. Resolve its names to MusicBrainz IDs the same way and use the IDs to match artists across sources.
 
-**Starting live-shows list (45 entries, from the owner)**
+**Starting live-shows list (46 entries, from the owner)**
 
 The owner asked for the album list minus acts that no longer perform, plus four additions.
 
@@ -554,8 +555,9 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Theo Parrish | Mostly DJ and club sets. Expect gaps. |
 | Floating Points | DJ sets and live shows. Expect gaps for club nights. |
 | Pentagram | The American doom metal band. Several unrelated bands share the name, so confirm the match by ID. |
+| Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
 
-That makes 45 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+That makes 46 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
 
 An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
@@ -670,7 +672,7 @@ The owner wants to track new films and documentaries by following directors and 
 The owner had a sports section before this plan was written and chose to keep it (November 28, 2026). It sits below the top tiles and above the six sections.
 
 - Teams: Kansas Jayhawks men's basketball, Kansas City Chiefs, Los Angeles Dodgers. Kept in `config/teams.json`.
-- Each team shows its overall record (and standing), the next three games with day, date, and time in Los Angeles time, and an expander with the full schedule including results.
+- Each team shows its overall record (and standing), the next two games (the owner changed this from three on November 28, 2026) with day, date, and time in Los Angeles time, and an expander with the full schedule including results.
 - Teams are laid out side by side, wrapping to one column on narrow screens. The owner asked for this layout.
 - **Source:** ESPN's public site API (`site.api.espn.com/apis/site/v2/sports/<sport>/<league>/teams/<id>/schedule`, plus `?seasontype=3` for the postseason). No key. It is undocumented and has no published terms, which the owner accepted. If it breaks, look for an official league feed rather than scraping.
 - **Fetched hourly** in the hourly workflow. The page no longer calls ESPN. Live scores are not shown, because hourly data would make them misleading; a game in progress shows "In progress".

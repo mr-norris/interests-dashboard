@@ -238,6 +238,13 @@
    "mb_name": "Kendrick Lamar",
    "description": "Kendrick Lamar (Person, US) 381086ea-f511-4aba-bdf9-71c753dc5077",
    "checked": "2026-11-28"
+  },
+  "Darkside|electronic NYC|": {
+   "status": "resolved",
+   "mbid": "116b79ab-b049-4299-8fd8-17ac8a18b7f3",
+   "mb_name": "DARKSIDE",
+   "description": "DARKSIDE (US electronic band from NYC, Group, US) 116b79ab-b049-4299-8fd8-17ac8a18b7f3",
+   "checked": "2026-11-28"
   }
  }
 }

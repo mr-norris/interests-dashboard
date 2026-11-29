@@ -513,7 +513,7 @@ function renderTeam(t) {
 
   if (upcoming.length) {
     const ul = el("ul", "games");
-    upcoming.slice(0, 3).forEach((g) => ul.append(gameRow(g)));
+    upcoming.slice(0, 2).forEach((g) => ul.append(gameRow(g)));
     sec.append(ul);
   } else {
     sec.append(el("p", "note", "No upcoming games on the schedule yet."));

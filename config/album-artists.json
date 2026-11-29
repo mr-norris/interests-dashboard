@@ -34,6 +34,7 @@
     { "name": "Lil Wayne" },
     { "name": "Denzel Curry" },
     { "name": "Tyler, the Creator" },
-    { "name": "Kendrick Lamar" }
+    { "name": "Kendrick Lamar" },
+    { "name": "Darkside", "hint": "electronic NYC", "note": "Nicolas Jaar & Dave Harrington (MusicBrainz lists it as DARKSIDE)." }
   ]
 }
