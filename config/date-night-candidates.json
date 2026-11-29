@@ -1,5 +1,5 @@
 {
-  "_help": "Date-night candidates (section 2). Three are picked each week (Monday) with no repeats until everyone has had a turn. Required: name, address, neighborhood (one of the eight in config/eastside.json), price ($$, $$$ or $$$$; never $), tag (new or proven). Optional: area (e.g. Arts District), cuisine, website, booking (https only), note (shown on the card), checked (when and how it was confirmed open; not shown), paused (true to skip it without deleting). Bavel and Wife and the Somm are the owner's; the rest were researched and checked as open on November 28, 2026, in two rounds, from current guides (The Infatuation, Resy, LA Times, LAist and the restaurants' own sites). Restaurants close often, so re-check now and then.",
+  "_help": "Date-night candidates (section 2). Three are picked each week (Monday) with no repeats until everyone has had a turn. Required: name, address, neighborhood (one of the neighborhoods in config/eastside.json), price ($$, $$$ or $$$$; never $), tag (new or proven). Optional: area (e.g. Arts District), cuisine, website, booking (https only), note (shown on the card), checked (when and how it was confirmed open; not shown), paused (true to skip it without deleting). Bavel and Wife and the Somm are the owner's; the rest were researched and checked as open on November 28, 2026, in two rounds, from current guides (The Infatuation, Resy, LA Times, LAist and the restaurants' own sites). Restaurants close often, so re-check now and then.",
   "picks_per_week": 3,
   "candidates": [
     {
@@ -1078,6 +1078,28 @@
       "website": "https://www.redliontavern.net",
       "note": "A dark, wood-paneled beer hall with an upstairs patio and full German plates, for a casual, offbeat date.",
       "checked": "2026-11-28 (neighborhood sweep): Own site updated Nov 2026. On the casual end"
+    },
+    {
+      "name": "Grá",
+      "address": "1524 Pizarro St",
+      "neighborhood": "Historic Filipinotown",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Sourdough pizza and natural wine",
+      "website": "https://xn--gr-nia.com/",
+      "note": "Blistered sourdough pies, seasonal ferments and natural wine in a small room that gets lively with DJs on weekends.",
+      "checked": "2026-11-28: own site (grá.com) with current hours Wed-Sun; Michelin-listed; Resy bookings. Added after the owner included Historic Filipinotown."
+    },
+    {
+      "name": "The Park's Finest",
+      "address": "1267 W Temple St",
+      "neighborhood": "Historic Filipinotown",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Filipino barbecue",
+      "website": "https://theparksfinest.com/",
+      "note": "Big, generous plates of Filipino barbecue and coconut beef for a casual, friendly night out.",
+      "checked": "2026-11-28: Infatuation guide Oct 5 2026. On the casual end (TVs in the room). Added after the owner included Historic Filipinotown."
     }
   ]
 }
