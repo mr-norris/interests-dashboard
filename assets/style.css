@@ -241,6 +241,7 @@ details.schedule li.next { font-weight: 600; }
 
 /* Live music: your artists, the next two weeks, then venue calendar cards. */
 .music { display: flex; flex-direction: column; gap: 16px; }
+.music-split > div { min-width: 0; }
 .music h3 {
   margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
 }

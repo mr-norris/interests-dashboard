@@ -296,47 +296,50 @@ function renderMusic(file) {
     root.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
     return;
   }
-  // One combined list across all venues: everything in the next two weeks (your artists starred),
-  // then your artists' shows further out. Venue links sit behind one expander.
+  // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
+  // (each shown once, here), and What's on at all venues in the next two weeks on the right. They stack on
+  // a phone. Venue links sit behind one expander below.
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
+  const starred = (s) => s.tracked && s.tracked.length;
   const future = (d.shows || []).filter((s) => new Date(s.start).getTime() > now);
-  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd);
-  const later = future.filter((s) => new Date(s.start).getTime() > soonEnd && s.tracked && s.tracked.length);
+  const yours = future.filter(starred);
+  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s));
 
   const parts = [];
+  const cols = el("div", "split music-split");
+
+  const mine = el("div");
+  mine.append(el("h3", null, "Coming up: your artists"));
+  if (yours.length) {
+    const ul = el("ul", "rel-list");
+    ul.append(...showRows(yours, true));
+    mine.append(ul);
+  } else {
+    mine.append(el("p", "note", "No dates announced yet."));
+  }
+
   const whatsOn = el("div");
   whatsOn.append(el("h3", null, "What's on"));
   if (soon.length) {
-    // Keep the list short: the first rows plus every show by your artists, then the rest behind an expander.
+    // Keep the list short: the first rows, then the rest of the two weeks behind an expander.
     const FIRST = 10;
-    const starred = (s) => s.tracked && s.tracked.length;
-    const shown = soon.filter((s, i) => i < FIRST || starred(s));
-    const rest = soon.filter((s, i) => i >= FIRST && !starred(s));
     const ul = el("ul", "rel-list");
-    ul.append(...showRows(shown, false));
+    ul.append(...showRows(soon.slice(0, FIRST), false));
     whatsOn.append(ul);
-    if (rest.length) {
+    if (soon.length > FIRST) {
       const more = el("details", "schedule");
-      more.append(el("summary", null, `${rest.length} more in the next two weeks`));
+      more.append(el("summary", null, `${soon.length - FIRST} more in the next two weeks`));
       const ul2 = el("ul", "rel-list");
-      ul2.append(...showRows(rest, false));
+      ul2.append(...showRows(soon.slice(FIRST), false));
       more.append(ul2);
       whatsOn.append(more);
     }
   } else {
     whatsOn.append(el("p", "note", "Nothing listed for the next two weeks yet."));
   }
-  parts.push(whatsOn);
-
-  if (later.length) {
-    const b = el("div");
-    b.append(el("h3", null, "Coming up: your artists"));
-    const ul = el("ul", "rel-list");
-    ul.append(...showRows(later, true));
-    b.append(ul);
-    parts.push(b);
-  }
+  cols.append(mine, whatsOn);
+  parts.push(cols);
 
   const venues = d.venues || [];
   const det = el("details", "schedule");
