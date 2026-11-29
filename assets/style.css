@@ -274,8 +274,6 @@ details.schedule li.next { font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 
-/* Out tonight: pop-in shows (left) and art (right), sharing the Live music list styles. */
+/* Before/After Dinner: pop-in shows and art openings in one list, sharing the Live music list styles. */
 .sub-h { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 10px 0 4px; }
 .note.spots { font-size: 0.75rem; margin-top: 8px; }
-.gallery-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.875rem; }
-.gallery-list .vc-sub { color: var(--muted); font-size: 0.75rem; }

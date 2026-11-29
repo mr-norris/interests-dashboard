@@ -40,7 +40,7 @@ These are glanceable. Each shows a handful of numbers or words and, where it app
 
 Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
 
-**Below: the sports section, then the six sections** (page layout set by the owner on November 28, 2026: Date night on the left and New restaurants on the right, side by side above Sports; then Comedy and Album releases. Below 700 px wide the pair stacks, Date night first)
+**Below: the sports section, then the six sections** (page layout set by the owner on November 28, 2026: Date night on the left and New restaurants on the right, side by side above Sports; then Comedy and Album releases. Below 700 px wide the pair stacks, Date night first. **Changed November 29, 2026:** Before/After Dinner is now on the right next to Date night, and New restaurants sits on its own row below the pair)
 
 0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
 
@@ -206,9 +206,9 @@ The ZIP codes are a starting list from general knowledge, not a verified mapping
 - The owner confirmed that Downtown sub-areas count as Downtown LA. Treat the Arts District, Little Tokyo, Chinatown, the Historic Core, the Fashion District, South Park, Bunker Hill, and the Financial District as Downtown.
 - For matching article text, use the neighborhood names plus common variants ("DTLA", "Silverlake") and the Downtown sub-area names above.
 
-### Out tonight (supports date night)
+### Before/After Dinner (supports date night)
 
-**Built November 29, 2026, at the owner's request:** a section right under Date night and New restaurants, for places to drop in on the night of.
+**Built November 29, 2026, at the owner's request** as "Out tonight", for places to drop in on the night of. The same day the owner renamed it **Before/After Dinner**, put it on the right of Date night (New restaurants moved below the pair), and asked for art to go in the same list: it is now **one time-ordered list of tonight's options**, pop-in shows and art openings, talks and events together (art rows are labeled "Art opening" and so on; an event with no time sorts at 6 PM and shows no time). Exhibitions appear on their opening day only. The two-column layout described next was the first version.
 
 - **Pop-in tonight** (left): tonight's shows, music and comedy, at venues marked `pop_in: true` in `config/music-venues.json`. It starts with Club Tee Gee, Nico's, Justine's Wine Bar, Zebulon and Permanent Records Roadhouse; the owner will add more. It has no fetch of its own: the page filters the same merged data as Live music (JamBase and hand-entered shows from `data/live_music.json`, plus Eventbrite's deploy-time `data/eventbrite_shows.json`). The owner asked that this be efficient, so one set of jobs fills both sections. What's on stays the full aggregate. If nothing is listed tonight, the next three shows at those venues appear under "Next up".
 - **Art** (right): openings and events in the next seven days, and exhibitions on view now (upcoming first), then the gallery list, all from `config/galleries.json`. Muse finds galleries and openings and adds them by pull request (MUSE.md, job 4); `fetchers/art.py` validates the file and writes `data/art.json` daily, with no outside calls. It starts empty.

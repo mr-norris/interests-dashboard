@@ -268,7 +268,7 @@ function showRows(list, withYear) {
     const day = zone ? new Intl.DateTimeFormat("en-US", { ...zone, weekday: "short", month: "short", day: "numeric" }) : fmtDay;
     const time = zone ? new Intl.DateTimeFormat("en-US", { ...zone, hour: "numeric", minute: "2-digit", timeZoneName: "short" }) : fmtTime;
     const when = el("span", "rel-date", day.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
-    when.append(el("span", "sub", zone ? time.format(d) + " local" : time.format(d).replace(/ (PST|PDT)$/, "")));
+    if (!s.noTime) when.append(el("span", "sub", zone ? time.format(d) + " local" : time.format(d).replace(/ (PST|PDT)$/, "")));
     const main = el("span", "rel-main");
     const t = el("span", "rel-title");
     const a = safeLink(s.link, s.title);
@@ -279,6 +279,7 @@ function showRows(list, withYear) {
     const bits = [];
     if (s.kind === "comedy") bits.push("Comedy");
     if (s.kind === "wrestling") bits.push("Wrestling");
+    if (s.kind === "art") bits.push(s.artLabel);
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
     const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });
     if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);
@@ -385,97 +386,68 @@ function renderMusic(file, ebFile) {
   if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
-// ---------- Out tonight (supports date night) ----------
+// ---------- Before/After Dinner (supports date night) ----------
 
 const laDate = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(d);
-const plusDays = (iso, n) => {
-  const d = new Date(`${iso}T12:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + n);
-  return d.toISOString().slice(0, 10);
-};
 const fmtShortDay = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
 const dayLabel = (iso) => fmtShortDay.format(new Date(`${iso}T12:00:00Z`));
 
-// Left: tonight's shows at the venues marked pop_in (drop-in places), from the same data as Live music.
-// Right: art openings and shows on view this week, and the gallery list, from config/galleries.json.
+// Before/After Dinner (next to Date night): one list of tonight's drop-in options, in time order: shows at
+// the venues marked pop_in (from the same merged data as Live music) and art openings, talks and events
+// from config/galleries.json. If nothing is on tonight, the next three appear under "Next up".
+function artAsShows(artFile) {
+  const ART = { opening: "Art opening", talk: "Art talk", event: "Art event", exhibition: "Art show opens" };
+  return ((artFile && artFile.data && artFile.data.events) || []).map((e) => ({
+    title: e.title,
+    venue: [e.gallery, e.neighborhood].filter(Boolean).join(" · "),
+    // Wall-clock time in Los Angeles; an event with no time sorts at 6 PM and shows no time.
+    start: zonedIso(e.date, e.time || "18:00"),
+    noTime: !e.time,
+    link: e.link,
+    kind: "art",
+    artLabel: [ART[e.kind] || "Art", e.ends ? `on view until ${dayLabel(e.ends)}` : null, e.note].filter(Boolean).join(" · "),
+    tracked: [],
+  }));
+}
+
+// "2026-12-04" + "19:00" in Los Angeles → an ISO time with the right offset (PST or PDT).
+function zonedIso(dateIso, hhmm) {
+  const guess = new Date(`${dateIso}T${hhmm}:00Z`);
+  const la = new Date(guess.toLocaleString("en-US", { timeZone: TZ }));
+  const utc = new Date(guess.toLocaleString("en-US", { timeZone: "UTC" }));
+  return new Date(guess.getTime() + (utc - la)).toISOString();
+}
+
 function renderOutTonight(musicFile, ebFile, artFile) {
   const root = document.getElementById("tonight-body");
   const d = musicFile && musicFile.data;
-  const cols = el("div", "split music-split");
-
-  const left = el("div");
-  left.append(el("h3", null, "Pop-in tonight"));
   const spots = ((d && d.venues) || []).filter((v) => v.pop_in).map((v) => v.name);
   const today = laDate(new Date());
   const now = Date.now() - 3 * 36e5;
-  const atSpots = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && new Date(s.start).getTime() > now) : [];
-  const tonight = atSpots.filter((s) => laDate(new Date(s.start)) === today);
+  const shows = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue)) : [];
+  const items = shows.concat(artAsShows(artFile))
+    .filter((s) => new Date(s.start).getTime() > now)
+    .sort((x, y) => new Date(x.start) - new Date(y.start));
+  const tonight = items.filter((s) => laDate(new Date(s.start)) === today);
+
+  const parts = [];
   if (tonight.length) {
     const ul = el("ul", "rel-list");
     ul.append(...showRows(tonight, false));
-    left.append(ul);
+    parts.push(ul);
   } else {
-    left.append(el("p", "note", "Nothing listed at your pop-in spots tonight."));
-    const next = atSpots.slice(0, 3);
+    parts.push(el("p", "note", "Nothing listed at your pop-in spots tonight."));
+    const next = items.slice(0, 3);
     if (next.length) {
-      left.append(el("h4", "sub-h", "Next up"));
+      parts.push(el("h4", "sub-h", "Next up"));
       const ul = el("ul", "rel-list");
       ul.append(...showRows(next, false));
-      left.append(ul);
+      parts.push(ul);
     }
   }
-  if (spots.length) left.append(el("p", "note spots", `Pop-in spots: ${spots.join(" · ")}`));
-
-  const right = el("div");
-  right.append(el("h3", null, "Art"));
-  const art = artFile && artFile.data;
-  const weekEnd = plusDays(today, 7);
-  // Openings and one-day events in the next week; exhibitions already on view.
-  const events = ((art && art.events) || []).filter((e) =>
-    (e.date >= today && e.date <= weekEnd) || (e.ends && e.date <= today && e.ends >= today))
-    // Openings and events coming up first, by date; shows already on view after them.
-    .sort((x, y) => (x.date < today) - (y.date < today) || x.date.localeCompare(y.date));
-  if (events.length) {
-    const ul = el("ul", "rel-list");
-    for (const e of events) {
-      const li = el("li");
-      const onView = e.ends && e.date < today;
-      const when = el("span", "rel-date", onView ? `Until ${dayLabel(e.ends)}` : e.date === today ? "Tonight" : dayLabel(e.date));
-      if (!onView && e.time) {
-        const [h, m] = e.time.split(":").map(Number);
-        when.append(el("span", "sub", `${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`));
-      }
-      const main = el("span", "rel-main");
-      const t = el("span", "rel-title");
-      t.append(safeLink(e.link, e.title));
-      main.append(t, el("span", "rel-artist", [e.gallery, e.neighborhood].filter(Boolean).join(" · ")));
-      const kind = { opening: "Opening", exhibition: "On view", talk: "Talk", event: "Event" }[e.kind] || "";
-      const bits = [kind, e.note].filter(Boolean);
-      if (bits.length) main.append(el("span", "rel-type", bits.join(" · ")));
-      li.append(when, main);
-      ul.append(li);
-    }
-    right.append(ul);
-  } else {
-    right.append(el("p", "note", "No openings listed this week."));
-  }
-  const galleries = (art && art.galleries) || [];
-  if (galleries.length) {
-    right.append(el("h4", "sub-h", "Galleries"));
-    const ul = el("ul", "gallery-list");
-    for (const g of galleries) {
-      const li = el("li");
-      li.append(safeLink(g.link, g.name));
-      if (g.neighborhood) li.append(el("span", "vc-sub", ` ${g.neighborhood}`));
-      ul.append(li);
-    }
-    right.append(ul);
-  } else {
-    right.append(el("p", "note", "Muse will add galleries here."));
-  }
-
-  cols.append(left, right);
-  root.replaceChildren(cols);
+  const hasArt = ((artFile && artFile.data && artFile.data.galleries) || []).length > 0;
+  if (spots.length) parts.push(el("p", "note spots", `Pop-in spots: ${spots.join(" · ")}.` + (hasArt ? "" : " Art openings join this list as Muse adds galleries.")));
+  root.replaceChildren(...parts);
 }
 
 // ---------- Album releases ----------
