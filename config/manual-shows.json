@@ -1,0 +1,16 @@
+{
+  "_help": "Shows entered by hand, for nights with no feed. 'section' is \"comedy\" (live music will use \"music\"). A weekly show has 'weekly' (a day name) and 'time' (24-hour, Los Angeles time); a one-off show has 'date' (YYYY-MM-DD) and 'time'. Optional: 'doors', 'link' (https only), 'price', 'performers' (a list of names), 'starts' and 'ends' (YYYY-MM-DD) to limit a weekly show, 'skip' (dates with no show), 'note'.",
+  "shows": [
+    {
+      "section": "comedy",
+      "title": "Peacock: A Comedy Show",
+      "venue": "Club Tee Gee",
+      "weekly": "Thursday",
+      "time": "20:00",
+      "doors": "19:30",
+      "price": "Suggested $10 donation",
+      "link": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
+      "note": "Hosted by Kiran Deol and Danny Jolles. General seating; arrive early. Lineup posted on the Eventbrite page each week. Checked 2026-11-28."
+    }
+  ]
+}

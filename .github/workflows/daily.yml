@@ -1,6 +1,6 @@
 name: Daily fetch
 
-# Word of the day and album releases (and later comedy, live music, wrestling and films).
+# Word of the day, comedy and album releases (and later live music, wrestling and films).
 # 08:23 UTC is just after midnight in Los Angeles. Odd minute because top-of-the-hour
 # runs are often delayed or skipped.
 on:
@@ -33,6 +33,12 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python word_of_day.py
+
+      # Builds the two-week comedy list from hand-entered shows; no outside calls yet.
+      - name: Comedy
+        continue-on-error: true
+        working-directory: fetchers
+        run: python comedy.py
 
       # MusicBrainz allows one request per second, so this takes a minute or more.
       - name: Album releases (MusicBrainz)

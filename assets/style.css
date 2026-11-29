@@ -210,6 +210,20 @@ details.schedule li.next { font-weight: 600; }
 .rel-group ul a { color: inherit; }
 .albums details.schedule { margin-top: 8px; }
 .albums details.schedule .rel-list { padding: 0 12px 6px; }
+/* Comedy: upcoming shows, then a link card per venue. */
+.comedy { display: flex; flex-direction: column; gap: 18px; max-width: 760px; }
+.comedy h3 {
+  margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+.show-when { font-variant-numeric: tabular-nums; font-size: 0.875rem; }
+.show-when .sub { font-size: 0.8125rem; }
+.show-star { font-size: 0.75rem; font-weight: 600; color: var(--accent); }
+.venue-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+.venue-cards li { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.venue-cards a { display: flex; flex-direction: column; gap: 1px; padding: 8px 12px; text-decoration: none; color: var(--fg); }
+.venue-cards a:hover .vc-name { text-decoration: underline; text-underline-offset: 2px; }
+.vc-name { font-weight: 600; font-size: 0.875rem; }
+.vc-sub { font-size: 0.75rem; color: var(--muted); }
 .attn { grid-column: 1 / -1; font-size: 0.8125rem; color: var(--muted); margin: 0; }
 
 .credits {

@@ -17,11 +17,12 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
 | Album releases | `albums.py` (MusicBrainz; manual additions) | `config/album-artists.json`, `config/manual-releases.json` | Daily |
+| Comedy (next two weeks, venue link cards) | `comedy.py` (hand-entered shows; no outside source yet) | `config/comedy-venues.json`, `config/manual-shows.json`, `config/comedians.json` | Daily |
 
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day albums; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy albums; do python3 $f.py; done && cd ..
 ```
 
 ```bash

@@ -1,0 +1,98 @@
+{
+  "_help": "Comedy venues for section 4. 'window_days' is how far ahead the show list looks. Each venue's 'audit' records what was checked on 2026-11-28, in the plan's order: official calendar feed, ticketing-platform API, Ticketmaster, structured event data in the page. 'calendar_url' is where the venue's link card points. Club Tee Gee is here only for its weekly Peacock show; its other events belong to live music.",
+  "window_days": 14,
+  "venues": [
+    {
+      "name": "The Comedy Store",
+      "address": "8433 Sunset Blvd, West Hollywood",
+      "neighborhood": "West Hollywood",
+      "calendar_url": "https://thecomedystore.com/calendar",
+      "audit": {
+        "feed": "none",
+        "ticketing_api": "Tickets through Leap Events (formerly ShowClix); no public API found",
+        "ticketmaster": "not used",
+        "page_event_data": "none; calendar is in the page HTML, loaded from an internal endpoint",
+        "result": "link card"
+      }
+    },
+    {
+      "name": "Hollywood Improv",
+      "address": "8162 Melrose Ave",
+      "neighborhood": "Fairfax",
+      "calendar_url": "https://improv.com/hollywood/calendar/",
+      "audit": {
+        "feed": "none",
+        "ticketing_api": "Sells on its own site",
+        "ticketmaster": "possible via TicketWeb (plan lead, not seen on the calendar); needs a Ticketmaster key",
+        "page_event_data": "only a ComedyClub entry, no events",
+        "result": "link card"
+      }
+    },
+    {
+      "name": "Laugh Factory",
+      "address": "8001 Sunset Blvd",
+      "neighborhood": "Hollywood",
+      "calendar_url": "https://www.laughfactory.com/clubs/hollywood/shows",
+      "audit": {
+        "feed": "none",
+        "ticketing_api": "none besides Ticketmaster",
+        "ticketmaster": "yes, ticket links go to ticketmaster.com; needs a Ticketmaster key",
+        "page_event_data": "none",
+        "result": "link card until there is a Ticketmaster key"
+      }
+    },
+    {
+      "name": "Dynasty Typewriter",
+      "address": "2511 Wilshire Blvd",
+      "neighborhood": "Westlake",
+      "calendar_url": "https://calendar.dynastytypewriter.com/",
+      "audit": {
+        "feed": "none",
+        "ticketing_api": "Sells through its own shop at dynasty.tv; no public API",
+        "ticketmaster": "not used",
+        "page_event_data": "none",
+        "result": "link card"
+      }
+    },
+    {
+      "name": "The Elysian",
+      "address": "1944 Riverside Dr",
+      "neighborhood": "Elysian Valley",
+      "calendar_url": "https://www.elysiantheater.com/",
+      "audit": {
+        "feed": "none",
+        "ticketing_api": "Own calendar subdomain; the 'shows' link redirects to an unrelated marketing site",
+        "ticketmaster": "not used",
+        "page_event_data": "none",
+        "result": "link card"
+      }
+    },
+    {
+      "name": "Lyric Hyperion",
+      "address": "2106 Hyperion Ave",
+      "neighborhood": "Silver Lake",
+      "calendar_url": "https://lyrichyperion.com/tickets",
+      "audit": {
+        "feed": "none; Squarespace's iCal export is not turned on",
+        "ticketing_api": "Calendar widget fed by Eventbrite (some shows on TicketSpice); the Eventbrite API needs a token from the owner",
+        "ticketmaster": "not used",
+        "page_event_data": "none",
+        "result": "link card; Eventbrite possible"
+      }
+    },
+    {
+      "name": "Club Tee Gee",
+      "address": "3210 Glendale Blvd",
+      "neighborhood": "Atwater Village",
+      "calendar_url": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
+      "only_show": "Peacock: A Comedy Show",
+      "audit": {
+        "feed": "n/a",
+        "ticketing_api": "Peacock is an Eventbrite series (lineup in the description); needs an Eventbrite token",
+        "ticketmaster": "n/a",
+        "page_event_data": "n/a",
+        "result": "weekly entry in config/manual-shows.json"
+      }
+    }
+  ]
+}

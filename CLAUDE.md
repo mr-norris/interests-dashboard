@@ -18,7 +18,9 @@ Built so far (November 28, 2026):
 
 - **Album release dates**, end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
 
-Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5). After that: new restaurants on the Eastside.
+- **Comedy (section 4), first pass**: venue audit done; the section shows the next two weeks of hand-entered shows (Peacock every Thursday) and a link card per venue (`fetchers/comedy.py`, `config/comedy-venues.json`, `config/manual-shows.json`, `config/comedians.json`, `data/comedy.json`), in the daily workflow. See "Venue audit" under section 4. Wrestling is not built yet.
+
+Next: live music by tracked artist, on hold until the owner picks a source (see "Source check" under section 5). Open for comedy: whether to use Eventbrite (needs a token) or ask about scraping. After that: new restaurants on the Eastside.
 
 **Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
 
@@ -377,6 +379,23 @@ Club Tee Gee is a music venue covered in section 5. In this section, include onl
 4. Structured event data embedded in the calendar page (schema.org `Event` JSON-LD)
 
 **Step 2: build fetchers only for venues with option 1, 2, or 3.** Option 4 means fetching the venue's page, which counts as scraping. Report what the audit found and ask the owner before using it, and check the site's robots.txt and terms first.
+
+**Venue audit, November 28, 2026** (recorded per venue in `config/comedy-venues.json`)
+
+| Venue | Official feed | Ticketing API | Ticketmaster | Event data in page | Result |
+|---|---|---|---|---|---|
+| The Comedy Store | None | Leap Events (formerly ShowClix); no public API found | Not used | None. The calendar is in the HTML, loaded from an internal endpoint (`/internal/comicshowlist`), which would be scraping | Link card |
+| Hollywood Improv | None | Own site | TicketWeb lead from the plan not seen on the calendar | Only a `ComedyClub` entry, no events | Link card |
+| Laugh Factory | None | None besides Ticketmaster | **Yes**: ticket links go to ticketmaster.com | None | Link card; automatic with a Ticketmaster key |
+| Dynasty Typewriter | None | Own shop at `dynasty.tv` (calendar at `calendar.dynastytypewriter.com`) | Not used | None | Link card |
+| The Elysian | None | Own calendar subdomain; its "shows" link redirects to an unrelated marketing site | Not used | None | Link card |
+| Lyric Hyperion | None (Squarespace iCal export returns the page, not a calendar) | Calendar widget fed by **Eventbrite**; some shows on TicketSpice | Not used | None | Link card; Eventbrite possible |
+| Club Tee Gee (Peacock) | n/a | Peacock is an **Eventbrite** series; the weekly lineup is in its description | n/a | n/a | Weekly entry in `config/manual-shows.json`: Thursdays, doors 7:30 PM, show 8 PM, suggested $10 donation (checked on the Eventbrite page) |
+
+- No venue qualifies under options 1–3 without a key from the owner. Two sources would add shows automatically: **Eventbrite's API** (Lyric Hyperion and Peacock, plus the Peacock lineup; needs a free personal token from an Eventbrite account) and **Ticketmaster's** (Laugh Factory, possibly the Improv; needs a company email, see section 5). Ask the owner before adding either.
+- Option 4 (fetching venue pages) was not used anywhere. Ask the owner before trying it; Lyric Hyperion's `robots.txt` (Squarespace's default) blocks many AI crawlers by name.
+- `fetchers/comedy.py` makes no outside calls: it expands `config/manual-shows.json` (weekly or one-off shows, with optional `skip` dates) into the 14-day window, marks tracked comedians (exact names in the lineup, else in the title), and passes the venue link cards through. The page lists the shows, then the link cards.
+- `config/comedians.json` starts empty, as the plan says.
 
 **Step 3: fall back to a link.** For any venue with nothing usable, show a card with a link to its calendar. A partly automated section is acceptable.
 

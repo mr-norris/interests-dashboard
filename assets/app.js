@@ -390,6 +390,70 @@ function renderAlbums(file) {
   if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
+// ---------- Comedy ----------
+
+function renderComedy(file) {
+  const root = document.getElementById("comedy-body");
+  const meta = document.getElementById("comedy-meta");
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No comedy data yet."));
+    return;
+  }
+  // Shows already over (data can be a day old) drop off.
+  const now = Date.now() - 2 * 36e5;
+  const shows = (d.shows || []).filter((s) => new Date(s.start).getTime() > now);
+
+  const list = el("div");
+  list.append(el("h3", null, `Next ${d.window_days} days`));
+  if (shows.length) {
+    const ul = el("ul", "rel-list");
+    for (const s of shows) {
+      const li = el("li");
+      const start = new Date(s.start);
+      const when = el("span", "show-when", fmtDay.format(start));
+      when.append(el("span", "sub", fmtTime.format(start).replace(/ (PST|PDT)$/, "")));
+      const main = el("span", "rel-main");
+      const t = el("span", "rel-title");
+      t.append(safeLink(s.link, s.title));
+      main.append(t, el("span", "rel-artist", s.venue));
+      const bits = [];
+      if (s.doors) bits.push(`Doors ${fmtTime.format(new Date(s.doors)).replace(/ (PST|PDT)$/, "")}`);
+      if (s.price) bits.push(s.price);
+      if (s.performers && s.performers.length) bits.push(s.performers.join(", "));
+      if (bits.length) main.append(el("span", "rel-type", bits.join(" · ")));
+      if (s.tracked && s.tracked.length) {
+        main.append(el("span", "show-star", `★ ${s.tracked.join(", ")}${s.tracked_by === "title" ? " (in the title)" : ""}`));
+      }
+      li.append(when, main);
+      ul.append(li);
+    }
+    list.append(ul);
+  } else {
+    list.append(el("p", "note", "Nothing listed for the next two weeks yet."));
+  }
+
+  // Venues with no feed get a link card to their own calendar.
+  const cards = el("div");
+  cards.append(el("h3", null, "Venue calendars"));
+  const ul = el("ul", "venue-cards");
+  for (const v of d.venues || []) {
+    if (!v.calendar_url) continue;
+    const li = el("li");
+    const a = safeLink(v.calendar_url, null);
+    a.append(el("span", "vc-name", v.only_show ? `${v.only_show}` : v.name));
+    a.append(el("span", "vc-sub", v.only_show ? `${v.name} · ${v.neighborhood || ""}` : v.neighborhood || ""));
+    li.append(a);
+    ul.append(li);
+  }
+  cards.append(ul);
+
+  root.replaceChildren(list, cards);
+  const fail = failureNote(file);
+  if (fail) root.prepend(fail);
+  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
+}
+
 // ---------- Sports ----------
 
 function gameRow(g, opts = {}) {
@@ -502,5 +566,6 @@ loadData("weather").then(renderWeather).catch((e) => {
 });
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
+loadData("comedy").then(renderComedy).catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("albums").then(renderAlbums).catch((e) => showLoadError(document.getElementById("albums-body"), e));
 loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));
