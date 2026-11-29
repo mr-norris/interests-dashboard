@@ -182,6 +182,8 @@ def fetch() -> dict:
                     continue
                 if not (today <= date.fromisoformat(start_local[:10]) <= clast):
                     continue
+                if has_word(title, (v.get("eventbrite") or {}).get("exclude_title_words") or []):
+                    continue  # not comedy (a music open mic, a film night)
                 seen.add(ev.get("id"))
                 kept += 1
                 shows.append({
