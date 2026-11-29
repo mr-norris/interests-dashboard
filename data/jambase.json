@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-11-29T16:58:48+00:00",
- "last_attempt_at": "2026-11-29T16:58:48+00:00",
+ "fetched_at": "2026-11-29T19:57:59+00:00",
+ "last_attempt_at": "2026-11-29T19:57:59+00:00",
  "error": null,
  "data": {
   "events": [
@@ -214,36 +214,6 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17376340",
-    "type": "Concert",
-    "title": "Gary Wilson",
-    "start": "2026-11-30T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Gary Wilson",
-     "Good Dog Nigel"
-    ],
-    "performer_ids": [
-     "jambase:43925",
-     "jambase:4702670"
-    ],
-    "headliner_ids": [
-     "jambase:43925"
-    ],
-    "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
     "id": "jambase:17446257",
     "type": "Concert",
     "title": "Dave Harrington",
@@ -270,6 +240,38 @@
      "jambase:2002193"
     ],
     "link": "https://www.jambase.com/show/dave-harrington-club-tee-gee-20261130",
+    "why": "venue",
+    "tracked": [
+     "Dave Harrington"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17376340",
+    "type": "Concert",
+    "title": "Gary Wilson",
+    "start": "2026-11-30T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Gary Wilson",
+     "Good Dog Nigel"
+    ],
+    "performer_ids": [
+     "jambase:43925",
+     "jambase:4702670"
+    ],
+    "headliner_ids": [
+     "jambase:43925"
+    ],
+    "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -751,10 +753,14 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Sunday Cruise"
+     "Sunday Cruise",
+     "Dino Gala",
+     "Friend"
     ],
     "performer_ids": [
-     "jambase:8294246"
+     "jambase:8294246",
+     "jambase:9125703",
+     "jambase:3437969"
     ],
     "headliner_ids": [
      "jambase:8294246"
@@ -981,10 +987,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Angine de Poitrine"
+     "Angine de Poitrine",
+     "zouz"
     ],
     "performer_ids": [
-     "jambase:13819899"
+     "jambase:13819899",
+     "jambase:10031550"
     ],
     "headliner_ids": [
      "jambase:13819899"
@@ -1329,10 +1337,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Angine de Poitrine"
+     "Angine de Poitrine",
+     "zouz"
     ],
     "performer_ids": [
-     "jambase:13819899"
+     "jambase:13819899",
+     "jambase:10031550"
     ],
     "headliner_ids": [
      "jambase:13819899"
@@ -1445,10 +1455,14 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Fireworks"
+     "Fireworks",
+     "Stateside",
+     "Holy Blade"
     ],
     "performer_ids": [
-     "jambase:46089"
+     "jambase:46089",
+     "jambase:4109609",
+     "jambase:12676260"
     ],
     "headliner_ids": [
      "jambase:46089"
@@ -1767,10 +1781,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Elijah Fox"
+     "Elijah Fox",
+     "Dani Offline"
     ],
     "performer_ids": [
-     "jambase:8332012"
+     "jambase:8332012",
+     "jambase:9308845"
     ],
     "headliner_ids": [
      "jambase:8332012"
@@ -2055,10 +2071,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Gabriela Bee"
+     "Gabriela Bee",
+     "Luna Day"
     ],
     "performer_ids": [
-     "jambase:5398244"
+     "jambase:5398244",
+     "jambase:12823690"
     ],
     "headliner_ids": [
      "jambase:5398244"
@@ -2623,10 +2641,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "June McDoom"
+     "June McDoom",
+     "Eliana Glass"
     ],
     "performer_ids": [
-     "jambase:9128264"
+     "jambase:9128264",
+     "jambase:13286119"
     ],
     "headliner_ids": [
      "jambase:9128264"
@@ -3501,10 +3521,12 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "The Jayhawks"
+     "The Jayhawks",
+     "Mary Gauthier"
     ],
     "performer_ids": [
-     "jambase:42162"
+     "jambase:42162",
+     "jambase:44231"
     ],
     "headliner_ids": [
      "jambase:42162"
@@ -4011,6 +4033,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17441090",
+    "type": "Concert",
+    "title": "Gibby Haynes",
+    "start": "2027-03-02T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Glass House",
+    "venue_id": "jambase:62412",
+    "city": "Pomona",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Gibby Haynes"
+    ],
+    "performer_ids": [
+     "jambase:9597545"
+    ],
+    "headliner_ids": [
+     "jambase:9597545"
+    ],
+    "link": "https://www.jambase.com/show/gibby-haynes-the-glass-house-20270302",
+    "why": "artist",
+    "tracked": [
+     "Gibby Haynes"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17269590",
     "type": "Concert",
     "title": "Daniel Donato",
@@ -4072,14 +4124,14 @@
    }
   ],
   "quota": {
-   "used_before_run": 92,
-   "calls_this_run": 7,
+   "used_before_run": 109,
+   "calls_this_run": 11,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-11-29T16:58:56+00:00"
+   "checked_at": "2026-11-29T19:58:45+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"
@@ -4089,7 +4141,7 @@
    "Solarc Brewing"
   ],
   "dropped_cities": {
-   "San Francisco": 8,
+   "San Francisco": 10,
    "Felton": 1,
    "Del Mar": 1,
    "Solana Beach": 1,

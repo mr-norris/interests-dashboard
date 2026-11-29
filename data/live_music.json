@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T19:54:27+00:00",
- "last_attempt_at": "2026-11-29T19:54:27+00:00",
+ "fetched_at": "2026-11-29T19:58:45+00:00",
+ "last_attempt_at": "2026-11-29T19:58:45+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "jambase": {
-   "shows": 140,
-   "fetched_at": "2026-11-29T16:58:48+00:00",
+   "shows": 141,
+   "fetched_at": "2026-11-29T19:57:59+00:00",
    "error": null,
    "usage": {
-    "used": 99,
+    "used": 120,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -125,22 +125,6 @@
     "source": "jambase"
    },
    {
-    "title": "Gary Wilson",
-    "venue": "Zebulon",
-    "start": "2026-11-30T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Good Dog Nigel"
-    ],
-    "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
-    "recurring": false,
-    "tracked": [],
-    "status": null,
-    "source": "jambase"
-   },
-   {
     "title": "Dave Harrington",
     "venue": "Club Tee Gee",
     "start": "2026-11-30T20:00:00-08:00",
@@ -152,6 +136,24 @@
      "Billy Mohler"
     ],
     "link": "https://www.jambase.com/show/dave-harrington-club-tee-gee-20261130",
+    "recurring": false,
+    "tracked": [
+     "Dave Harrington"
+    ],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Gary Wilson",
+    "venue": "Zebulon",
+    "start": "2026-11-30T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Good Dog Nigel"
+    ],
+    "link": "https://www.jambase.com/show/gary-wilson-zebulon-20261130",
     "recurring": false,
     "tracked": [],
     "status": null,
@@ -400,7 +402,10 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Dino Gala",
+     "Friend"
+    ],
     "link": "https://www.jambase.com/show/sunday-cruise-the-echo-20261203",
     "recurring": false,
     "tracked": [],
@@ -517,7 +522,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "zouz"
+    ],
     "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261204",
     "recurring": false,
     "tracked": [],
@@ -697,7 +704,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "zouz"
+    ],
     "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261205",
     "recurring": false,
     "tracked": [],
@@ -756,7 +765,10 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Stateside",
+     "Holy Blade"
+    ],
     "link": "https://www.jambase.com/show/fireworks-echoplex-20261205",
     "recurring": false,
     "tracked": [],
@@ -923,7 +935,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Dani Offline"
+    ],
     "link": "https://www.jambase.com/show/elijah-fox-echoplex-20261206",
     "recurring": false,
     "tracked": [],
@@ -1071,7 +1085,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Luna Day"
+    ],
     "link": "https://www.jambase.com/show/gabriela-bee-the-echo-20261207",
     "recurring": false,
     "tracked": [],
@@ -1358,7 +1374,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Eliana Glass"
+    ],
     "link": "https://www.jambase.com/show/june-mcdoom-the-echo-20261210",
     "recurring": false,
     "tracked": [],
@@ -1811,7 +1829,9 @@
     "doors": null,
     "cover": null,
     "tz": null,
-    "performers": [],
+    "performers": [
+     "Mary Gauthier"
+    ],
     "link": "https://www.jambase.com/show/the-jayhawks-the-bellwether-20261212",
     "recurring": false,
     "tracked": [],
@@ -2087,6 +2107,22 @@
     "recurring": false,
     "tracked": [
      "Dwight Yoakam"
+    ],
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Gibby Haynes",
+    "venue": "The Glass House, Pomona",
+    "start": "2027-03-02T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.jambase.com/show/gibby-haynes-the-glass-house-20270302",
+    "recurring": false,
+    "tracked": [
+     "Gibby Haynes"
     ],
     "status": null,
     "source": "jambase"

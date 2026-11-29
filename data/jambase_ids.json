@@ -437,6 +437,24 @@
    "jambase_name": "Darkside",
    "status": "resolved by exact name",
    "checked": "2026-11-29"
+  },
+  "Gibby Haynes||": {
+   "name": "Gibby Haynes",
+   "mbid": "6a850f6f-7c58-4ca1-9762-e6c602424a37",
+   "mb_name": "Gibby Haynes",
+   "jambase": "jambase:9597545",
+   "jambase_name": "Gibby Haynes",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-29"
+  },
+  "Dave Harrington|Jaar|": {
+   "name": "Dave Harrington",
+   "mbid": "4fe8f273-df8c-4fea-b0a2-30022452730c",
+   "mb_name": "Dave Harrington",
+   "jambase": "jambase:2002193",
+   "jambase_name": "Dave Harrington",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-29"
   }
  },
  "venues": {
@@ -574,6 +592,20 @@
    "jambase_name": "Belasco Theater",
    "city": "Los Angeles",
    "status": "resolved by close name",
+   "checked": "2026-11-29"
+  },
+  "Footsie's": {
+   "jambase": "jambase:389561",
+   "jambase_name": "Footsies",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-11-29"
+  },
+  "The Baked Potato": {
+   "jambase": "jambase:357789",
+   "jambase_name": "The Baked Potato",
+   "city": "Studio City",
+   "status": "resolved",
    "checked": "2026-11-29"
   }
  }
