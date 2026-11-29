@@ -7,13 +7,13 @@ each site's robots.txt and terms (CLAUDE.md, section 4):
   - The Upstairs       theupstairsla.com (homepage list)     robots blocks only /wp-admin/; no terms found
   - Dynasty Typewriter calendar.dynastytypewriter.com        robots allows all; no terms found
   - The Elysian        calendar.elysiantheater.com           robots allows all on the calendar subdomain; no terms found
+  - The Comedy Store   thecomedystore.com/calendar/by-week/  no robots.txt (404); no terms found (added November 29, 2026)
 Laugh Factory, Lyric Hyperion, Nico's and Peacock come through the Eventbrite API instead
-(eventbrite_shows.py). The Comedy Store and The Ice House build their calendars with JavaScript, so they
-stay as calendar links.
+(eventbrite_shows.py). The Ice House builds its calendar with JavaScript, so it stays as a calendar link.
 
 Each club is read separately. A club whose page fails or no longer parses keeps its last good shows, and its
-error is recorded, so one redesign never blanks the list. One request per club per run, with the dashboard's
-generic User-Agent. Only show name, date, time, room, lineup and link are kept.
+error is recorded, so one redesign never blanks the list. One request per club per run (two or three for The Comedy Store, one per
+week), with the dashboard's generic User-Agent. Only show name, date, time, room, lineup and link are kept.
 
 Run daily. Writes data/comedy_shows.json.
 """
@@ -134,7 +134,35 @@ def elysian(today: date) -> list[dict]:
     return out
 
 
-READERS = {"Hollywood Improv": improv, "The Upstairs Comedy Club": upstairs, "Dynasty Typewriter": dynasty, "The Elysian": elysian}
+def comedy_store(today: date) -> list[dict]:
+    """The Comedy Store's week pages (/calendar/by-week/<Monday>, Monday to Sunday) are plain HTML with every
+    show, room and lineup; only its main /calendar page loads later days with JavaScript. Reads each week
+    the window touches (two or three pages)."""
+    base = "https://thecomedystore.com"
+    window = int(load_config("comedy-venues.json").get("window_days", 14))
+    monday = today - timedelta(days=today.weekday())
+    out, seen = [], set()
+    while monday <= today + timedelta(days=window):
+        s = get(f"{base}/calendar/by-week/{monday.isoformat()}")
+        for item in s.split('class="bg-black bg-opacity-75')[1:]:
+            a = re.search(r'class="font-cooper display-6 show-title">\s*<a href="(/calendar/show/[^"]+)">(.*?)</a>', item, re.S)
+            # The phone layout's line: "Mon | Nov 30 … 7:30 PM", then the room after its two-letter badge.
+            when = re.search(r"([A-Za-z]{3}) \| ([A-Za-z]{3}) (\d{1,2})\s*<i[^>]*fa-clock[^>]*></i>&nbsp;([^<]+)</div>", item)
+            if not (a and when) or a.group(1) in seen:
+                continue
+            seen.add(a.group(1))
+            room = re.search(r'slidevenue"><span[^>]*>[^<]*</span>([^<]+)</h3>', item)
+            lineup = re.search(r'class="lineup-head[^"]*">(.*?)</h4>', item, re.S)
+            performers = [clean(p) for p in re.findall(r'<a href="[^"]*/comedians/[^"]*"[^>]*>(.*?)</a>', lineup.group(1))] if lineup else []
+            d = month_day(when.group(2), int(when.group(3)), today)
+            out.append({"title": clean(a.group(2)), "start": at(d, clock(when.group(4))),
+                        "room": clean(room.group(1)) if room else None, "performers": performers[:8],
+                        "link": base + a.group(1)})
+        monday += timedelta(days=7)
+    return out
+
+
+READERS = {"The Comedy Store": comedy_store, "Hollywood Improv": improv, "The Upstairs Comedy Club": upstairs, "Dynasty Typewriter": dynasty, "The Elysian": elysian}
 
 
 def fetch() -> dict:

@@ -1,11 +1,24 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-11-29T22:42:57+00:00",
- "last_attempt_at": "2026-11-29T22:42:57+00:00",
+ "fetched_at": "2026-11-29T23:33:12+00:00",
+ "last_attempt_at": "2026-11-29T23:33:12+00:00",
  "error": null,
  "data": {
   "window_days": 14,
   "shows": [
+   {
+    "title": "Sunday Potluck Hosted by Miranda Meadows",
+    "start": "2026-11-29T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Miranda Meadows"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3765/2026-11-29t180000-0800-sunday-potluck-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
    {
     "title": "Never Ending Comedy with Devyn Perry and Avry Ross",
     "start": "2026-11-29T19:00:00-08:00",
@@ -68,6 +81,22 @@
     "source": "venue page"
    },
    {
+    "title": "Sunday Headliners",
+    "start": "2026-11-29T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Dean Delray",
+     "Nicole Aimee Schreiber",
+     "Saul Trujillo",
+     "Torio Van Grol"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3794/2026-11-29t200000-0800-sunday-headliners",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "CLOWN BROTHEL!",
     "start": "2026-11-29T20:30:00-08:00",
     "room": "The Vault",
@@ -75,6 +104,32 @@
     "link": "https://calendar.elysiantheater.com/shows/clown-brothel-november-29-2026-754132",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck Hosted by Ramsey Badawi",
+    "start": "2026-11-30T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Ramsey Badawi"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3282/2026-11-30t180000-0800-monday-potluck-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2026-11-30T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Ramsey Badawi"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3347/2026-11-30t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -109,6 +164,22 @@
     "source": "venue page"
    },
    {
+    "title": "Ryan Sickler & Friends",
+    "start": "2026-11-30T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Ryan Sickler",
+     "Shapel Lacey",
+     "Pete Holmes",
+     "George Perez"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4537/2026-11-30t200000-0800-ryan-sickler-friends",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "John Campanelli & Special Guests",
     "start": "2026-11-30T19:30:00-08:00",
     "room": "The Lab",
@@ -137,6 +208,23 @@
     "source": "venue page"
    },
    {
+    "title": "The Comedy Store Presents...",
+    "start": "2026-11-30T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Iliza Shlesinger",
+     "David Spade",
+     "Whitney Cummings",
+     "Patton Oswalt",
+     "Pete Holmes"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4607/2026-11-30t200000-0800-the-comedy-store-presents",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Superbloom Comedy",
     "start": "2026-11-30T20:30:00-08:00",
     "room": "The Vault",
@@ -144,6 +232,32 @@
     "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-november-30-2026-752947",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2026-11-30T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3273/2026-11-30t223000-0800-the-ding-dong-show-with-don-barris",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Pop-Ins Continued! Hosted by Frazer Smith",
+    "start": "2026-11-30T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3330/2026-11-30t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -195,6 +309,21 @@
     "source": "venue page"
    },
    {
+    "title": "Send News",
+    "start": "2026-12-01T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Shapel Lacey",
+     "Luke Binkow",
+     "Felicia Folkes"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4590/2026-12-01t200000-0800-send-news",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "New Joke Night",
     "start": "2026-12-01T19:30:00-08:00",
     "room": "The Lab",
@@ -239,6 +368,20 @@
     "source": "venue page"
    },
    {
+    "title": "Adam Ray Presents: Santa's Last Ride",
+    "start": "2026-12-01T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Adam Ray",
+     "Bill Burr"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4570/2026-12-01t200000-0800-adam-rays-holiday-bonanza",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
     "start": "2026-12-01T20:00:00-08:00",
     "room": "Skunk Room",
@@ -250,6 +393,23 @@
     "source": "venue page"
    },
    {
+    "title": "The Regulars",
+    "start": "2026-12-01T20:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Al Madrigal",
+     "Drew Lynch",
+     "Andrea Jin",
+     "Jeff Dye",
+     "Iliza Shlesinger"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3213/2026-12-01t210000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "GREEN",
     "start": "2026-12-01T20:30:00-08:00",
     "room": "The Vault",
@@ -257,6 +417,19 @@
     "link": "https://calendar.elysiantheater.com/shows/green-december-01-2026-752952",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Roast Battle",
+    "start": "2026-12-01T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Brian Moses"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3986/2026-12-01t223000-0800-roast-battle",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -291,6 +464,17 @@
     "source": "venue page"
    },
    {
+    "title": "Late Night at The Store",
+    "start": "2026-12-01T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3657/2026-12-01t233000-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "TASKMISTRESS w/ Tony Rodriguez, Dylan McKeever, Meatball, and April Carrión!",
     "start": "2026-12-02T19:00:00-08:00",
     "room": null,
@@ -302,6 +486,19 @@
     "source": "venue page"
    },
    {
+    "title": "Andy Haynes",
+    "start": "2026-12-02T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Andy Haynes"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4436/2026-12-02t200000-0800-andy-haynes",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Katie Folger's Getting in Bed with the Pizza Man",
     "start": "2026-12-02T19:30:00-08:00",
     "room": "Main Stage",
@@ -309,6 +506,19 @@
     "link": "https://calendar.elysiantheater.com/shows/katie-folger-s-getting-in-bed-with-the-pizza-man-december-02-2026-788499",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Fiona Cauley",
+    "start": "2026-12-02T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Fiona Cauley"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4484/2026-12-02t200000-0800-fiona-cauley",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -337,6 +547,32 @@
     "source": "venue page"
    },
    {
+    "title": "Headliners of the OR",
+    "start": "2026-12-02T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Fahim Anwar",
+     "Frankie Quiñones",
+     "Greg Fitzsimmons"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3399/2026-12-02t210000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2026-12-02T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4054/2026-12-02t220000-0800-set-of-the-night",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Kevin Directed by John",
     "start": "2026-12-02T21:30:00-08:00",
     "room": "Main Stage",
@@ -344,6 +580,17 @@
     "link": "https://calendar.elysiantheater.com/shows/kevin-directed-by-john-december-02-2026-796422",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-02T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3880/2026-12-02t233000-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -370,6 +617,19 @@
     "source": "venue page"
    },
    {
+    "title": "Faith Ladzinski",
+    "start": "2026-12-03T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Faith Ladzinski"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4298/2026-12-03t200000-0800-faith-ladzinski",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Spike Einbinder & Friends",
     "start": "2026-12-03T19:30:00-08:00",
     "room": "Main Stage",
@@ -377,6 +637,23 @@
     "link": "https://calendar.elysiantheater.com/shows/spike-einbinder-friends-december-03-2026-779360",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Store Presents...",
+    "start": "2026-12-03T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Jay Leno",
+     "Andrew Santino",
+     "Iliza Shlesinger",
+     "David Spade",
+     "Sheng Wang"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4831/2026-12-03t200000-0800-the-comedy-store-presents",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -399,6 +676,32 @@
     "link": "https://calendar.elysiantheater.com/shows/inside-voices-a-silent-wip-with-chad-and-ithamar-december-03-2026-752954",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Originals",
+    "start": "2026-12-03T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Chris Spencer",
+     "Jay Larson",
+     "Jessie “Jetski” Johnson"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3860/2026-12-03t210000-0800-the-originals",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Crack'Em Up Thursdays",
+    "start": "2026-12-03T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3628/2026-12-03t220000-0800-crackem-up-thursdays",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -430,6 +733,30 @@
     "link": "https://calendar.elysiantheater.com/shows/denouement-an-improvised-holiday-murder-mystery-in-person-december-03-2026-754853",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-03T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4005/2026-12-03t233000-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Material Show",
+    "start": "2026-12-04T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Dan Levy"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4534/2026-12-04t190000-0800-new-material-show-with-dan-levy",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -500,6 +827,21 @@
     "source": "venue page"
    },
    {
+    "title": "Best of the Store XL",
+    "start": "2026-12-04T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Melissa Villaseñor",
+     "Orny Adams",
+     "Fahim Anwar"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3444/2026-12-04t193000-0800-best-of-the-store-xl",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Upstairs Comedy Showcase",
     "start": "2026-12-04T20:00:00-08:00",
     "room": null,
@@ -529,6 +871,30 @@
     "link": "https://calendar.elysiantheater.com/shows/robot-karaoke-sing-against-the-machine-december-04-2026-752956",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2026-12-04T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3594/2026-12-04t213000-0800-headliners-of-the-or-late-night",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Joker Brand Presents Funkin Funny Fridays",
+    "start": "2026-12-04T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "George Perez"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3819/2026-12-04t220000-0800-joker-brand-presents-funkin-funny-fridays",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -566,6 +932,17 @@
     "source": "venue page"
    },
    {
+    "title": "Late Night at The Store",
+    "start": "2026-12-04T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4085/2026-12-04t235900-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Grace Bahler Experience",
     "start": "2026-12-05T18:30:00-08:00",
     "room": "The Vault",
@@ -573,6 +950,17 @@
     "link": "https://calendar.elysiantheater.com/shows/the-grace-bahler-experience-december-05-2026-755047",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store",
+    "start": "2026-12-05T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3473/2026-12-05t190000-0800-best-of-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -599,6 +987,28 @@
     "source": "venue page"
    },
    {
+    "title": "Macey Isaacs Looks Alive Tour",
+    "start": "2026-12-05T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4137/2026-12-05t193000-0800-macey-isaacs-looks-alive-tour",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2026-12-05T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3529/2026-12-05t190000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Puppet Sundae: An Experimental Puppet Slam",
     "start": "2026-12-05T20:00:00-08:00",
     "room": "Skunk Room",
@@ -617,6 +1027,17 @@
     "link": "https://calendar.elysiantheater.com/shows/duo-duel-december-05-2026-752957",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Live from the Belly Room",
+    "start": "2026-12-05T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3734/2026-12-05t213000-0800-live-from-the-belly-room-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -645,6 +1066,31 @@
     "source": "venue page"
    },
    {
+    "title": "The Late Show",
+    "start": "2026-12-05T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Finesse Mitchell",
+     "Laura Peek"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3501/2026-12-05t223000-0800-late-night-in-the-main-room",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2026-12-05T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3558/2026-12-05t213000-0800-headliners-of-the-or-late-night",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Five After 5",
     "start": "2026-12-05T22:30:00-08:00",
     "room": "The Vault",
@@ -652,6 +1098,17 @@
     "link": "https://calendar.elysiantheater.com/shows/five-after-5-december-05-2026-798907",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-05T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4647/2026-12-05t235900-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -744,6 +1201,17 @@
     "source": "venue page"
    },
    {
+    "title": "Monday Potluck",
+    "start": "2026-12-07T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3281/2026-12-07t180000-0800-monday-potluck-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "AGITATOR - A WIP ENSEMBLE SHOW",
     "start": "2026-12-07T18:30:00-08:00",
     "room": "The Vault",
@@ -751,6 +1219,17 @@
     "link": "https://calendar.elysiantheater.com/shows/agitator-a-wip-ensemble-show-december-07-2026-806055",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2026-12-07T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3348/2026-12-07t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -777,6 +1256,30 @@
     "source": "venue page"
    },
    {
+    "title": "Ester Steinberg",
+    "start": "2026-12-07T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4614/2026-12-07t193000-0800-ester-steinberg",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Dave Attell",
+    "start": "2026-12-07T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Dave Attell"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4637/2026-12-07t200000-0800-dave-attell",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Eagle Rock Clowns & MO",
     "start": "2026-12-07T20:00:00-08:00",
     "room": "Skunk Room",
@@ -795,6 +1298,32 @@
     "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-december-07-2026-752965",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Pop-Ins Continued! Hosted by Frazer Smith",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3331/2026-12-07t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3274/2026-12-07t223000-0800-the-ding-dong-show-with-don-barris",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -832,6 +1361,17 @@
     "source": "venue page"
    },
    {
+    "title": "A Guidoverse Comedy Show: Guido Gagootz Presents People He Knows",
+    "start": "2026-12-08T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4836/2026-12-08t193000-0800-a-guidoverse-comedy-show-guido-gagootz-presents-people-he-knows",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Just Pull Up",
     "start": "2026-12-08T19:30:00-08:00",
     "room": "The Lab",
@@ -860,6 +1400,19 @@
     "source": "venue page"
    },
    {
+    "title": "Dave Attell",
+    "start": "2026-12-08T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Dave Attell"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4152/2026-12-08t200000-0800-dave-attell",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
     "start": "2026-12-08T20:00:00-08:00",
     "room": "Skunk Room",
@@ -871,6 +1424,17 @@
     "source": "venue page"
    },
    {
+    "title": "The Regulars",
+    "start": "2026-12-08T20:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3214/2026-12-08t210000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Tasting Menu Comedy",
     "start": "2026-12-08T20:30:00-08:00",
     "room": "The Vault",
@@ -878,6 +1442,19 @@
     "link": "https://calendar.elysiantheater.com/shows/tasting-menu-comedy-december-08-2026-752967",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Roast Battle",
+    "start": "2026-12-08T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Brian Moses"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3987/2026-12-08t223000-0800-roast-battle",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -908,6 +1485,17 @@
     "source": "venue page"
    },
    {
+    "title": "Late Night at The Store",
+    "start": "2026-12-08T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3658/2026-12-08t233000-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Steady Holiday",
     "start": "2026-12-09T19:00:00-08:00",
     "room": null,
@@ -915,6 +1503,34 @@
     "link": "https://calendar.dynastytypewriter.com/shows/steady-holiday-09-dec",
     "venue": "Dynasty Typewriter",
     "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ray Lau",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Ray Lau"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/2732/2026-12-09t200000-0800-ray-lau",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Rachel Scanlon & Friends",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Rachel Scanlon",
+     "Leslie Liao",
+     "Hunter Hill"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4694/2026-12-09t193000-0800-rachel-scanlon-friends",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -983,6 +1599,28 @@
     "source": "venue page"
    },
    {
+    "title": "Headliners of the OR",
+    "start": "2026-12-09T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3400/2026-12-09t210000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2026-12-09T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4055/2026-12-09t220000-0800-set-of-the-night",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "UNDERGROUND MONK SHOW",
     "start": "2026-12-09T21:30:00-08:00",
     "room": "Main Stage",
@@ -990,6 +1628,30 @@
     "link": "https://calendar.elysiantheater.com/shows/underground-monk-show-december-09-2026-795253",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ray Lau",
+    "start": "2026-12-09T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Ray Lau"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4026/2026-12-09t223000-0800-ray-lau",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-09T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3881/2026-12-09t233000-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1016,6 +1678,19 @@
     "source": "venue page"
    },
    {
+    "title": "Yamaneika Saunders",
+    "start": "2026-12-10T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Yamaneika Saunders"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4398/2026-12-10t200000-0800-yamaneika-saunders",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Scannell / Booster",
     "start": "2026-12-10T19:30:00-08:00",
     "room": "Main Stage",
@@ -1023,6 +1698,17 @@
     "link": "https://calendar.elysiantheater.com/shows/scannell-booster-december-10-2026-754784",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Joe Dombrowski",
+    "start": "2026-12-10T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4151/2026-12-10t200000-0800-joe-dombrowski",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1038,6 +1724,28 @@
     "source": "venue page"
    },
    {
+    "title": "The Originals",
+    "start": "2026-12-10T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3861/2026-12-10t210000-0800-the-originals",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Angie Stroud & Freaks",
+    "start": "2026-12-10T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4817/2026-12-10t213000-0800-angie-stroud-freaks",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "UNDERGROUND MONK SHOW",
     "start": "2026-12-10T21:30:00-08:00",
     "room": "Main Stage",
@@ -1049,6 +1757,28 @@
     "source": "venue page"
    },
    {
+    "title": "Late Night at The Store",
+    "start": "2026-12-10T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4006/2026-12-10t233000-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2026-12-11T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4847/2026-12-11t190000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Ope! Hello! Show",
     "start": "2026-12-11T19:00:00-08:00",
     "room": "Skunk Room",
@@ -1056,6 +1786,17 @@
     "link": "https://calendar.elysiantheater.com/shows/the-ope-hello-show-december-11-2026-755323",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Nate Meeker",
+    "start": "2026-12-11T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4493/2026-12-11t200000-0800-nate-meeker",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1082,6 +1823,17 @@
     "source": "venue page"
    },
    {
+    "title": "Best of the Store XL",
+    "start": "2026-12-11T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3445/2026-12-11t193000-0800-best-of-the-store-xl",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "“Story Time\"",
     "start": "2026-12-11T20:30:00-08:00",
     "room": "The Vault",
@@ -1104,6 +1856,48 @@
     "source": "venue page"
    },
    {
+    "title": "Sets from the Belly",
+    "start": "2026-12-11T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4125/2026-12-11t220000-0800-sets-from-the-belly",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2026-12-11T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3595/2026-12-11t213000-0800-headliners-of-the-or-late-night",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Comedy Grind",
+    "start": "2026-12-11T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Quincy Weekley",
+     "Mark Gonzales",
+     "Jim Gallagher",
+     "Elyssa Phillips",
+     "Nishy Acsell",
+     "Mike Muratore",
+     "Willie Krisztal",
+     "Amanda Cohen"
+    ],
+    "link": "https://improv.com/hollywood/event/comedy+grind+ft.+quincy+weekley%2c+mark+gonzales%2c+jim+gallagher%2c+elyssa+phillips%2c+nishy+acsell%2c+mike+muratore%2c+willie+krisztal%2c+amanda+cohen%2c+remy+kessineer%2c+rob+darocha+and+more+tba/14279184/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "DRUNK THEATRE",
     "start": "2026-12-11T22:30:00-08:00",
     "room": null,
@@ -1122,6 +1916,17 @@
     "link": "https://calendar.elysiantheater.com/shows/tape-guy-returns-december-11-2026-752971",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-11T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4086/2026-12-11t235900-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1176,6 +1981,41 @@
     "source": "venue page"
    },
    {
+    "title": "Best of the Store",
+    "start": "2026-12-12T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3474/2026-12-12t190000-0800-best-of-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Steve Furey & Cronies",
+    "start": "2026-12-12T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Stephen Furey"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4376/2026-12-12t193000-0800-comedy-confidential-with-stephen-furey",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2026-12-12T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3530/2026-12-12t190000-0800-headliners-of-the-or",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Broadway Barbara’s Holiday Spectactular",
     "start": "2026-12-12T20:00:00-08:00",
     "room": null,
@@ -1209,6 +2049,17 @@
     "source": "venue page"
    },
    {
+    "title": "Live from the Belly Room",
+    "start": "2026-12-12T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3735/2026-12-12t213000-0800-live-from-the-belly-room-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Ethan Edenburg: An Hour of Musical Comedy",
     "start": "2026-12-12T21:30:00-08:00",
     "room": "Main Stage",
@@ -1233,6 +2084,28 @@
     "source": "venue page"
    },
    {
+    "title": "The Late Show",
+    "start": "2026-12-12T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3502/2026-12-12t223000-0800-late-night-in-the-main-room",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2026-12-12T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3559/2026-12-12t213000-0800-headliners-of-the-or-late-night",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Dan Ramos Presents:",
     "start": "2026-12-12T22:30:00-08:00",
     "room": "The Vault",
@@ -1240,6 +2113,17 @@
     "link": "https://calendar.elysiantheater.com/shows/dan-ramos-presents-december-12-2026-752975",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-12T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4648/2026-12-12t235900-0800-late-night-at-the-store",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1277,6 +2161,17 @@
     "source": "venue page"
    },
    {
+    "title": "Sunday Potluck",
+    "start": "2026-12-13T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3767/2026-12-13t180000-0800-sunday-potluck-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Reuben Solo tapes a set for JFL the day before submissions are due.",
     "start": "2026-12-13T18:30:00-08:00",
     "room": "The Vault",
@@ -1299,6 +2194,17 @@
     "source": "venue page"
    },
    {
+    "title": "Jack Whitehall",
+    "start": "2026-12-13T19:30:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4654/2026-12-13t193000-0800-jack-whitehall",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Class Show: Sketchy Times",
     "start": "2026-12-13T19:30:00-08:00",
     "room": "Skunk Room",
@@ -1317,6 +2223,17 @@
     "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-december-13-2026-752976",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Headliners",
+    "start": "2026-12-13T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3796/2026-12-13t200000-0800-sunday-headliners",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1364,31 +2281,38 @@
    }
   ],
   "clubs": {
+   "The Comedy Store": {
+    "ok": true,
+    "checked": "2026-11-29T23:33:17+00:00",
+    "last_ok": "2026-11-29T23:33:17+00:00",
+    "shows": 73,
+    "error": null
+   },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-11-29T22:42:57+00:00",
-    "last_ok": "2026-11-29T22:42:57+00:00",
-    "shows": 25,
+    "checked": "2026-11-29T23:33:18+00:00",
+    "last_ok": "2026-11-29T23:33:18+00:00",
+    "shows": 26,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-11-29T22:42:57+00:00",
-    "last_ok": "2026-11-29T22:42:57+00:00",
+    "checked": "2026-11-29T23:33:19+00:00",
+    "last_ok": "2026-11-29T23:33:19+00:00",
     "shows": 3,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-11-29T22:42:57+00:00",
-    "last_ok": "2026-11-29T22:42:57+00:00",
+    "checked": "2026-11-29T23:33:19+00:00",
+    "last_ok": "2026-11-29T23:33:19+00:00",
     "shows": 21,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-11-29T22:42:58+00:00",
-    "last_ok": "2026-11-29T22:42:58+00:00",
+    "checked": "2026-11-29T23:33:20+00:00",
+    "last_ok": "2026-11-29T23:33:20+00:00",
     "shows": 64,
     "error": null
    }

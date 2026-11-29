@@ -1,5 +1,5 @@
 {
-  "_help": "Comedy venues for section 4. The page shows a link card to each venue's own calendar, in this order (owner's choice, November 28, 2026: links only, no show list, no tracked comedians). Add a venue with 'name', 'neighborhood' and 'calendar_url' (https only); 'address' and 'note' are optional. 'audit' records what was checked on 2026-11-28 in case shows are ever pulled in automatically. Comedy list (owner, November 29, 2026): Hollywood Improv, The Upstairs, Dynasty Typewriter and The Elysian are read from their own calendar pages by fetchers/comedy_shows.py (approved club by club after a robots.txt and terms check); venues with an 'eventbrite' block (organizer IDs) come through the Eventbrite API in fetchers/eventbrite_shows.py. 'window_days' is how far ahead the list looks. An 'eventbrite' block can have 'exclude_title_words' to leave out shows that aren't comedy (Lyric Hyperion's music open mic and film night).",
+  "_help": "Comedy venues for section 4. The page shows a link card to each venue's own calendar, in this order (owner's choice, November 28, 2026: links only, no show list, no tracked comedians). Add a venue with 'name', 'neighborhood' and 'calendar_url' (https only); 'address' and 'note' are optional. 'audit' records what was checked on 2026-11-28 in case shows are ever pulled in automatically. Comedy list (owner, November 29, 2026): The Comedy Store, Hollywood Improv, The Upstairs, Dynasty Typewriter and The Elysian are read from their own calendar pages by fetchers/comedy_shows.py (approved club by club after a robots.txt and terms check); venues with an 'eventbrite' block (organizer IDs) come through the Eventbrite API in fetchers/eventbrite_shows.py. 'window_days' is how far ahead the list looks. An 'eventbrite' block can have 'exclude_title_words' to leave out shows that aren't comedy (Lyric Hyperion's music open mic and film night).",
   "venues": [
     {
       "name": "The Comedy Store",
@@ -11,7 +11,7 @@
         "ticketing_api": "Tickets through Leap Events (formerly ShowClix); no public API found",
         "ticketmaster": "not used",
         "page_event_data": "none; calendar is in the page HTML, loaded from an internal endpoint",
-        "result": "link card"
+        "result": "read by fetchers/comedy_shows.py from its week pages (/calendar/by-week/<Monday>), plain HTML with every show (November 29, 2026)"
       }
     },
     {
