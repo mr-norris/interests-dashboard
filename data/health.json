@@ -1,0 +1,143 @@
+{
+ "source": "health",
+ "fetched_at": "2026-11-29T22:43:07+00:00",
+ "last_attempt_at": "2026-11-29T22:43:07+00:00",
+ "error": null,
+ "data": {
+  "checks": [
+   {
+    "key": "file:weather",
+    "label": "Weather",
+    "status": "ok",
+    "detail": "updated 0.3 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:sports",
+    "label": "Sports",
+    "status": "ok",
+    "detail": "updated 0.3 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:word_of_day",
+    "label": "Word of the day",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:restaurants",
+    "label": "New restaurants (Eater LA)",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:date_night",
+    "label": "Date night",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:art",
+    "label": "Art",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:comedy",
+    "label": "Comedy venue list",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:comedy_shows",
+    "label": "Comedy calendars",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:venue_pages",
+    "label": "Venue calendars",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:jambase",
+    "label": "JamBase",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:live_music",
+    "label": "Live music",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "file:eventbrite_shows",
+    "label": "Eventbrite",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   }
+  ],
+  "problems": 0,
+  "alerting": 0,
+  "history": {
+   "comedy:Hollywood Improv": [
+    25
+   ],
+   "comedy:The Upstairs Comedy Club": [
+    3
+   ],
+   "comedy:Dynasty Typewriter": [
+    21
+   ],
+   "comedy:The Elysian": [
+    64
+   ],
+   "venue:Permanent Records Roadhouse": [
+    32
+   ],
+   "jambase:events": [
+    158
+   ],
+   "eventbrite:Lyric Hyperion": [
+    39
+   ],
+   "eventbrite:Laugh Factory": [
+    30
+   ],
+   "eventbrite:Nico's": [
+    28
+   ],
+   "eventbrite:Club Tee Gee": [
+    2
+   ],
+   "eventbrite:Ukrainian Culture Center, Los Angeles": [
+    1
+   ]
+  }
+ }
+}
