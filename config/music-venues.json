@@ -116,7 +116,7 @@
       "calendar_url": "https://www.theregenttheater.com/",
       "ticketing": "Spaceland Presents; redirects to its events page",
       "added": "2026-11-28 by the owner",
-      "jambase_search": "The Regent"
+      "jambase_search": "Regent"
     },
     {
       "name": "El Rey Theatre",
@@ -130,7 +130,8 @@
       "name": "The Belasco",
       "neighborhood": "Downtown LA",
       "calendar_url": "https://www.thebelasco.com/",
-      "added": "2026-11-28 by the owner"
+      "added": "2026-11-28 by the owner",
+      "jambase_search": "Belasco"
     },
     {
       "name": "Permanent Records Roadhouse",

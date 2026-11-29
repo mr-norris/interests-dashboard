@@ -36,7 +36,7 @@
     { "name": "Juicy J", "hint": "rapper", "note": "The rapper." },
     { "name": "Three 6 Mafia" },
     { "name": "Project Pat" },
-    { "name": "El-P", "note": "Usually performs as Run the Jewels." },
+    { "name": "El-P", "jambase_id": "jambase:224994", "note": "Usually performs as Run the Jewels." },
     { "name": "Run the Jewels" },
     { "name": "Blake Mills", "note": "Include shows billed under his name." },
     { "name": "Duane Betts", "also": ["Duane Betts & Palmetto Motel"] },

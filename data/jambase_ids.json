@@ -556,22 +556,10 @@
    "status": "resolved",
    "checked": "2026-11-29"
   },
-  "The Regent Theater": {
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29",
-   "candidates": []
-  },
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
    "checked": "2026-11-29"
-  },
-  "The Belasco": {
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-11-29",
-   "candidates": []
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",

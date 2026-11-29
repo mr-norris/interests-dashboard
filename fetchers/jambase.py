@@ -216,7 +216,18 @@ def resolve_venues(client: Client, venues: list[dict], ids: dict, today: date, c
         search_name = v.get("jambase_search") or v["name"]
         resp = client.get("venues", {"venueName": search_name, "geoStateIso": cfg["state"], "perPage": 25}) or {}
         wanted = {venue_key(v["name"]), venue_key(search_name)}
-        found = [x for x in resp.get("venues", []) if venue_key(x.get("name", "")) in wanted]
+        results = resp.get("venues", [])
+        found = [x for x in results if venue_key(x.get("name", "")) in wanted]
+        close = False
+        if not found:
+            # Spelling differs ("Theatre"/"Theater", an added word): accept one LA County venue whose name starts
+            # with the search name, and say so in the output.
+            key = venue_key(search_name)
+            found = [x for x in results if venue_key(x.get("name", "")).startswith(key)
+                     and norm((x.get("address") or {}).get("addressLocality", "")) in la_names]
+            close = len(found) == 1
+            if close:
+                notes.append(f"{v['name']}: matched JamBase's \"{found[0].get('name')}\" ({(found[0].get('address') or {}).get('streetAddress')}); set 'jambase_id' if that's wrong")
         if len(found) > 1:
             found = [x for x in found if norm((x.get("address") or {}).get("addressLocality", "")) in la_names] or found
         if len(found) > 1 and v.get("address"):
@@ -224,12 +235,14 @@ def resolve_venues(client: Client, venues: list[dict], ids: dict, today: date, c
             found = [x for x in found if str((x.get("address") or {}).get("streetAddress", "")).startswith(number)] or found
         if len(found) == 1:
             ids["venues"][v["name"]] = {"jambase": found[0]["identifier"], "jambase_name": found[0].get("name"),
-                                        "city": (found[0].get("address") or {}).get("addressLocality"), "status": "resolved", "checked": today.isoformat()}
+                                        "city": (found[0].get("address") or {}).get("addressLocality"),
+                                        "status": "resolved by close name" if close else "resolved", "checked": today.isoformat()}
         else:
             status = "ambiguous" if found else "not on JamBase"
             ids["venues"][v["name"]] = {"jambase": None, "status": status, "checked": today.isoformat(),
                                         "candidates": [f"{x.get('name')} ({(x.get('address') or {}).get('streetAddress')}, {(x.get('address') or {}).get('addressLocality')}) {x.get('identifier')}" for x in found[:5]]}
-            notes.append(f"{v['name']}: {status}" + (" on JamBase; add 'jambase_id' to config/music-venues.json" if found else ""))
+            seen = "; JamBase's closest names: " + ", ".join(f"{x.get('name')} ({(x.get('address') or {}).get('addressLocality')}) {x.get('identifier')}" for x in results[:5]) if results and not found else ""
+            notes.append(f"{v['name']}: {status}" + (" on JamBase; add 'jambase_id' to config/music-venues.json" if found else "") + seen)
         save_ids(ids)
 
 
