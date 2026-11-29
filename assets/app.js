@@ -441,8 +441,10 @@ function renderRestaurants(file) {
     return;
   }
   const stories = d.stories || [];
-  const east = stories.filter((s) => s.eastside && s.eastside.length);
-  const other = stories.filter((s) => !(s.eastside && s.eastside.length));
+  const isEast = (s) => s.eastside && s.eastside.length;
+  const east = stories.filter(isEast);
+  const other = stories.filter((s) => !isEast(s) && s.kind !== "Guide");
+  const guides = stories.filter((s) => !isEast(s) && s.kind === "Guide");
 
   const eastBlock = el("div");
   eastBlock.append(el("h3", null, "Eastside"));
@@ -455,11 +457,12 @@ function renderRestaurants(file) {
   }
   root.replaceChildren(eastBlock);
 
-  if (other.length) {
+  for (const [label, list] of [["Other LA openings", other], ["Guides & roundups", guides]]) {
+    if (!list.length) continue;
     const det = el("details", "schedule");
-    det.append(el("summary", null, `Other LA openings (${other.length})`));
+    det.append(el("summary", null, `${label} (${list.length})`));
     const ul = el("ul", "rel-list");
-    ul.append(...storyRows(other));
+    ul.append(...storyRows(list));
     det.append(ul);
     root.append(det);
   }

@@ -4,6 +4,7 @@ Source: Eater LA's Atom feed (https://la.eater.com/rss/index.xml), no key.
   - Openings are stories tagged with a category in config/restaurants.json ("LA Restaurant Openings").
     The running roundup ("All the New Restaurant Openings to Know…") is linked under the section, not listed.
   - Reviews ("Dining Reports") are kept only when they're in the Eastside.
+  - Guides and roundups ("Dining Out in LA": weekend guides, best-of lists) are kept as guides.
   - Eastside matching uses the headline and the story's web address only, which nearly always name the
     neighborhood. The article text often mentions other places in passing, so it isn't used.
   - The feed holds only the 10 newest stories (about four days), so this runs daily and keeps its own
@@ -80,6 +81,7 @@ def fetch() -> dict:
     keep_days = int(cfg.get("keep_days", 60))
     openings = set(cfg["opening_categories"])
     reviews = set(cfg.get("review_categories") or [])
+    guides = set(cfg.get("guide_categories") or [])
     roundup = cfg["roundup_url"].rstrip("/")
 
     # Previous stories, so the list keeps growing past the feed's 10 newest.
@@ -99,6 +101,8 @@ def fetch() -> dict:
             kind = "Opening"
         elif cats & reviews and hits:
             kind = "Review"
+        elif cats & guides:
+            kind = "Guide"
         else:
             continue
         stories[item["link"]] = {

@@ -1,7 +1,7 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-11-29T04:06:54+00:00",
- "last_attempt_at": "2026-11-29T04:06:54+00:00",
+ "fetched_at": "2026-11-29T04:09:06+00:00",
+ "last_attempt_at": "2026-11-29T04:09:06+00:00",
  "error": null,
  "data": {
   "stories": [
@@ -24,6 +24,14 @@
     "source": "Eater LA"
    },
    {
+    "title": "Your Los Angeles Restaurant Weekend Guide: Thanksgiving Edition",
+    "link": "https://la.eater.com/where-to-eat/308708/los-angeles-restaurant-weekend-guide-thanksgiving-2026",
+    "published": "2026-11-25T18:48:14+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
     "title": "West Hollywood’s Kōzo Blends West African and Asian Flavors With Fine Dining",
     "link": "https://la.eater.com/restaurant-openings/308684/kozo-kozo-west-hollywood-restaurant-opening-asian-west-african-dining",
     "published": "2026-11-24T23:21:54+00:00",
@@ -32,10 +40,34 @@
     "source": "Eater LA"
    },
    {
+    "title": "The Best Los Angeles Restaurants for Thanksgiving Dinner",
+    "link": "https://la.eater.com/maps/best-thanksgiving-day-restaurants-los-angeles",
+    "published": "2026-11-24T18:15:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "The Best Dishes Eater Editors Ate This Week: November 23",
+    "link": "https://la.eater.com/where-to-eat/308660/the-best-dishes-eater-editors-ate-this-week-november-23",
+    "published": "2026-11-23T22:18:13+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
     "title": "Chef Charbel Hayek Brings a Casual Lebanese Cafe to Downtown Santa Monica",
     "link": "https://la.eater.com/restaurant-openings/308618/laya-cafe-santa-monica-restaurant-opening-chef-charbel-hayek-lebanese-middle-eastern",
     "published": "2026-11-20T22:48:14+00:00",
     "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "Your Los Angeles Restaurant Weekend Guide: November 20",
+    "link": "https://la.eater.com/where-to-eat/308610/your-los-angeles-restaurant-weekend-guide-november-20",
+    "published": "2026-11-20T19:53:46+00:00",
+    "kind": "Guide",
     "eastside": [],
     "source": "Eater LA"
    }
