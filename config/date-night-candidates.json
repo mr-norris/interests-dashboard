@@ -869,6 +869,18 @@
       "booking": "https://resy.com/cities/los-angeles-ca/venues/morihiro",
       "note": "Chef Morihiro Onodera's Michelin-starred omakase, with rice he mills daily, in a sleek room on the Echo Park edge.",
       "checked": "2026-11-28: own site menu page updated Nov 19 2026 (Tue-Sun dinner); moved here from Atwater Village Oct 2025. Added after the owner included Victor Heights."
+    },
+    {
+      "name": "Momed",
+      "address": "3245 Casitas Ave",
+      "neighborhood": "Atwater Village",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Modern Mediterranean",
+      "website": "https://www.atmomed.com/",
+      "booking": "https://www.opentable.com/r/momed-atwater-village",
+      "note": "Shared spreads with house-made sourdough pita, a full bar and a patio, in a long-running Atwater Village favorite.",
+      "checked": "2026-11-28: own site shows current hours (dinner nightly) and a Thanksgiving 2026 to-go menu; spreads $19-24, mains up to about $40. Added at the owner's request."
     }
   ]
 }
