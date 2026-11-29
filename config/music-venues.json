@@ -188,6 +188,24 @@
       "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view",
       "jambase_search": "Blue Note",
       "ticketing": "Jazz club next to the Cinerama Dome, opened August 2025; tickets through TicketWeb (Ticketmaster). Added by the owner on 2026-11-29; shows come from JamBase. JamBase also has Blue Note Napa, so only a name starting 'Blue Note' in LA County is accepted."
+    },
+    {
+      "name": "1642",
+      "neighborhood": "Historic Filipinotown",
+      "address": "1642 W Temple St",
+      "calendar_url": "https://www.instagram.com/1642_bar/",
+      "jambase_search": "1642",
+      "pop_in": true,
+      "ticketing": "1642 Beer & Wine: a small beer and wine bar with free live music some nights (listings mention jazz Tuesdays and Wednesdays; unverified). No calendar: its site (1642bar.com) has only hours, and nights are announced on Instagram. Added as a pop-in spot by the owner on 2026-11-29."
+    },
+    {
+      "name": "The Continental Club",
+      "neighborhood": "Downtown LA",
+      "address": "116 W 4th St",
+      "calendar_url": "https://www.timeout.com/los-angeles/bars/the-continental-club",
+      "jambase_search": "Continental Club",
+      "pop_in": true,
+      "ticketing": "Downtown bar down an alley staircase, with jazz turning to DJs; OpenTable's listing says DJs Wednesday, Friday and Saturday and jazz Thursday (unverified). No website or calendar found; the card links to Time Out. Added as a pop-in spot by the owner on 2026-11-29."
     }
   ]
 }

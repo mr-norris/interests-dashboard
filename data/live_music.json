@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-29T21:45:57+00:00",
- "last_attempt_at": "2026-11-29T21:45:57+00:00",
+ "fetched_at": "2026-11-29T21:50:23+00:00",
+ "last_attempt_at": "2026-11-29T21:50:23+00:00",
  "error": null,
  "data": {
   "window_days": 14,
@@ -2561,6 +2561,18 @@
     "neighborhood": "Hollywood",
     "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view",
     "pop_in": false
+   },
+   {
+    "name": "1642",
+    "neighborhood": "Historic Filipinotown",
+    "calendar_url": "https://www.instagram.com/1642_bar/",
+    "pop_in": true
+   },
+   {
+    "name": "The Continental Club",
+    "neighborhood": "Downtown LA",
+    "calendar_url": "https://www.timeout.com/los-angeles/bars/the-continental-club",
+    "pop_in": true
    }
   ]
  }

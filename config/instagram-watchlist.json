@@ -1202,6 +1202,25 @@
         "events"
       ],
       "source_basis": "Bio lists 2115 Sunset Blvd, Los Angeles."
+    },
+    {
+      "username": "1642_bar",
+      "name": "1642 Beer & Wine",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "Historic Filipinotown",
+      "check_for": [
+        "live music nights",
+        "jazz nights",
+        "schedule changes"
+      ],
+      "source_basis": "Pop-in venue with no calendar of its own; handle from public listings, verify before relying on it."
     }
   ],
   "needs_handle_verification": [
@@ -1212,6 +1231,14 @@
         "comedy"
       ],
       "note": "Dashboard venue in Atwater Village; Instagram search did not verify a handle on 2026-11-29, and the official events page check is still pending. Covered by Eventbrite (Baby Battista @ Nico's), so Muse can skip it."
+    },
+    {
+      "name": "The Continental Club",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "note": "Pop-in venue at 116 W 4th St, Downtown LA, with jazz and DJ nights; no website found. Find its Instagram handle and watch it."
     }
   ]
 }
