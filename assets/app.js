@@ -402,7 +402,11 @@ const dayLabel = (iso) => fmtShortDay.format(new Date(`${iso}T12:00:00Z`));
 // talks and events from config/galleries.json.
 function artAsShows(artFile) {
   const ART = { opening: "Art opening", talk: "Art talk", event: "Art event", exhibition: "Art show opens" };
-  return ((artFile && artFile.data && artFile.data.events) || []).map((e) => ({
+  return ((artFile && artFile.data && artFile.data.events) || [])
+    // Before or after dinner means the evening: art events starting before 4 PM stay off this list (owner,
+    // November 30, 2026). Openings with no listed time stay, since they're almost always evening receptions.
+    .filter((e) => !e.time || e.time >= "16:00")
+    .map((e) => ({
     title: e.title,
     venue: [e.gallery, e.neighborhood].filter(Boolean).join(" · "),
     // Wall-clock time in Los Angeles; an event with no time sorts at 6 PM and shows no time.

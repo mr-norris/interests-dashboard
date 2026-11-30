@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-30T19:28:42+00:00",
- "last_attempt_at": "2026-11-30T19:28:42+00:00",
+ "fetched_at": "2026-11-30T20:09:39+00:00",
+ "last_attempt_at": "2026-11-30T20:09:39+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -61,6 +61,18 @@
     "tracked": [],
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "50/50 Salsa & Bachata Night",
+    "venue": "The Continental Club",
+    "start": "2026-11-30T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "source": "manual"
    },
    {
     "title": "Dave Harrington",
@@ -223,6 +235,18 @@
     "tracked": [],
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Ragtime Tuesday",
+    "venue": "1642",
+    "start": "2026-12-01T21:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.instagram.com/1642_bar",
+    "recurring": true,
+    "tracked": [],
+    "source": "manual"
    },
    {
     "title": "BTTRFLY",
@@ -793,6 +817,18 @@
     "source": "jambase"
    },
    {
+    "title": "Friday club night",
+    "venue": "The Continental Club",
+    "start": "2026-12-04T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "source": "manual"
+   },
+   {
     "title": "Yasiin Bey (Mos Def)",
     "venue": "Blue Note Los Angeles",
     "start": "2026-12-04T23:30:00-08:00",
@@ -1075,6 +1111,18 @@
     "source": "jambase"
    },
    {
+    "title": "Recession Indicator",
+    "venue": "The Continental Club",
+    "start": "2026-12-05T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "source": "manual"
+   },
+   {
     "title": "Permanent Damage",
     "venue": "Permanent Records Roadhouse",
     "start": "2026-12-06T12:00:00-08:00",
@@ -1276,6 +1324,18 @@
     "tracked": [],
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "50/50 Salsa & Bachata Night",
+    "venue": "The Continental Club",
+    "start": "2026-12-07T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "source": "manual"
    },
    {
     "title": "Ben Barnes",
@@ -1573,7 +1633,31 @@
    {
     "name": "The Continental Club",
     "neighborhood": "Downtown LA",
-    "calendar_url": "https://www.timeout.com/los-angeles/bars/the-continental-club",
+    "calendar_url": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "pop_in": true
+   },
+   {
+    "name": "The High Low",
+    "neighborhood": "Atwater Village",
+    "calendar_url": "https://thehighlowbar.com/",
+    "pop_in": true
+   },
+   {
+    "name": "The Goldfish",
+    "neighborhood": "Highland Park",
+    "calendar_url": "https://www.thegoldfishla.com/events",
+    "pop_in": true
+   },
+   {
+    "name": "Verdugo Bar",
+    "neighborhood": "Glassell Park",
+    "calendar_url": "https://www.instagram.com/verdugobar",
+    "pop_in": true
+   },
+   {
+    "name": "Bigfoot Lodge",
+    "neighborhood": "Atwater Village",
+    "calendar_url": "https://www.bigfootlodge.com/",
     "pop_in": true
    }
   ]
