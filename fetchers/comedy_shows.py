@@ -157,9 +157,12 @@ def comedy_store(today: date) -> list[dict]:
             lineup = re.search(r'class="lineup-head[^"]*">(.*?)</h4>', item, re.S)
             performers = [clean(p) for p in re.findall(r'<a href="[^"]*/comedians/[^"]*"[^>]*>(.*?)</a>', lineup.group(1))] if lineup else []
             d = month_day(when.group(2), int(when.group(3)), today)
+            # Straight to the ticket page when the listing has one (its "Buy Tickets" button, on Leap Events or
+            # ShowClix); otherwise the club's own show page.
+            tix = re.search(r'<a href="(https://[^"]*(?:leapevents|showclix)[^"]*)"[^>]*class="[^"]*the-ticket', item)
             out.append({"title": clean(a.group(2)), "start": at(d, clock(when.group(4))),
                         "room": clean(room.group(1)) if room else None, "performers": performers[:8],
-                        "link": base + a.group(1)})
+                        "link": tix.group(1) if tix else base + a.group(1)})
         monday += timedelta(days=7)
     return out
 
