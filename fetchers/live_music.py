@@ -140,7 +140,7 @@ def fetch() -> dict:
     for s in shows:
         # Tribute acts ("Peenus (Ween tribute)") aren't the artist, so they don't count as a match.
         performers = [p for p in s.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([s["title"], *performers]))
+        hay = words(" ".join([s["title"] if " tribute " not in words(s["title"]) else "", *performers]))
         hits = sorted({artist for n, artist in names.items() if words(n) in hay})
         last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the window
         if s["venue"] not in known:
@@ -159,8 +159,29 @@ def fetch() -> dict:
                 "source": "manual",
             })
 
-    # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
+    # Venue pages (venue_pages.py): shows read from a venue's own calendar, which lists more than JamBase
+    # (trivia, comedy, free nights). For those venues the page is used instead of JamBase.
+    try:
+        vp = json.loads((DATA_DIR / "venue_pages.json").read_text()).get("data") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        vp = {}
+    page_venues = set((vp.get("venues") or {}).keys())
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out}
+    for s in vp.get("shows", []):
+        day = s["start"][:10]
+        perf = [p for p in s.get("performers", []) if " tribute " not in words(p)]
+        hay = words(" ".join([s["title"] if " tribute " not in words(s["title"]) else "", *perf]))
+        hits = sorted({artist for n, artist in names.items() if words(n) in hay})
+        if day < today.isoformat() or (day > soon.isoformat() and not hits):
+            continue
+        if (day, words(s["venue"])) in manual_keys:
+            continue
+        out.append({"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
+                    "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
+                    "kind": s.get("kind"), "source": "venue page"})
+    manual_keys = {(x["start"][:10], words(x["venue"])) for x in out if x.get("source") == "manual"}
+
+    # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
     jb_events, jb_file = load_jambase()
     jb_count = 0
     for e in jb_events:
@@ -168,12 +189,12 @@ def fetch() -> dict:
         # JamBase links shows to tracked artists by its artist IDs; also match their names and 'also' names in
         # the title and performers, for shows billed differently (Gibby Haynes as "Love, Gibby").
         eb_perf = [p for p in e.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([e.get("title", ""), *eb_perf]))
+        hay = words(" ".join([e.get("title", "") if " tribute " not in words(e.get("title", "")) else "", *eb_perf]))
         tracked = sorted(set(e.get("tracked") or []) | {artist for n, artist in names.items() if words(n) in hay})
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue
-        if (day, words(e.get("venue") or "")) in manual_keys:
-            continue
+        if (day, words(e.get("venue") or "")) in manual_keys or (e.get("venue") in page_venues):
+            continue  # a hand-entered show wins that night; a venue read from its own page doesn't need JamBase
         venue = e.get("venue") or "Venue TBA"
         if e.get("anywhere"):
             venue = ", ".join(x for x in (venue, e.get("city"), e.get("country")) if x)
@@ -188,7 +209,8 @@ def fetch() -> dict:
             "cover": None,
             "tz": e.get("tz") if e.get("anywhere") else None,
             "performers": performers[:6] + ([f"+{len(performers) - 6} more"] if len(performers) > 6 else []),
-            "link": e.get("link"),
+            "link": e.get("ticket_link") or e.get("link"),  # straight to the ticket seller when JamBase has one
+            "seller": e.get("seller"),
             "recurring": False,
             "tracked": tracked,
             "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,

@@ -283,6 +283,29 @@ def strip_venue(title: str, venue: str | None) -> str:
     return title
 
 
+# Resale marketplaces aren't used (CLAUDE.md, section 4): their offers are skipped.
+RESALE = ("stubhub", "vivid", "seatgeek", "tickpick", "ticketnetwork", "viagogo", "gametime", "ticketsnow",
+          "ticketcity", "razorgator", "tickets.com", "ticketsmarter", "vividseats", "rukkus")
+
+
+def ticket_offer(ev: dict) -> dict:
+    """The show's ticket link, exactly as JamBase returns it (its display rules allow linking a ticket link
+    directly, or the JamBase page as a fallback): the primary offer, else any offer, never a resale site."""
+    offers = []
+    for o in ev.get("offers") or []:
+        if not isinstance(o, dict) or not str(o.get("url", "")).startswith("http"):
+            continue
+        seller = o.get("seller") or {}
+        who = f"{seller.get('identifier', '')} {seller.get('name', '')} {o['url']}".lower()
+        if any(r in who for r in RESALE):
+            continue
+        offers.append(o)
+    if not offers:
+        return {"ticket_link": None, "seller": None}
+    primary = next((o for o in offers if "primary" in str(o.get("category", "")).lower()), offers[0])
+    return {"ticket_link": primary["url"], "seller": (primary.get("seller") or {}).get("name")}
+
+
 def normalize(ev: dict, why: str) -> dict | None:
     if ev.get("deletionStatus") or ev.get("eventStatus") == "cancelled":
         return None
@@ -309,7 +332,8 @@ def normalize(ev: dict, why: str) -> dict | None:
         "performers": [p.get("name") for p in performers if p.get("name")],
         "performer_ids": [p.get("identifier") for p in performers if p.get("identifier")],
         "headliner_ids": [p.get("identifier") for p in performers if p.get("x-isHeadliner")],
-        "link": ev.get("url"),
+        "link": ev.get("url"),  # the show's JamBase page (fallback)
+        **ticket_offer(ev),
         "why": why,
     }
 
@@ -411,13 +435,12 @@ def fetch() -> dict:
             a = by_jb.get(jid)
             if not a:
                 continue
-            if a.get("name") == "The Alchemist" and n["headliner_ids"] and jid not in n["headliner_ids"]:
-                continue  # often a guest or DJ; headline billing only
             tracked.append(a["name"])
         # Also match tracked names and 'also' names in the title and lineup (tribute acts don't count), for
         # shows JamBase hasn't linked to the artist's page (Gibby Haynes billed as "Love, Gibby").
         lineup = [p for p in n["performers"] if " tribute " not in f" {norm(p)} "]
-        hay = f" {norm(' '.join([n['title'], *lineup]))} "
+        title_ok = " tribute " not in f" {norm(n['title'])} "  # "A Neil Young Tribute" isn't Neil Young
+        hay = f" {norm(' '.join([n['title'] if title_ok else '', *lineup]))} "
         tracked += [artist for name_, artist in name_map.items() if f" {norm(name_)} " in hay]
         if why == "venue-sweep" and not tracked:
             continue  # the sweep keeps only shows by tracked artists
@@ -454,7 +477,7 @@ def fetch() -> dict:
                 events[e["id"]] = e
 
     if dropped:
-        print("[jambase] California shows dropped as outside LA County (add a city to config/la-county.json if it's wrong): "
+        print("[jambase] California shows dropped as outside greater LA and Long Beach (add a city to config/la-county.json if it's wrong): "
               + ", ".join(f"{c} ({k})" for c, k in sorted(dropped.items())), file=sys.stderr)
     for line in notes:
         print(f"[jambase] {line}", file=sys.stderr)

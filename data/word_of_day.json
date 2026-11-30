@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-11-29T21:09:16+00:00",
- "last_attempt_at": "2026-11-29T21:09:16+00:00",
+ "fetched_at": "2026-11-30T19:28:05+00:00",
+ "last_attempt_at": "2026-11-30T19:28:05+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-20",
-    "word": "adiaphoron",
-    "pos": "noun",
-    "definition": "A matter which is neither inherently good nor bad; an indifferent matter.",
-    "senses": [
-     "A matter which is neither inherently good nor bad; an indifferent matter."
-    ],
-    "link": "https://en.wiktionary.org/wiki/adiaphoron#English"
-   },
    {
     "date": "2026-11-21",
     "word": "culch",
@@ -115,21 +105,20 @@
      "(by extension) One who leaves a place to settle in another; one who emigrates; an emigrant, an émigré."
     ],
     "link": "https://en.wiktionary.org/wiki/exodist#English"
+   },
+   {
+    "date": "2026-11-30",
+    "word": "clachan",
+    "pos": "noun",
+    "definition": "(Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
+    "senses": [
+     "(Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village."
+    ],
+    "link": "https://en.wiktionary.org/wiki/clachan#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-11-28",
-    "word": "dar lata",
-    "pos": "locución verbal",
-    "meaning_es": "Molestar, causar problemas.",
-    "gloss_en": "to be a pain",
-    "example": "Los niños dieron mucha lata en el viaje.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/lata",
-    "rae_link": "https://dle.rae.es/lata"
-   },
    {
     "date": "2026-11-29",
     "word": "varo",
@@ -217,6 +206,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/tiradero",
     "rae_link": "https://dle.rae.es/tiradero"
+   },
+   {
+    "date": "2026-12-07",
+    "word": "agarrar la onda",
+    "pos": "locución verbal",
+    "meaning_es": "Entender algo.",
+    "gloss_en": "to get it",
+    "example": "Ya agarré la onda del juego.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/onda",
+    "rae_link": "https://dle.rae.es/onda"
    }
   ],
   "spanish_list_size": 269,

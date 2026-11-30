@@ -280,3 +280,9 @@ details.schedule li.next { font-weight: 600; }
 #tonight-body > .sub-h:first-child { margin-top: 0; }
 #tonight-body details.schedule > .sub-h { margin-top: 8px; }
 #tonight-body .rel-list > li { padding: 5px 0; }
+
+/* Comedy: links to the clubs whose calendars aren't in the list. */
+.comedy-links { font-size: 0.8125rem; }
+
+/* Data health notice under the title (only when the daily check finds a problem). */
+.health-note { margin: 4px 0 0; font-size: 0.8125rem; color: var(--warn-fg); background: var(--warn-bg); border-radius: 6px; padding: 6px 10px; }

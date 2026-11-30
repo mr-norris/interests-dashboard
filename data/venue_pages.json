@@ -1,0 +1,413 @@
+{
+ "source": "venue_pages",
+ "fetched_at": "2026-11-30T19:28:41+00:00",
+ "last_attempt_at": "2026-11-30T19:28:41+00:00",
+ "error": null,
+ "data": {
+  "shows": [
+   {
+    "title": "Popular Kids Club",
+    "start": "2026-12-02T19:00:00-08:00",
+    "doors": null,
+    "cover": "$15 advance, $17 at the door",
+    "performers": [],
+    "link": "https://link.dice.fm/J214fa8b0010",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Babe Ruthless",
+    "start": "2026-12-02T21:30:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Bed Bug Guru",
+     "Ultrabed"
+    ],
+    "link": "https://app.opendate.io/e/slouch-records-presents-babe-ruthless-i-hate-babe-ruthless-album-release-show-with-bed-bug-guru-and-ultrabed-december-02-2026-800283",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "start": "2026-12-03T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Cupid Comedy",
+    "start": "2026-12-03T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://app.opendate.io/e/cupid-comedy-singles-holiday-party-december-03-2026-797060",
+    "kind": "comedy",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Jesse Detor",
+    "start": "2026-12-03T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Bloodsugar",
+     "Kit Major"
+    ],
+    "link": "https://app.opendate.io/e/jesse-detor-with-bloodsugar-kit-major-december-03-2026-788421",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Kids in America",
+    "start": "2026-12-05T18:00:00-08:00",
+    "doors": null,
+    "cover": "$15",
+    "performers": [
+     "Dana McCoy"
+    ],
+    "link": "https://app.opendate.io/e/kids-in-america-october-05-2026-717504",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Dale Crover",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Sister Psycho"
+    ],
+    "link": "https://app.opendate.io/e/dale-crover-sister-psycho-december-05-2026-778518",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Permanent Damage",
+    "start": "2026-12-06T12:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://app.opendate.io/e/permanent-damage-9-december-06-2026-800288",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "LANNDS",
+    "start": "2026-12-06T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Small Shake"
+    ],
+    "link": "https://app.opendate.io/e/laands-small-shake-december-06-2026-758579",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Tommy Stinson",
+    "start": "2026-12-07T18:00:00-08:00",
+    "doors": null,
+    "cover": "$25",
+    "performers": [],
+    "link": "https://app.opendate.io/e/tommy-stinson-december-07-2026-795250",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Basic",
+    "start": "2026-12-09T18:00:00-08:00",
+    "doors": null,
+    "cover": "$20",
+    "performers": [
+     "Coffin Prick"
+    ],
+    "link": "https://app.opendate.io/e/basic-december-09-2026-730423",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Tiger Le Flor",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://link.dice.fm/N5120577da9e",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "The Technicolors",
+    "start": "2026-12-10T21:00:00-08:00",
+    "doors": null,
+    "cover": "$20",
+    "performers": [],
+    "link": "https://app.opendate.io/e/the-technicolors-december-10-2026-799725",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Lia Juno",
+    "start": "2026-12-11T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Drauve",
+     "Riley Polanski"
+    ],
+    "link": "https://app.opendate.io/e/lia-juno-drauve-riley-polanski-december-11-2026-794128",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "noise dept.",
+    "start": "2026-12-11T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://app.opendate.io/e/noise-dept-ep-release-show-december-11-2026-786047",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Exploding Flowers",
+    "start": "2026-12-12T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Imaad Wasif (solo)",
+     "Rebecca Schiffman"
+    ],
+    "link": "https://app.opendate.io/e/exploding-flowers-rebecca-schiffman-imaad-wasif-solo-december-12-2026-778830",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Tracey Nelson",
+    "start": "2026-12-12T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Hercules"
+    ],
+    "link": "https://link.dice.fm/L83d2594b709",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "The Heeters",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Motenko"
+    ],
+    "link": "https://app.opendate.io/e/the-heeters-december-13-2026-751109",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Tommy Pelter",
+    "start": "2026-12-17T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Foot Ox",
+     "Iji"
+    ],
+    "link": "https://app.opendate.io/e/tommy-peltier-foot-ox-iji-december-17-2026-797063",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2026-12-17T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "The Spyrals",
+    "start": "2026-12-19T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Alex E.T."
+    ],
+    "link": "https://app.opendate.io/e/the-spyrals-album-release-party-with-the-alex-e-t-three-december-19-2026-801730",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Perennial",
+    "start": "2027-01-07T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://link.dice.fm/o117b71aabc4",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Talk Time",
+    "start": "2027-01-15T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Humanos Vega",
+     "Coastal Ghosts"
+    ],
+    "link": "https://app.opendate.io/e/talk-time-humanos-vega-coastal-ghosts-january-15-2027-795699",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2027-01-21T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Slow Coast",
+    "start": "2027-01-30T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Plastic Nancy",
+     "Field Daze"
+    ],
+    "link": "https://app.opendate.io/e/slow-coast-plastic-nancy-field-daze-january-30-2027-758114",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "20 Years of PIAPTK Records with: The Blank Tapes",
+    "start": "2027-02-11T18:00:00-08:00",
+    "doors": null,
+    "cover": "$20",
+    "performers": [
+     "Dave Heatwave",
+     "The Websites",
+     "Wooden Wand",
+     "Gift Machine",
+     "Outdoors"
+    ],
+    "link": "https://app.opendate.io/e/piaptk-records-20-year-anniversary-february-11-2027-805584",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Bart Bacharach & Other Delights",
+    "start": "2027-02-14T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [],
+    "link": "https://app.opendate.io/e/bart-bacharach-other-delights-we-hazelwood-february-14-2027-802950",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2027-02-18T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Baby Fischgrund",
+    "start": "2027-02-26T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Sweet Bread"
+    ],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2027-03-18T21:00:00-07:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2027-04-15T21:00:00-07:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2027-05-20T21:00:00-07:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   }
+  ],
+  "venues": {
+   "Permanent Records Roadhouse": {
+    "ok": true,
+    "last_ok": "2026-11-30T19:28:42+00:00",
+    "shows": 32,
+    "error": null
+   }
+  }
+ }
+}

@@ -16,10 +16,11 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
-| Comedy (links to venue calendars) | `comedy.py` (no outside calls) | `config/comedy-venues.json` | Daily |
+| Comedy: one list of the next two weeks | `comedy_shows.py` (reads four clubs' own calendar pages), Eventbrite comedy via `eventbrite_shows.py`, `comedy.py` (venue links) | `config/comedy-venues.json` | Daily (Eventbrite at each deploy) |
 | New restaurants (Eastside highlighted) | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Date night (three Eastside picks a week) | `date_night.py` (no outside calls) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
 | Live music: your artists' LA shows and two weeks at your venues | `jambase.py` (JamBase Data), then `live_music.py` (merges hand-entered nights) | `config/live-artists.json`, `config/music-venues.json`, `config/music-shows.json`, `config/jambase.json`, `config/la-county.json` | Daily |
+| Live music: Permanent Records Roadhouse's own calendar (trivia, comedy, free nights) | `venue_pages.py` (reads its calendar page; used instead of JamBase there) | — | Daily |
 | Out tonight: tonight's shows at pop-in venues, and art galleries and openings | No fetch of its own: the page filters the live-music data to venues marked `pop_in`; `art.py` (no outside calls) builds the art list | `config/music-venues.json` (`pop_in`), `config/galleries.json` (Muse adds to it) | Daily |
 | Live music: comedy and music at small venues, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
 
@@ -39,14 +40,14 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 - Docs: [API reference](https://www.eventbrite.com/platform/api), [API terms of use](https://www.eventbrite.com/help/en-us/articles/833731/eventbrite-api-terms-of-use/).
 - Free, about 1,000 calls an hour per token; this uses a few per deploy.
 - Terms: no storing content about past events, so `eventbrite_shows.py` runs in the deploy step and its file is never committed. Each listing shows its title and links to its Eventbrite page, and the page doesn't use Eventbrite's name or logo.
-- Organizers followed: Baby Battista @ Nico's (77451581323), Peacock at Club Tee Gee (19355816876), Game Changer Wrestling (16962477962).
+- Organizers followed: Baby Battista @ Nico's (77451581323), Peacock at Club Tee Gee (19355816876), Laugh Factory Hollywood (18525142576), Lyric Hyperion (58553675543), Game Changer Wrestling (16962477962).
 
 **Muse** (the owner's Instagram agent) covers what JamBase and Eventbrite can't see. Its guide is [MUSE.md](MUSE.md), and its account list is `config/instagram-watchlist.json`.
 
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy art restaurants date_night jambase live_music eventbrite_shows; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night jambase venue_pages live_music eventbrite_shows; do python3 $f.py; done && cd ..
 ```
 
 ```bash
@@ -62,6 +63,8 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 - `hourly.yml`: runs at 17 minutes past each hour, or by hand from the Actions tab.
 - `daily.yml`: runs at 08:23 UTC (just after midnight in Los Angeles), or by hand.
 - `deploy.yml`: publishes the site. If a deploy fails on a temporary GitHub error, start a new run from the Actions tab (Run workflow) rather than re-running the failed one. It runs on pushes to `main`, by hand, and at the end of each fetch run.
+
+**Health check:** after the daily run, `health.py` checks every source for errors, stale data and sudden drops (a sign a venue's page was redesigned). Problems show as one line under the page title; anything lasting two daily runs opens a `data-health` issue that GitHub emails you about, and the workflow closes it when things recover.
 
 GitHub turns off scheduled workflows in a public repo after 60 days with no activity. If the data stops updating, check the Actions tab and re-enable the workflow.
 

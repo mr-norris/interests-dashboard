@@ -1,6 +1,6 @@
 {
-  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead the 'next two weeks' list looks. Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'pop_in': true puts a venue's shows in the Out tonight section (places to drop in on the night of, supporting date night); its shows still appear in What's on too.",
-  "window_days": 14,
+  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead What's on looks (7: one week, at the owner's request, November 29, 2026; it was 14). Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'pop_in': true puts a venue's shows in the Out tonight section (places to drop in on the night of, supporting date night); its shows still appear in What's on too.",
+  "window_days": 7,
   "venues": [
     {
       "name": "Lodge Room",
@@ -190,6 +190,24 @@
       "ticketing": "Jazz club next to the Cinerama Dome, opened August 2025; tickets through TicketWeb (Ticketmaster). Added by the owner on 2026-11-29; shows come from JamBase. JamBase also has Blue Note Napa, so only a name starting 'Blue Note' in LA County is accepted."
     },
     {
+      "name": "1642",
+      "neighborhood": "Historic Filipinotown",
+      "address": "1642 W Temple St",
+      "calendar_url": "https://www.instagram.com/1642_bar/",
+      "jambase_search": "1642",
+      "pop_in": true,
+      "ticketing": "1642 Beer & Wine: a small beer and wine bar with free live music some nights (listings mention jazz Tuesdays and Wednesdays; unverified). No calendar: its site (1642bar.com) has only hours, and nights are announced on Instagram. Added as a pop-in spot by the owner on 2026-11-29."
+    },
+    {
+      "name": "The Continental Club",
+      "neighborhood": "Downtown LA",
+      "address": "116 W 4th St",
+      "calendar_url": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+      "jambase_search": "Continental Club",
+      "pop_in": true,
+      "ticketing": "Downtown bar down an alley staircase, with jazz turning to DJs; OpenTable's listing says DJs Wednesday, Friday and Saturday and jazz Thursday (unverified). Its schedule is on Circa93's site (the card links there); Muse verified its weekly nights on 2026-11-30. Added as a pop-in spot by the owner on 2026-11-29."
+    },
+    {
       "name": "The High Low",
       "neighborhood": "Atwater Village",
       "address": "3000 Los Feliz Blvd",
@@ -219,22 +237,6 @@
       "address": "3172 Los Feliz Blvd",
       "calendar_url": "https://www.bigfootlodge.com/",
       "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
-      "pop_in": true
-    },
-    {
-      "name": "1642",
-      "neighborhood": "Historic Filipinotown",
-      "address": "1642 W Temple St",
-      "calendar_url": "https://www.instagram.com/1642_bar",
-      "ticketing": "Beer and wine bar with nightly live music; its site points to Instagram for what's on, so the card links there. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue.",
-      "pop_in": true
-    },
-    {
-      "name": "The Continental Club",
-      "neighborhood": "Downtown LA",
-      "address": "116 W 4th St",
-      "calendar_url": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
-      "ticketing": "Downtown club with DJs, dancing and live jazz; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
       "pop_in": true
     }
   ]
