@@ -714,7 +714,7 @@ The owner does not want festivals such as Coachella or Stagecoach in this list.
 
 **Other notes**
 
-- **Window: the next two weeks.** The owner wants this list to show only shows in the next 14 days, the same as comedy. Keep the number of days in config, separately from the comedy setting.
+- **Window: the next two weeks.** The owner wants this list to show only shows in the next 14 days, the same as comedy. **Changed November 29, 2026:** What's on and comedy now look one week ahead (`window_days` 7 in `config/music-venues.json` and `config/comedy-venues.json`); your artists' shows still appear however far ahead. Keep the number of days in config, separately from the comedy setting.
 - **Exception for tracked artists (Part C).** The two-week window applies to Parts A and B only. Show a tracked artist's Greater LA show as soon as it is announced, however far ahead, in its own short list above or beside the two-week list. The owner chose this so he sees shows before they sell out.
   - Sort that list by show date and mark shows newly added since the last run, so a fresh announcement stands out.
   - A show inside the two-week window that is also by a tracked artist appears once, in the tracked-artist list.

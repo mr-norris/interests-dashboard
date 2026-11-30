@@ -333,7 +333,7 @@ function renderMusic(file, ebFile) {
     return;
   }
   // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
-  // (each shown once, here), and What's on at all venues in the next two weeks on the right. They stack on
+  // (each shown once, here), and What's on at all venues in the next week on the right. They stack on
   // a phone.
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
@@ -356,9 +356,9 @@ function renderMusic(file, ebFile) {
   const whatsOn = el("div");
   whatsOn.append(el("h3", null, "What's on"));
   if (soon.length) {
-    appendShort(whatsOn, soon, false, (n) => `${n} more in the next two weeks`);
+    appendShort(whatsOn, soon, false, (n) => `${n} more this week`);
   } else {
-    whatsOn.append(el("p", "note", "Nothing listed for the next two weeks yet."));
+    whatsOn.append(el("p", "note", "Nothing listed for the next week yet."));
   }
   cols.append(mine, whatsOn);
   parts.push(cols);
