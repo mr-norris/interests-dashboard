@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-30T21:29:51+00:00",
- "last_attempt_at": "2026-11-30T21:29:51+00:00",
+ "fetched_at": "2026-11-30T22:05:06+00:00",
+ "last_attempt_at": "2026-11-30T22:05:06+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "jambase": {
    "shows": 76,
-   "fetched_at": "2026-11-30T21:29:40+00:00",
+   "fetched_at": "2026-11-30T22:04:54+00:00",
    "error": null,
    "usage": {
-    "used": 208,
+    "used": 216,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -29,6 +29,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -44,6 +45,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -59,6 +61,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -72,6 +75,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -104,6 +108,7 @@
     "tracked": [
      "Dave Harrington"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -121,6 +126,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -136,6 +142,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -151,6 +158,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -166,6 +174,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -183,6 +192,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -198,6 +208,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -216,6 +227,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -244,6 +256,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -259,6 +272,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -272,6 +286,7 @@
     "link": "https://www.instagram.com/1642_bar",
     "recurring": true,
     "tracked": [],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -286,6 +301,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -314,6 +330,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -331,6 +348,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -348,6 +366,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -363,6 +382,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -378,6 +398,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -395,6 +416,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -452,6 +474,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": "postponed",
     "source": "jambase"
    },
@@ -470,6 +493,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -485,6 +509,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -503,6 +528,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -521,6 +547,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -536,6 +563,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -551,6 +579,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -566,6 +595,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -581,6 +611,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -614,6 +645,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -629,6 +661,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -644,6 +677,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -661,6 +695,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -676,6 +711,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -693,6 +729,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -711,6 +748,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -726,6 +764,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -743,6 +782,7 @@
     "tracked": [
      "Grateful Shred"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -758,6 +798,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -773,6 +814,7 @@
     "seller": "See Tickets",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -803,6 +845,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -818,6 +861,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -837,6 +881,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -852,6 +897,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -865,6 +911,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -879,6 +926,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -913,6 +961,7 @@
     "tracked": [
      "Thundercat"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -930,6 +979,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -945,6 +995,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -963,6 +1014,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -980,6 +1032,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -998,6 +1051,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1015,6 +1069,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1032,6 +1087,7 @@
     "tracked": [
      "Grateful Shred"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1050,6 +1106,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1069,6 +1126,7 @@
     "tracked": [
      "Dwight Yoakam"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1084,6 +1142,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1127,6 +1186,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1144,6 +1204,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1159,6 +1220,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1172,6 +1234,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -1201,6 +1264,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1218,6 +1282,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1233,6 +1298,7 @@
     "seller": "See Tickets",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1248,6 +1314,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1263,6 +1330,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1280,6 +1348,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1325,6 +1394,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1355,6 +1425,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1370,6 +1441,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1387,6 +1459,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1400,6 +1473,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -1427,6 +1501,7 @@
     "seller": "Venue Website",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1442,6 +1517,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1457,6 +1533,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1476,6 +1553,7 @@
     "tracked": [
      "LA Dead Night"
     ],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -1492,6 +1570,7 @@
     "tracked": [
      "Dwight Yoakam"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1509,6 +1588,7 @@
     "tracked": [
      "Nu Genea"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1526,6 +1606,7 @@
     "tracked": [
      "Gibby Haynes"
     ],
+    "kind": null,
     "source": "manual"
    },
    {
@@ -1542,6 +1623,7 @@
     "tracked": [
      "Daniel Donato"
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    },
@@ -1559,6 +1641,7 @@
     "tracked": [
      "Wheeler Walker Jr."
     ],
+    "kind": null,
     "status": null,
     "source": "jambase"
    }

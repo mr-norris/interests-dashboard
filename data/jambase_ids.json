@@ -509,6 +509,14 @@
    "jambase_name": "André 3000",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-11-30"
+  },
+  "Lucha VaVOOM||": {
+   "name": "Lucha VaVOOM",
+   "musicbrainz": "not_found",
+   "jambase": "jambase:275188",
+   "jambase_name": "Lucha VaVOOM!",
+   "status": "resolved by exact name",
+   "checked": "2026-11-30"
   }
  },
  "venues": {

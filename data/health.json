@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-11-30T21:29:51+00:00",
- "last_attempt_at": "2026-11-30T21:29:51+00:00",
+ "fetched_at": "2026-11-30T22:05:06+00:00",
+ "last_attempt_at": "2026-11-30T22:05:06+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -9,7 +9,7 @@
     "key": "file:weather",
     "label": "Weather",
     "status": "ok",
-    "detail": "updated 1.2 hours ago",
+    "detail": "updated 1.8 hours ago",
     "streak": 0,
     "since": null
    },
@@ -17,7 +17,7 @@
     "key": "file:sports",
     "label": "Sports",
     "status": "ok",
-    "detail": "updated 1.2 hours ago",
+    "detail": "updated 1.8 hours ago",
     "streak": 0,
     "since": null
    },
@@ -97,7 +97,7 @@
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
-    "detail": "updated 1.0 hours ago",
+    "detail": "updated 0.0 hours ago",
     "streak": 0,
     "since": null
    }
@@ -109,9 +109,11 @@
     25,
     13,
     13,
+    15,
     15
    ],
    "comedy:The Upstairs Comedy Club": [
+    3,
     3,
     3,
     3,
@@ -121,15 +123,18 @@
     21,
     10,
     10,
+    10,
     10
    ],
    "comedy:The Elysian": [
     64,
     35,
     35,
+    32,
     32
    ],
    "venue:Permanent Records Roadhouse": [
+    32,
     32,
     32,
     32,
@@ -139,22 +144,26 @@
     158,
     82,
     82,
+    82,
     82
    ],
    "eventbrite:Lyric Hyperion": [
     39,
     21,
     21,
-    21
+    21,
+    20
    ],
    "eventbrite:Laugh Factory": [
     30,
     16,
     16,
-    16
+    16,
+    15
    ],
    "eventbrite:Nico's": [
     28,
+    19,
     19,
     19,
     19
@@ -163,9 +172,11 @@
     2,
     1,
     1,
+    1,
     1
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
+    1,
     1,
     1,
     1,
@@ -174,14 +185,17 @@
    "comedy:The Comedy Store": [
     39,
     39,
+    39,
     39
    ],
    "comedy:The Ice House": [
     14,
     14,
+    14,
     14
    ],
    "venue:The High Low": [
+    22,
     22
    ]
   }
