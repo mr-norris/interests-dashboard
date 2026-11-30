@@ -1,25 +1,25 @@
 {
  "source": "health",
- "fetched_at": "2026-11-29T22:43:07+00:00",
- "last_attempt_at": "2026-11-29T22:43:07+00:00",
+ "fetched_at": "2026-11-30T19:28:42+00:00",
+ "last_attempt_at": "2026-11-30T19:28:42+00:00",
  "error": null,
  "data": {
   "checks": [
    {
     "key": "file:weather",
     "label": "Weather",
-    "status": "ok",
-    "detail": "updated 0.3 hours ago",
-    "streak": 0,
-    "since": null
+    "status": "fail",
+    "detail": "last update failed: RuntimeError: GET https://api.open-meteo.com/v1/forecast failed: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "streak": 1,
+    "since": "2026-11-30T19:28:42+00:00"
    },
    {
     "key": "file:sports",
     "label": "Sports",
-    "status": "ok",
-    "detail": "updated 0.3 hours ago",
-    "streak": 0,
-    "since": null
+    "status": "fail",
+    "detail": "data is 10 hours old (limit 6)",
+    "streak": 1,
+    "since": "2026-11-30T19:28:42+00:00"
    },
    {
     "key": "file:word_of_day",
@@ -102,41 +102,58 @@
     "since": null
    }
   ],
-  "problems": 0,
+  "problems": 2,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    25
+    25,
+    13
    ],
    "comedy:The Upstairs Comedy Club": [
+    3,
     3
    ],
    "comedy:Dynasty Typewriter": [
-    21
+    21,
+    10
    ],
    "comedy:The Elysian": [
-    64
+    64,
+    35
    ],
    "venue:Permanent Records Roadhouse": [
+    32,
     32
    ],
    "jambase:events": [
-    158
+    158,
+    82
    ],
    "eventbrite:Lyric Hyperion": [
-    39
+    39,
+    21
    ],
    "eventbrite:Laugh Factory": [
-    30
+    30,
+    16
    ],
    "eventbrite:Nico's": [
-    28
+    28,
+    19
    ],
    "eventbrite:Club Tee Gee": [
-    2
+    2,
+    1
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
+    1,
     1
+   ],
+   "comedy:The Comedy Store": [
+    39
+   ],
+   "comedy:The Ice House": [
+    14
    ]
   }
  }

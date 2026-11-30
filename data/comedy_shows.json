@@ -1,60 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-11-30T03:25:55+00:00",
- "last_attempt_at": "2026-11-30T03:25:55+00:00",
+ "fetched_at": "2026-11-30T19:28:06+00:00",
+ "last_attempt_at": "2026-11-30T19:28:06+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "SMOKE",
-    "start": "2026-11-29T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/smoke-29-nov",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
-    "start": "2026-11-29T19:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-november-29-2026-752936",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Sunday Headliners",
-    "start": "2026-11-29T20:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Dean Delray",
-     "Nicole Aimee Schreiber",
-     "Saul Trujillo",
-     "Torio Van Grol"
-    ],
-    "link": "https://thecomedystore.com/calendar/show/3794/2026-11-29t200000-0800-sunday-headliners",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "CLOWN BROTHEL!",
-    "start": "2026-11-29T20:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/clown-brothel-november-29-2026-754132",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Monday Potluck Hosted by Ramsey Badawi",
     "start": "2026-11-30T18:00:00-08:00",
@@ -86,7 +37,6 @@
     "start": "2026-11-30T19:00:00-08:00",
     "room": "The Main Room",
     "performers": [
-     "Iliza Shlesinger",
      "Harland Williams",
      "Cristela Alonzo",
      "Donnell Rawlings",
@@ -94,7 +44,7 @@
      "Laurie Kilmartin",
      "Gary Cannon"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+harland+williams%2c+cristela+alonzo%2c+donnell+rawlings%2c+craig+conant%2c+laurie+kilmartin%2c+gary+cannon+and+more+tba/14435734/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+harland+williams%2c+cristela+alonzo%2c+donnell+rawlings%2c+craig+conant%2c+laurie+kilmartin%2c+gary+cannon+and+more+tba/14435734/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -317,7 +267,7 @@
     "source": "venue page"
    },
    {
-    "title": "Adam Ray Presents: Santa's Last Ride",
+    "title": "SOLD OUT* Adam Ray Presents: Santa's Last Ride",
     "start": "2026-12-01T20:00:00-08:00",
     "room": "Main Room",
     "performers": [
@@ -468,19 +418,6 @@
     "link": "https://thecomedystore.com/calendar/show/4484/2026-12-02t200000-0800-fiona-cauley",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Comedy and Cocktails",
-    "start": "2026-12-02T20:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Bill Devlin"
-    ],
-    "link": "https://improv.com/hollywood/event/comedy+and+cocktails+ft.+bill+devlin+and+more+tba/14422044/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1302,49 +1239,198 @@
     "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck",
+    "start": "2026-12-07T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3281/2026-12-07t180000-0800-monday-potluck-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "AGITATOR - A WIP ENSEMBLE SHOW",
+    "start": "2026-12-07T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/agitator-a-wip-ensemble-show-december-07-2026-806055",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2026-12-07T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/3348/2026-12-07t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests-free-entry",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "NEVER LET GO",
+    "start": "2026-12-07T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/never-let-go-07-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Funny Games",
+    "start": "2026-12-07T19:00:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/funny-games-december-07-2026-757778",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ester Steinberg",
+    "start": "2026-12-07T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4614/2026-12-07t193000-0800-ester-steinberg",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Dave Attell",
+    "start": "2026-12-07T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Dave Attell"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4637/2026-12-07t200000-0800-dave-attell",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Eagle Rock Clowns & MO",
+    "start": "2026-12-07T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-eagle-rock-clowns-mo-december-07-2026-752966",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2026-12-07T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-december-07-2026-752965",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Pop-Ins Continued! Hosted by Frazer Smith",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3331/2026-12-07t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/3274/2026-12-07t223000-0800-the-ding-dong-show-with-don-barris",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/14435844/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CREEP SHOW",
+    "start": "2026-12-07T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/creep-show-december-07-2026-788098",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-11-30T03:25:59+00:00",
-    "last_ok": "2026-11-30T03:25:59+00:00",
-    "shows": 34,
+    "checked": "2026-11-30T19:28:08+00:00",
+    "last_ok": "2026-11-30T19:28:08+00:00",
+    "shows": 39,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-11-30T03:26:01+00:00",
-    "last_ok": "2026-11-30T03:26:01+00:00",
+    "checked": "2026-11-30T19:28:09+00:00",
+    "last_ok": "2026-11-30T19:28:09+00:00",
     "shows": 14,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-11-30T03:26:01+00:00",
-    "last_ok": "2026-11-30T03:26:01+00:00",
+    "checked": "2026-11-30T19:28:09+00:00",
+    "last_ok": "2026-11-30T19:28:09+00:00",
     "shows": 13,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-11-30T03:26:02+00:00",
-    "last_ok": "2026-11-30T03:26:02+00:00",
+    "checked": "2026-11-30T19:28:10+00:00",
+    "last_ok": "2026-11-30T19:28:10+00:00",
     "shows": 3,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-11-30T03:26:03+00:00",
-    "last_ok": "2026-11-30T03:26:03+00:00",
+    "checked": "2026-11-30T19:28:11+00:00",
+    "last_ok": "2026-11-30T19:28:11+00:00",
     "shows": 10,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-11-30T03:26:03+00:00",
-    "last_ok": "2026-11-30T03:26:03+00:00",
-    "shows": 32,
+    "checked": "2026-11-30T19:28:11+00:00",
+    "last_ok": "2026-11-30T19:28:11+00:00",
+    "shows": 35,
     "error": null
    }
   }

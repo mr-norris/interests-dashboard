@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -464,6 +464,51 @@
    "jambase_name": "Nu Genea",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-11-29"
+  },
+  "Joe Russo's Almost Dead||": {
+   "name": "Joe Russo's Almost Dead",
+   "mbid": "84a69823-3d4f-4ede-b43f-17f85513181a",
+   "mb_name": "Joe Russo's Almost Dead",
+   "jambase": "jambase:52167",
+   "jambase_name": "Joe Russo’s Almost Dead",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-30"
+  },
+  "Julian Lage||": {
+   "name": "Julian Lage",
+   "mbid": "c116b504-ce24-4264-96dc-d10a7458236f",
+   "mb_name": "Julian Lage",
+   "jambase": "jambase:44021",
+   "jambase_name": "Julian Lage",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-30"
+  },
+  "Neil Young|Canadian|": {
+   "name": "Neil Young",
+   "mbid": "75167b8b-44e4-407b-9d35-effe87b223cf",
+   "mb_name": "Neil Young",
+   "jambase": "jambase:41371",
+   "jambase_name": "Neil Young",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-30"
+  },
+  "Pino Palladino||": {
+   "name": "Pino Palladino",
+   "mbid": "0dfd6aab-9056-4764-89b0-80bee7c9f998",
+   "mb_name": "Pino Palladino",
+   "jambase": "jambase:7395286",
+   "jambase_name": "Pino Palladino",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-30"
+  },
+  "André 3000||": {
+   "name": "André 3000",
+   "mbid": "f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b",
+   "mb_name": "André 3000",
+   "jambase": "jambase:286701",
+   "jambase_name": "André 3000",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-11-30"
   }
  },
  "venues": {
@@ -580,7 +625,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",

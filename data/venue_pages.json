@@ -1,20 +1,17 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-11-29T22:43:07+00:00",
- "last_attempt_at": "2026-11-29T22:43:07+00:00",
+ "fetched_at": "2026-11-30T19:28:41+00:00",
+ "last_attempt_at": "2026-11-30T19:28:41+00:00",
  "error": null,
  "data": {
   "shows": [
    {
-    "title": "Devyn Crimson",
-    "start": "2026-11-29T18:00:00-08:00",
+    "title": "Popular Kids Club",
+    "start": "2026-12-02T19:00:00-08:00",
     "doors": null,
-    "cover": "$10",
-    "performers": [
-     "Lucky Horse Red",
-     "Voice Memo"
-    ],
-    "link": "https://app.opendate.io/e/devyn-crimson-lucky-horse-red-voice-memo-november-29-2026-798197",
+    "cover": "$15 advance, $17 at the door",
+    "performers": [],
+    "link": "https://link.dice.fm/J214fa8b0010",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
@@ -407,7 +404,7 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-11-29T22:43:07+00:00",
+    "last_ok": "2026-11-30T19:28:42+00:00",
     "shows": 32,
     "error": null
    }
