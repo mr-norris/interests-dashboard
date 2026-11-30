@@ -2,14 +2,18 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-11-30).
+
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
 ## What is already automatic (don't duplicate it)
 
 | Source | What it covers | Where to see what it already found |
 |---|---|---|
-| **JamBase** (daily) | Every LA County show by the artists in `config/live-artists.json` (except entries marked `title_only`), up to six months ahead, and the next two weeks at every venue in `config/music-venues.json` that JamBase lists | `data/jambase.json` (`events`); venue and artist IDs in `data/jambase_ids.json` |
-| **Eventbrite** (each publish) | Comedy and music at Nico's (Baby Battista @ Nico's) and Club Tee Gee's Peacock comedy show; Game Changer Wrestling's Los Angeles shows | The published site's `data/eventbrite_shows.json` (it is never committed to the repo) |
+| **JamBase** (daily) | Every show in greater LA and Long Beach by the artists in `config/live-artists.json` (except entries marked `title_only`), up to six months ahead (plus a weekly six-month sweep of the venues for shows billed under another name), and the next week at every venue in `config/music-venues.json` that JamBase lists | `data/jambase.json` (`events`); venue and artist IDs in `data/jambase_ids.json` |
+| **Venue calendars** (daily) | Everything on Permanent Records Roadhouse's calendar page and The High Low's calendar feed (karaoke, trivia, comedy, free nights), used instead of JamBase for those two | `data/venue_pages.json` |
+| **Eventbrite** (each publish) | Comedy and music at Nico's (Baby Battista @ Nico's) and Club Tee Gee's Peacock comedy show; Laugh Factory and Lyric Hyperion comedy; Game Changer Wrestling's Los Angeles shows | The published site's `data/eventbrite_shows.json` (it is never committed to the repo) |
+| **Comedy club calendars** (daily) | The next week at The Comedy Store, The Ice House, Hollywood Improv, The Upstairs, Dynasty Typewriter and The Elysian | `data/comedy_shows.json` |
 | **Eater LA feed** (daily) | Restaurant openings, Eastside reviews, guides | `data/restaurants.json` |
 
 `config/instagram-watchlist.json` marks each account with `muse`: **`watch`** (Muse's job), **`skip`** (already covered, or nowhere on the dashboard to put it) or **`hold`** (not used yet). `covered_by` says which source covers it.
@@ -20,7 +24,7 @@ Muse watches Instagram for the dashboard's owner and adds what it finds to this 
 2. **Tracked artists' LA shows that JamBase misses**, including shows billed under another name (Gibby Haynes's Lodge Room night is billed "Love, Gibby"); for those, add the artist to `performers` so the show is matched to them. JamBase's misses are mostly DJ and club nights by Four Tet, Moodymann, Theo Parrish, Floating Points, 2manydjs, Madlib and Harvey Sutherland, and Despacio anywhere in the world. Before adding one, check `data/jambase.json`. If a show with the same date and venue is there, skip it.
 3. **Music accounts that aren't dashboard venues** (`muse: "watch"`): Nichols Canyon Music, Bean Radio, Tana Yonas, In Sheep Clothing. Add a night only when it's a public show in Los Angeles County.
 4. **Art galleries and openings** for Before/After Dinner, the section next to Date night that lists drop-in options for the next seven nights. Find galleries worth a visit, favoring the Eastside and Downtown (Chinatown, Highland Park, the Arts District, Echo Park, Silver Lake), and add them to `galleries` in `config/galleries.json`. Then add their events to `events` in the same file, keeping the list short:
-   - **Add openings with an evening reception**, plus evening talks or events. Skip daytime exhibition changes, private views and anything without a public evening.
+   - **Add openings with an evening reception**, plus evening talks or events. Skip daytime exhibition changes, private views and anything without a public evening. The page hides art events that start before 4 PM, so daytime events are wasted effort. Exhibitions that are already open are fine to add with `ends`; they'll feed a planned "On view now" line.
    - Give each opening its `date` and `time` (the reception's start), and the exhibition's last day as `ends`. The page shows an exhibition once, on its opening night, as "on view until …", not every night it's up.
    - **Don't set `favorite`.** The owner marks the galleries he cares most about (`"favorite": true`); their openings always get their own row, and on busy nights others may be grouped by neighborhood.
    - Check dates on the gallery's own site. Useful starting points: ART OPENINGS LA and Heavy Manners Library (`muse: "watch"` in the watchlist).
@@ -48,7 +52,12 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The
    - `link` must start with `https://`. Prefer the ticket or venue page over an Instagram post.
 3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". The owner merges it, and the next daily run puts the shows on the page. The job checks the file's format and keeps the last good data if an entry is malformed.
 
-Don't edit other files. The dashboard reads only `config/music-shows.json` and `config/galleries.json` from Muse's work. (Album releases were removed from the dashboard on 2026-11-29; the owner tracks them elsewhere.)
+**Which files Muse may change:** `config/music-shows.json` (shows), `config/galleries.json` (galleries and art events) and `config/instagram-watchlist.json` (its own checklist; add to it, don't prune it). To suggest a new pop-in venue, add it to `config/music-venues.json` with `"pop_in": true`, a `neighborhood`, an `address` and an https `calendar_url`. **Don't edit `CLAUDE.md`, `README.md`, this guide or any code**; say what changed in the pull request description instead, and the owner's other agent updates the docs. (Album releases were removed from the dashboard on 2026-11-29; the owner tracks them elsewhere.)
+
+**Pull requests:**
+- Start each branch from the latest `main`. Muse's first two pull requests conflicted because they were built on an older copy.
+- Keep each one small and focused (one batch of shows, or one batch of galleries), and open it as soon as the batch is ready.
+- Commit messages and titles say what was added ("Shows: Solarc and Footsie's, week of Dec 7"), never where the list came from.
 
 ## Sources not to use automatically
 
