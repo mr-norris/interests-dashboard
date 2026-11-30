@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-11-30T20:21:23+00:00",
- "last_attempt_at": "2026-11-30T20:21:23+00:00",
+ "fetched_at": "2026-11-30T21:29:48+00:00",
+ "last_attempt_at": "2026-11-30T21:29:48+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -646,13 +646,13 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-11-30T20:21:25+00:00",
+    "last_ok": "2026-11-30T21:29:49+00:00",
     "shows": 32,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-11-30T20:21:26+00:00",
+    "last_ok": "2026-11-30T21:29:51+00:00",
     "shows": 22,
     "error": null
    }

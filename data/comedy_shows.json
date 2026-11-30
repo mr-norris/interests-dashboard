@@ -1,7 +1,7 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-11-30T20:18:10+00:00",
- "last_attempt_at": "2026-11-30T20:18:10+00:00",
+ "fetched_at": "2026-11-30T21:29:33+00:00",
+ "last_attempt_at": "2026-11-30T21:29:33+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -85,11 +85,10 @@
      "John Campanelli",
      "James Sommers",
      "Nathan Spina",
-     "Emily Powers",
      "Misty Dawn",
      "Zane Helberg"
     ],
-    "link": "https://improv.com/hollywood/event/john+campanelli+%26+special+guests+ft.+john+campanelli%2c+james+sommers%2c+nathan+spina%2c+emily+powers%2c+misty+dawn%2c+zane+helberg+and+more+tba/15010433/",
+    "link": "https://improv.com/hollywood/event/john+campanelli+%26+special+guests+ft.+john+campanelli%2c+james+sommers%2c+nathan+spina%2c+misty+dawn%2c+zane+helberg+and+more+tba/15010433/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -111,11 +110,11 @@
     "start": "2026-11-30T20:00:00-08:00",
     "room": "Main Room",
     "performers": [
-     "Iliza Shlesinger",
      "David Spade",
      "Whitney Cummings",
      "Patton Oswalt",
-     "Pete Holmes"
+     "Pete Holmes",
+     "Tim Dillon"
     ],
     "link": "https://events.leapevents.com/event/presents-2026-november30th",
     "venue": "The Comedy Store",
@@ -161,11 +160,17 @@
     "source": "venue page"
    },
    {
-    "title": "Improv Presents: MONDERAYS",
+    "title": "Improv Presents: MONDERAYS with Deray Davis",
     "start": "2026-11-30T21:30:00-08:00",
     "room": "The Main Room",
-    "performers": [],
-    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/14366974/",
+    "performers": [
+     "G Thang",
+     "Adee Worldwide",
+     "Mateen Stewart",
+     "Spank Horton",
+     "CP & more"
+    ],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+ft.+g+thang%2c+adee+worldwide%2c+mateen+stewart%2c+spank+horton%2c+cp+%26+more/14366974/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -256,17 +261,6 @@
     "source": "venue page"
    },
    {
-    "title": "Elysian Membership Drive Show!",
-    "start": "2026-12-01T19:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/elysian-membership-drive-show-december-01-2026-754778",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "SOLD OUT* Adam Ray Presents: Santa's Last Ride",
     "start": "2026-12-01T20:00:00-08:00",
     "room": "Main Room",
@@ -277,17 +271,6 @@
     "link": "https://events.leapevents.com/event/adam-ray-bonanza-2026",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
-    "start": "2026-12-01T20:00:00-08:00",
-    "room": "Skunk Room",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/roomies-with-dylan-adler-sam-morrison-kylie-vincent-december-01-2026-755257",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -305,17 +288,6 @@
     "link": "https://events.leapevents.com/event/headliners-2026-december1st",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "GREEN",
-    "start": "2026-12-01T20:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/green-december-01-2026-752952",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -928,6 +900,19 @@
     "source": "venue page"
    },
    {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-05T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Gary Cannon"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+gary+cannon+and+more+tba/14430044/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Special Event: Kerwin Claiborne",
     "start": "2026-12-05T19:00:00-08:00",
     "room": null,
@@ -1175,6 +1160,19 @@
     "source": "venue page"
    },
    {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-06T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Gary Cannon"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+gary+cannon+and+more+tba/14430054/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Sam Sanders Show Live: Christmas Showdown",
     "start": "2026-12-06T19:00:00-08:00",
     "room": null,
@@ -1393,44 +1391,44 @@
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-11-30T20:18:13+00:00",
-    "last_ok": "2026-11-30T20:18:13+00:00",
+    "checked": "2026-11-30T21:29:36+00:00",
+    "last_ok": "2026-11-30T21:29:36+00:00",
     "shows": 39,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-11-30T20:18:14+00:00",
-    "last_ok": "2026-11-30T20:18:14+00:00",
+    "checked": "2026-11-30T21:29:37+00:00",
+    "last_ok": "2026-11-30T21:29:37+00:00",
     "shows": 14,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-11-30T20:18:14+00:00",
-    "last_ok": "2026-11-30T20:18:14+00:00",
-    "shows": 13,
+    "checked": "2026-11-30T21:29:37+00:00",
+    "last_ok": "2026-11-30T21:29:37+00:00",
+    "shows": 15,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-11-30T20:18:14+00:00",
-    "last_ok": "2026-11-30T20:18:14+00:00",
+    "checked": "2026-11-30T21:29:38+00:00",
+    "last_ok": "2026-11-30T21:29:38+00:00",
     "shows": 3,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-11-30T20:18:14+00:00",
-    "last_ok": "2026-11-30T20:18:14+00:00",
+    "checked": "2026-11-30T21:29:39+00:00",
+    "last_ok": "2026-11-30T21:29:39+00:00",
     "shows": 10,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-11-30T20:18:15+00:00",
-    "last_ok": "2026-11-30T20:18:15+00:00",
-    "shows": 35,
+    "checked": "2026-11-30T21:29:39+00:00",
+    "last_ok": "2026-11-30T21:29:39+00:00",
+    "shows": 32,
     "error": null
    }
   }

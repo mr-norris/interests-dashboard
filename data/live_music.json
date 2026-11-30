@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-30T20:21:27+00:00",
- "last_attempt_at": "2026-11-30T20:21:27+00:00",
+ "fetched_at": "2026-11-30T21:29:51+00:00",
+ "last_attempt_at": "2026-11-30T21:29:51+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "jambase": {
    "shows": 76,
-   "fetched_at": "2026-11-30T20:18:15+00:00",
+   "fetched_at": "2026-11-30T21:29:40+00:00",
    "error": null,
    "usage": {
-    "used": 201,
+    "used": 208,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -1717,7 +1717,7 @@
    {
     "name": "The High Low",
     "neighborhood": "Atwater Village",
-    "calendar_url": "https://thehighlowbar.com/",
+    "calendar_url": "https://thehighlowbar.com/events/",
     "pop_in": true
    },
    {
