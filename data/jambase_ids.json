@@ -682,6 +682,34 @@
    "city": "Los Angeles",
    "status": "resolved",
    "checked": "2026-11-29"
+  },
+  "The High Low": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2026-11-30",
+   "candidates": []
+  },
+  "The Goldfish": {
+   "jambase": "jambase:8157723",
+   "jambase_name": "The Goldfish",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-11-30"
+  },
+  "Verdugo Bar": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2026-11-30",
+   "candidates": []
+  },
+  "Bigfoot Lodge": {
+   "jambase": null,
+   "status": "ambiguous",
+   "checked": "2026-11-30",
+   "candidates": [
+    "Bigfoot Lodge (3172 Los Feliz Blvd, Los Angeles) jambase:360575",
+    "The Bigfoot Lodge (3172 Los Feliz Blvd, Los Angeles) jambase:393924"
+   ]
   }
  }
 }

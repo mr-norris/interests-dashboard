@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-11-30T19:28:41+00:00",
- "last_attempt_at": "2026-11-30T19:28:41+00:00",
+ "fetched_at": "2026-11-30T20:18:29+00:00",
+ "last_attempt_at": "2026-11-30T20:18:29+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -404,7 +404,7 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-11-30T19:28:42+00:00",
+    "last_ok": "2026-11-30T20:18:30+00:00",
     "shows": 32,
     "error": null
    }

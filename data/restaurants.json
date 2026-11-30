@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-11-30T19:28:11+00:00",
- "last_attempt_at": "2026-11-30T19:28:11+00:00",
+ "fetched_at": "2026-11-30T20:18:15+00:00",
+ "last_attempt_at": "2026-11-30T20:18:15+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "The Best Dishes Eater Editors Ate This Week: November 30",
+    "link": "https://la.eater.com/where-to-eat/308751/the-best-dishes-eater-editors-ate-this-week-november-30",
+    "published": "2026-11-30T20:09:31+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "Sous Sous Is the Dining Celebration Silver Lake Has Been Waiting For",
     "link": "https://la.eater.com/dining-report/308721/sous-sous-silver-lake-review",
