@@ -212,7 +212,7 @@
       "neighborhood": "Atwater Village",
       "address": "3000 Los Feliz Blvd",
       "calendar_url": "https://thehighlowbar.com/",
-      "ticketing": "Neighborhood bar with karaoke, pool and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "ticketing": "Neighborhood bar with karaoke, pool and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue. Checked 2026-11-30: not Instagram-only; its site publishes its whole calendar (karaoke most nights, Music Mondays, residencies) through The Events Calendar's public feed (thehighlowbar.com/wp-json/tribe/events/v1/events); robots.txt allows all. Not read yet.",
       "pop_in": true
     },
     {
@@ -220,7 +220,7 @@
       "neighborhood": "Highland Park",
       "address": "5043 York Blvd",
       "calendar_url": "https://www.thegoldfishla.com/events",
-      "ticketing": "Bar and event space with live events; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "ticketing": "Bar and event space with live events; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue. Checked 2026-11-30: its events page lists nothing upcoming; it sells through DICE when it has shows. Nights come from Muse (Instagram).",
       "pop_in": true
     },
     {
@@ -228,7 +228,7 @@
       "neighborhood": "Glassell Park",
       "address": "3408 Verdugo Rd",
       "calendar_url": "https://www.instagram.com/verdugobar",
-      "ticketing": "Craft-beer bar with DJs and food pop-ups; its own site does not load over HTTPS, so the card links to Instagram. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue.",
+      "ticketing": "Craft-beer bar with DJs and food pop-ups; its own site does not load over HTTPS, so the card links to Instagram. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue. Checked 2026-11-30: its site shows only hours; nights are on Instagram and Facebook. Nights come from Muse.",
       "pop_in": true
     },
     {
@@ -236,7 +236,7 @@
       "neighborhood": "Atwater Village",
       "address": "3172 Los Feliz Blvd",
       "calendar_url": "https://www.bigfootlodge.com/",
-      "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue. Checked 2026-11-30: its site lists no events. Nights come from Muse (Instagram).",
       "pop_in": true
     }
   ]

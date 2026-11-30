@@ -1219,6 +1219,26 @@
         "schedule changes"
       ],
       "source_basis": "Pop-in venue with no calendar of its own; handle from public listings, verify before relying on it."
+    },
+    {
+      "username": "verdugobar",
+      "name": "Verdugo Bar",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "Glassell Park",
+      "check_for": [
+        "DJ nights",
+        "karaoke (reported Sundays 7 PM, unverified)",
+        "weekly comedy showcase (reported, unverified)",
+        "trivia and bingo"
+      ],
+      "source_basis": "Pop-in venue (added 2026-11-30); its site shows only hours, and nights are announced on Instagram and Facebook. Handle confirmed in search results."
     }
   ],
   "needs_handle_verification": [
@@ -1237,6 +1257,22 @@
         "date_night"
       ],
       "note": "Pop-in venue at 116 W 4th St, Downtown LA, with jazz and DJ nights; no website found. Find its Instagram handle and watch it."
+    },
+    {
+      "name": "The Goldfish",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "note": "Pop-in venue at 5043 York Blvd (added 2026-11-30). Its events page says 'No upcoming events' and it sells through DICE when it does; find its Instagram handle and watch it for nights."
+    },
+    {
+      "name": "Bigfoot Lodge",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "note": "Pop-in venue at 3172 Los Feliz Blvd (added 2026-11-30). Its site lists no events, though it runs trivia, bingo, karaoke, DJs and live music; find its Instagram handle and watch it."
     }
   ]
 }
