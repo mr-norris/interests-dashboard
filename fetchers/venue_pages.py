@@ -1,6 +1,7 @@
 """Live music (section 5): shows read from music venues' own calendar pages, where JamBase misses things.
 
-The owner approved reading Permanent Records Roadhouse's calendar on November 29, 2026: JamBase lists only
+The owner approved reading Permanent Records Roadhouse's calendar on November 29, 2026, and The High Low's
+public calendar feed on November 30, 2026. For the Roadhouse: JamBase lists only
 its ticketed concerts, and its own page also lists trivia, comedy and free events (and had a show JamBase
 lacked). The site has no robots.txt (so no limits) and no terms of use were found. One request a day, with
 the dashboard's generic User-Agent; only date, time, acts, price and ticket link are kept.
@@ -110,7 +111,37 @@ def permanent_records_roadhouse(today: date) -> list[dict]:
     return out
 
 
-READERS = {"Permanent Records Roadhouse": permanent_records_roadhouse}
+def the_high_low(today: date) -> list[dict]:
+    """The High Low (Atwater Village) publishes its calendar through The Events Calendar's public WordPress feed
+    (owner's OK, November 30, 2026; robots.txt allows all). One request covers the next 30 days, which is
+    karaoke most nights, Music Mondays and residencies."""
+    end = today + timedelta(days=30)
+    url = ("https://thehighlowbar.com/wp-json/tribe/events/v1/events?per_page=50"
+           f"&start_date={today.isoformat()}&end_date={end.isoformat()}")
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.load(resp)
+    out = []
+    for e in data.get("events", []):
+        title = clean(e.get("title"))
+        start = e.get("start_date") or ""
+        if not title or not start or e.get("all_day"):
+            continue
+        dt = datetime.fromisoformat(start).replace(tzinfo=ZoneInfo(e.get("timezone") or "America/Los_Angeles"))
+        cost = clean(e.get("cost") or "")
+        out.append({
+            "title": title,
+            "start": dt.isoformat(),
+            "doors": None,
+            "cover": "Free" if cost.lower() == "free" else (cost or None),
+            "performers": [],
+            "link": e.get("url") or "https://thehighlowbar.com/events/",
+            "kind": "karaoke" if re.search(r"(?i)karaoke", title) else ("trivia" if re.search(r"(?i)trivia", title) else None),
+        })
+    return out
+
+
+READERS = {"Permanent Records Roadhouse": permanent_records_roadhouse, "The High Low": the_high_low}
 
 
 def fetch() -> dict:

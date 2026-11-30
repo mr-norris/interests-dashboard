@@ -281,6 +281,7 @@ function showRows(list, withYear, timeOnly, noStar) {
     if (s.kind === "comedy") bits.push("Comedy");
     if (s.kind === "wrestling") bits.push("Wrestling");
     if (s.kind === "trivia") bits.push("Trivia");
+    if (s.kind === "karaoke") bits.push("Karaoke");
     if (s.kind === "art") bits.push(s.artLabel);
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
     const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });

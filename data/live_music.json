@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-11-30T20:18:30+00:00",
- "last_attempt_at": "2026-11-30T20:18:30+00:00",
+ "fetched_at": "2026-11-30T20:21:27+00:00",
+ "last_attempt_at": "2026-11-30T20:21:27+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -73,6 +73,19 @@
     "recurring": true,
     "tracked": [],
     "source": "manual"
+   },
+   {
+    "title": "Steve Lehman x Jeff Parker (November Residency)",
+    "venue": "The High Low",
+    "start": "2026-11-30T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/steve-lehman-x-jeff-parker-november-residency-3/",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "Dave Harrington",
@@ -205,6 +218,19 @@
     "tracked": [],
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Karaoke w/ Cousin Vinny!",
+    "venue": "The High Low",
+    "start": "2026-12-01T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2026-12-01/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "source": "venue page"
    },
    {
     "title": "Alyssa Grace",
@@ -751,6 +777,19 @@
     "source": "jambase"
    },
    {
+    "title": "Friday Night Karaoke w/ GG",
+    "venue": "The High Low",
+    "start": "2026-12-04T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2026-12-04/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "source": "venue page"
+   },
+   {
     "title": "Jonathan Richman",
     "venue": "Lodge Room",
     "start": "2026-12-04T21:00:00-08:00",
@@ -1064,6 +1103,19 @@
     "source": "venue page"
    },
    {
+    "title": "Karaoke Night w/ KJ Yonny",
+    "venue": "The High Low",
+    "start": "2026-12-05T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2026-12-05/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "source": "venue page"
+   },
+   {
     "title": "Emancipator",
     "venue": "El Rey Theatre",
     "start": "2026-12-05T21:00:00-08:00",
@@ -1247,6 +1299,19 @@
     "source": "venue page"
    },
    {
+    "title": "Heavy Karaoke w/ Jack",
+    "venue": "The High Low",
+    "start": "2026-12-06T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2026-12-06/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "source": "venue page"
+   },
+   {
     "title": "Jonathan Richman",
     "venue": "Lodge Room",
     "start": "2026-12-06T21:00:00-08:00",
@@ -1336,6 +1401,19 @@
     "recurring": true,
     "tracked": [],
     "source": "manual"
+   },
+   {
+    "title": "Music Mondays: Ronan Delisle Trio",
+    "venue": "The High Low",
+    "start": "2026-12-07T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/music-mondays-ronan-delisle-trio/",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "source": "venue page"
    },
    {
     "title": "Ben Barnes",

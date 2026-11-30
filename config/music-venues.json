@@ -211,8 +211,8 @@
       "name": "The High Low",
       "neighborhood": "Atwater Village",
       "address": "3000 Los Feliz Blvd",
-      "calendar_url": "https://thehighlowbar.com/",
-      "ticketing": "Neighborhood bar with karaoke, pool and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue. Checked 2026-11-30: not Instagram-only; its site publishes its whole calendar (karaoke most nights, Music Mondays, residencies) through The Events Calendar's public feed (thehighlowbar.com/wp-json/tribe/events/v1/events); robots.txt allows all. Not read yet.",
+      "calendar_url": "https://thehighlowbar.com/events/",
+      "ticketing": "Neighborhood bar with karaoke, pool and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue. Checked 2026-11-30: not Instagram-only; its site publishes its whole calendar (karaoke most nights, Music Mondays, residencies) through The Events Calendar's public feed (thehighlowbar.com/wp-json/tribe/events/v1/events); robots.txt allows all. Read daily by fetchers/venue_pages.py since November 30, 2026 (owner's OK), instead of JamBase.",
       "pop_in": true
     },
     {
