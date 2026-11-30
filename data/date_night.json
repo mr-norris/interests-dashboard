@@ -1,60 +1,63 @@
 {
  "source": "date_night",
- "fetched_at": "2026-11-29T20:34:10+00:00",
- "last_attempt_at": "2026-11-29T20:34:10+00:00",
+ "fetched_at": "2026-11-30T19:28:12+00:00",
+ "last_attempt_at": "2026-11-30T19:28:12+00:00",
  "error": null,
  "data": {
-  "week": "2026-11-23",
+  "week": "2026-11-30",
   "picks": [
    {
-    "name": "Briciola",
+    "name": "Hojokban",
+    "neighborhood": "Downtown LA",
+    "area": "Arts District",
+    "price": "$$$",
+    "tag": "new",
+    "cuisine": "Modern Korean",
+    "note": "Seoul import (opened Nov 2025) with a stylish room, soju cocktails and creative shared Korean plates; The Infatuation calls it a splashy night out.",
+    "website": null,
+    "booking": "https://www.opentable.co.uk/r/hojokban-la-los-angeles",
+    "reservations": null,
+    "phone": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Hojokban%2C%20734%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Cafe Stella",
     "neighborhood": "Silver Lake",
     "area": null,
     "price": "$$$",
-    "tag": "new",
-    "cuisine": "Italian-Brazilian wine bar",
-    "note": "A tiny candlelit room made up mostly of two-tops, with a natural-leaning wine list.",
-    "website": "https://briciolasilverlake.com/",
-    "booking": "https://reserve.spoton.com/restaurant/78263",
-    "reservations": null,
-    "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Briciola%2C%203131%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "Wife and the Somm",
-    "neighborhood": "Glassell Park",
-    "area": null,
-    "price": "$$$",
     "tag": "proven",
-    "cuisine": "Wine bar and seasonal American",
-    "note": "A husband-and-wife wine bar with dozens of pours by the glass and a seasonal tasting menu.",
-    "website": "https://www.wifeandthesomm.com/",
-    "booking": "https://www.opentable.com/restref/client/?restref=1285594",
+    "cuisine": "French bistro",
+    "note": "A classic, slightly scruffy Sunset Junction bistro whose courtyard is made for a long dinner.",
+    "website": "https://cafestella.com",
+    "booking": "https://www.opentable.com/r/cafe-stella-los-angeles",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Wife%20and%20the%20Somm%2C%203416%20Verdugo%20Rd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Stella%2C%203932%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Tsubaki",
-    "neighborhood": "Echo Park",
+    "name": "Little Ripper",
+    "neighborhood": "Glassell Park",
     "area": null,
     "price": "$$",
     "tag": "proven",
-    "cuisine": "Japanese izakaya",
-    "note": "An intimate izakaya with a deep sake list and a menu that rewards ordering course by course.",
-    "website": "https://tsubakila.com",
-    "booking": "https://www.opentable.com/restref/client/?restref=346870",
+    "cuisine": "Australian / natural wine bar",
+    "note": "A bungalow cafe that turns into a relaxed natural-wine bar with dinner most evenings, plus a patio.",
+    "website": "https://www.littleripper.la/",
+    "booking": "https://www.sevenrooms.com/explore/littleripperla/reservations/create/search/",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Tsubaki%2C%201356%20Allison%20Ave%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Little%20Ripper%2C%204155%20Verdugo%20Rd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
-  "pool_size": 97,
-  "left_this_cycle": 94,
+  "pool_size": 106,
+  "left_this_cycle": 100,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
-   "Tsubaki"
+   "Tsubaki",
+   "Hojokban",
+   "Cafe Stella",
+   "Little Ripper"
   ],
   "history": [
    {
@@ -63,6 +66,14 @@
      "Briciola",
      "Wife and the Somm",
      "Tsubaki"
+    ]
+   },
+   {
+    "week": "2026-11-30",
+    "picks": [
+     "Hojokban",
+     "Cafe Stella",
+     "Little Ripper"
     ]
    }
   ],

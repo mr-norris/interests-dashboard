@@ -1,9 +1,10 @@
-"""Art galleries and openings, for the Out tonight section (supports date night).
+"""Art galleries and openings, for the Before/After Dinner section (supports date night).
 
 No outside service is called. Galleries and their openings are found by Muse, the owner's Instagram agent,
 and added to config/galleries.json by pull request (see MUSE.md); the owner can add to it too. This
 validates the file and writes what the page needs:
-  - every gallery, sorted by neighborhood then name;
+  - every gallery, sorted by neighborhood then name, with 'favorite' (set by the owner, not Muse) passed
+    through so the page can keep favorites' openings on their own rows when a night gets busy;
   - events that haven't ended: openings and one-day events from today on, and exhibitions still on view
     (their 'ends' date is today or later), up to `AHEAD_DAYS` out.
 
@@ -47,7 +48,9 @@ def fetch() -> dict:
         seen.add(name.casefold())
         if g.get("link") and not str(g["link"]).startswith("https://"):
             raise SystemExit(f"config/galleries.json: {name} link must start with https://")
-        out_galleries.append({k: g.get(k) for k in ("name", "neighborhood", "address", "link", "note")})
+        if "favorite" in g and not isinstance(g["favorite"], bool):
+            raise SystemExit(f"config/galleries.json: {name} favorite must be true or false")
+        out_galleries.append({**{k: g.get(k) for k in ("name", "neighborhood", "address", "link", "note")}, "favorite": bool(g.get("favorite"))})
     out_galleries.sort(key=lambda g: ((g.get("neighborhood") or "~").casefold(), g["name"].casefold()))
 
     today = datetime.now(LA).date()
@@ -80,6 +83,7 @@ def fetch() -> dict:
             "time": e.get("time"),
             "ends": ends.isoformat() if e.get("ends") else None,
             "kind": kind,
+            "favorite": bool((g or {}).get("favorite")),
             "link": e.get("link") or (g or {}).get("link"),
             "note": e.get("note"),
         })

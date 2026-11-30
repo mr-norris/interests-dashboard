@@ -1,0 +1,146 @@
+"""Live music (section 5): shows read from music venues' own calendar pages, where JamBase misses things.
+
+The owner approved reading Permanent Records Roadhouse's calendar on November 29, 2026: JamBase lists only
+its ticketed concerts, and its own page also lists trivia, comedy and free events (and had a show JamBase
+lacked). The site has no robots.txt (so no limits) and no terms of use were found. One request a day, with
+the dashboard's generic User-Agent; only date, time, acts, price and ticket link are kept.
+
+When a venue's page is read, live_music.py uses it instead of JamBase for that venue, so shows don't appear
+twice; a hand-entered show still wins on the same night. A venue whose page fails or stops parsing keeps its
+last good shows and its error is recorded.
+
+Run daily. Writes data/venue_pages.json.
+"""
+
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+import urllib.request
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from common import DATA_DIR, USER_AGENT, now_iso, run
+
+LA = ZoneInfo("America/Los_Angeles")
+AHEAD_DAYS = 180
+MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                          "september", "october", "november", "december"], 1)}
+SKIP = re.compile(r"(?i)closed for|record store open|details coming soon|private event")
+
+
+def get(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def clean(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def next_date(month: str, day: int, today: date) -> date:
+    m = MONTHS[month.lower()]
+    d = date(today.year, m, day)
+    return d if d >= today - timedelta(days=1) else date(today.year + 1, m, day)
+
+
+def start_time(s: str) -> tuple[int, int]:
+    """'6PM', '9:30', '12-8PM' (noon to 8), '9PM'. Evening is assumed when no AM/PM is given."""
+    m = re.match(r"\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)?(?:\s*-\s*\d{1,2}(?::\d{2})?\s*(am|pm))?", s, re.I)
+    if not m:
+        return 20, 0
+    h, mi = int(m.group(1)), int(m.group(2) or 0)
+    suffix = (m.group(3) or m.group(4) or "").lower()
+    if suffix == "am":
+        h = h % 12
+    elif suffix == "pm" or h < 12:
+        h = h % 12 + 12 if h != 12 else 12
+    return h, mi
+
+
+def tidy_price(price: str) -> str | None:
+    """'$10 ADVANCE / $15 DOS' -> '$10 advance, $15 at the door'; '$5 PER / PLAYER' -> '$5 per player'."""
+    if re.search(r"(?i)\bfree\b", price):
+        return "Free"
+    parts: list[str] = []
+    for tok in [t.strip() for t in price.split("/") if t.strip()]:
+        if tok.startswith("$") or not parts:
+            parts.append(tok)
+        else:
+            parts[-1] += " " + tok
+    words = {"ADVANCE": "advance", "DOS": "at the door", "PER": "per", "PLAYER": "player", "DOOR": "at the door"}
+    out = ", ".join(" ".join(words.get(w.upper(), w) for w in p.split()) for p in parts)
+    return out[:40] if out and out != "$" else None
+
+
+def permanent_records_roadhouse(today: date) -> list[dict]:
+    s = get("https://www.permanentrecordsroadhouse.com/")
+    out = []
+    for row in re.findall(r"<tr>(.*?)</tr>", s, re.S | re.I):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)
+        if len(cells) < 2:
+            continue
+        mid = cells[1]
+        when = re.search(r"<i>\s*[A-Za-z]+,\s*([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?\s*(?:-\s*([^<]*))?</i>", mid)
+        if not when or when.group(1).lower() not in MONTHS:
+            continue
+        acts_html = mid[when.end():]
+        acts = [clean(a) for a in re.split(r"(?i)<br\s*/?>", acts_html) if clean(a)]
+        if not acts or SKIP.search(" ".join(acts)) or not when.group(3):
+            continue
+        right = cells[2] if len(cells) > 2 else ""
+        link = re.search(r'href="(https://[^"]+)"', right)
+        price = clean(re.sub(r"(?i)<a .*?</a>", " ", re.sub(r"(?i)<br\s*/?>", " / ", right))).strip(" /")
+        cover = tidy_price(price)
+        d = next_date(when.group(1), int(when.group(2)), today)
+        h, mi = start_time(when.group(3))
+        title = acts[0]
+        out.append({
+            "title": title,
+            "start": datetime(d.year, d.month, d.day, h, mi, tzinfo=LA).isoformat(),
+            "doors": None,
+            "cover": cover,
+            "performers": acts[1:8],
+            "link": link.group(1) if link else "https://www.permanentrecordsroadhouse.com/",
+            "kind": "comedy" if re.search(r"(?i)comedy", title) else ("trivia" if re.search(r"(?i)trivia", title) else None),
+        })
+    return out
+
+
+READERS = {"Permanent Records Roadhouse": permanent_records_roadhouse}
+
+
+def fetch() -> dict:
+    today = datetime.now(LA).date()
+    last = (today + timedelta(days=AHEAD_DAYS)).isoformat()
+    try:
+        prev = json.loads((DATA_DIR / "venue_pages.json").read_text()).get("data") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        prev = {}
+    shows, venues = [], {}
+    for name, reader in READERS.items():
+        try:
+            found = reader(today)
+            if not found:
+                raise ValueError("no shows found on the page; its layout may have changed")
+            kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last]
+            venues[name] = {"ok": True, "last_ok": now_iso(), "shows": len(kept), "error": None}
+            shows += [{**s, "venue": name, "source": "venue page"} for s in kept]
+            print(f"[venue_pages] {name}: {len(kept)} shows", file=sys.stderr)
+        except Exception as e:  # noqa: BLE001
+            kept = [s for s in prev.get("shows", []) if s.get("venue") == name and s["start"][:10] >= today.isoformat()]
+            venues[name] = {"ok": False, "last_ok": (prev.get("venues", {}).get(name) or {}).get("last_ok"),
+                            "shows": len(kept), "error": f"{type(e).__name__}: {e}"[:200]}
+            shows += kept
+            print(f"[venue_pages] {name}: {venues[name]['error']}; keeping {len(kept)} shows from the last good read", file=sys.stderr)
+    if not any(v["ok"] for v in venues.values()) and not shows:
+        raise RuntimeError("no venue page could be read")
+    shows.sort(key=lambda s: s["start"])
+    return {"shows": shows, "venues": venues}
+
+
+if __name__ == "__main__":
+    sys.exit(run("venue_pages", fetch))

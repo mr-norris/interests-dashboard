@@ -248,9 +248,9 @@ def resolve_venues(client: Client, venues: list[dict], ids: dict, today: date, c
 
 # ---------- Events ----------
 
-def search(client: Client, params: dict) -> list[dict]:
+def search(client: Client, params: dict, max_pages: int = MAX_PAGES) -> list[dict]:
     out = []
-    for page in range(1, MAX_PAGES + 1):
+    for page in range(1, max_pages + 1):
         resp = client.get("events", {**params, "perPage": 100, "page": page}) or {}
         out.extend(resp.get("events", []))
         pg = resp.get("pagination") or {}
@@ -258,7 +258,7 @@ def search(client: Client, params: dict) -> list[dict]:
             break
     else:
         if out:
-            print(f"[jambase] a search had more than {MAX_PAGES} pages; the rest were left out", file=sys.stderr)
+            print(f"[jambase] a search had more than {max_pages} pages; the rest were left out", file=sys.stderr)
     return out
 
 
@@ -281,6 +281,29 @@ def strip_venue(title: str, venue: str | None) -> str:
         if venue_key(tail) == venue_key(venue) and head.strip():
             return head.strip()
     return title
+
+
+# Resale marketplaces aren't used (CLAUDE.md, section 4): their offers are skipped.
+RESALE = ("stubhub", "vivid", "seatgeek", "tickpick", "ticketnetwork", "viagogo", "gametime", "ticketsnow",
+          "ticketcity", "razorgator", "tickets.com", "ticketsmarter", "vividseats", "rukkus")
+
+
+def ticket_offer(ev: dict) -> dict:
+    """The show's ticket link, exactly as JamBase returns it (its display rules allow linking a ticket link
+    directly, or the JamBase page as a fallback): the primary offer, else any offer, never a resale site."""
+    offers = []
+    for o in ev.get("offers") or []:
+        if not isinstance(o, dict) or not str(o.get("url", "")).startswith("http"):
+            continue
+        seller = o.get("seller") or {}
+        who = f"{seller.get('identifier', '')} {seller.get('name', '')} {o['url']}".lower()
+        if any(r in who for r in RESALE):
+            continue
+        offers.append(o)
+    if not offers:
+        return {"ticket_link": None, "seller": None}
+    primary = next((o for o in offers if "primary" in str(o.get("category", "")).lower()), offers[0])
+    return {"ticket_link": primary["url"], "seller": (primary.get("seller") or {}).get("name")}
 
 
 def normalize(ev: dict, why: str) -> dict | None:
@@ -309,7 +332,8 @@ def normalize(ev: dict, why: str) -> dict | None:
         "performers": [p.get("name") for p in performers if p.get("name")],
         "performer_ids": [p.get("identifier") for p in performers if p.get("identifier")],
         "headliner_ids": [p.get("identifier") for p in performers if p.get("x-isHeadliner")],
-        "link": ev.get("url"),
+        "link": ev.get("url"),  # the show's JamBase page (fallback)
+        **ticket_offer(ev),
         "why": why,
     }
 
@@ -317,7 +341,8 @@ def normalize(ev: dict, why: str) -> dict | None:
 def fetch() -> dict:
     key = os.environ.get("JAMBASE_API_KEY", "").strip()
     cfg = {"period_limit": 600, "run_limit": 80, "reserve_for_searches": 15, "lookahead_days": 180,
-           "recheck_missing_days": 30, "state": "US-CA", **load_config("jambase.json")}
+           "recheck_missing_days": 30, "state": "US-CA", "sweep_every_days": 7, "sweep_pages": 30,
+           **load_config("jambase.json")}
     if cfg["period_limit"] > 900:
         raise SystemExit("config/jambase.json: period_limit must stay well under JamBase's free 1,000 calls")
     artists = load_config("live-artists.json").get("artists", [])
@@ -375,6 +400,30 @@ def fetch() -> dict:
                                   "eventDateFrom": today.isoformat(), "eventDateTo": (today + timedelta(days=window)).isoformat()}):
             raw.append((ev, "venue"))
 
+    # Weekly sweep of the owner's venues past the two-week window, out to `lookahead_days`, keeping only shows
+    # that name a tracked artist (owner, November 29, 2026). It catches shows JamBase lists at the venue but
+    # hasn't linked to the artist's page. At most `sweep_pages` calls; skipped (and retried the next day) if
+    # this run's budget can't cover it. Between sweeps, the last sweep's finds are carried forward.
+    try:
+        prev = (json.loads((DATA_DIR / "jambase.json").read_text()).get("data") or {})
+    except (FileNotFoundError, json.JSONDecodeError):
+        prev = {}
+    last_sweep = prev.get("last_venue_sweep")
+    sweep_due = not last_sweep or (today - date.fromisoformat(last_sweep)).days >= cfg["sweep_every_days"]
+    swept = False
+    if vids and sweep_due and client.allowed - client.used >= cfg["sweep_pages"] + 1:
+        sweep_from = (today + timedelta(days=window + 1)).isoformat()
+        per_batch = max(1, cfg["sweep_pages"] // max(1, -(-len(vids) // BATCH)))
+        for i in range(0, len(vids), BATCH):
+            for ev in search(client, {"venueId": "|".join(vids[i:i + BATCH]), "eventType": "concert",
+                                      "eventDateFrom": sweep_from, "eventDateTo": horizon}, max_pages=per_batch):
+                raw.append((ev, "venue-sweep"))
+        swept = True
+        last_sweep = today.isoformat()
+    elif vids and sweep_due:
+        notes.append(f"venue sweep skipped: not enough calls left this run for {cfg['sweep_pages']}; it will try again next run")
+
+    name_map = {n: a["name"] for a in artists for n in [a["name"], *a.get("also", [])]}
     events: dict[str, dict] = {}
     dropped: dict[str, int] = {}
     for ev, why in raw:
@@ -386,9 +435,15 @@ def fetch() -> dict:
             a = by_jb.get(jid)
             if not a:
                 continue
-            if a.get("name") == "The Alchemist" and n["headliner_ids"] and jid not in n["headliner_ids"]:
-                continue  # often a guest or DJ; headline billing only
             tracked.append(a["name"])
+        # Also match tracked names and 'also' names in the title and lineup (tribute acts don't count), for
+        # shows JamBase hasn't linked to the artist's page (Gibby Haynes billed as "Love, Gibby").
+        lineup = [p for p in n["performers"] if " tribute " not in f" {norm(p)} "]
+        title_ok = " tribute " not in f" {norm(n['title'])} "  # "A Neil Young Tribute" isn't Neil Young
+        hay = f" {norm(' '.join([n['title'] if title_ok else '', *lineup]))} "
+        tracked += [artist for name_, artist in name_map.items() if f" {norm(name_)} " in hay]
+        if why == "venue-sweep" and not tracked:
+            continue  # the sweep keeps only shows by tracked artists
         if why.startswith("title:"):
             name = why[6:]
             if norm(name) in norm(n["title"]):
@@ -416,8 +471,13 @@ def fetch() -> dict:
         n["anywhere"] = anywhere and not in_la
         events[n["id"]] = n
 
+    if not swept:
+        for e in prev.get("events", []):
+            if e.get("why") == "venue-sweep" and e.get("id") not in events and e.get("start", "")[:10] > (today + timedelta(days=window)).isoformat():
+                events[e["id"]] = e
+
     if dropped:
-        print("[jambase] California shows dropped as outside LA County (add a city to config/la-county.json if it's wrong): "
+        print("[jambase] California shows dropped as outside greater LA and Long Beach (add a city to config/la-county.json if it's wrong): "
               + ", ".join(f"{c} ({k})" for c, k in sorted(dropped.items())), file=sys.stderr)
     for line in notes:
         print(f"[jambase] {line}", file=sys.stderr)
@@ -431,6 +491,7 @@ def fetch() -> dict:
         "unresolved_artists": sorted({e.get("name") for e in ids["artists"].values() if not e.get("jambase")} - {None}),
         "unresolved_venues": sorted(n for n, e in ids["venues"].items() if not e.get("jambase")),
         "dropped_cities": dropped,
+        "last_venue_sweep": last_sweep,
     }
 
 

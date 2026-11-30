@@ -1,5 +1,5 @@
 {
-  "_help": "Comedy venues for section 4. The page shows a link card to each venue's own calendar, in this order (owner's choice, November 28, 2026: links only, no show list, no tracked comedians). Add a venue with 'name', 'neighborhood' and 'calendar_url' (https only); 'address' and 'note' are optional. 'audit' records what was checked on 2026-11-28 in case shows are ever pulled in automatically.",
+  "_help": "Comedy venues for section 4. The page shows a link card to each venue's own calendar, in this order (owner's choice, November 28, 2026: links only, no show list, no tracked comedians). Add a venue with 'name', 'neighborhood' and 'calendar_url' (https only); 'address' and 'note' are optional. 'audit' records what was checked on 2026-11-28 in case shows are ever pulled in automatically. Comedy list (owner, November 29, 2026): The Comedy Store, The Ice House (Tockify's iCal feed), Hollywood Improv, The Upstairs, Dynasty Typewriter and The Elysian are read from their own calendar pages by fetchers/comedy_shows.py (approved club by club after a robots.txt and terms check); venues with an 'eventbrite' block (organizer IDs) come through the Eventbrite API in fetchers/eventbrite_shows.py. 'window_days' is how far ahead the list looks (7: one week, at the owner's request, November 29, 2026). An 'eventbrite' block can have 'exclude_title_words' to leave out shows that aren't comedy (Lyric Hyperion's music open mic and film night).",
   "venues": [
     {
       "name": "The Comedy Store",
@@ -11,7 +11,7 @@
         "ticketing_api": "Tickets through Leap Events (formerly ShowClix); no public API found",
         "ticketmaster": "not used",
         "page_event_data": "none; calendar is in the page HTML, loaded from an internal endpoint",
-        "result": "link card"
+        "result": "read by fetchers/comedy_shows.py from its week pages (/calendar/by-week/<Monday>), plain HTML with every show (November 29, 2026)"
       }
     },
     {
@@ -38,7 +38,13 @@
         "ticketmaster": "yes, ticket links go to ticketmaster.com; needs a Ticketmaster key",
         "page_event_data": "none",
         "result": "link card until there is a Ticketmaster key"
-      }
+      },
+      "eventbrite": {
+        "organizers": [
+          "18525142576"
+        ]
+      },
+      "ticketing": "Eventbrite (organizer \"Laugh Factory Hollywood\", 18525142576), found 2026-11-29 from its calendar's ticket links; shows come through the Eventbrite API"
     },
     {
       "name": "The Upstairs Comedy Club",
@@ -63,7 +69,7 @@
         "ticketing_api": "Shopify store; some tickets through ShowClix",
         "ticketmaster": "not checked",
         "page_event_data": "not checked",
-        "result": "link card (added by the owner, November 28, 2026)"
+        "result": "read by fetchers/comedy_shows.py from Tockify's iCal feed (tockify.com/api/feeds/ics/theicehouse), which the calendar on its homepage uses; Tockify's robots.txt disallows /api/, and the owner chose the feed anyway (November 29, 2026)"
       }
     },
     {
@@ -103,6 +109,15 @@
         "ticketmaster": "not used",
         "page_event_data": "none",
         "result": "link card"
+      },
+      "eventbrite": {
+        "organizers": [
+          "58553675543"
+        ],
+        "exclude_title_words": [
+          "Music Open Mic",
+          "Open Screen"
+        ]
       }
     },
     {
@@ -119,5 +134,6 @@
         "result": "link card to the Peacock page (Thursdays, doors 7:30 PM, show 8 PM)"
       }
     }
-  ]
+  ],
+  "window_days": 7
 }

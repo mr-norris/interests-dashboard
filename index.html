@@ -12,6 +12,7 @@
 <main>
   <header class="page-head">
     <h1 id="today">Interests Dashboard</h1>
+    <p class="health-note" id="health-note" hidden></p>
   </header>
 
   <!-- Top tiles: weather, word of the day. -->
@@ -43,13 +44,24 @@
     </section>
   </div>
 
-  <section class="section" id="restaurants" aria-labelledby="restaurants-h">
-    <div class="section-head">
-      <h2 id="restaurants-h">New restaurants</h2>
-      <span class="meta" id="restaurants-meta"></span>
-    </div>
-    <div class="restaurants" id="restaurants-body"><p class="note">Loading…</p></div>
-  </section>
+  <!-- New restaurants (left) and Comedy (right) share the second row, under Date night and Before/After
+       Dinner (owner, November 29, 2026); they stack on narrow screens. -->
+  <div class="split">
+    <section class="section" id="restaurants" aria-labelledby="restaurants-h">
+      <div class="section-head">
+        <h2 id="restaurants-h">New restaurants</h2>
+        <span class="meta" id="restaurants-meta"></span>
+      </div>
+      <div class="restaurants" id="restaurants-body"><p class="note">Loading…</p></div>
+    </section>
+    <section class="section" id="comedy" aria-labelledby="comedy-h">
+      <div class="section-head">
+        <h2 id="comedy-h">Comedy</h2>
+        <span class="meta">Next 7 days</span>
+      </div>
+      <div class="music" id="comedy-body"><p class="note">Loading…</p></div>
+    </section>
+  </div>
 
   <section class="section" id="sports" aria-labelledby="sports-h">
     <div class="section-head">
@@ -57,14 +69,6 @@
       <span class="meta" id="sports-meta"></span>
     </div>
     <div class="teams" id="teams"><p class="note">Loading schedules…</p></div>
-  </section>
-
-  <section class="section" id="comedy" aria-labelledby="comedy-h">
-    <div class="section-head">
-      <h2 id="comedy-h">Comedy</h2>
-      <span class="meta">Venue calendars</span>
-    </div>
-    <div class="comedy" id="comedy-body"><p class="note">Loading venues…</p></div>
   </section>
 
   <section class="section" id="music" aria-labelledby="music-h">
@@ -82,6 +86,7 @@
     <span>Schedules from <a href="https://www.espn.com/">ESPN</a></span>
     <span>Restaurant headlines from <a href="https://la.eater.com/">Eater LA</a></span>
     <span>This page collects no visitor data and isn't affiliated with the services it links to.</span>
+    <span><a href="https://github.com/mr-norris/interests-dashboard">Source on GitHub</a></span>
   </footer>
 </main>
 </body>
