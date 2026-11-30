@@ -49,6 +49,14 @@ jobs:
         working-directory: fetchers
         run: python comedy_shows.py
 
+      # Repertory film: the next week at New Beverly, the American Cinematheque, Vidiots and the Academy Museum,
+      # read from each cinema's own schedule (approved by the owner, November 30, 2026). Each cinema fails on its own.
+      - name: Repertory film
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: fetchers
+        run: python repertory.py
+
       # Galleries and openings from config/galleries.json (Muse adds them); no outside calls.
       - name: Art
         continue-on-error: true

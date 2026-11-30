@@ -35,7 +35,7 @@ FRESHNESS = [
     ("weather", "Weather", 6), ("sports", "Sports", 6), ("word_of_day", "Word of the day", 36),
     ("restaurants", "New restaurants (Eater LA)", 36), ("date_night", "Date night", 36), ("art", "Art", 36),
     ("comedy", "Comedy venue list", 36), ("comedy_shows", "Comedy calendars", 36), ("venue_pages", "Venue calendars", 36),
-    ("jambase", "JamBase", 36), ("live_music", "Live music", 36),
+    ("jambase", "JamBase", 36), ("live_music", "Live music", 36), ("repertory", "Repertory film", 36),
 ]
 
 
@@ -70,6 +70,9 @@ def counts() -> dict[str, tuple[str, int]]:
     vp = (load("venue_pages").get("data") or {})
     for venue, v in (vp.get("venues") or {}).items():
         out[f"venue:{venue}"] = (f"{venue}'s calendar", int(v.get("shows") or 0))
+    rp = (load("repertory").get("data") or {})
+    for cinema, c in (rp.get("cinemas") or {}).items():
+        out[f"cinema:{cinema}"] = (f"{cinema}'s schedule", int(c.get("screenings") or 0))
     jb = (load("jambase").get("data") or {})
     if jb:
         out["jambase:events"] = ("JamBase shows", len(jb.get("events") or []))
@@ -110,7 +113,7 @@ def fetch() -> dict:
             add(f"file:{name}", label, "ok", f"updated {round(age, 1)} hours ago")
 
     # Each page reader's own status (a club whose page failed to load or parse).
-    for name, key in (("comedy_shows", "clubs"), ("venue_pages", "venues")):
+    for name, key in (("comedy_shows", "clubs"), ("venue_pages", "venues"), ("repertory", "cinemas")):
         for club, c in ((load(name).get("data") or {}).get(key) or {}).items():
             if not c.get("ok"):
                 add(f"reader:{club}", f"{club}'s calendar", "fail", f"couldn't be read: {str(c.get('error'))[:140]}; showing the last good shows")

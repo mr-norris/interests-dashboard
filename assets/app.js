@@ -283,6 +283,7 @@ function showRows(list, withYear, timeOnly, noStar) {
     if (s.kind === "trivia") bits.push("Trivia");
     if (s.kind === "karaoke") bits.push("Karaoke");
     if (s.kind === "art") bits.push(s.artLabel);
+    if (s.extra) bits.push(...s.extra.filter(Boolean));
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
     const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });
     if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);
@@ -561,6 +562,49 @@ function renderComedy(venuesFile, showsFile, ebFile) {
   root.replaceChildren(...parts);
 }
 
+// ---------- Repertory film ----------
+
+// The next week at four repertory cinemas (data/repertory.json, read daily from each cinema's schedule): film prints,
+// guests (Q&A, introductions) and the owner's directors marked, three shown and the rest behind an expander.
+function renderRepertory(file) {
+  const root = document.getElementById("repertory-body");
+  const d = (file && file.data) || {};
+  const now = Date.now() - 36e5;
+  const end = Date.now() + (d.window_days || 7) * 864e5;
+  const list = (d.screenings || [])
+    .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
+    .map((s) => ({
+      ...s,
+      status: s.sold_out ? "Sold out" : null,
+      extra: [s.print, s.note || (s.guest ? "Guest in person" : null)],
+      tracked: s.directors,
+    }));
+  const parts = [];
+  if (list.length) {
+    const box = el("div");
+    appendShort(box, list, false, (n) => `${n} more this week`);
+    parts.push(box);
+  } else {
+    parts.push(el("p", "note", "No screenings listed for the next week yet."));
+  }
+  const cinemas = Object.entries(d.cinemas || {});
+  for (const [name, c] of cinemas) {
+    if (!c.ok) {
+      const since = c.last_ok ? `last read ${fmtStamp.format(new Date(c.last_ok))}` : "not read yet";
+      parts.push(el("p", "note", `Couldn't read ${name}'s schedule (${since}).`));
+    }
+  }
+  if (cinemas.length) {
+    const p = el("p", "note comedy-links", "Schedules: ");
+    cinemas.forEach(([name, c], i) => {
+      if (i) p.append(" · ");
+      p.append(safeLink(c.link, name));
+    });
+    parts.push(p);
+  }
+  root.replaceChildren(...parts);
+}
+
 // ---------- Date night ----------
 
 function renderDateNight(file) {
@@ -806,6 +850,7 @@ loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.que
 Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loadData("eventbrite_shows").catch(() => null)])
   .then(([venues, shows, eb]) => renderComedy(venues, shows, eb))
   .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
+loadData("repertory").then(renderRepertory).catch((e) => showLoadError(document.getElementById("repertory-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;

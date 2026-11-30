@@ -1,0 +1,10 @@
+{
+  "_help": "Repertory film (issue #15): cinemas whose schedules fetchers/repertory.py reads daily, approved by the owner on 2026-11-30. 'window_days' is how far ahead the page lists. Each cinema has a reader in the code (by 'name'); 'link' is its schedule page, shown if its schedule can't be read. American Cinematheque lists only the theaters in 'locations'.",
+  "window_days": 7,
+  "cinemas": [
+    { "name": "New Beverly Cinema", "short": "New Beverly", "neighborhood": "Fairfax", "address": "7165 Beverly Blvd", "link": "https://thenewbev.com/schedule/" },
+    { "name": "American Cinematheque", "short": "Cinematheque", "locations": ["Aero Theatre", "Egyptian Theatre", "Los Feliz Theatre"], "link": "https://www.americancinematheque.com/now-showing/" },
+    { "name": "Vidiots", "short": "Vidiots", "neighborhood": "Eagle Rock", "address": "4884 Eagle Rock Blvd", "link": "https://vidiotsfoundation.org/" },
+    { "name": "Academy Museum", "short": "Academy Museum", "neighborhood": "Miracle Mile", "address": "6067 Wilshire Blvd", "link": "https://www.academymuseum.org/calendar" }
+  ]
+}

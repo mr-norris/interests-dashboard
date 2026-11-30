@@ -22,6 +22,7 @@ Built so far (November 28, 2026):
 - **New restaurants (section 3), first pass**: Eater LA headlines, Eastside highlighted (`fetchers/restaurants.py`, `config/restaurants.json`, `config/eastside.json`, `data/restaurants.json`), in the daily workflow. See "How it's built" under section 3. The City of LA "newly registered" list is not built yet.
 - **Date night (section 2)**: three Eastside picks each week from 97 active candidates (`fetchers/date_night.py`, `config/date-night-candidates.json`, `data/date_night.json`), in the daily workflow. See "How it's built" under section 2.
 - **Live music (section 5), first pass**: venue calendar links plus a hand-entered shows file (`fetchers/live_music.py`, `config/music-venues.json`, `config/music-shows.json`, `data/live_music.json`), in the daily workflow. **JamBase (second step) built November 29, 2026** (`fetchers/jambase.py`, `config/jambase.json`, `config/la-county.json`, `data/jambase.json`, IDs in `data/jambase_ids.json`): it runs once the owner adds the `JAMBASE_API_KEY` secret. See "How it's built" under section 5.
+- **Repertory film** (issue #15), built November 30, 2026: the next week of screenings at New Beverly, the American Cinematheque (Aero, Egyptian, Los Feliz 3), Vidiots and the Academy Museum (`fetchers/repertory.py`, `config/repertory.json`, `config/film-directors.json`, `data/repertory.json`), in the daily workflow, below Live music. See "Repertory film" under section 6.
 
 JamBase is live (November 29, 2026) on JamBase's **14-day trial**, which ends December 13, 2026 and stops at 1,000 calls with no card, so it can't cost anything. When it ends, the job's quota check fails, it makes no calls, and the page says the JamBase update failed. The owner asked to switch to the Developer plan without giving a card (November 29, 2026), but JamBase's pricing page says to "Add a card on file at checkout" for Developer (the card covers usage above the free 1,000), so it wasn't switched. **Open question for the owner:** add a card himself before December 13 (the code still stops at 600 calls a month), or let JamBase lapse; the venue calendar links and hand-entered shows keep working either way. The account's MCP page only connects AI assistants to JamBase and isn't a plan the dashboard can use. Next after that: new restaurants on the Eastside.
 
@@ -66,7 +67,7 @@ Lay the tiles out as a compact grid that wraps: on a desktop they share the row 
 - If a fetch fails, keep the previous data and record the error. The page shows the last good data with its age, so one broken source never blanks the dashboard.
 - Run fetchers on a schedule, at a rate that fits the data:
   - Weather and sports: hourly
-  - Comedy, live music, wrestling, films, and the English word of the day: daily (album releases were removed November 29, 2026)
+  - Comedy, live music, wrestling, films, repertory film, and the English word of the day: daily (album releases were removed November 29, 2026)
   - New restaurants: daily (the plan said weekly, but Eater LA's feed holds only about four days of stories)
   - Date night: picks once a week (Monday), from a step in the daily workflow that keeps the week's picks on later runs
 - Do not fetch on page load.
@@ -727,6 +728,20 @@ The owner does not want festivals such as Coachella or Stagecoach in this list.
 - Do not use resale marketplaces, for the same reasons as section 4.
 
 ### 6. New films and documentaries
+
+**Repertory film (built November 30, 2026, issue #15).** The owner asked for screenings at LA repertory cinemas, separate from new releases: **every screening in the next week**, with his directors' films, film prints and filmmaker Q&As marked, in **its own section** below Live music (not in Before/After Dinner). Three are shown, the rest behind "N more this week", like Comedy.
+
+| Cinema | Source | robots.txt | Terms | Requests a day |
+|---|---|---|---|---|
+| New Beverly Cinema (Fairfax) | Its schedule page, plain HTML (`thenewbev.com/schedule/`); tickets on Veezi, linked from each program page | allows all | none found | 1 |
+| Vidiots (Eagle Rock) | Its ticketing system's public listings feed (`/wp-json/nj/v1/showtime/listings`), with a direct ticket link per showtime | allows all but `/purchase/` | nothing on automated access | 1 |
+| American Cinematheque (Aero, Egyptian, Los Feliz 3) | The feed its own calendar page loads (`/wp-json/wp/v2/algolia_get_events`, plus `/wp-json/wp/v2/event/taxonomies` for theater, format and event-type names) | allows all | **forbid using the site "to spider, crawl or scrape"**; the owner chose to read it anyway (November 30, 2026) | 2 |
+| Academy Museum (Miracle Mile) | Its calendar page (program data embedded by its Next.js site: titles, dates, "Screenings" type), then each screening's page for showtimes (schema.org `ScreeningEvent`) | allows all | **call "any robot, spider or other automated device or process" unauthorized**; the owner chose to read it anyway (November 30, 2026) | 1 + about 12 |
+
+- **Marks:** film prints (35mm, 70mm, 16mm, nitrate) from the Cinematheque's format field or the title ("on 35mm", "in 35mm"); guests from the Cinematheque's event type and card note ("Q&A with filmmaker Paweł Pawlikowski", shown on the row; pre-recorded introductions don't count) or the title ("in person", Academy Museum's "with Jessica Lange", where film titles are italic and names aren't); sold out from New Beverly's listing.
+- **Directors:** `config/film-directors.json` holds the five directors from section 6 with their films, written from general knowledge (it may miss titles; the owner can add them). A screening counts when its title names one of those films or the director. Titles other films share (The Game, Seven, Zodiac, The Killer, Woyzeck…) carry a `year` and `needs_year`, and count only when the cinema gives the year (Vidiots) or decade (Cinematheque). The Further Mis-Adventures of Cliff Booth (Fincher directing Tarantino's script) is listed under both. Section 6 will use the same file once TMDB is set up.
+- Members-only Cinematheque screenings and its Directors Village, Culver and virtual events are left out. The Cinematheque's all-capital titles are put in title case. Each cinema is read on its own and keeps its last good screenings if its schedule fails; the health check watches each one's count.
+- First run (November 30, 2026): New Beverly 12, Cinematheque 32, Vidiots 18, Academy Museum 13 screenings in the week.
 
 The owner wants to track new films and documentaries by following directors and production studios. Letterboxd was considered first and ruled out as a data source: its API is available by request only, and Letterboxd itself points developers who need general film data to TMDB.
 

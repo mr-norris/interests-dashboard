@@ -1,0 +1,111 @@
+{
+  "_help": "Directors the owner follows (section 6 and Repertory film). One entry per director; only 'name' is required. 'also' lists other credited names. 'films' lets Repertory film mark screenings of their work without an outside lookup: each film has a 'title' (and optional 'also' titles); 'year' plus 'needs_year': true marks a title other films share, so it's matched only when the cinema gives the year or decade. The film lists were written from general knowledge on 2026-11-30 and may miss titles; add any that are missing. A screening whose title names the director also counts. Used by fetchers/repertory.py.",
+  "directors": [
+    {
+      "name": "Werner Herzog",
+      "films": [
+        { "title": "Signs of Life", "year": 1968, "needs_year": true },
+        { "title": "Even Dwarfs Started Small" },
+        { "title": "Fata Morgana", "year": 1971, "needs_year": true },
+        { "title": "Land of Silence and Darkness" },
+        { "title": "Aguirre, the Wrath of God", "also": ["Aguirre"] },
+        { "title": "The Enigma of Kaspar Hauser", "also": ["Every Man for Himself and God Against All"] },
+        { "title": "Heart of Glass", "year": 1976, "needs_year": true },
+        { "title": "Stroszek" },
+        { "title": "Nosferatu the Vampyre", "also": ["Nosferatu: Phantom der Nacht"] },
+        { "title": "Woyzeck", "year": 1979, "needs_year": true },
+        { "title": "Fitzcarraldo" },
+        { "title": "Where the Green Ants Dream" },
+        { "title": "Cobra Verde" },
+        { "title": "Lessons of Darkness" },
+        { "title": "Little Dieter Needs to Fly" },
+        { "title": "My Best Fiend" },
+        { "title": "Wings of Hope", "year": 2000, "needs_year": true },
+        { "title": "Grizzly Man" },
+        { "title": "The White Diamond" },
+        { "title": "The Wild Blue Yonder", "year": 2005, "needs_year": true },
+        { "title": "Rescue Dawn" },
+        { "title": "Encounters at the End of the World" },
+        { "title": "Bad Lieutenant: Port of Call New Orleans", "also": ["Port of Call New Orleans"] },
+        { "title": "My Son, My Son, What Have Ye Done" },
+        { "title": "Cave of Forgotten Dreams" },
+        { "title": "Happy People: A Year in the Taiga" },
+        { "title": "Into the Abyss" },
+        { "title": "Queen of the Desert" },
+        { "title": "Lo and Behold, Reveries of the Connected World", "also": ["Lo and Behold"] },
+        { "title": "Into the Inferno" },
+        { "title": "Salt and Fire" },
+        { "title": "Meeting Gorbachev" },
+        { "title": "Family Romance, LLC" },
+        { "title": "Fireball: Visitors from Darker Worlds" },
+        { "title": "The Fire Within: A Requiem for Katia and Maurice Krafft" },
+        { "title": "Theater of Thought" },
+        { "title": "Ghost Elephants" },
+        { "title": "Bucking Fastard" }
+      ]
+    },
+    {
+      "name": "Errol Morris",
+      "films": [
+        { "title": "Gates of Heaven" },
+        { "title": "Vernon, Florida" },
+        { "title": "The Thin Blue Line" },
+        { "title": "A Brief History of Time", "year": 1991, "needs_year": true },
+        { "title": "Fast, Cheap & Out of Control", "also": ["Fast, Cheap and Out of Control"] },
+        { "title": "Mr. Death" },
+        { "title": "The Fog of War" },
+        { "title": "Standard Operating Procedure" },
+        { "title": "Tabloid", "year": 2010, "needs_year": true },
+        { "title": "The Unknown Known" },
+        { "title": "The B-Side: Elsa Dorfman's Portrait Photography", "also": ["The B-Side"] },
+        { "title": "Wormwood" },
+        { "title": "American Dharma" },
+        { "title": "My Psychedelic Love Story" },
+        { "title": "The Pigeon Tunnel" },
+        { "title": "Separated", "year": 2024, "needs_year": true }
+      ]
+    },
+    {
+      "name": "Diego Osorno",
+      "also": ["Diego Enrique Osorno"],
+      "films": [
+        { "title": "El Alcalde", "year": 2012, "needs_year": true }
+      ],
+      "note": "Few titles known; screenings whose title or note names him also count."
+    },
+    {
+      "name": "Quentin Tarantino",
+      "films": [
+        { "title": "Reservoir Dogs" },
+        { "title": "Pulp Fiction" },
+        { "title": "Jackie Brown" },
+        { "title": "Kill Bill" },
+        { "title": "Death Proof" },
+        { "title": "Grindhouse" },
+        { "title": "Inglourious Basterds" },
+        { "title": "Django Unchained" },
+        { "title": "The Hateful Eight" },
+        { "title": "Once Upon a Time in Hollywood", "also": ["Once Upon a Time... in Hollywood"] },
+        { "title": "The Further Mis-Adventures of Cliff Booth", "note": "Directed by David Fincher from Tarantino's screenplay." }
+      ]
+    },
+    {
+      "name": "David Fincher",
+      "films": [
+        { "title": "Alien 3", "also": ["Alien³"] },
+        { "title": "Se7en", "also": ["Seven"], "year": 1995, "needs_year": true },
+        { "title": "The Game", "year": 1997, "needs_year": true },
+        { "title": "Fight Club" },
+        { "title": "Panic Room" },
+        { "title": "Zodiac", "year": 2007, "needs_year": true },
+        { "title": "The Curious Case of Benjamin Button" },
+        { "title": "The Social Network" },
+        { "title": "The Girl with the Dragon Tattoo", "year": 2011, "needs_year": true },
+        { "title": "Gone Girl" },
+        { "title": "Mank" },
+        { "title": "The Killer", "year": 2023, "needs_year": true },
+        { "title": "The Further Mis-Adventures of Cliff Booth" }
+      ]
+    }
+  ]
+}
