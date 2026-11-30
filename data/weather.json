@@ -1,8 +1,8 @@
 {
  "source": "weather",
  "fetched_at": "2026-11-30T00:20:13+00:00",
- "last_attempt_at": "2026-11-30T00:20:13+00:00",
- "error": null,
+ "last_attempt_at": "2026-11-30T09:53:56+00:00",
+ "error": "RuntimeError: GET https://api.open-meteo.com/v1/forecast failed: <urlopen error _ssl.c:994: The handshake operation timed out>",
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
