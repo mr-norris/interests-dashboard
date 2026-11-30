@@ -414,7 +414,8 @@ function artAsShows(artFile) {
     noTime: !e.time,
     link: e.link,
     kind: "art",
-    artLabel: [ART[e.kind] || "Art", e.ends ? `on view until ${dayLabel(e.ends)}` : null, e.note].filter(Boolean).join(" · "),
+    // The note stays in the data (Muse's checking notes) but not on the row.
+    artLabel: [ART[e.kind] || "Art", e.ends ? `on view until ${dayLabel(e.ends)}` : null].filter(Boolean).join(" · "),
     tracked: [],
   }));
 }
