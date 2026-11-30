@@ -507,7 +507,7 @@ if (window.ResizeObserver) {
 
 // ---------- Comedy ----------
 
-// One list of comedy for the next two weeks (owner, November 29, 2026): shows read from the clubs' own
+// One list of comedy for the next week (owner, November 29, 2026; first two weeks, then one): shows read from the clubs' own
 // calendars (data/comedy_shows.json: The Comedy Store, The Ice House, Improv, The Upstairs, Dynasty Typewriter, The Elysian) and comedy
 // from Eventbrite (Laugh Factory, Lyric Hyperion, Nico's, Peacock at Club Tee Gee). A club with no readable
 // calendar would stay as a link under the list.
@@ -527,10 +527,10 @@ function renderComedy(venuesFile, showsFile, ebFile) {
   const parts = [];
   if (all.length) {
     const box = el("div");
-    appendShort(box, all, false, (n) => `${n} more in the next two weeks`, true);
+    appendShort(box, all, false, (n) => `${n} more this week`, true);
     parts.push(box);
   } else {
-    parts.push(el("p", "note", "No comedy listed for the next two weeks yet."));
+    parts.push(el("p", "note", "No comedy listed for the next week yet."));
   }
 
   // Clubs whose calendar couldn't be read this time: say so, so a stale list is visible.

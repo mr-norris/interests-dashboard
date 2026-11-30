@@ -408,7 +408,7 @@ Two complementary sources:
 
 ### 4. Comedy and wrestling in LA
 
-**Changed November 29, 2026: comedy is now one list**, at the owner's request ("save as much clicking as possible"): the next two weeks of shows, three visible and the rest behind an expander, like What's on. The owner approved reading clubs' own calendar pages after a check of each club on November 29, 2026:
+**Changed November 29, 2026: comedy is now one list**, at the owner's request ("save as much clicking as possible"): the next week of shows (two weeks at first; the owner shortened it to one the same day, `window_days` 7 in `config/comedy-venues.json`), three visible and the rest behind an expander, like What's on. The owner approved reading clubs' own calendar pages after a check of each club on November 29, 2026:
 
 | Club | robots.txt | Terms | Calendar in plain HTML | Source now |
 |---|---|---|---|---|
