@@ -202,10 +202,42 @@
       "name": "The Continental Club",
       "neighborhood": "Downtown LA",
       "address": "116 W 4th St",
-      "calendar_url": "https://www.timeout.com/los-angeles/bars/the-continental-club",
+      "calendar_url": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
       "jambase_search": "Continental Club",
       "pop_in": true,
-      "ticketing": "Downtown bar down an alley staircase, with jazz turning to DJs; OpenTable's listing says DJs Wednesday, Friday and Saturday and jazz Thursday (unverified). No website or calendar found; the card links to Time Out. Added as a pop-in spot by the owner on 2026-11-29."
+      "ticketing": "Downtown bar down an alley staircase, with jazz turning to DJs; OpenTable's listing says DJs Wednesday, Friday and Saturday and jazz Thursday (unverified). Its schedule is on Circa93's site (the card links there); Muse verified its weekly nights on 2026-11-30. Added as a pop-in spot by the owner on 2026-11-29."
+    },
+    {
+      "name": "The High Low",
+      "neighborhood": "Atwater Village",
+      "address": "3000 Los Feliz Blvd",
+      "calendar_url": "https://thehighlowbar.com/",
+      "ticketing": "Neighborhood bar with karaoke, pool and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "The Goldfish",
+      "neighborhood": "Highland Park",
+      "address": "5043 York Blvd",
+      "calendar_url": "https://www.thegoldfishla.com/events",
+      "ticketing": "Bar and event space with live events; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "Verdugo Bar",
+      "neighborhood": "Glassell Park",
+      "address": "3408 Verdugo Rd",
+      "calendar_url": "https://www.instagram.com/verdugobar",
+      "ticketing": "Craft-beer bar with DJs and food pop-ups; its own site does not load over HTTPS, so the card links to Instagram. Added by the owner on 2026-11-29; shows come from JamBase if it lists the venue.",
+      "pop_in": true
+    },
+    {
+      "name": "Bigfoot Lodge",
+      "neighborhood": "Atwater Village",
+      "address": "3172 Los Feliz Blvd",
+      "calendar_url": "https://www.bigfootlodge.com/",
+      "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue.",
+      "pop_in": true
     }
   ]
 }
