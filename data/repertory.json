@@ -1,7 +1,7 @@
 {
  "source": "repertory",
- "fetched_at": "2026-11-30T22:18:12+00:00",
- "last_attempt_at": "2026-11-30T22:18:12+00:00",
+ "fetched_at": "2026-11-30T22:19:19+00:00",
+ "last_attempt_at": "2026-11-30T22:19:19+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -221,18 +221,6 @@
      "Quentin Tarantino",
      "David Fincher"
     ]
-   },
-   {
-    "title": "A Clockwork Orange",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-03T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/a-clockwork-orange-12-03-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": []
    },
    {
     "title": "Daisies",
@@ -936,28 +924,28 @@
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-11-30T22:18:13+00:00",
+    "last_ok": "2026-11-30T22:19:20+00:00",
     "screenings": 12,
     "error": null,
     "link": "https://thenewbev.com/schedule/"
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-11-30T22:18:14+00:00",
-    "screenings": 32,
+    "last_ok": "2026-11-30T22:19:21+00:00",
+    "screenings": 31,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/"
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-11-30T22:18:15+00:00",
+    "last_ok": "2026-11-30T22:19:22+00:00",
     "screenings": 18,
     "error": null,
     "link": "https://vidiotsfoundation.org/"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-11-30T22:18:23+00:00",
+    "last_ok": "2026-11-30T22:19:25+00:00",
     "screenings": 13,
     "error": null,
     "link": "https://www.academymuseum.org/calendar"
