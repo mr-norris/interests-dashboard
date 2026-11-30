@@ -209,7 +209,8 @@ def fetch() -> dict:
             "cover": None,
             "tz": e.get("tz") if e.get("anywhere") else None,
             "performers": performers[:6] + ([f"+{len(performers) - 6} more"] if len(performers) > 6 else []),
-            "link": e.get("link"),
+            "link": e.get("ticket_link") or e.get("link"),  # straight to the ticket seller when JamBase has one
+            "seller": e.get("seller"),
             "recurring": False,
             "tracked": tracked,
             "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,

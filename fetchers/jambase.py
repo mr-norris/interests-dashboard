@@ -283,6 +283,29 @@ def strip_venue(title: str, venue: str | None) -> str:
     return title
 
 
+# Resale marketplaces aren't used (CLAUDE.md, section 4): their offers are skipped.
+RESALE = ("stubhub", "vivid", "seatgeek", "tickpick", "ticketnetwork", "viagogo", "gametime", "ticketsnow",
+          "ticketcity", "razorgator", "tickets.com", "ticketsmarter", "vividseats", "rukkus")
+
+
+def ticket_offer(ev: dict) -> dict:
+    """The show's ticket link, exactly as JamBase returns it (its display rules allow linking a ticket link
+    directly, or the JamBase page as a fallback): the primary offer, else any offer, never a resale site."""
+    offers = []
+    for o in ev.get("offers") or []:
+        if not isinstance(o, dict) or not str(o.get("url", "")).startswith("http"):
+            continue
+        seller = o.get("seller") or {}
+        who = f"{seller.get('identifier', '')} {seller.get('name', '')} {o['url']}".lower()
+        if any(r in who for r in RESALE):
+            continue
+        offers.append(o)
+    if not offers:
+        return {"ticket_link": None, "seller": None}
+    primary = next((o for o in offers if "primary" in str(o.get("category", "")).lower()), offers[0])
+    return {"ticket_link": primary["url"], "seller": (primary.get("seller") or {}).get("name")}
+
+
 def normalize(ev: dict, why: str) -> dict | None:
     if ev.get("deletionStatus") or ev.get("eventStatus") == "cancelled":
         return None
@@ -309,7 +332,8 @@ def normalize(ev: dict, why: str) -> dict | None:
         "performers": [p.get("name") for p in performers if p.get("name")],
         "performer_ids": [p.get("identifier") for p in performers if p.get("identifier")],
         "headliner_ids": [p.get("identifier") for p in performers if p.get("x-isHeadliner")],
-        "link": ev.get("url"),
+        "link": ev.get("url"),  # the show's JamBase page (fallback)
+        **ticket_offer(ev),
         "why": why,
     }
 
