@@ -47,7 +47,9 @@ def fetch() -> dict:
         "timezone": cfg["timezone"],
         "forecast_days": cfg.get("forecast_days", 7),
     }
-    om = get_json("https://api.open-meteo.com/v1/forecast?" + urllib.parse.urlencode(params))
+    # Open-Meteo occasionally stalls on the connection from GitHub's runners ("handshake operation timed out",
+    # November 30, 2026), so give it a longer timeout and more tries before giving up on this run.
+    om = get_json("https://api.open-meteo.com/v1/forecast?" + urllib.parse.urlencode(params), timeout=30, retries=4)
 
     # Open-Meteo returns local times without an offset; attach it so the page can do the math.
     tz = timezone(timedelta(seconds=om["utc_offset_seconds"]))
