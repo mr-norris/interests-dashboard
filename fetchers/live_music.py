@@ -60,6 +60,16 @@ def tracked_names() -> dict[str, str]:
     return names
 
 
+def artist_kinds() -> dict[str, str]:
+    """Artists with a 'kind' (Game Changer Wrestling and Lucha VaVOOM are "wrestling") → that kind, so their shows
+    get the same label on the page whichever source found them."""
+    return {a["name"]: a["kind"] for a in load_config("live-artists.json").get("artists", []) if a.get("kind")}
+
+
+def kind_for(hits: list[str], kinds: dict[str, str]) -> str | None:
+    return next((kinds[h] for h in hits if h in kinds), None)
+
+
 def load_shows() -> list[dict]:
     cfg = load_config("music-shows.json")
     shows = cfg.get("shows") if isinstance(cfg, dict) else None
@@ -131,6 +141,7 @@ def fetch() -> dict:
     venues, window = load_venues()
     shows = load_shows()
     names = tracked_names()
+    kinds = artist_kinds()
     today = datetime.now(LA).date()
     soon = today + timedelta(days=window)
     horizon = today + timedelta(days=HORIZON_DAYS)
@@ -156,6 +167,7 @@ def fetch() -> dict:
                 "link": s.get("link"),
                 "recurring": bool(s.get("weekly")),
                 "tracked": hits,
+                "kind": s.get("kind") or kind_for(hits, kinds),
                 "source": "manual",
             })
 
@@ -178,7 +190,7 @@ def fetch() -> dict:
             continue
         out.append({"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
                     "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
-                    "kind": s.get("kind"), "source": "venue page"})
+                    "kind": s.get("kind") or kind_for(hits, kinds), "source": "venue page"})
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out if x.get("source") == "manual"}
 
     # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
@@ -213,6 +225,7 @@ def fetch() -> dict:
             "seller": e.get("seller"),
             "recurring": False,
             "tracked": tracked,
+            "kind": kind_for(tracked, kinds),
             "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,
             "source": "jambase",
         })

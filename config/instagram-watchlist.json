@@ -1239,6 +1239,44 @@
         "trivia and bingo"
       ],
       "source_basis": "Pop-in venue (added 2026-11-30); its site shows only hours, and nights are announced on Instagram and Facebook. Handle confirmed in search results."
+    },
+    {
+      "username": "missritasluchavavoom",
+      "name": "Miss Rita's Lucha VaVOOM",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (partly)"
+      ],
+      "area": "Los Angeles",
+      "check_for": [
+        "show announcements",
+        "on-sale posts"
+      ],
+      "source_basis": "Tracked act in config/live-artists.json (Lucha VaVOOM, issue #16). Handle from its website; verify."
+    },
+    {
+      "username": "luchavavoomdelaliz",
+      "name": "Lucha VaVoom de La Liz",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (partly)"
+      ],
+      "area": "Los Angeles",
+      "check_for": [
+        "show announcements",
+        "on-sale posts"
+      ],
+      "source_basis": "Tracked act in config/live-artists.json (Lucha VaVOOM, issue #16). Handle from its Instagram profile in search results; verify."
     }
   ],
   "needs_handle_verification": [
