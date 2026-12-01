@@ -133,6 +133,19 @@
         "page_event_data": "n/a",
         "result": "link card to the Peacock page (Thursdays, doors 7:30 PM, show 8 PM)"
       }
+    },
+    {
+      "name": "Don't Tell Comedy",
+      "neighborhood": "Secret locations",
+      "calendar_url": "https://www.donttellcomedy.com/cities/los-angeles/",
+      "note": "Secret pop-up shows: the lineup is secret and the address is emailed to ticket buyers by 8 AM on the day. Often sells out, so book ahead. If it's ever read, list only shows in the owner's Eastside neighborhoods (config/eastside.json) (owner, December 1, 2026).",
+      "audit": {
+        "feed": "none",
+        "ticketing_api": "sells on its own site; no public API",
+        "ticketmaster": "not used",
+        "page_event_data": "an ItemList of show links only; dates, part of town and times are in the page HTML",
+        "result": "link card. The owner approved reading its Los Angeles page on December 1, 2026 (robots.txt welcomes all crawlers; its terms forbid automated access), but its firewall (AWS) answers the dashboard's Python requests with 403 \"Your request has been blocked\", so it isn't read. Getting around that block isn't done; written permission from Don't Tell (info@donttellcomedy.com) would be the way in."
+      }
     }
   ],
   "window_days": 7

@@ -1,7 +1,7 @@
 {
  "source": "comedy",
- "fetched_at": "2026-11-30T22:19:14+00:00",
- "last_attempt_at": "2026-11-30T22:19:14+00:00",
+ "fetched_at": "2026-12-01T18:06:51+00:00",
+ "last_attempt_at": "2026-12-01T18:06:51+00:00",
  "error": null,
  "data": {
   "venues": [
@@ -58,6 +58,12 @@
     "neighborhood": "Atwater Village",
     "calendar_url": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
     "only_show": "Peacock: A Comedy Show"
+   },
+   {
+    "name": "Don't Tell Comedy",
+    "neighborhood": "Secret locations",
+    "calendar_url": "https://www.donttellcomedy.com/cities/los-angeles/",
+    "only_show": null
    }
   ]
  }
