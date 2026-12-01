@@ -2,7 +2,7 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities added).
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities, and "add, don't replace").
 
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
@@ -26,6 +26,8 @@ The page shows only what happens in the evening over the next seven nights, so w
 2. **Gallery openings with an evening reception in the next two weeks** (and evening talks or events). These are what Before/After Dinner shows for art.
 3. **One-off nights in the next two weeks** at the bars above and by tracked artists (job 2).
 4. **Already-open exhibitions last, if at all.** The evening list never shows them. As of 2026-12-01, 38 of the 47 art events are exhibitions that were already open, so more of them aren't needed now.
+
+**Add to the lists; don't replace them.** Leave existing entries in `config/galleries.json` and `config/music-shows.json` where they are, including exhibitions that are already open (they're kept for a planned "On view now" line and were restored on 2026-12-01 after a batch replaced the whole events list). Remove an entry only when it's wrong, cancelled, or over (its `date`, or its `ends` if it has one, has passed), and say so in the pull request.
 
 **Before adding anything, check it isn't already there:** search `config/music-shows.json` for the venue and date (or the weekly night), and `config/galleries.json` for the gallery and the show title. Skip it if it's there; fix it in the same pull request if a detail has changed.
 
