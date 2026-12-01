@@ -229,6 +229,15 @@ details.schedule li.next { font-weight: 600; }
 .dn-links > :first-child:not(.dn-walkin) { font-weight: 600; }
 .dn-walkin { color: var(--muted); }
 .dn-foot { font-size: 0.8125rem; color: var(--muted); margin: 8px 0 0; display: flex; flex-direction: column; gap: 2px; }
+/* "Show 3 others" and "Back to this week's picks" (owner, November 30, 2026), styled like the expander buttons. */
+.dn-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.dn-refresh, .dn-back {
+  font: inherit; font-size: 0.75rem; line-height: 1.3; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+  color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; cursor: pointer;
+}
+.dn-refresh:hover, .dn-back:hover { color: var(--fg); border-color: var(--accent); }
+.dn-refresh:disabled { cursor: default; opacity: 0.6; }
+.dn-refresh:focus-visible, .dn-back:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* New restaurants: Eastside first, other LA openings behind an expander. */
 .restaurants { display: flex; flex-direction: column; gap: 10px; max-width: 760px; }

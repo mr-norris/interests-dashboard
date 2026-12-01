@@ -607,6 +607,65 @@ function renderRepertory(file) {
 
 // ---------- Date night ----------
 
+function dnCard(p) {
+  const li = el("li", "dn-card");
+  const name = el("span", "dn-name");
+  name.append(safeLink(p.website || p.map, p.name));
+  if (p.tag === "new") name.append(el("span", "dn-new", "New"));
+  const metaLine = el("span", "dn-meta");
+  metaLine.append(el("span", "hood", p.area ? `${p.area}, ${p.neighborhood}` : p.neighborhood));
+  metaLine.append(` · ${[p.cuisine, p.price].filter(Boolean).join(" · ")}`);
+  li.append(name, metaLine);
+  if (p.note) li.append(el("p", "dn-note", p.note));
+  const links = el("span", "dn-links");
+  // How to book: a Reserve link where there is one, a phone number for call-only places,
+  // or "Walk-ins only"; the website too when it isn't the booking page.
+  if (p.booking) links.append(safeLink(p.booking, "Reserve"));
+  else if (p.phone) {
+    const tel = el("a", null, `Call ${p.phone}`);
+    tel.href = "tel:" + p.phone.replace(/[^\d+]/g, "");
+    links.append(tel);
+  } else if (p.reservations === "walk-in") links.append(el("span", "dn-walkin", "Walk-ins only"));
+  links.append(safeLink(p.map, "Map"));
+  if (p.website && p.website !== p.booking) links.append(safeLink(p.website, "Website"));
+  li.append(links);
+  return li;
+}
+
+// "Show 3 others" (owner, November 30, 2026): cycles through other places on the candidate list, in this browser
+// only. The week's picks stay as chosen; the other options come from data/date_night_pool.json, loaded on the first
+// press. What's on screen is remembered for the week in this browser (if storage works), so a reload keeps it.
+const DN_KEY = "restaurants-others";
+let dnPool = null;
+function dnLoadState(week) {
+  try {
+    const s = JSON.parse(localStorage.getItem(DN_KEY) || "null");
+    return s && s.week === week ? s : null;
+  } catch (e) { return null; }
+}
+function dnSaveState(state) {
+  try { if (state) localStorage.setItem(DN_KEY, JSON.stringify(state)); else localStorage.removeItem(DN_KEY); } catch (e) { /* storage unavailable */ }
+}
+function dnPoolFor(week) {
+  if (!dnPool) dnPool = loadData("date_night_pool").then((f) => (f && f.candidates) || []);
+  return dnPool;
+}
+// Three places not yet seen this week: three neighborhoods and a new and a proven place where the list allows,
+// as the weekly pick does.
+function dnChoose(list) {
+  const shuffled = list.slice().sort(() => Math.random() - 0.5);
+  const tries = [];
+  for (let i = 0; i < 300 && shuffled.length >= 3; i++) {
+    const pick = shuffled.slice().sort(() => Math.random() - 0.5).slice(0, 3);
+    const hoods = new Set(pick.map((p) => p.neighborhood)).size;
+    const tags = new Set(pick.map((p) => p.tag)).size;
+    if (hoods === 3 && tags === 2) return pick;
+    tries.push([hoods * 2 + tags, pick]);
+  }
+  tries.sort((a, b) => b[0] - a[0]);
+  return tries.length ? tries[0][1] : shuffled.slice(0, 3);
+}
+
 function renderDateNight(file) {
   const root = document.getElementById("datenight-body");
   const meta = document.getElementById("datenight-meta");
@@ -615,47 +674,69 @@ function renderDateNight(file) {
     root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
     return;
   }
-  const ul = el("ul", "dn-cards");
-  for (const p of d.picks || []) {
-    const li = el("li", "dn-card");
-    const name = el("span", "dn-name");
-    name.append(safeLink(p.website || p.map, p.name));
-    if (p.tag === "new") name.append(el("span", "dn-new", "New"));
-    const metaLine = el("span", "dn-meta");
-    metaLine.append(el("span", "hood", p.area ? `${p.area}, ${p.neighborhood}` : p.neighborhood));
-    metaLine.append(` · ${[p.cuisine, p.price].filter(Boolean).join(" · ")}`);
-    li.append(name, metaLine);
-    if (p.note) li.append(el("p", "dn-note", p.note));
-    const links = el("span", "dn-links");
-    // How to book: a Reserve link where there is one, a phone number for call-only places,
-    // or "Walk-ins only"; the website too when it isn't the booking page.
-    if (p.booking) links.append(safeLink(p.booking, "Reserve"));
-    else if (p.phone) {
-      const tel = el("a", null, `Call ${p.phone}`);
-      tel.href = "tel:" + p.phone.replace(/[^\d+]/g, "");
-      links.append(tel);
-    } else if (p.reservations === "walk-in") links.append(el("span", "dn-walkin", "Walk-ins only"));
-    links.append(safeLink(p.map, "Map"));
-    if (p.website && p.website !== p.booking) links.append(safeLink(p.website, "Website"));
-    li.append(links);
-    ul.append(li);
-  }
-  root.replaceChildren(ul);
+  const weekNames = (d.picks || []).map((p) => p.name);
+  let state = dnLoadState(d.week); // { week, shown: [names on screen], seen: [names shown this week] }
 
-  const foot = el("p", "dn-foot");
-  foot.append(el("span", null, `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} places left before any repeat.`));
-  if (d.suggestions && d.suggestions.length) {
-    const s = el("span");
-    s.append("New on the Eastside, not on your list yet: ");
-    d.suggestions.forEach((x, i) => {
-      if (i) s.append("; ");
-      s.append(safeLink(x.link, x.title), ` (${x.eastside.join(", ")})`);
+  const draw = (cards) => {
+    const ul = el("ul", "dn-cards");
+    for (const p of cards) ul.append(dnCard(p));
+    const foot = el("p", "dn-foot");
+    const controls = el("span", "dn-controls");
+    const more = el("button", "dn-refresh", "Show 3 others");
+    more.type = "button";
+    more.addEventListener("click", async () => {
+      more.disabled = true;
+      try {
+        const pool = await dnPoolFor(d.week);
+        const seen = new Set([...weekNames, ...((state && state.seen) || [])]);
+        let left = pool.filter((p) => !seen.has(p.name));
+        if (left.length < 3) { // everyone's been shown: start over, still skipping the week's picks and what's on screen
+          const onScreen = new Set(cards.map((p) => p.name));
+          left = pool.filter((p) => !weekNames.includes(p.name) && !onScreen.has(p.name));
+          state = { week: d.week, shown: [], seen: [] };
+        }
+        const pick = dnChoose(left);
+        state = { week: d.week, shown: pick.map((p) => p.name), seen: [...((state && state.seen) || []), ...pick.map((p) => p.name)] };
+        dnSaveState(state);
+        draw(pick);
+      } catch (e) {
+        dnPool = null; // try the file again on the next press
+        more.disabled = false;
+        more.textContent = "Couldn't load other places";
+      }
     });
-    foot.append(s);
+    controls.append(more);
+    if (cards !== d.picks) {
+      const back = el("button", "dn-back", "Back to this week's picks");
+      back.type = "button";
+      back.addEventListener("click", () => { state = null; dnSaveState(null); draw(d.picks || []); });
+      controls.append(back);
+    }
+    foot.append(controls);
+    foot.append(el("span", null, cards === d.picks
+      ? `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} places left before any repeat.`
+      : `Other places from your list of ${d.pool_size}, shown in this browser only. This week's picks are unchanged.`));
+    if (d.suggestions && d.suggestions.length) {
+      const s = el("span");
+      s.append("New on the Eastside, not on your list yet: ");
+      d.suggestions.forEach((x, i) => {
+        if (i) s.append("; ");
+        s.append(safeLink(x.link, x.title), ` (${x.eastside.join(", ")})`);
+      });
+      foot.append(s);
+    }
+    const fail = failureNote(file);
+    root.replaceChildren(...[fail, ul, foot].filter(Boolean));
+  };
+
+  draw(d.picks || []);
+  // Other places shown earlier this week in this browser come back after a reload.
+  if (state && state.shown && state.shown.length) {
+    dnPoolFor(d.week).then((pool) => {
+      const cards = state.shown.map((n) => pool.find((p) => p.name === n)).filter(Boolean);
+      if (cards.length) draw(cards);
+    }).catch(() => {});
   }
-  root.append(foot);
-  const fail = failureNote(file);
-  if (fail) root.prepend(fail);
   if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
 

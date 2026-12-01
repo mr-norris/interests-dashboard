@@ -103,6 +103,24 @@ def choose(available: list[dict], n: int, rng: random.Random, avoid: set[str]) -
     return picks
 
 
+def card(c: dict) -> dict:
+    """What the page shows for one place."""
+    return {
+        "name": c["name"],
+        "neighborhood": c["neighborhood"],
+        "area": c.get("area"),
+        "price": c["price"],
+        "tag": c["tag"],
+        "cuisine": c.get("cuisine"),
+        "note": c.get("note"),
+        "website": c.get("website"),
+        "booking": c.get("booking"),
+        "reservations": c.get("reservations"),
+        "phone": c.get("phone"),
+        "map": map_url(c),
+    }
+
+
 def map_url(c: dict) -> str:
     q = f"{c['name']}, {c['address']}, Los Angeles, CA"
     return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(q)
@@ -162,23 +180,12 @@ def fetch() -> dict:
         history.append({"week": week.isoformat(), "picks": names})
         repicked = True
 
-    picks = []
-    for n in names:
-        c = by_name[n]
-        picks.append({
-            "name": c["name"],
-            "neighborhood": c["neighborhood"],
-            "area": c.get("area"),
-            "price": c["price"],
-            "tag": c["tag"],
-            "cuisine": c.get("cuisine"),
-            "note": c.get("note"),
-            "website": c.get("website"),
-            "booking": c.get("booking"),
-            "reservations": c.get("reservations"),
-            "phone": c.get("phone"),
-            "map": map_url(c),
-        })
+    picks = [card(by_name[n]) for n in names]
+    # Every active candidate, card fields only, for the page's "Show 3 others" button (owner, November 30, 2026).
+    # A separate file, so the page loads it only when the button is pressed. The candidates are already public in
+    # config/date-night-candidates.json; nothing here reveals a location.
+    (DATA_DIR / "date_night_pool.json").write_text(json.dumps(
+        {"week": week.isoformat(), "candidates": [card(c) for c in cands]}, ensure_ascii=False, separators=(",", ":")) + "\n")
     if repicked:
         print(f"[date_night] picks for the week of {week.isoformat()}: {', '.join(names)}", file=sys.stderr)
 
