@@ -562,10 +562,11 @@ function renderComedy(venuesFile, showsFile, ebFile) {
   root.replaceChildren(...parts);
 }
 
-// ---------- Repertory film ----------
+// ---------- Movies (repertory film) ----------
 
-// The next week at four repertory cinemas (data/repertory.json, read daily from each cinema's schedule): film prints,
-// guests (Q&A, introductions) and the owner's directors marked, three shown and the rest behind an expander.
+// The next week at four repertory cinemas (data/repertory.json, read daily from each cinema's schedule): film prints
+// and guests (Q&A, introductions) marked, three shown and the rest behind an expander. The data also names the owner's
+// directors, but the page doesn't show them (owner, November 30, 2026).
 function renderRepertory(file) {
   const root = document.getElementById("repertory-body");
   const d = (file && file.data) || {};
@@ -577,12 +578,11 @@ function renderRepertory(file) {
       ...s,
       status: s.sold_out ? "Sold out" : null,
       extra: [s.print, s.note || (s.guest ? "Guest in person" : null)],
-      tracked: s.directors,
     }));
   const parts = [];
   if (list.length) {
     const box = el("div");
-    appendShort(box, list, false, (n) => `${n} more this week`);
+    appendShort(box, list, false, (n) => `${n} more this week`, true); // no star or director names (owner, November 30, 2026)
     parts.push(box);
   } else {
     parts.push(el("p", "note", "No screenings listed for the next week yet."));
@@ -852,7 +852,8 @@ Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loa
   .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("repertory").then(renderRepertory).catch((e) => showLoadError(document.getElementById("repertory-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
-loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
+// New restaurants is off the page (owner, November 30, 2026); renderRestaurants is kept for reuse.
+// loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;
 // it may not exist, and both sections work without it. The same data fills Live music and Out tonight.
 Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null), loadData("art").catch(() => null)])

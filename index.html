@@ -44,15 +44,19 @@
     </section>
   </div>
 
-  <!-- New restaurants (left) and Comedy (right) share the second row, under Date night and Before/After
+  <!-- Movies (left; New restaurants until November 30, 2026) and Comedy (right) share the second row, under Date night and Before/After
        Dinner (owner, November 29, 2026); they stack on narrow screens. -->
   <div class="split">
-    <section class="section" id="restaurants" aria-labelledby="restaurants-h">
+    <!-- Movies (renamed from Repertory film, owner, November 30, 2026; issue #15): the next week at New Beverly,
+         the American Cinematheque (Aero, Egyptian, Los Feliz 3), Vidiots and the Academy Museum, with film prints and
+         guests marked. It took New restaurants' place, which was taken off the page the same day (its code and daily
+         fetch stay, since Date night uses the Eater stories). -->
+    <section class="section" id="repertory" aria-labelledby="repertory-h">
       <div class="section-head">
-        <h2 id="restaurants-h">New restaurants</h2>
-        <span class="meta" id="restaurants-meta"></span>
+        <h2 id="repertory-h">Movies</h2>
+        <span class="meta">Next 7 days</span>
       </div>
-      <div class="restaurants" id="restaurants-body"><p class="note">Loading…</p></div>
+      <div class="music" id="repertory-body"><p class="note">Loading…</p></div>
     </section>
     <section class="section" id="comedy" aria-labelledby="comedy-h">
       <div class="section-head">
@@ -77,17 +81,6 @@
       <span class="meta" id="music-meta"></span>
     </div>
     <div class="music" id="music-body"><p class="note">Loading…</p></div>
-  </section>
-
-  <!-- Repertory film (owner, November 30, 2026, issue #15): the next week at New Beverly, the American
-       Cinematheque (Aero, Egyptian, Los Feliz 3), Vidiots and the Academy Museum, with film prints, guests and
-       the owner's directors marked. -->
-  <section class="section" id="repertory" aria-labelledby="repertory-h">
-    <div class="section-head">
-      <h2 id="repertory-h">Repertory film</h2>
-      <span class="meta">Next 7 days</span>
-    </div>
-    <div class="music" id="repertory-body"><p class="note">Loading…</p></div>
   </section>
 
   <footer class="credits">
