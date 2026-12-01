@@ -286,6 +286,8 @@ details.schedule li.next { font-weight: 600; }
 #tonight-body { gap: 0; }
 #tonight-body .sub-h { margin: 8px 0 0; }
 #tonight-body > details.schedule { margin-top: 10px; }
+/* On view now: a long list, so it scrolls inside its own box like the sports schedules. */
+#tonight-body details.on-view > .rel-list { max-height: 420px; overflow-y: auto; }
 #tonight-body > .sub-h:first-child { margin-top: 0; }
 #tonight-body details.schedule > .sub-h { margin-top: 8px; }
 #tonight-body .rel-list > li { padding: 5px 0; }

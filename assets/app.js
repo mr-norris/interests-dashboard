@@ -422,6 +422,33 @@ function artAsShows(artFile) {
   }));
 }
 
+// "On view now" (owner, December 1, 2026): exhibitions that opened before today and haven't closed, closing
+// soonest first, in one expander under the list so they never crowd the evening rows. An exhibition with no
+// closing date ('ends') is left out, since nothing says it's still up.
+function artOnView(artFile) {
+  const today = laDate(new Date());
+  const seen = new Set();
+  return ((artFile && artFile.data && artFile.data.events) || [])
+    .filter((e) => (e.kind === "exhibition" || e.kind === "opening") && e.ends && e.date < today && e.ends >= today)
+    .filter((e) => { const k = `${e.gallery}|${e.title}`; return seen.has(k) ? false : seen.add(k); })
+    .sort((x, y) => x.ends.localeCompare(y.ends) || x.gallery.localeCompare(y.gallery));
+}
+
+function onViewRows(list) {
+  const today = laDate(new Date());
+  return list.map((e) => {
+    const li = el("li");
+    const when = el("span", "rel-date", dayLabel(e.ends));
+    when.append(el("span", "sub", e.ends === today ? "last day today" : "last day"));
+    const main = el("span", "rel-main");
+    const t = el("span", "rel-title");
+    t.append(safeLink(e.link, e.title));
+    main.append(t, el("span", "rel-artist", [e.gallery, e.neighborhood].filter(Boolean).join(" · ")));
+    li.append(when, main);
+    return li;
+  });
+}
+
 // "2026-12-04" + "19:00" in Los Angeles → an ISO time with the right offset (PST or PDT).
 function zonedIso(dateIso, hhmm) {
   const guess = new Date(`${dateIso}T${hhmm}:00Z`);
@@ -441,7 +468,7 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
-  tonightState = { items, days };
+  tonightState = { items, days, onView: artOnView(artFile) };
   fitTonight();
 }
 
@@ -465,19 +492,28 @@ function tonightGroups(list, days) {
 
 function drawTonight(shownCount) {
   const root = document.getElementById("tonight-body");
-  const { items, days } = tonightState;
-  if (!items.length) {
-    root.replaceChildren(el("p", "note", "Nothing listed this week."));
-    return;
-  }
+  const { items, days, onView } = tonightState;
+  // Keep an expander open across a redraw (the list refits whenever the cards beside it change size).
+  const wasOpen = (cls) => { const d = root.querySelector(`details.${cls}`); return !!(d && d.open); };
+  const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
   const shown = items.slice(0, shownCount);
   const rest = items.slice(shownCount);
-  const parts = tonightGroups(shown, days);
+  const parts = items.length ? tonightGroups(shown, days) : [el("p", "note", "Nothing listed this week.")];
   if (rest.length) {
-    const more = el("details", "schedule");
+    const more = el("details", "schedule tonight-more");
+    more.open = moreOpen;
     more.append(el("summary", null, `${rest.length} more this week`));
     more.append(...tonightGroups(rest, days));
     parts.push(more);
+  }
+  if (onView.length) {
+    const view = el("details", "schedule on-view");
+    view.open = viewOpen;
+    view.append(el("summary", null, `On view now: ${onView.length} exhibition${onView.length === 1 ? "" : "s"}`));
+    const ul = el("ul", "rel-list");
+    ul.append(...onViewRows(onView));
+    view.append(ul);
+    parts.push(view);
   }
   root.replaceChildren(...parts);
 }
@@ -486,12 +522,12 @@ function fitTonight() {
   if (!tonightState) return;
   const root = document.getElementById("tonight-body");
   const dn = document.getElementById("datenight-body");
-  const { items } = tonightState;
+  const { items, onView } = tonightState;
   drawTonight(items.length);
   const limit = dn && dn.querySelector(".dn-cards") ? dn.getBoundingClientRect().height : 0;
   if (!limit || root.getBoundingClientRect().height <= limit) return; // Date night not loaded yet, or all fits
   const top = root.getBoundingClientRect().top;
-  const room = limit - 48; // leave space for the "more this week" button
+  const room = limit - 48 - (onView.length ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
   const rows = [...root.querySelectorAll(":scope > ul > li")];
   const fits = rows.filter((li) => li.getBoundingClientRect().bottom - top <= room).length;
   drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, items.length)));
