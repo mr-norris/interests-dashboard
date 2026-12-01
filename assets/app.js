@@ -551,8 +551,8 @@ function drawTonight(shownCount) {
   const root = document.getElementById("tonight-body");
   const { days, filters } = tonightState;
   const items = tonightItems();
-  // Exhibitions on view are art, so they stay unless the filters leave art out.
-  const onView = !filters.size || filters.has("art") ? tonightState.onView : [];
+  // Exhibitions on view appear only while the Art button is pressed (owner, December 1, 2026).
+  const onView = filters.has("art") ? tonightState.onView : [];
   // Keep an expander open across a redraw (the list refits whenever the cards beside it change size).
   const wasOpen = (cls) => { const d = root.querySelector(`details.${cls}`); return !!(d && d.open); };
   const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
