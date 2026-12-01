@@ -1,74 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-11-30T22:19:19+00:00",
- "last_attempt_at": "2026-11-30T22:19:19+00:00",
+ "fetched_at": "2026-12-01T20:05:34+00:00",
+ "last_attempt_at": "2026-12-01T20:05:34+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "Cinematic Void Presents 3 WOMEN",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-11-30T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/cinematic-void-presents-3-women-11-30-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-11-30T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/november-30-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": true,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ]
-   },
-   {
-    "title": "Dune",
-    "venue": "Vidiots",
-    "start": "2026-11-30T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4933638/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Joan of Arc at the Stake in 35mm",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-11-30T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/joan-of-arc-at-the-stake-019fcebe-b2fc-b261-ca38-3420c3634eed",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": "35mm",
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Logan",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-11-30T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/logan-11-30-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
    {
     "title": "Singin' in the Rain",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -95,30 +32,6 @@
      "Quentin Tarantino",
      "David Fincher"
     ]
-   },
-   {
-    "title": "Violent Night 2",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-01T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/violent-night-2-12-01-2026/",
-    "note": "Q&A with filmmaker Tommy Wirkola and screenwriters Josh Miller and Pat Casey",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": []
-   },
-   {
-    "title": "The Slightest Touch",
-    "venue": "Vidiots",
-    "start": "2026-12-01T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4942836/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": []
    },
    {
     "title": "Stop Making Sense",
@@ -158,6 +71,18 @@
      "Quentin Tarantino",
      "David Fincher"
     ]
+   },
+   {
+    "title": "Violent Night 2",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-02T19:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/violent-night-2-12-02-2026/",
+    "note": "Q&A with screenwriters Josh Miller and Pat Casey",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
    },
    {
     "title": "Dangerous Liaisons in 35mm",
@@ -413,7 +338,7 @@
     "start": "2026-12-05T11:00:00-08:00",
     "link": "https://www.academymuseum.org/programs/detail/coraline-in-3-d-01a19d92-3c33-469b-139e-2ef8d7af689c",
     "note": null,
-    "sold_out": false,
+    "sold_out": true,
     "cinema": "Academy Museum",
     "print": null,
     "guest": false,
@@ -619,7 +544,7 @@
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-06T10:00:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/everest-the-other-side-12-06-2026/",
-    "note": "Q&A with producer Shannon Dill and cinematographer Clair Popkin. Moderated by Diane Becker.",
+    "note": "Q&A with producer Shannon Dill and cinematographer Clair Popkin",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -889,7 +814,7 @@
     "venue": "Aero Theatre (Cinematheque)",
     "start": "2026-12-07T19:30:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/fatherland-last-resort-12-07-2026/",
-    "note": "Q&A with filmmaker Paweł Pawlikowski",
+    "note": "Q&A with filmmaker Paweł Pawlikowski and cinematographer Łukasz Żal",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -919,34 +844,109 @@
     "print": null,
     "guest": false,
     "directors": []
+   },
+   {
+    "title": "Symbiopsychotaxiplasm: Take One",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-08T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/symbiopsychotaxiplasm-take-one-12-08-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "You Can See Everything",
+    "venue": "Vidiots",
+    "start": "2026-12-08T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5007801/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-08T19:30:00-08:00",
+    "link": "https://thenewbev.com/program/december-8-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ]
+   },
+   {
+    "title": "Bunker / the Father",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-08T19:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/bunker-the-father-12-08-2026/",
+    "note": "Q&A with filmmaker Florian Zeller",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "Brother Verses Brother",
+    "venue": "Vidiots",
+    "start": "2026-12-08T19:30:00-08:00",
+    "link": "https://events.humanitix.com/kcrw-partner-screening-brother-verses-brother",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Angst",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-08T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/angst-12-08-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-11-30T22:19:20+00:00",
+    "last_ok": "2026-12-01T20:05:34+00:00",
     "screenings": 12,
     "error": null,
     "link": "https://thenewbev.com/schedule/"
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-11-30T22:19:21+00:00",
-    "screenings": 31,
+    "last_ok": "2026-12-01T20:05:35+00:00",
+    "screenings": 32,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/"
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-11-30T22:19:22+00:00",
+    "last_ok": "2026-12-01T20:05:36+00:00",
     "screenings": 18,
     "error": null,
     "link": "https://vidiotsfoundation.org/"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-11-30T22:19:25+00:00",
-    "screenings": 13,
+    "last_ok": "2026-12-01T20:05:39+00:00",
+    "screenings": 12,
     "error": null,
     "link": "https://www.academymuseum.org/calendar"
    }

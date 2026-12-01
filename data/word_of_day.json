@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-11-30T22:19:14+00:00",
- "last_attempt_at": "2026-11-30T22:19:14+00:00",
+ "fetched_at": "2026-12-01T20:05:29+00:00",
+ "last_attempt_at": "2026-12-01T20:05:29+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-21",
-    "word": "culch",
-    "pos": "noun",
-    "definition": "(uncountable) Debris, rubbish, trash.",
-    "senses": [
-     "(uncountable) Debris, rubbish, trash.",
-     "(figurative)",
-     "(transitive)"
-    ],
-    "link": "https://en.wiktionary.org/wiki/culch#English"
-   },
    {
     "date": "2026-11-22",
     "word": "plinky-plonky",
@@ -115,21 +103,21 @@
      "(Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village."
     ],
     "link": "https://en.wiktionary.org/wiki/clachan#English"
+   },
+   {
+    "date": "2026-12-01",
+    "word": "big eye",
+    "pos": "noun",
+    "definition": "(African-American Vernacular, Caribbean) In to have a (or the) big eye: the characteristic of covetousness or greed.",
+    "senses": [
+     "(African-American Vernacular, Caribbean) In to have a (or the) big eye: the characteristic of covetousness or greed.",
+     "(Antarctica) Insomnia due to the lengths of the days and nights in the polar regions."
+    ],
+    "link": "https://en.wiktionary.org/wiki/big_eye#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-11-29",
-    "word": "varo",
-    "pos": "sustantivo",
-    "meaning_es": "Peso; dinero.",
-    "gloss_en": "buck; money",
-    "example": "¿Me prestas cien varos?",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/varo",
-    "rae_link": "https://dle.rae.es/varo"
-   },
    {
     "date": "2026-11-30",
     "word": "agüitarse",
@@ -217,6 +205,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/onda",
     "rae_link": "https://dle.rae.es/onda"
+   },
+   {
+    "date": "2026-12-08",
+    "word": "agarrar",
+    "pos": "verbo",
+    "meaning_es": "Tomar; también tomar una dirección.",
+    "gloss_en": "to grab; to take (a street)",
+    "example": "Agarra la segunda calle a la derecha.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/agarrar",
+    "rae_link": "https://dle.rae.es/agarrar"
    }
   ],
   "spanish_list_size": 269,
