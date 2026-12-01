@@ -2,7 +2,7 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-11-30, Lucha VaVOOM added).
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities added).
 
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
@@ -18,6 +18,17 @@ Muse watches Instagram for the dashboard's owner and adds what it finds to this 
 
 `config/instagram-watchlist.json` marks each account with `muse`: **`watch`** (Muse's job), **`skip`** (already covered, or nowhere on the dashboard to put it) or **`hold`** (not used yet). `covered_by` says which source covers it.
 
+## Do these first
+
+The page shows only what happens in the evening over the next seven nights, so work in this order and stop when a run's time is up:
+
+1. **Weekly nights at the pop-in bars that have nothing on the page yet:** Bigfoot Lodge, Verdugo Bar, Solarc Brewing and Footsie's (then The Goldfish, Justine's Wine Bar and Old Towne Pub). As of 2026-12-01 none of them has a single show from any source. A regular night (karaoke, trivia, bingo, a DJ, a band) goes in once as `weekly`; that one entry fills every week.
+2. **Gallery openings with an evening reception in the next two weeks** (and evening talks or events). These are what Before/After Dinner shows for art.
+3. **One-off nights in the next two weeks** at the bars above and by tracked artists (job 2).
+4. **Already-open exhibitions last, if at all.** The evening list never shows them. As of 2026-12-01, 38 of the 47 art events are exhibitions that were already open, so more of them aren't needed now.
+
+**Before adding anything, check it isn't already there:** search `config/music-shows.json` for the venue and date (or the weekly night), and `config/galleries.json` for the gallery and the show title. Skip it if it's there; fix it in the same pull request if a detail has changed.
+
 ## Muse's jobs
 
 1. **Instagram-only venues** (`muse: "watch"` in the watchlist): Footsie's, Solarc Brewing, 1642, The Continental Club, Verdugo Bar, The Goldfish, Bigfoot Lodge (find the last two's handles), Old Towne Pub (home of LA Dead Night), Justine's Wine Bar and The Baked Potato. JamBase lists little or nothing at these, and none of them sells on Eventbrite. They're pop-in spots, so their nights feed **Before/After Dinner** and matter most. Add their nights to `config/music-shows.json`; regular nights go in once, as `weekly`. Confirm reported nights before adding them: Verdugo Bar's karaoke (Sundays 7 PM) and weekly comedy showcase, and Bigfoot Lodge's trivia, bingo and music nights. Not needed: The High Low (its own calendar feed is read daily), 1642's Ragtime Tuesday and The Continental Club's weekly nights (already entered).
@@ -25,7 +36,7 @@ Muse watches Instagram for the dashboard's owner and adds what it finds to this 
    - **Lucha VaVOOM** (lucha libre, burlesque and comedy; `muse: "watch"`): it now runs as two shows, Miss Rita's Lucha VaVOOM (Ticketmaster) and Lucha VaVoom de La Liz (TicketWeb). JamBase lists some of them, but La Liz's shows are often titled without the name (December 2026's was "Night of Sinister Seduction"), so add those with `"performers": ["Lucha VaVOOM"]`; the page labels them "Wrestling". Greater LA and Long Beach only (the cities in `config/la-county.json`): skip shows in Pomona (La Liz's Fox Theater dates) and outside the county.
 3. **Music accounts that aren't dashboard venues** (`muse: "watch"`): Nichols Canyon Music, Bean Radio, Tana Yonas, In Sheep Clothing. Add a night only when it's a public show in Los Angeles County.
 4. **Art galleries and openings** for Before/After Dinner, the section next to Date night that lists drop-in options for the next seven nights. Find galleries worth a visit, favoring the Eastside and Downtown (Chinatown, Highland Park, the Arts District, Echo Park, Silver Lake), and add them to `galleries` in `config/galleries.json`. Then add their events to `events` in the same file, keeping the list short:
-   - **Add openings with an evening reception**, plus evening talks or events. Skip daytime exhibition changes, private views and anything without a public evening. The page hides art events that start before 4 PM, so daytime events are wasted effort. Exhibitions that are already open are fine to add with `ends`; they'll feed a planned "On view now" line.
+   - **Add openings with an evening reception**, plus evening talks or events. Skip daytime exhibition changes, private views and anything without a public evening. The page hides art events that start before 4 PM, so daytime events are wasted effort. Exhibitions that are already open come last (see "Do these first"); add one only with `ends`, for a planned "On view now" line.
    - Give each opening its `date` and `time` (the reception's start), and the exhibition's last day as `ends`. The page shows an exhibition once, on its opening night, as "on view until …", not every night it's up.
    - **Don't set `favorite`.** The owner marks the galleries he cares most about (`"favorite": true`); their openings always get their own row, and on busy nights others may be grouped by neighborhood.
    - Check dates on the gallery's own site. Useful starting points: ART OPENINGS LA and Heavy Manners Library (`muse: "watch"` in the watchlist).
