@@ -478,15 +478,16 @@ function renderOutTonight(musicFile, ebFile, artFile) {
 let tonightState = null;
 const TONIGHT_MIN = 3;
 
-// Filters (owner, December 1, 2026): Art, Comedy and Music buttons above the list. None pressed shows everything;
-// pressing one or more shows only those kinds. Karaoke counts as music; trivia and bingo nights fit none of the
-// three, so they show only when no filter is on. The choice is remembered in this browser.
-const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"]];
+// Filters (owner, December 1, 2026): Art, Comedy, Music and Misc. buttons above the list. None pressed shows
+// everything; pressing one or more shows only those kinds. Misc. is karaoke, trivia and bingo nights (by the
+// show's kind or a word in its title); everything else that isn't art or comedy is music. The choice is
+// remembered in this browser.
+const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"], ["misc", "Misc."]];
 const TONIGHT_KEY = "tonight-filters";
 function tonightBucket(s) {
   if (s.kind === "art") return "art";
   if (s.kind === "comedy") return "comedy";
-  if (s.kind === "trivia" || /\b(trivia|bingo)\b/i.test(s.title || "")) return "games";
+  if (s.kind === "trivia" || s.kind === "karaoke" || /\b(karaoke|trivia|bingo)\b/i.test(s.title || "")) return "misc";
   return "music";
 }
 function tonightLoadFilters() {
@@ -557,7 +558,8 @@ function drawTonight(shownCount) {
   const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
   const shown = items.slice(0, shownCount);
   const rest = items.slice(shownCount);
-  const names = TONIGHT_FILTERS.filter(([key]) => filters.has(key)).map(([, label]) => label.toLowerCase());
+  const NOUN = { art: "art", comedy: "comedy", music: "music", misc: "karaoke, trivia or bingo" };
+  const names = TONIGHT_FILTERS.filter(([key]) => filters.has(key)).map(([key]) => NOUN[key]);
   const none = filters.size ? `No ${names.join(" or ")} listed this week.` : "Nothing listed this week.";
   const parts = items.length ? tonightGroups(shown, days) : [el("p", "note", none)];
   if (rest.length) {
