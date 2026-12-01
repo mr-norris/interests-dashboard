@@ -59,6 +59,81 @@
       "time": "22:00",
       "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
       "note": "Checked on the official schedule 2026-11-29."
+    },
+    {
+      "title": "Karaoke",
+      "venue": "Bigfoot Lodge",
+      "weekly": "Monday",
+      "time": "21:00",
+      "link": "https://www.bigfootlodge.com/",
+      "note": "Checked on the venue's Instagram 2026-12-01."
+    },
+    {
+      "title": "Bluegrass Night",
+      "venue": "Bigfoot Lodge",
+      "weekly": "Tuesday",
+      "time": "20:00",
+      "cover": "Free",
+      "link": "https://www.bigfootlodge.com/",
+      "note": "Checked on the venue's Instagram 2026-12-01."
+    },
+    {
+      "title": "Trivia",
+      "venue": "Bigfoot Lodge",
+      "weekly": "Wednesday",
+      "time": "21:00",
+      "link": "https://www.bigfootlodge.com/",
+      "note": "Checked on the venue's Instagram 2026-12-01."
+    },
+    {
+      "title": "Trivia",
+      "venue": "Verdugo Bar",
+      "weekly": "Tuesday",
+      "time": "19:30",
+      "cover": "Free",
+      "link": "https://www.instagram.com/verdugobar",
+      "note": "Checked on Geeks Who Drink and the venue's Instagram 2026-12-01."
+    },
+    {
+      "title": "Shitshow Bingo",
+      "venue": "Verdugo Bar",
+      "weekly": "Thursday",
+      "time": "20:00",
+      "cover": "Free",
+      "link": "https://www.instagram.com/verdugobar",
+      "note": "Checked on the venue's Instagram 2026-12-01."
+    },
+    {
+      "title": "Karaoke",
+      "venue": "Verdugo Bar",
+      "weekly": "Sunday",
+      "time": "19:00",
+      "link": "https://www.instagram.com/verdugobar",
+      "note": "Checked on the venue's Instagram 2026-12-01."
+    },
+    {
+      "title": "Ladle Night",
+      "venue": "Solarc Brewing",
+      "weekly": "Monday",
+      "time": "18:00",
+      "link": "https://www.instagram.com/solarcbrewing",
+      "note": "Announced on the venue's Instagram, 2026-12-01."
+    },
+    {
+      "title": "Tape Night",
+      "venue": "Solarc Brewing",
+      "weekly": "Tuesday",
+      "time": "18:00",
+      "link": "https://www.instagram.com/solarcbrewing",
+      "note": "Announced on the venue's Instagram, 2026-12-01."
+    },
+    {
+      "title": "Industry Night Karaoke",
+      "venue": "Footsie's",
+      "weekly": "Monday",
+      "time": "22:00",
+      "link": "https://www.instagram.com/footsiesbar",
+      "note": "Announced on the venue's Instagram, 2026-12-01."
     }
   ]
 }
