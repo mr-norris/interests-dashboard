@@ -1290,6 +1290,19 @@
       "checked": "2026-11-29: Yelp 'Updated November 2026' (dinner Tue-Sun from 5); own site with reservations and dine-in specials; Resy page (c) 2026; The Infatuation post Dec 23, 2024 (filed under Eagle Rock). Edge case: ZIP 90042 and its own Instagram say Highland Park; Resy and Dim Hour say Eagle Rock; it's next door to Queen's (4701 York). Casual end of the list. Added in the November 29, 2026 neighborhood sweep (issue #5)."
     },
     {
+      "name": "Caya",
+      "address": "4741 N Eagle Rock Blvd",
+      "neighborhood": "Eagle Rock",
+      "price": "$$$$",
+      "tag": "new",
+      "cuisine": "Japanese sushi and sake bar",
+      "website": "https://www.sushicaya.com/",
+      "reservations": "phone",
+      "phone": "(626) 528-8390",
+      "note": "Upscale Japanese fusion and a deep sake list: otoro nigiri with caviar, uni udon carbonara, and a big covered patio for a carafe of unfiltered sake.",
+      "checked": "2026-11-30: own site (open Mon-Sat 5-10 PM, Sun 5-9 PM); The Infatuation preview Sep 30, 2026 ($$$$, not yet reviewed); Yelp 'Updated November 2026'; The Occidental, Oct 7, 2026 (grand opening Sep 11, 2026, replacing Mia Sushi, same family). No online booking found; its Instagram says to call or text. Added at the owner's request."
+    },
+    {
       "name": "All'Acqua",
       "address": "3280 Glendale Blvd",
       "neighborhood": "Atwater Village",

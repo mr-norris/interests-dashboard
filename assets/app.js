@@ -632,7 +632,7 @@ function dnCard(p) {
   return li;
 }
 
-// "Show 3 others" (owner, November 30, 2026): cycles through other places on the candidate list, in this browser
+// "Refresh" button (owner, November 30, 2026; first labeled "Show 3 others"): cycles through other places on the candidate list, in this browser
 // only. The week's picks stay as chosen; the other options come from data/date_night_pool.json, loaded on the first
 // press. What's on screen is remembered for the week in this browser (if storage works), so a reload keeps it.
 const DN_KEY = "restaurants-others";
@@ -682,7 +682,7 @@ function renderDateNight(file) {
     for (const p of cards) ul.append(dnCard(p));
     const foot = el("p", "dn-foot");
     const controls = el("span", "dn-controls");
-    const more = el("button", "dn-refresh", "Show 3 others");
+    const more = el("button", "dn-refresh", "Refresh");
     more.type = "button";
     more.addEventListener("click", async () => {
       more.disabled = true;
