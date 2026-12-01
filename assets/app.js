@@ -468,7 +468,8 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
-  tonightState = { items, days, onView: artOnView(artFile) };
+  tonightState = { items, days, onView: artOnView(artFile), filters: tonightLoadFilters() };
+  drawTonightFilters();
   fitTonight();
 }
 
@@ -476,6 +477,61 @@ function renderOutTonight(musicFile, ebFile, artFile) {
 // the week sits behind an expander. It refits when the Date night cards load or change size.
 let tonightState = null;
 const TONIGHT_MIN = 3;
+
+// Filters (owner, December 1, 2026): Art, Comedy and Music buttons above the list. None pressed shows everything;
+// pressing one or more shows only those kinds. Karaoke counts as music; trivia and bingo nights fit none of the
+// three, so they show only when no filter is on. The choice is remembered in this browser.
+const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"]];
+const TONIGHT_KEY = "tonight-filters";
+function tonightBucket(s) {
+  if (s.kind === "art") return "art";
+  if (s.kind === "comedy") return "comedy";
+  if (s.kind === "trivia" || /\b(trivia|bingo)\b/i.test(s.title || "")) return "games";
+  return "music";
+}
+function tonightLoadFilters() {
+  try {
+    const v = JSON.parse(localStorage.getItem(TONIGHT_KEY) || "[]");
+    return new Set((Array.isArray(v) ? v : []).filter((k) => TONIGHT_FILTERS.some(([key]) => key === k)));
+  } catch (e) { return new Set(); }
+}
+function tonightSaveFilters(set) {
+  try { localStorage.setItem(TONIGHT_KEY, JSON.stringify([...set])); } catch (e) { /* storage unavailable */ }
+}
+function tonightItems() {
+  const { items, filters } = tonightState;
+  return filters.size ? items.filter((s) => filters.has(tonightBucket(s))) : items;
+}
+// The buttons sit in their own bar above the list, so a redraw of the list never moves focus off them.
+function drawTonightFilters() {
+  const root = document.getElementById("tonight-body");
+  let bar = document.getElementById("tonight-filters");
+  if (!bar) {
+    bar = el("div", "tonight-filters");
+    bar.id = "tonight-filters";
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Show only");
+    root.before(bar);
+  }
+  const { items, filters } = tonightState;
+  const counts = {};
+  for (const s of items) counts[tonightBucket(s)] = (counts[tonightBucket(s)] || 0) + 1;
+  const buttons = TONIGHT_FILTERS.map(([key, label]) => {
+    const b = el("button", "tonight-filter");
+    b.type = "button";
+    b.dataset.filter = key;
+    b.setAttribute("aria-pressed", filters.has(key) ? "true" : "false");
+    b.append(label, el("span", "count", String(counts[key] || 0)));
+    b.addEventListener("click", () => {
+      if (filters.has(key)) filters.delete(key); else filters.add(key);
+      tonightSaveFilters(filters);
+      for (const x of bar.querySelectorAll("button")) x.setAttribute("aria-pressed", filters.has(x.dataset.filter) ? "true" : "false");
+      fitTonight();
+    });
+    return b;
+  });
+  bar.replaceChildren(...buttons);
+}
 
 function tonightGroups(list, days) {
   const nodes = [];
@@ -492,13 +548,18 @@ function tonightGroups(list, days) {
 
 function drawTonight(shownCount) {
   const root = document.getElementById("tonight-body");
-  const { items, days, onView } = tonightState;
+  const { days, filters } = tonightState;
+  const items = tonightItems();
+  // Exhibitions on view are art, so they stay unless the filters leave art out.
+  const onView = !filters.size || filters.has("art") ? tonightState.onView : [];
   // Keep an expander open across a redraw (the list refits whenever the cards beside it change size).
   const wasOpen = (cls) => { const d = root.querySelector(`details.${cls}`); return !!(d && d.open); };
   const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
   const shown = items.slice(0, shownCount);
   const rest = items.slice(shownCount);
-  const parts = items.length ? tonightGroups(shown, days) : [el("p", "note", "Nothing listed this week.")];
+  const names = TONIGHT_FILTERS.filter(([key]) => filters.has(key)).map(([, label]) => label.toLowerCase());
+  const none = filters.size ? `No ${names.join(" or ")} listed this week.` : "Nothing listed this week.";
+  const parts = items.length ? tonightGroups(shown, days) : [el("p", "note", none)];
   if (rest.length) {
     const more = el("details", "schedule tonight-more");
     more.open = moreOpen;
@@ -522,12 +583,15 @@ function fitTonight() {
   if (!tonightState) return;
   const root = document.getElementById("tonight-body");
   const dn = document.getElementById("datenight-body");
-  const { items, onView } = tonightState;
+  const items = tonightItems();
+  const bar = document.getElementById("tonight-filters");
   drawTonight(items.length);
-  const limit = dn && dn.querySelector(".dn-cards") ? dn.getBoundingClientRect().height : 0;
+  const hasView = !!root.querySelector("details.on-view");
+  // The filter buttons sit above the list, so they come out of the height the cards allow.
+  const limit = dn && dn.querySelector(".dn-cards") ? dn.getBoundingClientRect().height - (bar ? bar.getBoundingClientRect().height + 8 : 0) : 0;
   if (!limit || root.getBoundingClientRect().height <= limit) return; // Date night not loaded yet, or all fits
   const top = root.getBoundingClientRect().top;
-  const room = limit - 48 - (onView.length ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
+  const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
   const rows = [...root.querySelectorAll(":scope > ul > li")];
   const fits = rows.filter((li) => li.getBoundingClientRect().bottom - top <= room).length;
   drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, items.length)));
