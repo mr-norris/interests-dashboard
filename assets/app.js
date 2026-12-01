@@ -335,7 +335,7 @@ function renderMusic(file, ebFile) {
     return;
   }
   // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
-  // (each shown once, here), and Who is playing this week (all venues, next 7 days) on the right. They stack on
+  // (each shown once, here; headed "Your favorites in town" since November 30, 2026), and Who else is playing this week (all venues, next 7 days) on the right. They stack on
   // a phone.
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
@@ -348,15 +348,15 @@ function renderMusic(file, ebFile) {
   const cols = el("div", "split music-split");
 
   const mine = el("div");
-  mine.append(el("h3", null, "Coming up: your artists"));
+  mine.append(el("h3", null, "Your favorites in town"));
   if (yours.length) {
-    appendShort(mine, yours, true, (n) => `${n} more by your artists`, true);
+    appendShort(mine, yours, true, (n) => `${n} more of your favorites`, true);
   } else {
     mine.append(el("p", "note", "No dates announced yet."));
   }
 
   const whatsOn = el("div");
-  whatsOn.append(el("h3", null, "Who is playing this week"));
+  whatsOn.append(el("h3", null, "Who else is playing this week"));
   if (soon.length) {
     appendShort(whatsOn, soon, false, (n) => `${n} more this week`);
   } else {
