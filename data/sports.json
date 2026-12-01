@@ -1,7 +1,7 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-01T16:09:18+00:00",
- "last_attempt_at": "2026-12-01T16:09:18+00:00",
+ "fetched_at": "2026-12-01T20:58:24+00:00",
+ "last_attempt_at": "2026-12-01T20:58:24+00:00",
  "error": null,
  "data": {
   "teams": [
@@ -692,10 +692,10 @@
       "postseason": false
      },
      {
-      "date": "2026-12-13T21:25Z",
+      "date": "2026-12-13T18:00Z",
       "time_valid": true,
       "state": "pre",
-      "status": "12/13 - 4:25 PM EST",
+      "status": "12/13 - 1:00 PM EST",
       "canceled": false,
       "prefix": "at",
       "opponent": "Bengals",
