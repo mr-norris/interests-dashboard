@@ -480,14 +480,15 @@ const TONIGHT_MIN = 3;
 
 // Filters (owner, December 1, 2026): Art, Comedy, Music and Misc. buttons above the list. None pressed shows
 // everything; pressing one or more shows only those kinds. Misc. is karaoke, trivia and bingo nights (by the
-// show's kind or a word in its title); everything else that isn't art or comedy is music. The choice is
-// remembered in this browser.
+// show's kind or a word in its title), other events (kind "event", from config/show-kinds.json), and venue-calendar
+// rows not confirmed as music (live_music.py's JamBase cross-check); everything else that isn't art or comedy is
+// music. The choice is remembered in this browser.
 const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"], ["misc", "Misc."]];
 const TONIGHT_KEY = "tonight-filters";
 function tonightBucket(s) {
   if (s.kind === "art") return "art";
   if (s.kind === "comedy") return "comedy";
-  if (s.kind === "trivia" || s.kind === "karaoke" || /\b(karaoke|trivia|bingo)\b/i.test(s.title || "")) return "misc";
+  if (s.kind === "trivia" || s.kind === "karaoke" || s.kind === "event" || s.unconfirmed || /\b(karaoke|trivia|bingo)\b/i.test(s.title || "")) return "misc";
   return "music";
 }
 function tonightLoadFilters() {

@@ -22,6 +22,7 @@ import os
 import sys
 import time
 import traceback
+import unicodedata
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -73,6 +74,30 @@ def load_config(name: str) -> Any:
         raise SystemExit(f"Config file missing: config/{name}")
     except json.JSONDecodeError as e:
         raise SystemExit(f"config/{name} is not valid JSON (line {e.lineno}, column {e.colno}): {e.msg}")
+
+
+SHOW_KINDS = {"music", "comedy", "trivia", "karaoke", "wrestling", "event"}
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "").casefold()
+    return " " + " ".join("".join(ch if ch.isalnum() else " " for ch in s).split()) + " "
+
+
+def show_kind_rules() -> list[dict]:
+    """config/show-kinds.json: hand corrections for a show's kind. Fails the run on a malformed entry."""
+    rules = []
+    for i, r in enumerate(load_config("show-kinds.json").get("shows", []), 1):
+        if not isinstance(r, dict) or not str(r.get("title", "")).strip() or r.get("kind") not in SHOW_KINDS:
+            raise SystemExit(f"config/show-kinds.json entry {i}: needs a 'title' and a 'kind' (one of {', '.join(sorted(SHOW_KINDS))})")
+        rules.append({"title": _norm(r["title"]), "venue": _norm(r["venue"]) if r.get("venue") else None, "kind": r["kind"]})
+    return rules
+
+
+def show_kind_override(rules: list[dict], title: str, venue: str) -> str | None:
+    """The kind a hand correction gives this show, or None."""
+    t, v = _norm(title), _norm(venue)
+    return next((r["kind"] for r in rules if r["title"] in t and (r["venue"] is None or r["venue"] == v)), None)
 
 
 def run(source: str, fetch: Callable[[], Any]) -> int:

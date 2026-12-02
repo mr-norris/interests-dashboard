@@ -24,12 +24,13 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, load_config, run
+from common import DATA_DIR, load_config, run, show_kind_override, show_kind_rules
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 HHMM = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 HORIZON_DAYS = 400  # how far ahead one-off shows for tracked artists are kept
+JAMBASE_FRESH_HOURS = 36  # the concert cross-check runs only on JamBase data this recent
 
 
 def words(s: str) -> str:
@@ -137,11 +138,51 @@ def jambase_usage(f: dict) -> dict | None:
             "period_end": q.get("period_end"), "plan": q.get("plan")}
 
 
+def apply_kind(kind: str | None, rules: list[dict], title: str, venue: str) -> str | None:
+    """A hand correction in config/show-kinds.json wins over the source's kind; 'music' means no label."""
+    fixed = show_kind_override(rules, title, venue)
+    if fixed:
+        return None if fixed == "music" else fixed
+    return kind
+
+
+def jambase_concerts(jb_events: list[dict], jb_file: dict, today: date, soon: date) -> tuple[dict, set[str]]:
+    """For the concert cross-check (December 1, 2026): JamBase's concert names at each venue it covers, by night,
+    and the venues it covers. JamBase's venue search asks for concerts only, so a show on a venue's own calendar
+    that JamBase doesn't list that night, by any name, may not be a concert (Popular Kids Club, a comedy show
+    at Permanent Records Roadhouse, was shown as music). Empty when JamBase's data is stale."""
+    fetched = (jb_file or {}).get("fetched_at")
+    if not fetched or (datetime.now(LA) - datetime.fromisoformat(fetched)).total_seconds() > JAMBASE_FRESH_HOURS * 3600:
+        return {}, set()
+    try:
+        ids = json.loads((DATA_DIR / "jambase_ids.json").read_text()).get("venues") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}, set()
+    covered = {name for name, v in ids.items() if (v or {}).get("jambase")}
+    names: dict[tuple[str, str], set[str]] = {}
+    for e in jb_events:
+        if e.get("venue") in covered and today.isoformat() <= e["start"][:10] <= soon.isoformat():
+            key = (e["start"][:10], e["venue"])
+            names.setdefault(key, set()).update(words(n) for n in [e.get("title", ""), *e.get("performers", [])] if n.strip())
+    return names, covered
+
+
+def billed_alike(ours: list[str], theirs: set[str]) -> bool:
+    """True when a name on one bill appears, as whole words, in a name on the other ("Bed Bug Guru")."""
+    for a in (words(n) for n in ours if n.strip()):
+        for b in theirs:
+            short, long_ = (a, b) if len(a) <= len(b) else (b, a)
+            if len(short.strip()) >= 4 and short in long_:
+                return True
+    return False
+
+
 def fetch() -> dict:
     venues, window = load_venues()
     shows = load_shows()
     names = tracked_names()
     kinds = artist_kinds()
+    rules = show_kind_rules()
     today = datetime.now(LA).date()
     soon = today + timedelta(days=window)
     horizon = today + timedelta(days=HORIZON_DAYS)
@@ -167,7 +208,7 @@ def fetch() -> dict:
                 "link": s.get("link"),
                 "recurring": bool(s.get("weekly")),
                 "tracked": hits,
-                "kind": s.get("kind") or kind_for(hits, kinds),
+                "kind": apply_kind(s.get("kind") or kind_for(hits, kinds), rules, s["title"], s["venue"]),
                 "source": "manual",
             })
 
@@ -179,6 +220,9 @@ def fetch() -> dict:
         vp = {}
     page_venues = set((vp.get("venues") or {}).keys())
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out}
+    jb_events, jb_file = load_jambase()
+    jb_names, jb_covered = jambase_concerts(jb_events, jb_file, today, soon)
+    unconfirmed = []
     for s in vp.get("shows", []):
         day = s["start"][:10]
         perf = [p for p in s.get("performers", []) if " tribute " not in words(p)]
@@ -188,13 +232,24 @@ def fetch() -> dict:
             continue
         if (day, words(s["venue"])) in manual_keys:
             continue
-        out.append({"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
-                    "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
-                    "kind": s.get("kind") or kind_for(hits, kinds), "source": "venue page"})
+        kind = s.get("kind") or kind_for(hits, kinds)
+        fixed = show_kind_override(rules, s["title"], s["venue"])
+        row = {"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
+               "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
+               "kind": apply_kind(kind, rules, s["title"], s["venue"]), "source": "venue page"}
+        # Cross-check: a row the venue's calendar gives no kind, at a venue JamBase covers, that JamBase doesn't
+        # list as a concert that night under any of its names, isn't shown as music (it sits under Misc.).
+        if (not kind and not fixed and not hits and s.get("dice_kind") != "music" and s["venue"] in jb_covered and day <= soon.isoformat()
+                and not billed_alike([s["title"], *s.get("performers", [])], jb_names.get((day, s["venue"]), set()))):
+            row["unconfirmed"] = True
+            unconfirmed.append(f"{s['title']} ({s['venue']}, {day})")
+        out.append(row)
+    if unconfirmed:
+        print("[live_music] not confirmed as music (not a JamBase concert; add a kind to config/show-kinds.json): "
+              + "; ".join(unconfirmed), file=sys.stderr)
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out if x.get("source") == "manual"}
 
     # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
-    jb_events, jb_file = load_jambase()
     jb_count = 0
     for e in jb_events:
         day = e["start"][:10]
@@ -225,7 +280,7 @@ def fetch() -> dict:
             "seller": e.get("seller"),
             "recurring": False,
             "tracked": tracked,
-            "kind": kind_for(tracked, kinds),
+            "kind": apply_kind(kind_for(tracked, kinds), rules, e["title"], venue),
             "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,
             "source": "jambase",
         })
@@ -236,6 +291,7 @@ def fetch() -> dict:
         "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error"),
                     "usage": jambase_usage(jb_file)} if jb_file else None,
         "shows": out,
+        "unconfirmed": unconfirmed,
         "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"],
                     "pop_in": bool(v.get("pop_in"))} for v in venues],
     }

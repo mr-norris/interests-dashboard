@@ -9,7 +9,8 @@ venue's Eventbrite organizer page through the Eventbrite API ("list events by or
       {"organizers": ["77451581323"], "kinds": ["music", "comedy"]}
     'kinds' says which shows to keep. A show counts as comedy when its title or Eventbrite category says
     comedy, stand-up or open mic; as music when Eventbrite files it under Music or its title names music
-    (jazz, live band, DJ…). Anything else (wine tastings, private events) is left out.
+    (jazz, live band, DJ…). Anything else (wine tastings, private events) is left out. A hand correction in
+    config/show-kinds.json wins over both.
   - Tracked acts opt in from config/live-artists.json with "eventbrite_organizers" (and optionally
     "eventbrite_title_words" to keep only shows whose title names them). Their shows are kept only when the
     venue's city is in Los Angeles County (config/la-county.json), however far ahead, and go under
@@ -43,7 +44,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import USER_AGENT, load_config, run
+from common import USER_AGENT, load_config, run, show_kind_override, show_kind_rules
 
 LA = ZoneInfo("America/Los_Angeles")
 API = "https://www.eventbriteapi.com/v3/"
@@ -125,6 +126,7 @@ def fetch() -> dict:
     today = datetime.now(LA).date()
     last = today + timedelta(days=window)
 
+    rules = show_kind_rules()
     shows, errors, seen = [], [], set()
     for v in cfg.get("venues", []):
         eb = v.get("eventbrite")
@@ -145,7 +147,7 @@ def fetch() -> dict:
                     continue
                 if not (today <= date.fromisoformat(start_local[:10]) <= last) or ev.get("id") in seen:
                     continue
-                kind = kind_of(ev)
+                kind = show_kind_override(rules, title, v["name"]) or kind_of(ev)  # hand corrections win
                 if kind not in kinds or not same_place(ev, v):
                     continue
                 seen.add(ev.get("id"))

@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-01T20:05:49+00:00",
- "last_attempt_at": "2026-12-01T20:05:49+00:00",
+ "fetched_at": "2026-12-01T21:27:12+00:00",
+ "last_attempt_at": "2026-12-01T21:27:12+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -225,7 +225,7 @@
     "link": "https://link.dice.fm/J214fa8b0010",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "comedy",
     "source": "venue page"
    },
    {
@@ -1183,7 +1183,7 @@
     "link": "https://app.opendate.io/e/permanent-damage-9-december-06-2026-800288",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "event",
     "source": "venue page"
    },
    {
@@ -1848,6 +1848,7 @@
     "source": "jambase"
    }
   ],
+  "unconfirmed": [],
   "venues": [
    {
     "name": "Lodge Room",

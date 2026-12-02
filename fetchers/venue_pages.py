@@ -10,6 +10,8 @@ When a venue's page is read, live_music.py uses it instead of JamBase for that v
 twice; a hand-entered show still wins on the same night. A venue whose page fails or stops parsing keeps its
 last good shows and its error is recorded.
 
+Rows with a DICE ticket link and no kind get the kind DICE gives the event (see add_dice_kinds below).
+
 Run daily. Writes data/venue_pages.json.
 """
 
@@ -23,7 +25,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, USER_AGENT, now_iso, run
+from common import DATA_DIR, USER_AGENT, load_config, now_iso, run
 
 LA = ZoneInfo("America/Los_Angeles")
 AHEAD_DAYS = 180
@@ -143,6 +145,83 @@ def the_high_low(today: date) -> list[dict]:
 
 READERS = {"Permanent Records Roadhouse": permanent_records_roadhouse, "The High Low": the_high_low}
 
+# DICE event types (owner, December 1, 2026). A venue's calendar row often gives only a show's name (Popular Kids
+# Club, a comedy night at the Roadhouse, was shown as music). When the row's ticket link goes to DICE, the
+# event's own DICE page says what kind of night it is, so this reads that one tag. DICE has no public API; its
+# US Terms of Use (March 10, 2026) forbid crawling its pages with scripts, and its robots.txt allows general
+# crawlers but blocks AI crawlers by name. The owner chose to read it anyway, at most DICE_MAX_PER_RUN
+# requests a day, only for shows with no kind inside the What's on window, and each show once (the answer is
+# kept in data/venue_pages.json). Only the kind is kept, never DICE's text.
+DICE_MAX_PER_RUN = 8
+DICE_LINK = re.compile(r"^https://(link\.)?dice\.fm/")
+DICE_EVENT = re.compile(r"https://dice\.fm/event/[A-Za-z0-9_-]+")
+
+
+DICE_LD_KINDS = {"MusicEvent": "music", "DanceEvent": "music", "ComedyEvent": "comedy"}
+DICE_TAG = re.compile(r'tags_types\\?"\s*:\s*\[.*?value\\?"\s*:\s*\\?"([a-z_]+):([a-z_]+)')
+
+
+def dice_kind_from_html(page: str) -> str | None:
+    """'comedy', 'music' or 'event' from a DICE event page; None when the page names no type.
+
+    Checked December 1, 2026 on a saved copy of the Popular Kids Club page: the event's schema.org JSON-LD has
+    "@type": "ComedyEvent", and the page's state has tags_types with value "culture:comedy" (shown as a
+    "Comedy" tag). The JSON-LD type is read first; the tag is the fallback. A generic "Event" decides nothing."""
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        for item in data if isinstance(data, list) else [data]:
+            t = item.get("@type") if isinstance(item, dict) else None
+            if isinstance(t, str) and t.endswith("Event") and t != "Event":
+                return DICE_LD_KINDS.get(t, "event")
+    tag = DICE_TAG.search(page)
+    if tag:
+        group, name = tag.groups()
+        return "music" if group == "music" else ("comedy" if name == "comedy" else "event")
+    return None
+
+
+def dice_kind(url: str) -> str | None:
+    page = get(url)
+    kind = dice_kind_from_html(page)
+    if kind is None and "dice.fm/event/" not in url:
+        # The short link (link.dice.fm) may answer with a page that sends browsers on by script.
+        target = DICE_EVENT.search(page.replace("\\/", "/").replace("\\u002F", "/"))
+        if target:
+            kind = dice_kind_from_html(get(target.group(0)))
+    return kind
+
+
+def add_dice_kinds(shows: list[dict], prev: dict, today: date) -> dict:
+    """Give rows with a DICE ticket link and no kind the kind DICE gives them. Returns counts for the output."""
+    known = {s["link"]: s["dice_kind"] for s in prev.get("shows", []) if s.get("dice_kind")}
+    try:
+        window = int(load_config("music-venues.json").get("window_days", 14))
+    except SystemExit:
+        window = 14
+    last = (today + timedelta(days=window)).isoformat()
+    asked = found = failed = 0
+    for s in shows:
+        link = s.get("link") or ""
+        if s.get("kind") or not DICE_LINK.match(link):
+            continue
+        kind = known.get(link)
+        if kind is None and s["start"][:10] <= last and asked < DICE_MAX_PER_RUN:
+            asked += 1
+            try:
+                kind = dice_kind(link)
+            except Exception as e:  # noqa: BLE001
+                failed += 1
+                print(f"[venue_pages] DICE {link}: {type(e).__name__}: {e}"[:200], file=sys.stderr)
+        if kind:
+            found += 1
+            s["dice_kind"] = kind
+            if kind != "music":
+                s["kind"] = kind
+    return {"asked": asked, "found": found, "failed": failed}
+
 
 def fetch() -> dict:
     today = datetime.now(LA).date()
@@ -169,8 +248,10 @@ def fetch() -> dict:
             print(f"[venue_pages] {name}: {venues[name]['error']}; keeping {len(kept)} shows from the last good read", file=sys.stderr)
     if not any(v["ok"] for v in venues.values()) and not shows:
         raise RuntimeError("no venue page could be read")
+    dice = add_dice_kinds(shows, prev, today)
+    print(f"[venue_pages] DICE: {dice['asked']} pages read, {dice['found']} shows typed, {dice['failed']} failed", file=sys.stderr)
     shows.sort(key=lambda s: s["start"])
-    return {"shows": shows, "venues": venues}
+    return {"shows": shows, "venues": venues, "dice": dice}
 
 
 if __name__ == "__main__":
