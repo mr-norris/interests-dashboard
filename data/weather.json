@@ -1,33 +1,33 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-02T05:00:27+00:00",
- "last_attempt_at": "2026-12-02T05:00:27+00:00",
+ "fetched_at": "2026-12-02T06:00:29+00:00",
+ "last_attempt_at": "2026-12-02T06:00:29+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-01T21:00:00-08:00",
-   "temperature_f": 56.3,
+   "time": "2026-12-01T22:00:00-08:00",
+   "temperature_f": 54.8,
    "weather_code": 63,
    "is_day": false,
-   "wind_mph": 7.2,
-   "wind_dir": "ENE"
+   "wind_mph": 3.7,
+   "wind_dir": "E"
   },
   "daily": [
    {
     "date": "2026-12-01",
     "weather_code": 65,
     "high_f": 63.9,
-    "low_f": 55.0,
+    "low_f": 54.8,
     "precip_prob": 100
    },
    {
     "date": "2026-12-02",
-    "weather_code": 61,
-    "high_f": 65.2,
-    "low_f": 54.1,
-    "precip_prob": 58
+    "weather_code": 51,
+    "high_f": 64.9,
+    "low_f": 54.3,
+    "precip_prob": 72
    },
    {
     "date": "2026-12-03",
@@ -38,47 +38,47 @@
    },
    {
     "date": "2026-12-04",
-    "weather_code": 2,
-    "high_f": 65.4,
-    "low_f": 54.8,
+    "weather_code": 0,
+    "high_f": 67.0,
+    "low_f": 55.4,
     "precip_prob": 17
    },
    {
     "date": "2026-12-05",
     "weather_code": 3,
-    "high_f": 64.9,
-    "low_f": 53.6,
+    "high_f": 66.0,
+    "low_f": 54.0,
     "precip_prob": 0
    },
    {
     "date": "2026-12-06",
-    "weather_code": 51,
-    "high_f": 65.0,
-    "low_f": 56.0,
+    "weather_code": 3,
+    "high_f": 65.5,
+    "low_f": 56.4,
     "precip_prob": 7
    },
    {
     "date": "2026-12-07",
-    "weather_code": 63,
-    "high_f": 63.5,
-    "low_f": 53.7,
+    "weather_code": 51,
+    "high_f": 60.8,
+    "low_f": 55.5,
     "precip_prob": 7
    }
   ],
   "alerts": [
+   {
+    "event": "Flood Watch",
+    "headline": "Flood Watch issued December 1 at 9:57PM PST until December 2 at 12:00AM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Severe",
+    "onset": "2026-12-01T21:57:00-08:00",
+    "ends": "2026-12-02T00:00:00-08:00"
+   },
    {
     "event": "Flood Advisory",
     "headline": "Flood Advisory issued December 1 at 7:17PM PST until December 2 at 12:00AM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Minor",
     "onset": "2026-12-01T19:17:00-08:00",
     "ends": "2026-12-02T00:00:00-08:00"
-   },
-   {
-    "event": "Flood Watch",
-    "headline": "Flood Watch issued December 1 at 12:05PM PST until December 1 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Severe",
-    "onset": "2026-12-01T12:05:00-08:00",
-    "ends": "2026-12-01T22:00:00-08:00"
    }
   ],
   "alerts_error": null,
