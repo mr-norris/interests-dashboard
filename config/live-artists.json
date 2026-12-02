@@ -60,6 +60,7 @@
     { "name": "Julian Lage", "note": "The jazz guitarist. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." },
     { "name": "Neil Young", "hint": "Canadian", "also": ["Neil Young & Crazy Horse", "Neil Young and the Chrome Hearts"], "note": "Added by the owner on 2026-11-29. MusicBrainz has three Neil Youngs; the hint picks the Canadian songwriter. Tribute nights are ignored." },
     { "name": "Pino Palladino", "note": "The bassist; often tours with Blake Mills. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." },
-    { "name": "André 3000", "also": ["Andre 3000"], "note": "OutKast's André Benjamin, now touring his flute music. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." }
+    { "name": "André 3000", "also": ["Andre 3000"], "note": "OutKast's André Benjamin, now touring his flute music. Added by the owner on 2026-11-29. Only one artist by this name in MusicBrainz." },
+    { "name": "Mike Watt", "hint": "Minutemen", "note": "The San Pedro bassist (Minutemen, fIREHOSE). Added by the owner on 2026-12-01. MusicBrainz has three Mike Watts (also an electronic musician and a drummer); the hint picks the bassist. Also tours as Mike Watt + The Missingmen and Mike Watt and the Secondmen, which the name already matches." }
   ]
 }

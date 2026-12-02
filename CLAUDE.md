@@ -699,8 +699,9 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Neil Young | Added by the owner on November 29, 2026. MusicBrainz has three; the hint "Canadian" picks the songwriter. Also matched as Neil Young & Crazy Horse and Neil Young and the Chrome Hearts. |
 | Pino Palladino | The bassist, often with Blake Mills. Added by the owner on November 29, 2026. |
 | André 3000 | Also matched as "Andre 3000". Added by the owner on November 29, 2026. |
+| Mike Watt | The San Pedro bassist (Minutemen, fIREHOSE). Added by the owner on December 1, 2026. MusicBrainz has three; the hint "Minutemen" picks him. His band billings (Mike Watt + The Missingmen, Mike Watt and the Secondmen) contain his name, so they match too. |
 
-That makes 60 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+That makes 61 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
 
 An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
