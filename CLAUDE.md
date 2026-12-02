@@ -241,6 +241,7 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 | Yelp API | Paid after a trial |
 | Resy, OpenTable | No public API; link out |
 | Bandsintown, Songkick | Keys not available to hobby projects |
+| See Tickets / Eventim US (Largo's ticket listing) | Its terms bar automated access without written permission; the owner chose Muse instead. Largo's own site is behind a bot check |
 | Ticketmaster Discovery API | Sign-up needs a company email; JamBase carries its listings |
 | Rate Your Music, Cagematch, Letterboxd, Surfline | No public API; link out at most |
 | TradingView widgets, FRED's S&P 500 | View-time third-party loading; republishing limits |
