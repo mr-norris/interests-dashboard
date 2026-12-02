@@ -1,0 +1,26 @@
+{
+ "source": "nineteen_hz",
+ "fetched_at": "2026-12-02T22:42:22+00:00",
+ "last_attempt_at": "2026-12-02T22:42:22+00:00",
+ "error": null,
+ "data": {
+  "url": "https://19hz.info/eventlisting_LosAngeles.php",
+  "events": 451,
+  "shows": [
+   {
+    "title": "Thundercat: Distracted Af Tour",
+    "venue": "The Hollywood Palladium",
+    "city": "Los Angeles",
+    "start": "2026-12-05T19:00:00-08:00",
+    "cover": "$54",
+    "link": "https://www.ticketmaster.com/thundercat-distracted-af-tour-hollywood-california-12-05-2026/event/090064E88ABF42B0",
+    "tracked": [
+     "Thundercat"
+    ],
+    "anywhere": false
+   }
+  ],
+  "near_misses": [],
+  "outside_area": []
+ }
+}

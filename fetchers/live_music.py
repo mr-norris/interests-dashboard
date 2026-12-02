@@ -5,7 +5,8 @@ so shows come from config/music-shows.json: nights the owner hears about, or wha
 finds on Instagram (Muse runs outside this project; the dashboard never reads Instagram), plus JamBase
 (data/jambase.json, written by fetchers/jambase.py just before this runs): tracked artists' LA County dates,
 Despacio anywhere, and the next two weeks at the owner's venues. A hand-entered show wins over a JamBase
-show on the same date at the same venue.
+show on the same date at the same venue. Tracked artists' club nights from 19hz.info (data/nineteen_hz.json,
+written by fetchers/nineteen_hz.py) are added when no other source already has that artist that day.
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name, 'also' names, matched as whole words in the title
@@ -127,6 +128,20 @@ def load_jambase() -> tuple[list[dict], dict]:
     except (FileNotFoundError, json.JSONDecodeError):
         return [], {}
     return (f.get("data") or {}).get("events", []), f
+
+
+def load_19hz() -> tuple[list[dict], dict]:
+    try:
+        f = json.loads((DATA_DIR / "nineteen_hz.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return [], {}
+    return (f.get("data") or {}).get("shows", []), f
+
+
+def venue_key(s: str) -> str:
+    """A venue's name for comparing across sources: no case, punctuation or leading "The"."""
+    w = words(s).strip()
+    return w[4:] if w.startswith("the ") else w
 
 
 def jambase_usage(f: dict) -> dict | None:
@@ -281,9 +296,48 @@ def fetch() -> dict:
             "source": "jambase",
         })
         jb_count += 1
+
+    # 19hz.info (nineteen_hz.py): tracked artists' club nights, for the DJ sets the sources above miss. That job
+    # keeps only shows billing a tracked artist. A show is skipped here when one of its artists already has a
+    # row that day from another source (JamBase's rows carry structured ticket links), or when a hand-entered
+    # show is at that venue that night.
+    hz_shows, hz_file = load_19hz()
+    current = set(names.values())
+    config_name = {venue_key(v["name"]): v["name"] for v in venues}
+    taken = {(x["start"][:10], t) for x in out for t in x.get("tracked") or []}
+    manual_nights = {(x["start"][:10], venue_key(x["venue"])) for x in out if x["source"] == "manual"}
+    hz_count = 0
+    for s in hz_shows:
+        day = s["start"][:10]
+        tracked = [t for t in s.get("tracked", []) if t in current]  # an artist since removed from the list drops out
+        if not tracked or day < today.isoformat() or day > horizon.isoformat():
+            continue
+        if any((day, t) in taken for t in tracked) or (day, venue_key(s["venue"])) in manual_nights:
+            continue
+        known_name = config_name.get(venue_key(s["venue"]))
+        city = (s.get("city") or "") if s.get("anywhere") else re.split(r"[/,]", s.get("city") or "")[0].strip()
+        venue = known_name or ", ".join(x for x in (s["venue"], city) if x)
+        out.append({
+            "title": s["title"],
+            "venue": venue,
+            "start": s["start"],
+            "doors": None,
+            "cover": s.get("cover"),
+            "performers": [],  # 19hz gives the lineup in the title
+            "link": s.get("link"),
+            "recurring": False,
+            "tracked": tracked,
+            "kind": classify_show(rules, s["title"], venue, kind_for(tracked, kinds)),
+            "tag": tags.get(known_name),
+            "source": "19hz",
+        })
+        taken.update((day, t) for t in tracked)
+        hz_count += 1
+
     out.sort(key=lambda x: datetime.fromisoformat(x["start"]))
     return {
         "window_days": window,
+        "nineteen_hz": {"shows": hz_count, "fetched_at": hz_file.get("fetched_at"), "error": hz_file.get("error")} if hz_file else None,
         "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error"),
                     "usage": jambase_usage(jb_file)} if jb_file else None,
         "shows": out,

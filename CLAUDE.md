@@ -36,7 +36,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 | Row 2, right | **Comedy** | The next week of comedy |
 | Then | **Sports** | Three teams side by side |
 | Then | **Live music** | "Your favorites in town" (left) and "Who else is playing this week" (right) |
-| Footer | Credits | Required source credits |
+| Footer | Credits | Required source credits, plus a courtesy credit to 19hz.info |
 
 - A line under the page title ("Data check: …") appears only when the daily health check finds a problem.
 - Lists show three rows with the rest behind an expander ("N more this week"), except Before/After Dinner, which is fitted to the height of the restaurant cards beside it.
@@ -53,7 +53,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 **Workflows** (`.github/workflows/`):
 
 - `hourly.yml`: weather, sports.
-- `daily.yml`, in this order: word of the day, comedy venue list, comedy shows, repertory film, art, Eater LA feed, date night, JamBase, venue pages, live music, health check. Each step is `continue-on-error`.
+- `daily.yml`, in this order: word of the day, comedy venue list, comedy shows, repertory film, art, Eater LA feed, date night, JamBase, venue pages, 19hz.info, live music, health check. Each step is `continue-on-error`.
 - `deploy.yml`: publishes `index.html`, `assets/` and `data/`. It also runs `eventbrite_shows.py`, whose output is never committed (Eventbrite's terms bar storing past events; the file is in `.gitignore`). It runs on pushes to `main`, by hand, and at the end of each fetch run.
 - `tests.yml`: runs `python -m unittest discover tests` on pushes that touch `fetchers/`, `tests/` or `config/show-kinds.json`. A failure doesn't block data updates.
 
@@ -163,7 +163,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 - Source: ESPN's public site API. No key; undocumented, with no published terms, which the owner accepted. If it breaks, look for an official league feed.
 - No live scores: the data is fetched hourly, so a score would mislead; a game under way shows "In progress", and a final score appears within about an hour without a reload. The owner chose to keep it hourly: no faster fetches while a game is on. A game with no set time shows the date and "Time TBD". In the offseason, label the record as last season's.
 
-### Live music (`jambase.py`, `venue_pages.py`, `live_music.py`, `eventbrite_shows.py`)
+### Live music (`jambase.py`, `venue_pages.py`, `nineteen_hz.py`, `live_music.py`, `eventbrite_shows.py`)
 
 **Two lists, three rows each with the rest behind an expander:**
 
@@ -173,7 +173,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 **The owner's lists:**
 
 - `config/music-venues.json`: 39 venues (33 rooms and bars, 6 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id`, `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
-- `config/live-artists.json`: 65 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
+- `config/live-artists.json`: 66 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
 - `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates and `kind` (`comedy` for a comedy night). A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file.
 
 **Rules for what counts:**
@@ -193,6 +193,15 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 - **Display terms:** "Concert data by JamBase" linked to jambase.com under the section, and each JamBase show linked to its primary ticket link exactly as the API gives it (its JamBase page when there is none), all with `rel="nofollow"`.
 
 **Venue calendars** (`venue_pages.py`, daily, used instead of JamBase for these venues): Permanent Records Roadhouse's calendar page and The High Low's public events feed. Add a venue to `READERS` only after the owner approves it.
+
+**19hz.info** (`nineteen_hz.py`, daily, before `live_music.py`): tracked artists' club nights, for the DJ sets JamBase misses, including nights listed only on Resident Advisor.
+
+- One request a day reads its Southern California listing page (`eventlisting_LosAngeles.php`), a hand-kept table of a few hundred electronic music events. It has no API or feed, no robots.txt, and no stated terms on automated access.
+- **Only shows billing a tracked artist are kept** (title, date, time, venue, city, price, ticket link). Everything else on the page is counted for the health check and dropped. Nothing from it goes in "Who else is playing this week".
+- **A name counts only as its own billed act:** at the start or end of the title or next to a separator (comma, colon, "b2b", "w/", "with", "and"), with only filler such as "all night long" or "(DJ set)" in between. "Boris Brejcha" is not Boris. Titles that contain a tracked name but fail this are listed in the job output and under `near_misses` in `data/nineteen_hz.json`. The rule is `billed` in `nineteen_hz.py`, covered by `tests/test_nineteen_hz.py`. The other sources still match names as plain whole words.
+- The usual rules apply: the area in `config/la-county.json` (its San Diego and Orange County rows are dropped), `any_location` artists anywhere on the page, no multi-day events or titles saying "festival" unless the artist has `allow_festivals`, no tribute nights.
+- In `live_music.py`, a 19hz show is skipped when one of its artists already has a row that day from another source, or when a hand-entered show is at that venue that night. A venue in `config/music-venues.json` gets its name from there; any other shows as "Venue, City".
+- If 19hz ever refuses the job's requests, rule 4 applies.
 
 **Eventbrite** (`eventbrite_shows.py`, at each deploy, never committed): Nico's and Club Tee Gee (comedy and music; anything else, such as a wine tasting, is left out), the two comedy clubs above, and GCW. Its terms require each listing's title and a direct link, bar using Eventbrite's name or logo, and bar storing past events.
 
@@ -235,7 +244,7 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 |---|---|
 | Merriam-Webster | Terms forbid republishing and automated gathering |
 | Instagram and other social pages | Terms; unstructured. Muse covers this outside the project |
-| Resident Advisor | No public API; only its internal endpoint, which is scraping |
+| Resident Advisor | No public API; only its internal endpoint, which is scraping. 19hz.info's listing carries many RA-listed nights |
 | Ticket resale marketplaces | Incomplete and priced at resale |
 | Google Places | Needs a card on file |
 | Yelp API | Paid after a trial |
@@ -265,7 +274,7 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 - **Planned once, never built** (plans in HISTORY.md): wrestling news headlines (section 4), the City of LA "newly registered" restaurants list (section 3), tracked comedians (section 4).
 - **Museum music (issue #17):** the venues and label are built. The Broad's three 2027 music nights are entered (the first, January 7, shows a week ahead); the others show nothing until JamBase lists a night or a season's dates are entered. The Broad's February 4 night (a sound meditation) was left out as not clearly a concert. Enter Jazz at LACMA, Latin Sounds, First Fridays and the summer series when each 2027 season is announced (Muse is asked to watch for them).
 - **Other open issues:** #18 calendar and Partiful (needs private hosting), #14 Lectures on Tap, #13 Philosophical Society, #12 Adventure club, #11 films, #10 hike of the week, #3 videos.
-- **Code:** `assets/app.js` is one file of about 1,070 lines; split it if it passes roughly 1,500 or the site gets a second page. Only the show-kind rule has tests.
+- **Code:** `assets/app.js` is one file of about 1,070 lines; split it if it passes roughly 1,500 or the site gets a second page. Only the show-kind rule and the 19hz reader have tests.
 
 ## Working agreements
 

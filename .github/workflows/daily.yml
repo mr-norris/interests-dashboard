@@ -111,7 +111,15 @@ jobs:
         working-directory: fetchers
         run: python venue_pages.py
 
-      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase shows above.
+      # Tracked artists' club nights from 19hz.info's Southern California listing (DJ sets JamBase misses,
+      # including nights listed only on Resident Advisor). One request; only shows billing a tracked artist are kept.
+      - name: 19hz.info
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: fetchers
+        run: python nineteen_hz.py
+
+      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase, venue-page and 19hz shows above.
       - name: Live music
         continue-on-error: true
         working-directory: fetchers
