@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-02T02:22:25+00:00",
- "last_attempt_at": "2026-12-02T02:22:25+00:00",
+ "fetched_at": "2026-12-02T08:23:45+00:00",
+ "last_attempt_at": "2026-12-02T08:23:45+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Karaoke w/ Cousin Vinny!",
-    "start": "2026-12-01T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2026-12-01/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Popular Kids Club",
     "start": "2026-12-02T19:00:00-08:00",
@@ -636,19 +625,19 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-02T02:22:26+00:00",
+    "last_ok": "2026-12-02T08:23:45+00:00",
     "shows": 32,
     "error": null
    },
    "The High Low": {
     "ok": false,
     "last_ok": "2026-12-01T20:05:49+00:00",
-    "shows": 21,
-    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "shows": 20,
+    "error": "ValueError: not the events feed: HTTP 202, text/html, 273 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
    }
   },
   "dice": {
-   "asked": 1,
+   "asked": 0,
    "found": 1,
    "failed": 0
   }

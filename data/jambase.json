@@ -1,226 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-02T02:22:09+00:00",
- "last_attempt_at": "2026-12-02T02:22:09+00:00",
+ "fetched_at": "2026-12-02T08:23:28+00:00",
+ "last_attempt_at": "2026-12-02T08:23:28+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17233409",
-    "type": "Concert",
-    "title": "Babyfxce E",
-    "start": "2026-12-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Belasco",
-    "venue_id": "jambase:70025",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Babyfxce E"
-    ],
-    "performer_ids": [
-     "jambase:10160357"
-    ],
-    "headliner_ids": [
-     "jambase:10160357"
-    ],
-    "link": "https://www.jambase.com/show/babyfxce-e-belasco-theater-20261201",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fbabyfxce-e-the-xperience-tour-los-angeles-california-12-01-2026%2Fevent%2F09006548B58EC131&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17129382",
-    "type": "Concert",
-    "title": "Ovrkast.",
-    "start": "2026-12-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Ovrkast."
-    ],
-    "performer_ids": [
-     "jambase:6448204"
-    ],
-    "headliner_ids": [
-     "jambase:6448204"
-    ],
-    "link": "https://www.jambase.com/show/ovrkast-the-echo-20261201",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fovrkast-still-striking-tour-los-angeles-california-12-01-2026%2Fevent%2F09006537ED085900%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16869745",
-    "type": "Concert",
-    "title": "Rita Wilson",
-    "start": "2026-12-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Troubadour",
-    "venue_id": "jambase:62865",
-    "city": "West Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Rita Wilson",
-     "Tara Beier"
-    ],
-    "performer_ids": [
-     "jambase:287632",
-     "jambase:13885437"
-    ],
-    "headliner_ids": [
-     "jambase:287632"
-    ],
-    "link": "https://www.jambase.com/show/rita-wilson-the-troubadour-20261201",
-    "ticket_link": "https://www.axs.com/events/1540167/rita-wilson-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17286820",
-    "type": "Concert",
-    "title": "BTTRFLY",
-    "start": "2026-12-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "BTTRFLY"
-    ],
-    "performer_ids": [
-     "jambase:9236336"
-    ],
-    "headliner_ids": [
-     "jambase:9236336"
-    ],
-    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261201-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbttrfly-blue-note-los-angeles-tickets%2F14286024&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17030831",
-    "type": "Concert",
-    "title": "MoRuf",
-    "start": "2026-12-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "MoRuf",
-     "Devin Tracy",
-     "Silas Short"
-    ],
-    "performer_ids": [
-     "jambase:5566320",
-     "jambase:4106357",
-     "jambase:10726285"
-    ],
-    "headliner_ids": [
-     "jambase:5566320"
-    ],
-    "link": "https://www.jambase.com/show/moruf-gold-diggers-20261201",
-    "ticket_link": "https://link.dice.fm/l07b7361cd44?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17446582",
-    "type": "Concert",
-    "title": "Darla Hawn",
-    "start": "2026-12-01T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Club Tee Gee",
-    "venue_id": "jambase:8432087",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Darla Hawn"
-    ],
-    "performer_ids": [
-     "jambase:11887234"
-    ],
-    "headliner_ids": [
-     "jambase:11887234"
-    ],
-    "link": "https://www.jambase.com/show/darla-hawn-club-tee-gee-20261201",
-    "ticket_link": "https://link.dice.fm/h8aaa78b7a63?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17285020",
-    "type": "Concert",
-    "title": "BTTRFLY",
-    "start": "2026-12-01T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "BTTRFLY"
-    ],
-    "performer_ids": [
-     "jambase:9236336"
-    ],
-    "headliner_ids": [
-     "jambase:9236336"
-    ],
-    "link": "https://www.jambase.com/show/bttrfly-blue-note-los-angeles-20261201",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbttrfly-blue-note-los-angeles-tickets%2F14286034&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17028408",
     "type": "Concert",
@@ -2394,36 +2178,6 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17197922",
-    "type": "Concert",
-    "title": "Demola",
-    "start": "2026-12-08T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Teragram Ballroom",
-    "venue_id": "jambase:73662",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Demola"
-    ],
-    "performer_ids": [
-     "jambase:10390605"
-    ],
-    "headliner_ids": [
-     "jambase:10390605"
-    ],
-    "link": "https://www.jambase.com/show/demola-teragram-ballroom-20261208",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdemola-los-angeles-california-12-08-2026%2Fevent%2F09006545B5F99CFC%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
     "id": "jambase:16074265",
     "type": "Concert",
     "title": "The Pineapple Thief",
@@ -2606,6 +2360,190 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17393283",
+    "type": "Concert",
+    "title": "Coffin Prick",
+    "start": "2026-12-09T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Coffin Prick"
+    ],
+    "performer_ids": [
+     "jambase:8224622"
+    ],
+    "headliner_ids": [
+     "jambase:8224622"
+    ],
+    "link": "https://www.jambase.com/show/coffin-prick-permanent-records-roadhouse-20261209",
+    "ticket_link": "https://app.opendate.io/e/basic-chris-forsyth-solar-motel-band-douglas-mccombs-tortoise-and-mikel-patrick-avery-natural-information-society-coffin-prick-december-09-2026-730423?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16428995",
+    "type": "Concert",
+    "title": "David Bisbal",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "David Bisbal"
+    ],
+    "performer_ids": [
+     "jambase:271857"
+    ],
+    "headliner_ids": [
+     "jambase:271857"
+    ],
+    "link": "https://www.jambase.com/show/david-bisbal-the-wiltern-20261209",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdavid-bisbal-tour-eternos-2026-los-angeles-california-12-09-2026%2Fevent%2F090064BC06AB8170%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17354885",
+    "type": "Concert",
+    "title": "Carter Vail",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Carter Vail"
+    ],
+    "performer_ids": [
+     "jambase:8277918"
+    ],
+    "headliner_ids": [
+     "jambase:8277918"
+    ],
+    "link": "https://www.jambase.com/show/carter-vail-gold-diggers-20261209",
+    "ticket_link": "https://link.dice.fm/d2c1fa441fe5?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17060454",
+    "type": "Concert",
+    "title": "Adanna Duru",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Adanna Duru"
+    ],
+    "performer_ids": [
+     "jambase:5300763"
+    ],
+    "headliner_ids": [
+     "jambase:5300763"
+    ],
+    "link": "https://www.jambase.com/show/adanna-duru-the-echo-20261209",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fadanna-duru-with-ant-clemons-kennedi-los-angeles-california-12-09-2026%2Fevent%2F0900652B4C66133C&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16887283",
+    "type": "Concert",
+    "title": "Frost Children",
+    "start": "2026-12-09T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Frost Children",
+     "kuru"
+    ],
+    "performer_ids": [
+     "jambase:8680344",
+     "jambase:8905768"
+    ],
+    "headliner_ids": [
+     "jambase:8680344"
+    ],
+    "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261209",
+    "ticket_link": "https://www.axs.com/events/1559243/frost-children-3rd-show-added-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16917664",
+    "type": "Concert",
+    "title": "Graham Hunt",
+    "start": "2026-12-09T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Graham Hunt",
+     "9Million"
+    ],
+    "performer_ids": [
+     "jambase:4052386",
+     "jambase:10483790"
+    ],
+    "headliner_ids": [
+     "jambase:4052386"
+    ],
+    "link": "https://www.jambase.com/show/graham-hunt-zebulon-20261209",
+    "ticket_link": "https://link.dice.fm/Cb572bf70d06?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17482375",
     "type": "Concert",
     "title": "Dwight Yoakam",
@@ -2735,20 +2673,21 @@
    }
   ],
   "quota": {
-   "used_before_run": 230,
+   "used_before_run": 242,
    "calls_this_run": 14,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-02T02:22:25+00:00"
+   "checked_at": "2026-12-02T08:23:45+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"
   ],
   "unresolved_venues": [
    "Bigfoot Lodge",
+   "LACMA",
    "Nico's",
    "Solarc Brewing",
    "The High Low",

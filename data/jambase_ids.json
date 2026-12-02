@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -651,7 +651,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -750,6 +750,47 @@
    "city": "Pasadena",
    "status": "resolved",
    "checked": "2026-12-01"
+  },
+  "LACMA": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2026-12-02",
+   "candidates": []
+  },
+  "Natural History Museum": {
+   "jambase": "jambase:367250",
+   "jambase_name": "Natural History Museum of Los Angeles",
+   "city": "Los Angeles",
+   "status": "resolved by close name",
+   "checked": "2026-12-02"
+  },
+  "Getty Center": {
+   "jambase": "jambase:66422",
+   "jambase_name": "Getty Center",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-02"
+  },
+  "Hammer Museum": {
+   "jambase": "jambase:328045",
+   "jambase_name": "Hammer Museum",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-02"
+  },
+  "Skirball Cultural Center": {
+   "jambase": "jambase:392786",
+   "jambase_name": "Skirball Cultural Center",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-02"
+  },
+  "The Broad": {
+   "jambase": "jambase:2594667",
+   "jambase_name": "The Broad",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-02"
   }
  }
 }

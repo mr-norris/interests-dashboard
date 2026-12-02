@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-02T02:22:30+00:00",
- "last_attempt_at": "2026-12-02T02:22:30+00:00",
+ "fetched_at": "2026-12-02T08:23:46+00:00",
+ "last_attempt_at": "2026-12-02T08:23:46+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -9,7 +9,7 @@
     "key": "file:weather",
     "label": "Weather",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    },
@@ -17,7 +17,7 @@
     "key": "file:sports",
     "label": "Sports",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.3 hours ago",
     "streak": 0,
     "since": null
    },
@@ -105,30 +105,30 @@
     "key": "reader:The High Low",
     "label": "The High Low's calendar",
     "status": "fail",
-    "detail": "couldn't be read: JSONDecodeError: Expecting value: line 1 column 1 (char 0); showing the last good shows",
-    "streak": 1,
+    "detail": "couldn't be read: ValueError: not the events feed: HTTP 202, text/html, 273 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='; showing the last good shows",
+    "streak": 2,
     "since": "2026-12-02T02:22:30+00:00"
    },
    {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.3 hours ago",
     "streak": 0,
     "since": null
    }
   ],
   "problems": 1,
-  "alerting": 0,
+  "alerting": 1,
   "history": {
    "comedy:Hollywood Improv": [
     13,
-    13,
     15,
     15,
     15,
     15,
-    15
+    15,
+    13
    ],
    "comedy:The Upstairs Comedy Club": [
     3,
@@ -137,25 +137,25 @@
     3,
     3,
     3,
-    3
+    2
    ],
    "comedy:Dynasty Typewriter": [
     10,
     10,
     10,
     10,
-    10,
     9,
-    9
+    9,
+    11
    ],
    "comedy:The Elysian": [
-    35,
     35,
     32,
     32,
     32,
     31,
-    30
+    30,
+    34
    ],
    "venue:Permanent Records Roadhouse": [
     32,
@@ -171,36 +171,36 @@
     82,
     82,
     82,
-    82,
     85,
-    87
+    87,
+    85
    ],
    "eventbrite:Lyric Hyperion": [
     21,
     21,
-    21,
     20,
     20,
     20,
-    19
+    19,
+    21
    ],
    "eventbrite:Laugh Factory": [
-    16,
     16,
     16,
     15,
     15,
     14,
-    14
+    14,
+    16
    ],
    "eventbrite:Nico's": [
     19,
     19,
     19,
     19,
-    19,
     20,
-    20
+    20,
+    19
    ],
    "eventbrite:Club Tee Gee": [
     1,
@@ -225,9 +225,9 @@
     39,
     39,
     39,
-    39,
     38,
-    38
+    38,
+    39
    ],
    "comedy:The Ice House": [
     14,
@@ -243,9 +243,11 @@
     22,
     22,
     21,
-    21
+    21,
+    20
    ],
    "cinema:New Beverly Cinema": [
+    12,
     12,
     12,
     12
@@ -253,9 +255,11 @@
    "cinema:American Cinematheque": [
     31,
     32,
-    32
+    32,
+    31
    ],
    "cinema:Vidiots": [
+    18,
     18,
     18,
     18
@@ -263,7 +267,8 @@
    "cinema:Academy Museum": [
     13,
     12,
-    12
+    12,
+    13
    ]
   }
  }

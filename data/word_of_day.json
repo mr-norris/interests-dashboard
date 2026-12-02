@@ -1,7 +1,7 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-02T02:21:56+00:00",
- "last_attempt_at": "2026-12-02T02:21:56+00:00",
+ "fetched_at": "2026-12-02T08:23:20+00:00",
+ "last_attempt_at": "2026-12-02T08:23:20+00:00",
  "error": null,
  "data": {
   "english": [
@@ -118,17 +118,6 @@
   "english_error": null,
   "spanish": [
    {
-    "date": "2026-11-30",
-    "word": "agüitarse",
-    "pos": "verbo",
-    "meaning_es": "Entristecerse o desanimarse.",
-    "gloss_en": "to get bummed out",
-    "example": "No te agüites, ya habrá otro concierto.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/ag%C3%BCitarse",
-    "rae_link": "https://dle.rae.es/ag%C3%BCitarse"
-   },
-   {
     "date": "2026-12-01",
     "word": "consentido",
     "pos": "adjetivo, sustantivo",
@@ -215,6 +204,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/agarrar",
     "rae_link": "https://dle.rae.es/agarrar"
+   },
+   {
+    "date": "2026-12-09",
+    "word": "popote",
+    "pos": "sustantivo",
+    "meaning_es": "Tubo delgado para sorber líquidos.",
+    "gloss_en": "drinking straw",
+    "example": "¿Me das un popote para el agua de horchata?",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/popote",
+    "rae_link": "https://dle.rae.es/popote"
    }
   ],
   "spanish_list_size": 269,

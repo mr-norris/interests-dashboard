@@ -1,148 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-02T02:21:57+00:00",
- "last_attempt_at": "2026-12-02T02:21:57+00:00",
+ "fetched_at": "2026-12-02T08:23:20+00:00",
+ "last_attempt_at": "2026-12-02T08:23:20+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "Send News",
-    "start": "2026-12-01T19:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Shapel Lacey",
-     "Luke Binkow",
-     "Felicia Folkes"
-    ],
-    "link": "https://events.leapevents.com/event/send-2026-december",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "New Joke Night",
-    "start": "2026-12-01T19:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "J.F. Harris",
-     "Char Ramtin",
-     "Erica Rhodes",
-     "Dan Donohue",
-     "Alex Falcone",
-     "Danny Sellers"
-    ],
-    "link": "https://improv.com/hollywood/event/new+joke+night+ft.+j.f.+harris%2c+char+ramtin%2c+erica+rhodes%2c+dan+donohue%2c+alex+falcone%2c+danny+sellers/15058623/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2026-12-01T19:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Sebastian Maniscalco",
-     "Jay Leno",
-     "Iliza Shlesinger",
-     "Andrew Santino",
-     "Brian Monarch",
-     "Eric Freedman",
-     "and Very Special Guests"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+sebastian+maniscalco%2c+jay+leno%2c+iliza+shlesinger%2c+andrew+santino%2c+brian+monarch%2c+eric+freedman%2c+and+very+special+guests/14390434/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "SOLD OUT* Adam Ray Presents: Santa's Last Ride",
-    "start": "2026-12-01T20:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Adam Ray",
-     "Bill Burr"
-    ],
-    "link": "https://events.leapevents.com/event/adam-ray-bonanza-2026",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Regulars",
-    "start": "2026-12-01T20:30:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Al Madrigal",
-     "Drew Lynch",
-     "Andrea Jin",
-     "Jeff Dye",
-     "Iliza Shlesinger"
-    ],
-    "link": "https://events.leapevents.com/event/headliners-2026-december1st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Roast Battle",
-    "start": "2026-12-01T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Brian Moses"
-    ],
-    "link": "https://events.leapevents.com/event/roast-battle-2026-december1st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Set Me Up",
-    "start": "2026-12-01T21:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Frankie Quinones",
-     "Erica Rhodes",
-     "Vinny Fasline",
-     "Kevin McNamara"
-    ],
-    "link": "https://improv.com/hollywood/event/set+me+up+ft.+frankie+quinones%2c+erica+rhodes%2c+vinny+fasline%2c+kevin+mcnamara+and+more+tba/15058643/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Download Comedy Show",
-    "start": "2026-12-01T21:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Kate Lav",
-     "OJ Stellar"
-    ],
-    "link": "https://improv.com/hollywood/event/the+download+comedy+show+ft.+kate+lav%2c+oj+stellar+and+more+tba/14407824/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Late Night at The Store",
-    "start": "2026-12-01T23:30:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/late-2026-december1st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "TASKMISTRESS w/ Tony Rodriguez, Dylan McKeever, Meatball, and April Carrión!",
     "start": "2026-12-02T19:00:00-08:00",
@@ -334,17 +197,6 @@
     "link": "https://events.leapevents.com/event/Ed-Larson-And-Friends-12-03-26-8-pm",
     "venue": "The Ice House",
     "neighborhood": "Pasadena",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Upstairs Comedy Showcase",
-    "start": "2026-12-03T20:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://tixr.com/e/216458",
-    "venue": "The Upstairs Comedy Club",
-    "neighborhood": "Downtown LA (Fashion District)",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1322,49 +1174,220 @@
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Steady Holiday",
+    "start": "2026-12-09T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/steady-holiday-09-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ray Lau",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Ray Lau"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/2732/2026-12-09t200000-0800-ray-lau",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Rachel Scanlon & Friends",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Rachel Scanlon",
+     "Leslie Liao",
+     "Hunter Hill"
+    ],
+    "link": "https://events.leapevents.com/event/rachel-scanlon-2026-december9th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "*JUST ADDED NIKKI GLASER & ILIZA* COMEDY CRUSH",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "RON FUNCHES",
+     "JUSTINE MARINO",
+     "AVERY PEARSON + HUGE GUESTS"
+    ],
+    "link": "https://improv.com/hollywood/event/%2ajust+added+nikki+glaser+%26+iliza%2a+comedy+crush+ft.+ron+funches%2c+justine+marino%2c+avery+pearson+%2b+huge+guests/14247844/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Martha's Umbra",
+    "start": "2026-12-09T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/martha-s-umbra-december-09-2026-752969",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "6 Great Terrific Acts",
+    "start": "2026-12-09T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/6-great-terrific-acts-december-09-2026-806081",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Polly Wolly and Friends",
+    "start": "2026-12-09T20:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Eli Leonard",
+     "Zara Mizrahi",
+     "Raye Schiller",
+     "Miki Pigeon"
+    ],
+    "link": "https://improv.com/hollywood/event/polly+wolly+and+friends+ft.+eli+leonard%2c+zara+mizrahi%2c+raye+schiller%2c+miki+pigeon/14414264/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Heat Wave",
+    "start": "2026-12-09T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/heat-wave-december-09-2026-752968",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2026-12-09T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2026-december9th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2026-12-09T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/set-mic-2026-december9th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "PETE HOLMES",
+    "start": "2026-12-09T21:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/pete-holmes-09-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "UNDERGROUND MONK SHOW",
+    "start": "2026-12-09T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/underground-monk-show-december-09-2026-795253",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ray Lau",
+    "start": "2026-12-09T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Ray Lau"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4026/2026-12-09t223000-0800-ray-lau",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-09T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2026-december9th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-02T02:21:59+00:00",
-    "last_ok": "2026-12-02T02:21:59+00:00",
-    "shows": 38,
+    "checked": "2026-12-02T08:23:23+00:00",
+    "last_ok": "2026-12-02T08:23:23+00:00",
+    "shows": 39,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-02T02:22:00+00:00",
-    "last_ok": "2026-12-02T02:22:00+00:00",
+    "checked": "2026-12-02T08:23:24+00:00",
+    "last_ok": "2026-12-02T08:23:24+00:00",
     "shows": 14,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-02T02:22:00+00:00",
-    "last_ok": "2026-12-02T02:22:00+00:00",
-    "shows": 15,
+    "checked": "2026-12-02T08:23:24+00:00",
+    "last_ok": "2026-12-02T08:23:24+00:00",
+    "shows": 13,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-02T02:22:00+00:00",
-    "last_ok": "2026-12-02T02:22:00+00:00",
-    "shows": 3,
+    "checked": "2026-12-02T08:23:24+00:00",
+    "last_ok": "2026-12-02T08:23:24+00:00",
+    "shows": 2,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-02T02:22:01+00:00",
-    "last_ok": "2026-12-02T02:22:01+00:00",
-    "shows": 9,
+    "checked": "2026-12-02T08:23:24+00:00",
+    "last_ok": "2026-12-02T08:23:24+00:00",
+    "shows": 11,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-02T02:22:01+00:00",
-    "last_ok": "2026-12-02T02:22:01+00:00",
-    "shows": 30,
+    "checked": "2026-12-02T08:23:24+00:00",
+    "last_ok": "2026-12-02T08:23:24+00:00",
+    "shows": 34,
     "error": null
    }
   }
