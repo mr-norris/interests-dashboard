@@ -31,7 +31,7 @@ jobs:
       - id: check
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          python3 fetchers/fresh.py data/weather.json 45 >> "$GITHUB_OUTPUT"
+          python3 fetchers/fresh.py data/weather.json 75 >> "$GITHUB_OUTPUT"
 
   fetch:
     needs: gate
