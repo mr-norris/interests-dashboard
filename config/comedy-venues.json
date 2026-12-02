@@ -146,6 +146,34 @@
         "page_event_data": "an ItemList of show links only; dates, part of town and times are in the page HTML",
         "result": "link card. The owner approved reading its Los Angeles page on December 1, 2026 (robots.txt welcomes all crawlers; its terms forbid automated access), but its firewall (AWS) answers the dashboard's Python requests with 403 \"Your request has been blocked\", so it isn't read. Getting around that block isn't done; written permission from Don't Tell (info@donttellcomedy.com) would be the way in."
       }
+    },
+    {
+      "name": "Largo at the Coronet",
+      "address": "366 N La Cienega Blvd",
+      "neighborhood": "Beverly Grove",
+      "calendar_url": "https://largo-la.com/",
+      "note": "Comedy and music most nights. Tickets through See Tickets; bring ID, seats are assigned at the door.",
+      "audit": {
+        "feed": "none found",
+        "ticketing_api": "See Tickets; no public API found",
+        "ticketmaster": "not used",
+        "page_event_data": "not read",
+        "result": "link card (added 2026-12-02). Its site answers the dashboard's requests with 403 on its pages, so it isn't read and that isn't worked around."
+      }
+    },
+    {
+      "name": "Sid The Cat Auditorium",
+      "address": "1022 El Centro St, South Pasadena",
+      "neighborhood": "South Pasadena",
+      "calendar_url": "https://www.sidthecatauditorium.com/",
+      "note": "Mostly concerts, with some comedy nights. Tickets through DICE.",
+      "audit": {
+        "feed": "none found",
+        "ticketing_api": "DICE; no public API",
+        "ticketmaster": "not used",
+        "page_event_data": "not read",
+        "result": "link card (added 2026-12-02). Squarespace site whose robots.txt disallows AI crawlers by name; reading it would need the owner's OK."
+      }
     }
   ],
   "window_days": 7

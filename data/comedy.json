@@ -1,7 +1,7 @@
 {
  "source": "comedy",
- "fetched_at": "2026-12-02T08:23:20+00:00",
- "last_attempt_at": "2026-12-02T08:23:20+00:00",
+ "fetched_at": "2026-12-02T22:33:02+00:00",
+ "last_attempt_at": "2026-12-02T22:33:02+00:00",
  "error": null,
  "data": {
   "venues": [
@@ -63,6 +63,18 @@
     "name": "Don't Tell Comedy",
     "neighborhood": "Secret locations",
     "calendar_url": "https://www.donttellcomedy.com/cities/los-angeles/",
+    "only_show": null
+   },
+   {
+    "name": "Largo at the Coronet",
+    "neighborhood": "Beverly Grove",
+    "calendar_url": "https://largo-la.com/",
+    "only_show": null
+   },
+   {
+    "name": "Sid The Cat Auditorium",
+    "neighborhood": "South Pasadena",
+    "calendar_url": "https://www.sidthecatauditorium.com/",
     "only_show": null
    }
   ]

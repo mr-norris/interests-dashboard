@@ -54,7 +54,7 @@ The page shows only what happens in the evening over the next seven nights, so w
    { "title": "Jazz at LACMA", "venue": "LACMA", "weekly": "Friday", "time": "18:00", "starts": "2027-05-07", "ends": "2027-10-29", "cover": "Free", "link": "https://www.lacma.org/programs/music", "note": "Season dates checked on LACMA's site, 2027-04-20." }
    ```
 
-Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA); Permanent Records Roadhouse's calendar (read from its own page; only its karaoke and other nights missing from that page are Muse's); Nico's and Peacock (Eventbrite); Game Changer Wrestling (Eventbrite); and comedy, which comes from the clubs' own calendars and Eventbrite. Restaurant and event accounts are on hold until the owner decides what they're for.
+Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA, and, if JamBase lists them, Largo at the Coronet and Sid The Cat Auditorium); Permanent Records Roadhouse's calendar (read from its own page; only its karaoke and other nights missing from that page are Muse's); Nico's and Peacock (Eventbrite); Game Changer Wrestling (Eventbrite); and comedy, which comes from the clubs' own calendars and Eventbrite. Restaurant and event accounts are on hold until the owner decides what they're for.
 
 ## How to add a show
 

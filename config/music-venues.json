@@ -314,6 +314,20 @@
       "tag": "Museum",
       "pop_in": true,
       "ticketing": "Museum (issue #17, added 2026-12-01). 'A venue in the ether' performance series: free with general admission, first Thursdays 6 to 8 PM in the lobby, January to April 2027 (entered in config/music-shows.json). Past summers had ticketed after-hours concerts ('Summer Happenings'). Checked 2026-12-01: no feed found. Shows come from JamBase if it lists the venue, otherwise hand-entered."
+    },
+    {
+      "name": "Largo at the Coronet",
+      "neighborhood": "Beverly Grove",
+      "address": "366 N La Cienega Blvd",
+      "calendar_url": "https://largo-la.com/",
+      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). Tickets through See Tickets. Checked 2026-12-02: its site answers the job's client with 403 on its pages (robots.txt itself allows them), so no reader was built and it isn't worked around. Concerts come from JamBase if it lists the venue; comedy is a link under Comedy."
+    },
+    {
+      "name": "Sid The Cat Auditorium",
+      "neighborhood": "South Pasadena",
+      "address": "1022 El Centro St, South Pasadena",
+      "calendar_url": "https://www.sidthecatauditorium.com/",
+      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). All-ages room run by the promoter Sid The Cat; tickets through DICE; early-evening DJ sets most days. Squarespace site, no feed found; its robots.txt disallows AI crawlers by name. Concerts come from JamBase if it lists the venue; comedy is a link under Comedy."
     }
   ]
 }
