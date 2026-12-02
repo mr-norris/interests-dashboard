@@ -304,6 +304,16 @@
       "tag": "Museum",
       "pop_in": true,
       "ticketing": "Museum (issue #17, added 2026-12-01). Sunset Concerts: free outdoor concerts in summer. Checked 2026-12-01: no music listed for the next weeks (its Martin Luther King Jr. Day Concert page still shows last season's date); no feed found. Shows come from JamBase if it lists the venue, otherwise hand-entered when the season is announced."
+    },
+    {
+      "name": "The Broad",
+      "neighborhood": "Downtown LA",
+      "address": "221 S Grand Ave",
+      "calendar_url": "https://www.thebroad.org/events",
+      "jambase_search": "The Broad",
+      "tag": "Museum",
+      "pop_in": true,
+      "ticketing": "Museum (issue #17, added 2026-12-01). 'A venue in the ether' performance series: free with general admission, first Thursdays 6 to 8 PM in the lobby, January to April 2027 (entered in config/music-shows.json). Past summers had ticketed after-hours concerts ('Summer Happenings'). Checked 2026-12-01: no feed found. Shows come from JamBase if it lists the venue, otherwise hand-entered."
     }
   ]
 }

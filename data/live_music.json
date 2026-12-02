@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-02T03:40:55+00:00",
- "last_attempt_at": "2026-12-02T03:40:55+00:00",
+ "fetched_at": "2026-12-02T03:52:33+00:00",
+ "last_attempt_at": "2026-12-02T03:52:33+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2253,6 +2253,13 @@
     "name": "Skirball Cultural Center",
     "neighborhood": "Sepulveda Pass",
     "calendar_url": "https://www.skirball.org/programs",
+    "pop_in": true,
+    "tag": "Museum"
+   },
+   {
+    "name": "The Broad",
+    "neighborhood": "Downtown LA",
+    "calendar_url": "https://www.thebroad.org/events",
     "pop_in": true,
     "tag": "Museum"
    }

@@ -134,6 +134,45 @@
       "time": "22:00",
       "link": "https://www.instagram.com/footsiesbar",
       "note": "Announced on the venue's Instagram, 2026-12-01."
+    },
+    {
+      "title": "A venue in the ether: Undecided Future + Gucci Mar",
+      "venue": "The Broad",
+      "date": "2027-01-07",
+      "time": "18:00",
+      "cover": "Free",
+      "performers": [
+        "Undecided Future",
+        "Gucci Mar"
+      ],
+      "link": "https://www.thebroad.org/events/venue-ether-performance-series",
+      "note": "Pop, soul and funk, then beats. In the lobby, 6 to 8 PM; free with general admission. Checked on The Broad's site 2026-12-01."
+    },
+    {
+      "title": "A venue in the ether: Nathanial Young + Rushadicus",
+      "venue": "The Broad",
+      "date": "2027-03-04",
+      "time": "18:00",
+      "cover": "Free",
+      "performers": [
+        "Nathanial Young",
+        "Rushadicus"
+      ],
+      "link": "https://www.thebroad.org/events/venue-ether-performance-series",
+      "note": "Saxophone and experimental cello. In the lobby, 6 to 8 PM; free with general admission. Checked on The Broad's site 2026-12-01."
+    },
+    {
+      "title": "A venue in the ether: Nic C + Alessandra (MPC Chop)",
+      "venue": "The Broad",
+      "date": "2027-04-01",
+      "time": "18:00",
+      "cover": "Free",
+      "performers": [
+        "Nic C",
+        "Alessandra (MPC Chop)"
+      ],
+      "link": "https://www.thebroad.org/events/venue-ether-performance-series",
+      "note": "Live beat-making and sampling. In the lobby, 6 to 8 PM; free with general admission. Checked on The Broad's site 2026-12-01."
     }
   ]
 }
