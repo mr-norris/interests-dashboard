@@ -160,7 +160,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 - Kansas Jayhawks men's basketball, Kansas City Chiefs, Los Angeles Dodgers, side by side.
 - Each shows its record and standing, **the next game only** (day, date, time in Los Angeles), and an expander with the full schedule and results.
 - Source: ESPN's public site API. No key; undocumented, with no published terms, which the owner accepted. If it breaks, look for an official league feed.
-- No live scores: the data is fetched hourly, so a score would mislead; a game under way shows "In progress", and a final score appears within about an hour without a reload. Faster game-time updates are an open question (issue #1). A game with no set time shows the date and "Time TBD". In the offseason, label the record as last season's.
+- No live scores: the data is fetched hourly, so a score would mislead; a game under way shows "In progress", and a final score appears within about an hour without a reload. The owner chose to keep it hourly: no faster fetches while a game is on. A game with no set time shows the date and "Time TBD". In the offseason, label the record as last season's.
 
 ### Live music (`jambase.py`, `venue_pages.py`, `live_music.py`, `eventbrite_shows.py`)
 
@@ -262,7 +262,6 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 - **Word of the day:** the Spanish list is still unchecked.
 - **Planned once, never built** (plans in HISTORY.md): wrestling news headlines (section 4), the City of LA "newly registered" restaurants list (section 3), tracked comedians (section 4).
 - **Museum music (issue #17):** the venues and label are built; nothing shows until JamBase lists a night or a season's dates are entered. Enter Jazz at LACMA, Latin Sounds, First Fridays and the summer series when each 2027 season is announced (Muse is asked to watch for them).
-- **Live scores (issue #1):** the open page now picks up each hourly update by itself. Still open: whether to fetch sports every 10 minutes or so while a game is on (a third cron-job.org job, a commit and publish each time, scores shown with their time), which would change the "no live scores" rule.
 - **Other open issues:** #18 calendar and Partiful (needs private hosting), #14 Lectures on Tap, #13 Philosophical Society, #12 Adventure club, #11 films, #10 hike of the week, #3 videos.
 - **Code:** `assets/app.js` is one file of about 1,070 lines; split it if it passes roughly 1,500 or the site gets a second page. Only the show-kind rule has tests.
 
