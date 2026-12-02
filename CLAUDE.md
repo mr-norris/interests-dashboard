@@ -700,8 +700,9 @@ The owner asked for the album list minus acts that no longer perform, plus four 
 | Pino Palladino | The bassist, often with Blake Mills. Added by the owner on November 29, 2026. |
 | André 3000 | Also matched as "Andre 3000". Added by the owner on November 29, 2026. |
 | Mike Watt | The San Pedro bassist (Minutemen, fIREHOSE). Added by the owner on December 1, 2026. MusicBrainz has three; the hint "Minutemen" picks him. His band billings (Mike Watt + The Missingmen, Mike Watt and the Secondmen) contain his name, so they match too. |
+| Terry Allen | The Lubbock songwriter and artist. Added by the owner on December 1, 2026. MusicBrainz also has a swing-era singer by this name; the hint "painter" picks the songwriter. Terry Allen & the Panhandle Mystery Band contains his name, so it matches too. |
 
-That makes 61 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+That makes 62 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
 
 An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
 - **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
