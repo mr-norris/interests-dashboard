@@ -122,7 +122,14 @@ def the_high_low(today: date) -> list[dict]:
            f"&start_date={today.isoformat()}&end_date={end.isoformat()}")
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.load(resp)
+        status, ctype, body = resp.status, resp.headers.get("Content-Type"), resp.read()
+    try:
+        data = json.loads(body)
+    except ValueError:
+        # Say what came back instead of the feed (an empty body, a holding page, a bot check), so the cause shows.
+        start = re.sub(r"\s+", " ", body[:60].decode("utf-8", "replace")).strip()
+        raise ValueError(f"not the events feed: HTTP {status}, {ctype or 'no content type'}, "
+                         f"{len(body)} bytes, starts {start!r}") from None
     out = []
     for e in data.get("events", []):
         title = clean(e.get("title"))
