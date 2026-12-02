@@ -1,6 +1,6 @@
 """Is a data file fresh? Used by the fetch workflows' gate job.
 
-cron-job.org starts the hourly and daily runs on time (CLAUDE.md, "Scheduled runs"); GitHub's own schedule is
+cron-job.org starts the hourly and daily runs on time (CLAUDE.md, "How it runs"); GitHub's own schedule is
 only a backup, and a backup run should do nothing when the data was updated recently.
 
     python3 fetchers/fresh.py data/weather.json 45

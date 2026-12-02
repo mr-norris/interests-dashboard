@@ -1,876 +1,271 @@
 # Interests Dashboard
 
-A personal dashboard for its owner's interests: one page he reopens to see current information for each interest. He is based in Los Angeles, and most sections are LA-specific.
+A personal dashboard for its owner's interests: one page he reopens to see current information for each interest. He is based in Los Angeles, and most sections are LA-specific. It's his browser homepage, and he also opens it on a phone.
 
-"The owner" in this file means the person the dashboard is for. The file sits in a public repository, so it does not name him. This file records the decisions made so far and the questions still open. Read it before proposing architecture or writing code.
+"The owner" means the person the dashboard is for. This file sits in a public repository, so it does not name him.
 
-## Status
+## How to use this file
 
-Building, one piece at a time (see Working agreements for the order). Source details were researched in November 2026, so confirm endpoints, station IDs, limits, and pricing before relying on them.
+- **This file is the current state**: what's on the page, how it runs, and the rules. Read it before proposing or changing anything.
+- **[HISTORY.md](HISTORY.md) is the record** of how it got here: research, restaurant sweeps, source and terms checks, first-run results, and decisions that were later changed. Read the relevant part before reopening a decision or re-researching a source.
+- **Keeping them apart:** when something changes, rewrite the statement here in place (don't add a dated note beside the old one), and add a dated entry at the top of HISTORY.md saying what changed and why. A date belongs here only when it's a fact someone will act on (an expiry, a trial's end).
+- [MUSE.md](MUSE.md) is the guide for the owner's other agent (see "Muse"). [README.md](README.md) is the short technical overview, with account and key instructions.
 
-Built so far (November 28, 2026):
+## Rules that don't bend
 
-- Scaffold: page shell (`index.html`, `assets/`), shared fetch helper (`fetchers/common.py`), Pages deploy workflow, hourly fetch workflow.
-- **Los Angeles weather tile**, end to end (`fetchers/weather.py`, `config/weather.json`, `data/weather.json`).
-- **Sports section**, moved from view-time ESPN calls to the hourly fetch (`fetchers/sports.py`, `config/teams.json`, `data/sports.json`). See "Sports section" below.
-- **Word of the day**, end to end (`fetchers/word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, `data/word_of_day.json`), run by the daily workflow (`.github/workflows/daily.yml`). See "Word of the day" below for the source change.
+1. **Everything published is public.** The site, the repository, config, data, commit messages, pull requests and issues can be read by anyone. Never write the owner's name, email, employer, home location (or distances from it), calendar or plans, or anything about his own Instagram activity. API `User-Agent` headers use a generic contact (`UA_CONTACT` secret, else the repo URL).
+2. **The page never fetches third-party sites.** It reads only the JSON files in `data/`. Opening it makes no outside requests: no widgets, no web fonts (system fonts only), no image hosts.
+3. **APIs and feeds first, page reads last.** Ask the owner before adding any source or reading any site's pages. State whether it has an API or feed, its limits, its cost, and what its robots.txt and terms say about automated access.
+4. **Never get around a block.** If a site's firewall or bot check refuses the job's requests, stop and fall back to a link. Don't change the client to slip past it.
+5. **Nothing may cost money, and no card goes on file** without the owner doing it himself. Don't add a service that needs payment details.
+6. **Secrets stay out of the repo.** Keys and tokens are GitHub Actions secrets or live in the owner's own accounts. He creates accounts and tokens and pastes them himself.
+7. **Never scrape Instagram or other social pages, and never use ticket resale marketplaces** as a source.
+8. **The owner's choices live in `config/`, not code.** Config files are hand-edited (sometimes from a phone, in GitHub's web editor): keep them simple, validate them at the start of each run, and fail with a clear message while keeping the last good data.
+9. **Don't guess when a name is ambiguous** (artists, venues). Report it and let the owner add a hint or an ID.
 
+## The page
 
-- ~~**Album release dates**~~ (removed November 29, 2026; see Removed below), end to end (`fetchers/albums.py`, `fetchers/musicbrainz.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json`, generated IDs in `data/album_artist_ids.json`), in the daily workflow. See "How it's built" under section 1.
+Top to bottom (the owner set this layout; below 700 px wide each pair stacks, left one first):
 
-- **Comedy (section 4)**: links only, at the owner's request: a card per venue pointing at its own calendar (`fetchers/comedy.py`, `config/comedy-venues.json`, `data/comedy.json`), nine venues including The Upstairs Comedy Club and The Ice House (added November 28, 2026). No show list, no tracked comedians, no Eventbrite. Wrestling is not built yet.
-- **New restaurants (section 3), first pass** (taken off the page November 30, 2026 at the owner's request; `restaurants.py` still runs daily, since Date night's "not on your list yet" suggestions use its stories, and `renderRestaurants` stays in `app.js` for reuse): Eater LA headlines, Eastside highlighted (`fetchers/restaurants.py`, `config/restaurants.json`, `config/eastside.json`, `data/restaurants.json`), in the daily workflow. See "How it's built" under section 3. The City of LA "newly registered" list is not built yet.
-- **Date night (section 2)**: three Eastside picks each week from 97 active candidates (`fetchers/date_night.py`, `config/date-night-candidates.json`, `data/date_night.json`), in the daily workflow. See "How it's built" under section 2.
-- **Live music (section 5), first pass**: venue calendar links plus a hand-entered shows file (`fetchers/live_music.py`, `config/music-venues.json`, `config/music-shows.json`, `data/live_music.json`), in the daily workflow. **JamBase (second step) built November 29, 2026** (`fetchers/jambase.py`, `config/jambase.json`, `config/la-county.json`, `data/jambase.json`, IDs in `data/jambase_ids.json`): it runs once the owner adds the `JAMBASE_API_KEY` secret. See "How it's built" under section 5.
-- **Repertory film** (issue #15), built November 30, 2026: the next week of screenings at New Beverly, the American Cinematheque (Aero, Egyptian, Los Feliz 3), Vidiots and the Academy Museum (`fetchers/repertory.py`, `config/repertory.json`, `config/film-directors.json`, `data/repertory.json`), in the daily workflow; on the page as **Movies**, left of Comedy. See "Repertory film" under section 6.
-
-JamBase is live (November 29, 2026) on JamBase's **14-day trial**, which ends December 13, 2026 and stops at 1,000 calls with no card, so it can't cost anything. When it ends, the job's quota check fails, it makes no calls, and the page says the JamBase update failed. The owner asked to switch to the Developer plan without giving a card (November 29, 2026), but JamBase's pricing page says to "Add a card on file at checkout" for Developer (the card covers usage above the free 1,000), so it wasn't switched. **Open question for the owner:** add a card himself before December 13 (the code still stops at 600 calls a month), or let JamBase lapse; the venue calendar links and hand-entered shows keep working either way. The account's MCP page only connects AI assistants to JamBase and isn't a plan the dashboard can use. Next after that: new restaurants on the Eastside.
-
-**Removed:** The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
-
-**Removed:** The owner removed the **Album releases** section on November 29, 2026; he tracks albums outside the dashboard. `fetchers/albums.py`, `config/album-artists.json`, `config/manual-releases.json`, `data/albums.json` and `data/album_artist_ids.json`, the page section and the daily step were deleted; the working code is in git history at commit `a6cb8bb` if it comes back. `fetchers/musicbrainz.py` stays: `jambase.py` uses it to resolve the live-artist list. Section 1 below is kept for reference.
-
-**Removed:** The owner removed the S&P 500 tile on November 28, 2026. Its code (two TradingView widgets for SPY) is in git history at commit `99c03ee` if it comes back. Findings worth keeping: the S&P 500 index itself is not offered in TradingView's free widgets (only US stock exchanges such as NYSE Arca, so SPY stood in for it), TradingView's newer web-component widgets need an account to copy the embed code, and FRED's S&P 500 series may not be republished without S&P's permission.
-
-## Page layout
-
-**Top of the page: two compact tiles** (sailing, surfing and the S&P 500 were removed; see Status)
-
-- **Los Angeles weather**: current conditions, expandable to a seven-day forecast
-- **Word of the day**: one English word and one Mexican Spanish word
-
-These are glanceable. Each shows a handful of numbers or words and, where it applies, the time of the reading. Put the weather tile first. The order of the rest is a default the owner can change.
-
-Lay the tiles out as a compact grid that wraps: on a desktop they share the row evenly (`repeat(auto-fit, minmax(240px, 1fr))`); on a phone, weather and word of the day sit two across. Keep each tile to a few lines and put detail behind an expand control, so the sections below are still reachable without long scrolling.
-
-**Below: the sports section, then the six sections** (page layout set by the owner on November 28, 2026: Date night on the left and New restaurants on the right, side by side above Sports; then Comedy and Album releases. Below 700 px wide the pair stacks, Date night first. **Changed November 29, 2026:** Before/After Dinner is now on the right next to Date night; below them, New restaurants (left) and Comedy (right) share the second row; then Sports and Live music. **Changed November 30, 2026:** New restaurants was taken off the page and Movies (repertory film, section 6) took its place, left of Comedy. The same day the owner renamed the Date night heading **Restaurants** (the section, its data and code keep the date-night name); and in Live music, "Coming up: your artists" became **Your favorites in town** and "Who is playing this week" became **Who else is playing this week**)
-
-0. **Sports**: the Kansas Jayhawks men's basketball, Kansas City Chiefs, and Los Angeles Dodgers, side by side. See "Sports section" below.
-
-1. ~~**Album release dates**~~ (removed November 29, 2026; the owner tracks albums elsewhere)
-2. **Date night restaurant of the week**: one pick per week
-3. **New restaurants on the Eastside of LA**
-4. **Comedy and wrestling in LA**: upcoming comedy at six venues the owner chose, plus one weekly show, with comedians he follows highlighted, and announced Game Changer Wrestling shows in Los Angeles
-5. **Live music**: shows at venues and wine bars the owner follows, plus LA shows by artists he tracks. No festivals.
-6. **New films and documentaries**: upcoming and recent releases from directors and production studios the owner follows
-
-## Decisions already made
-
-1. **Custom code, not prebuilt widgets.** The dashboard is a single custom page with its own layout, so sections can be mixed freely.
-2. **APIs first, scraping last.** Use an API or a published feed (RSS, iCal, open data) wherever one exists. Scrape only when there is no alternative, and never as the primary source.
-3. **Gather data separately from displaying it.** A scheduled job fetches from each source and writes normalized data to a local store. The page only reads that store. It must never fetch third-party sites at view time. There are no exceptions: the S&P 500 tile, which loaded TradingView widgets when the page opened, was removed on November 28, 2026.
-4. **Static content stays static.** Anything that rarely changes (favorite albums, reference links) is written into the page or a config file, not fetched.
-
-## Architecture rules
-
-- One fetcher module per source, each writing the same normalized shape (for example `data/<source>.json`) with a `fetched_at` timestamp.
-- If a fetch fails, keep the previous data and record the error. The page shows the last good data with its age, so one broken source never blanks the dashboard.
-- Run fetchers on a schedule, at a rate that fits the data:
-  - Weather and sports: hourly
-  - Comedy, live music, wrestling, films, repertory film, and the English word of the day: daily (album releases were removed November 29, 2026)
-  - New restaurants: daily (the plan said weekly, but Eater LA's feed holds only about four days of stories)
-  - Date night: picks once a week (Monday), from a step in the daily workflow that keeps the week's picks on later runs
-- Do not fetch on page load.
-- Keep API keys, tokens, and the owner's home location out of the repo and out of anything published. Store them as GitHub Actions secrets, with a `.env.example` for local runs. See Hosting below.
-- Put the owner's choices in config files, not code: the two artist lists, the comedian list, the director and studio lists, Eastside neighborhoods, comedy venues, date-night candidates, weather stations and coordinates.
-- Hosting is decided (GitHub Pages, see below). **Stack confirmed by the owner on November 28, 2026:** plain HTML, CSS, and JavaScript reading JSON files from `data/`, with Python fetch scripts (standard library only) run by GitHub Actions.
-- The page uses system fonts only. Do not add web fonts from a font host. Opening the page makes no third-party requests.
-
-## Hosting: GitHub Pages
-
-The owner will host the dashboard on GitHub Pages for now and set it as his browser's homepage.
-
-**What that means for the build**
-
-- GitHub Pages serves static files only. There is no server, which fits the rule that the page only reads stored data.
-- Run the fetchers in **GitHub Actions** on a schedule. Each run writes the data files and publishes the site.
-- The page must make no calls that need a key. Every keyed API (Ticketmaster, TMDB, and JamBase if used) is called only from Actions, with keys held as repository secrets.
-- It loads every time the owner opens his browser, so keep it fast: one small page, no heavy framework, data read from local JSON, nothing that blocks rendering.
-- It will be opened on a desktop browser as the homepage and also on a phone. Make the layout work at both widths.
-
-**Everything published is public**
-
-- The owner has confirmed a public site is fine, on the condition that it carries no personally identifying information beyond his interests. Assume the repository is public too.
-- A GitHub Pages site is public to anyone with the URL. On a free GitHub account the repository must also be public. Private publishing needs an organization on GitHub Enterprise Cloud.
-- Treat every file in the repo and every data file the page reads as public. That includes config files, the date-night candidate list, and the fetch history.
-- **Never publish the owner's home location or anything that reveals it.** Distances from home to several restaurants are enough to work out where home is. See section 2 for how distance is handled.
-- Do not put personal details in the page title, the data, or commit messages. That includes the owner's name, email address, and employer. Use a generic contact in API `User-Agent` headers, or read it from a secret.
-
-**Scheduled runs in GitHub Actions**
-
-- Actions minutes are free for standard runners in public repositories.
-- Scheduled runs can start late or be skipped when GitHub is busy, especially at the top of the hour. Schedule at an odd minute (for example `17 * * * *`), and never assume a run happened. The page already shows each reading's age, which covers this.
-- In a public repository, schedules are switched off after 60 days without repository activity. Tell the owner this, and confirm whether commits made by the workflow itself count as activity before relying on them.
-- The shortest schedule interval is five minutes. Hourly is the fastest this project needs.
-- Use separate workflows for the hourly, daily, and weekly fetchers so one failure does not block the others.
-- **Persistence, confirmed by the owner:** each fetch workflow commits the updated `data/*.json` files to `main`, then calls the deploy workflow. The last good data is therefore always in the repo. The cost is many small automated commits ("Update hourly data").
-- The deploy step sometimes fails on a transient Pages error ("No artifacts named github-pages were found"); it happened twice on November 28, 2026. `deploy.yml` now waits 30 seconds and retries once in the same run. If that also fails, start a fresh run (Actions → Deploy site → Run workflow, or `gh workflow run deploy.yml`). Don't use "Re-run failed jobs": the re-run finds the first attempt's upload too and fails with "Multiple artifacts named github-pages". Seen November 28, 2026.
-- GitHub Pages lets browsers cache files for 10 minutes. The deploy step stamps the CSS and JS links in `index.html` with a hash of `assets/` (`?v=…`), so a new page never loads an old script or stylesheet.
-- Pushes made with a workflow's `GITHUB_TOKEN` do not trigger other workflows, so each fetch workflow calls `deploy.yml` itself. All fetch workflows share the `data-commit` concurrency group so their commits never race.
-- **External scheduler (owner, December 1, 2026): cron-job.org starts the runs; GitHub's schedule is the backup.** GitHub was skipping most scheduled runs (the hourly job ran about three times a day, and the daily one ran 13 hours late on November 30 and not at all by midday December 1). cron-job.org (free, no card, any number of jobs, 30-second request timeout) calls GitHub's API to start each workflow: `POST https://api.github.com/repos/mr-norris/interests-dashboard/actions/workflows/<hourly.yml|daily.yml>/dispatches` with body `{"ref":"main"}` and the headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`; GitHub answers 204. Hourly at the top of the hour (cron-job.org's "Every hour" preset; the owner couldn't pick a minute); daily at 12:23 AM, time zone America/Los_Angeles. The token is a fine-grained GitHub token limited to this repository with only Actions read and write; the owner creates it and pastes it into cron-job.org himself, and it lives nowhere in the repo. When it expires the outside runs stop (cron-job.org emails on failure if that's switched on) and the backup takes over until a new token is pasted in. GitHub's own schedule stays as the backup, moved to :47 (hourly) and 11:23 UTC (daily, about 3:23 AM in Los Angeles): each workflow starts with a `gate` job that, for scheduled runs only, runs `fetchers/fresh.py` and skips the run when `data/weather.json` is under 75 minutes old (hourly; 75 so the :47 backup always skips while the outside run is working, whatever minute it fires, and still runs the first hour it's missed) or `data/health.json` is under 20 hours old (daily), so the two schedulers never double up and JamBase calls aren't spent twice. Runs started from outside or by hand always go ahead. The repo side was built and tested December 1, 2026. The owner created the token (`dashboard-scheduler`, expires December 31, 2027, set by the owner; a new token must be pasted into both cron-job.org jobs by then) and the two cron-job.org jobs that evening; their first runs (hourly 02:18 UTC, daily 02:21 UTC on December 2) started from outside and passed gate, fetch and deploy.
-- **Daily health check** (owner, November 29, 2026: "a mechanism to flag a redesign"): `fetchers/health.py` runs last in the daily workflow. It marks a source **fail** when its last update errored or its data is too old (weather and sports 6 hours, daily sources 36, Eventbrite 6, checked on the published file since it's never committed), and **warn** when a page reader or feed suddenly finds under a third of its usual count (median of its last seven runs, when that's at least 6), which is how a redesign that still loads but no longer parses shows up; also when JamBase nears the 600 stop. Any problem puts one line under the page title ("Data check: …"). A problem lasting two daily runs opens a GitHub issue labeled `data-health` (it @mentions the owner so GitHub emails him), which the workflow updates daily and closes itself on recovery. Tested on a copy of the data: an Improv count of 0 (usually 25) warned on day 1, opened the issue text on day 2, and cleared on recovery. The workflow has `issues: write` for this.
-- **Main is protected by a ruleset** ("Protect main", added November 29, 2026 at the owner's request): it blocks force pushes and deleting main, with no bypasses. It doesn't require pull requests or reviews: the hourly and daily workflows commit data straight to main, and the owner, Claude and Muse all act through the owner's account, so a pull-request rule would block the data commits without stopping anyone. To change it: Settings → Rules → Rulesets.
-- On the 60-day rule: the hourly workflow commits every hour, and those commits are widely reported to count as repository activity, but GitHub's documentation does not say so explicitly. If the schedules ever stop, re-enable them on the Actions tab.
-
-**Terms to check before publishing third-party data on a public page**
-
-- Open-Meteo requires credit on the page.
-- Ticketmaster and JamBase have display terms.
-- TMDB requires its logo and a credit notice. See section 6.
-
-## Top-of-page tiles
-
-The weather tile uses free public weather data. The word of the day tile has its own subsection below.
-
-The National Weather Service API (`api.weather.gov`) requires a descriptive `User-Agent` header.
-
-### Los Angeles weather
-
-A general weather tile for Los Angeles, first in the top row.
-
-**How it behaves**
-
-- **Collapsed (default):** current temperature, a short conditions label with an icon, today's high and low, and the time of the reading. One line or two at most.
-- **Expanded:** a seven-day forecast, one row per day, with day name, conditions, high and low, and chance of rain.
-- The owner taps or clicks the tile to expand and collapse it. Use the browser's built-in disclosure element (`<details>` and `<summary>`) so it works without a framework and with a keyboard.
-- All seven days are already in the stored data, so expanding must not trigger a fetch.
-- Remembering whether the tile was left open is optional. If added, store it in the browser only, and make sure the page still works when storage is unavailable.
-
-**Data**
-
-| Data | Source | Notes |
+| Position | Heading on the page | What it is |
 |---|---|---|
-| Current conditions and seven-day forecast | Open-Meteo forecast API | Free for non-commercial use, no key. Request current temperature, weather code, and wind, plus daily high, low, weather code, and precipitation probability for seven days. Confirm the parameter names in its docs. |
-| Weather alerts | National Weather Service, `https://api.weather.gov/alerts/active` filtered to the Los Angeles point or zone | Heat advisories, wind warnings, red flag warnings, flood watches. Show an active alert on the collapsed tile so it is never hidden. |
+| Top row, two compact tiles | Downtown LA weather; Word of the day | Glanceable; each expands for detail |
+| Row 1, left | **Restaurants** | Three Eastside date-night picks a week (code and data call it `date_night`) |
+| Row 1, right | **Before/After Dinner** | Evening drop-in options for the next seven nights (code calls it `tonight`) |
+| Row 2, left | **Movies** | The next week at four repertory cinemas (code calls it `repertory`) |
+| Row 2, right | **Comedy** | The next week of comedy |
+| Then | **Sports** | Three teams side by side |
+| Then | **Live music** | "Your favorites in town" (left) and "Who else is playing this week" (right) |
+| Footer | Credits | Required source credits |
 
-- A second option for the forecast is the National Weather Service forecast API, which is public domain and gives plain-language text for each period. Use it if Open-Meteo's terms or reliability become a problem.
-- Map Open-Meteo's numeric weather codes to a short label and a small icon. Keep the icon set tiny, and inline or local, with no icon font or external image host.
+- A line under the page title ("Data check: …") appears only when the daily health check finds a problem.
+- Lists show three rows with the rest behind an expander ("N more this week"), except Before/After Dinner, which is fitted to the height of the restaurant cards beside it.
+- Each reading or list shows its age; a failed source shows its last good data.
+- Keep it fast and short: one small page, no framework, detail behind expanders, and it must work at desktop and phone widths.
 
-**Rules**
+## How it runs
 
-- **Location:** use a fixed public point for Downtown Los Angeles (about `34.05, -118.24`), kept in config. Never use the owner's home location for this tile, because the site is public.
-- Los Angeles weather varies a lot between the coast, the basin, and the valleys. Label the tile "Downtown LA" so the reading is not mistaken for the whole city.
-- **Units:** Fahrenheit, and miles per hour for wind.
-- **Refresh:** hourly. "Current" therefore means the last hourly reading, which can be more than an hour old when a scheduled run is late. Show the reading time, and flag it when it is older than three hours.
-- Convert times to Los Angeles local time, including the day boundaries in the seven-day list.
-- Credit Open-Meteo on the page (CC BY 4.0).
+**Stack:** plain HTML, CSS and JavaScript (`index.html`, `assets/app.js`, `assets/style.css`) reading `data/*.json`; Python fetchers (`fetchers/*.py`, standard library only) run by GitHub Actions; hosted on GitHub Pages at `https://mr-norris.github.io/interests-dashboard/` from the public repo `mr-norris/interests-dashboard`.
 
-### Sailing and surfing (removed)
+**Fetchers.** One module per source. `common.run(source, fetch)` writes `data/<source>.json` as `{source, fetched_at, last_attempt_at, error, data}`. On failure it keeps the previous data and records the error, so one broken source never blanks the page. Readers that cover several sites (comedy clubs, cinemas, venue calendars) track each site separately and keep that site's last good rows.
 
-The owner removed the sailing (San Pedro) and surfing (County Line) tiles on November 28, 2026, the day they were built. Their fetchers, config and data were deleted; the working code is in git history at commit `6e26978` if they come back.
+**Workflows** (`.github/workflows/`):
 
-### S&P 500 (removed)
+- `hourly.yml`: weather, sports.
+- `daily.yml`, in this order: word of the day, comedy venue list, comedy shows, repertory film, art, Eater LA feed, date night, JamBase, venue pages, live music, health check. Each step is `continue-on-error`.
+- `deploy.yml`: publishes `index.html`, `assets/` and `data/`. It also runs `eventbrite_shows.py`, whose output is never committed (Eventbrite's terms bar storing past events; the file is in `.gitignore`). It runs on pushes to `main`, by hand, and at the end of each fetch run.
+- `tests.yml`: runs `python -m unittest discover tests` on pushes that touch `fetchers/`, `tests/` or `config/show-kinds.json`. A failure doesn't block data updates.
 
-The owner removed the S&P 500 tile on November 28, 2026. Its code (two TradingView widgets for SPY) is in git history at commit `99c03ee` if it comes back. Findings worth keeping: the S&P 500 index itself is not offered in TradingView's free widgets (only US stock exchanges such as NYSE Arca, so SPY stood in for it), TradingView's newer web-component widgets need an account to copy the embed code, and FRED's S&P 500 series may not be republished without S&P's permission.
-
-### Word of the day (English and Mexican Spanish)
-
-The owner wants a word of the day in English and in Mexican Spanish near the top.
-
-**Reading of the request (confirmed by the owner on November 28, 2026):** two words each day, one English and one Mexican Spanish, on one tile. Each shows the word, its part of speech, and a one-line meaning. The Spanish word also shows an English gloss. Expanding the tile shows an example sentence for each.
-
-**English word**
-
-- **Merriam-Webster is ruled out.** Its terms of use (last updated October 23, 2024, checked November 28, 2026) allow display only "for your personal, non-commercial use", say you "may not publish, distribute, retransmit" its content, and forbid "data mining, robots… or similar data gathering" without written consent. A public page fetched by a scheduled job does both.
-- **Source in use: Wiktionary's Word of the Day** feed (`https://en.wiktionary.org/w/api.php?action=featuredfeed&feed=wotd&feedformat=rss`), freely licensed (CC BY-SA 4.0). Credit Wiktionary and the license on the page.
-- The feed carries the last ten days plus tomorrow. Each item's title names its day ("Word of the day for November 28"); the HTML has `WOTD-rss-title` for the word, an `<i>` after it for the part of speech, and `WOTD-rss-description` with the senses as list items.
-- The tile shows the word, part of speech, and first sense; expanded, up to three senses and a link to the entry. No example sentence for English: Wiktionary's quotations are long and vary in format.
-
-**Mexican Spanish word**
-
-- No feed for a Mexican Spanish word of the day was found. The Real Academia Española shows a "palabra del día" on its dictionary site, but no feed was found for it, and it covers general Spanish, not Mexican usage.
-- The word list lives in **`config/palabras-mx.json`** (config, not data, because the owner edits it). It started with 269 AI-drafted entries (139 everyday, 110 colloquial, 20 vulgar), none checked yet. An optional `lookup` field gives the dictionary headword for phrases.
-- DEM (`dem.colmex.mx`) and RAE (`dle.rae.es`) both put automated visitors behind a bot check, so link formats could not be confirmed automatically. The tile links to `https://dem.colmex.mx/Ver/<word>` and `https://dle.rae.es/<word>`. Check one by hand.
-- Selection: each pass through the list is shuffled with a fixed seed (`palabras-mx-<pass number>`), counting days from `rotation_start` in `config/word-of-day.json`. No word repeats within a pass. Editing the list changes the order from that day on, which can cause an early repeat. The daily job writes yesterday through seven days ahead, so the tile is right even if a run is late.
-- Original plan wording for reference: build a word list that lives in the repo (for example `data/palabras-mx.json`). Each entry: the word or phrase, part of speech, a short meaning in Spanish, an English gloss, an example sentence in Mexican Spanish, and a register note (everyday, colloquial, or vulgar).
-- Pick the day's word from the date, in Los Angeles time, so it is the same all day and needs no fetch. Do not repeat a word until the list is used up.
-- Draft a starting list of a few hundred entries that mixes Mexican-specific words with everyday vocabulary as used in Mexico. **This list is drafted by an AI and can contain errors.** Tell the owner so, make the file easy for him to correct, and check entries against the Diccionario del Español de México (`dem.colmex.mx`) where possible.
-- Link each word to a dictionary lookup so the owner can verify it. Do not scrape dictionary sites to fill the list.
-- Leave out slurs. Mark vulgar words clearly and add a config switch to exclude them.
-
-## The Eastside definition (shared by sections 2 and 3)
-
-The owner defines the Eastside as these eight neighborhoods. Keep them in one config file (for example `config/eastside.json`) that both restaurant sections read.
-
-| Neighborhood | Starting ZIP codes |
-|---|---|
-| Silver Lake | 90026, 90039 |
-| Echo Park | 90026 |
-| Highland Park | 90042 |
-| Eagle Rock | 90041 |
-| Glassell Park | 90065 |
-| Cypress Park | 90065 |
-| Atwater Village | 90039 |
-| Downtown LA | 90012, 90013, 90014, 90015, 90017, 90021, 90071 |
-
-The ZIP codes are a starting list from general knowledge, not a verified mapping. Confirm them before use.
-
-- ZIP codes do not follow neighborhood lines. Several of these ZIPs also cover areas the owner did not list (for example Chinatown, Westlake, Mount Washington, Elysian Valley), and the edges of Silver Lake fall into 90027 and 90029.
-- Use ZIPs as a coarse first filter. If the results are too loose, refine by geocoding each address and testing it against neighborhood boundary polygons. The City of LA publishes boundary data on its open-data and GeoHub portals. Confirm which dataset matches these neighborhood names.
-- **Victor Heights counts as Downtown LA** (the owner, November 28, 2026), alongside Chinatown; it's in `config/eastside.json`.
-- **Historic Filipinotown is a ninth Eastside neighborhood** (the owner, November 28, 2026): just south of the 101 next to Echo Park. Matched as "Historic Filipinotown", "Filipinotown" or "HiFi".
-- The owner confirmed that Downtown sub-areas count as Downtown LA. Treat the Arts District, Little Tokyo, Chinatown, the Historic Core, the Fashion District, South Park, Bunker Hill, and the Financial District as Downtown.
-- For matching article text, use the neighborhood names plus common variants ("DTLA", "Silverlake") and the Downtown sub-area names above.
-
-### Before/After Dinner (supports date night)
-
-**Built November 29, 2026, at the owner's request** as "Out tonight", for places to drop in on the night of. The same day the owner renamed it **Before/After Dinner**, put it on the right of Date night (New restaurants moved below the pair), and asked for art to go in the same list: it is now **one time-ordered list of drop-in options for the next seven nights** (the owner asked for seven days on November 29, 2026; grouped under Tonight, Tomorrow and then day headings, with only the time on each row), pop-in shows and art openings, talks and events together (art rows are labeled "Art opening" and so on; an event with no time sorts at 6 PM and shows no time). Exhibitions appear on their opening day only. **Evening only** (owner, November 30, 2026): art events with a start time before 4 PM stay off this list; untimed openings stay. Muse's first gallery pull request (#8, merged November 30, 2026) brought 44 galleries and 47 events, 38 of them exhibitions already open, which this list doesn't show. **Length (owner, November 29, 2026):** the list shows only as many rows as fit beside the three Date night cards (measured on the page, refit when those cards load or the window resizes; at least three rows; on a phone the same length), with the rest of the week behind a "N more this week" expander. The list carries no line naming the pop-in venues or explaining the art (removed at the owner's request, November 29, 2026). The two-column layout described next was the first version.
-
-- **Filters** (owner, December 1, 2026: "I don't want to read through potentially hundreds of events"): four buttons above the list, **Art**, **Comedy**, **Music** and **Misc.** (karaoke, trivia and bingo; added the same day at the owner's request), each with this week's count. None pressed shows everything; pressing one or more shows only those kinds, and the list still fits beside the restaurant cards with the rest behind "N more this week". Misc. is picked by the show's kind (karaoke, trivia, event) or the words karaoke, trivia or bingo in its title, plus venue-calendar rows not confirmed as music (see "Show kinds" under section 5); everything else that isn't art or comedy is music. "On view now" shows only while Art is pressed (owner, December 1, 2026; at first it also showed with no filter on). The choice is remembered in that browser (`tonight-filters`); the page works without storage. The filtering is in the browser only (`tonightBucket` in `app.js`); no data changed.
-- **On view now** (built December 1, 2026): one expander under the list, shown only while the Art filter is pressed, "On view now: N exhibitions", listing exhibitions and past openings that opened before today and haven't reached their `ends` date, closing soonest first (last day, title, gallery and neighborhood, linked), scrolling inside its own box. Entries with no `ends` are left out. It never adds rows to the evening list; the list's fit leaves room for its button. Muse's pull request #20 (December 1, 2026) had replaced the events list with four upcoming openings; the 38 open exhibitions were restored from git history the same day, and MUSE.md now says to add to the lists, not replace them. Muse's #19 added weekly nights at Bigfoot Lodge, Verdugo Bar, Solarc Brewing and Footsie's. Not built: grouping a night's non-favorite openings by neighborhood.
-- **Pop-in tonight** (left): tonight's shows, music and comedy, at venues marked `pop_in: true` in `config/music-venues.json`. It started with Club Tee Gee, Nico's, Justine's Wine Bar, Zebulon and Permanent Records Roadhouse; the owner added Solarc Brewing, Footsie's, 1642 (1642 W Temple St, Historic Filipinotown) and The Continental Club (116 W 4th St, Downtown) on November 29, 2026; the last two have no calendar of their own, so their nights come from JamBase if it lists them, otherwise from Muse. Muse's pull request #9 (merged November 30, 2026) added four more pop-in bars, The High Low, The Goldfish, Verdugo Bar and Bigfoot Lodge, and verified weekly nights: Ragtime Tuesday at 1642 (Tuesdays 9 PM) and, at The Continental Club, 50/50 Salsa & Bachata Night (Mondays 8 PM), a Friday club night (10 PM) and Recession Indicator (Saturdays 10 PM); its monthly first-Thursday jazz night isn't entered. Checked November 30, 2026: The Goldfish (events page empty; DICE when it sells), Bigfoot Lodge (no events on its site) and Verdugo Bar (hours only; Instagram and Facebook) rely on Instagram, so they went to Muse's watchlist and guide; The High Low publishes its full calendar through a public WordPress events feed; the owner OK'd reading it, and `venue_pages.py` has done so daily since November 30, 2026 (one request for the next 30 days; karaoke nights labeled "Karaoke"; used instead of JamBase for that venue) (Solarc's nights come only from Muse or hand entries; Footsie's is on JamBase but has had few listings). It has no fetch of its own: the page filters the same merged data as Live music (JamBase and hand-entered shows from `data/live_music.json`, plus Eventbrite's deploy-time `data/eventbrite_shows.json`). The owner asked that this be efficient, so one set of jobs fills both sections. What's on stays the full aggregate. If nothing is listed tonight, the next three shows at those venues appear under "Next up".
-- **Art** (right): openings and events in the next seven days **Keeping art from crowding the list** (owner, November 29, 2026): galleries take an optional `favorite` (true/false, set by the owner, not Muse), passed through by `art.py`; Muse is asked to add only openings with an evening reception and evening talks or events, never daytime exhibition changes. Still to build once Muse has added galleries, to tune on real data: group a night's non-favorite openings by neighborhood into one expandable row, keep favorites on their own rows, and show exhibitions already on view as a single "On view now" line, closing soonest first., and exhibitions on view now (upcoming first), then the gallery list, all from `config/galleries.json`. Muse finds galleries and openings and adds them by pull request (MUSE.md, job 4); `fetchers/art.py` validates the file and writes `data/art.json` daily, with no outside calls. It starts empty.
-
-## Data sources by section
-
-### 1. Album release dates (removed November 29, 2026)
-
-**Removed at the owner's request; kept for reference.** The live-artist list described here (`config/live-artists.json`) is still in use for Live music.
-
-**Tracked artists: two hand-edited files in the repo.** The owner wants album releases and live shows kept separate, so there are two lists that he edits himself:
-
-- `config/album-artists.json` (example name): artists whose album releases he follows. Section 1 reads this.
-- `config/live-artists.json`: artists whose LA shows he wants to see. Section 5 reads this. Created November 28, 2026 with the 59 entries below (fields: `also`, `hint`, `mbid`, `match_title`, `any_location`, `allow_festivals`, `note`); not used by any code until live music has a data source.
-
-An artist can appear in one list or both. Never merge the lists or copy entries between them. The rules below apply to both files.
-
-**Starting album list (37 artists, from the owner)**
-
-| Artist | Note for matching |
-|---|---|
-| Freddie Gibbs | |
-| The Alchemist | The owner wrote "Alchemist". The hip-hop producer. |
-| Madlib | |
-| Viagra Boys | |
-| Ween | |
-| Dean Ween | Also releases as The Dean Ween Group. Include both. |
-| Waylon Jennings | Died in 2002. Only posthumous and archival releases will appear. |
-| Willie Nelson | |
-| Bob Dylan | Frequent archival sets (the Bootleg Series). |
-| Grateful Dead | Disbanded. Very frequent archival live releases. |
-| Sturgill Simpson | Releases recent albums as Johnny Blue Skies. |
-| Johnny Blue Skies | Sturgill Simpson's alias. Keep as its own entry, as the owner listed it. |
-| Earthless | |
-| Natural Child | The Nashville band. |
-| OutKast | Inactive. Reissues and anniversary editions only. |
-| Prince | Died in 2016. Very common name, so confirm the match. Posthumous vault releases. |
-| Harvey Sutherland | The Australian producer. |
-| Boris | The Japanese band. Common name, so confirm the match. |
-| Bill Frisell | Prolific, including many collaborations. |
-| Kaytranada | |
-| Death Grips | Added later by the owner, for both lists. |
-| Sleaford Mods | Added later by the owner, for both lists. The English duo. |
-| Danny Brown | |
-| El-P | Also half of Run the Jewels. Solo releases are rare now. |
-| Run the Jewels | |
-| Juicy J | Prolific, including many mixtapes. |
-| Project Pat | |
-| DJ Paul | |
-| Moistboyz | A Dean Ween side project. Little recent activity, so expect mostly archival releases. |
-| Lil Wayne | Prolific, including mixtapes. |
-| Denzel Curry | |
-| Tyler, the Creator | The owner wrote "Tyler the Creator". |
-| Kendrick Lamar | |
-| Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
-| Funkadelic | Added by the owner on November 28, 2026 (album list only). MusicBrainz has the original funk band and a later offshoot "without George Clinton"; the hint "original" picks the original. |
-| D'Angelo | Added by the owner on November 28, 2026 (album list only). MusicBrainz also has a Brazilian group and a one-off credit by that name; the hint "soul singer" picks the US soul singer. |
-| Moodymann | Kenny Dixon Jr., the Detroit house producer and DJ. Added by the owner on November 28, 2026, for both lists (written "Moodyman"; MusicBrainz has that as an alias of Moodymann, and both resolve to the same artist). DJ sets are often sold outside Ticketmaster, so expect gaps for live shows. |
-
-Collaborations matter for this list. Freddie Gibbs, The Alchemist, and Madlib often release joint albums credited to two artists, so match on any credited artist and show a joint album once.
-
-**What counts as a release**
-
-Several of these artists put out far more archival and live material than new studio albums, so the section needs a rule.
-
-- **Confirmed by the owner:** include live albums and archival sets in the album list. Each release is labeled by type and studio albums are highlighted. (The owner briefly asked to drop the labels on November 28, 2026, then asked for them back the same day.)
-- The remaining points are defaults the owner has seen but not explicitly confirmed:
-- Include albums and EPs with MusicBrainz status "Official". Leave out singles, bootlegs, and promotional releases.
-- Include compilations, labeled by type.
-- Include mixtapes, labeled as such. Several artists on this list release them often, and MusicBrainz records them as a release type of their own.
-- Leave out plain reissues and remasters of an album already released, unless it is a new release group in MusicBrainz (for example an expanded box set).
-- Show upcoming releases plus anything released in the last 30 days (the owner changed this from 60 on November 28, 2026). Keep the number of days in config.
-- Add an optional per-artist setting in the file to limit an artist to studio albums only, in case one artist floods the list.
-
-- Keep the file simple enough to edit in GitHub's web editor from a phone: one entry per artist, with the name required and everything else optional.
-- Do not make the owner look up IDs. Resolve each name to a MusicBrainz ID in the fetch job and store the result in a separate generated file, so the hand-edited file stays clean.
-- When a name matches more than one artist, do not guess. List the ambiguous names in the job output and let the owner add a disambiguating ID or note to that entry.
-- Validate the file at the start of each run and fail with a clear message if it is malformed, keeping the last good data.
-
-**How it's built (November 28, 2026)**
-
-- `config/album-artists.json` holds the 37 artists. Optional fields: `also` (other names, e.g. The Dean Ween Group), `hint`, `mbid`, `studio_only`, `note`. `lookback_days` (30) is at the top of the file.
-- **Resolving names without guessing** (`fetchers/musicbrainz.py`): an artist search, then only exact name matches (compared on letters and digits, so "El‐P" matches "El-P"). One match resolves. With several, the entry's `hint` must leave exactly one; hint words are matched against MusicBrainz's description, type, country, area and life-span years. Otherwise the name is reported and not tracked. Hints were taken from the owner's notes above: The Alchemist ("hip hop producer"), Natural Child ("Nashville"), Prince ("2016"), Harvey Sutherland ("Australia"), Boris ("Japanese"). Results are cached in `data/album_artist_ids.json`; only unresolved names are retried.
-- The first run left Danny Brown, Juicy J and DJ Paul unmatched (several artists share each name). The owner confirmed Danny Brown and Juicy J are the rappers and DJ Paul is from Three 6 Mafia, so they got the hints "rapper", "rapper" and "Three 6 Mafia", and all 33 now resolve. Any future unmatched names are listed under the section on the page.
-- **Finding releases:** one release-group search per artist, `arid:<mbid> AND firstreleasedate:[<today − lookback_days> TO 2100-12-31]`. The search matches any credited artist, so joint albums are found from either side and de-duplicated by release-group ID. A partial date ("2026") is kept if the latest day it could mean is inside the window; the page shows it as given.
-- **Kept:** primary type Album or EP; at least one release with status Official (drops bootleg-only, promo-only, withdrawn and cancelled groups); Interview, Audiobook, Audio drama, Spokenword and Field recording dropped. Each release gets a type label ("Studio album", "Live album", "Compilation", "Mixtape", "Live compilation"…); studio albums are highlighted on the page.
-- **When MusicBrainz is busy:** it answers 503 under load (it did for three artists on November 28, 2026). Each call is retried after 10 and then 30 seconds; if an artist still fails, that artist's releases from the previous run are kept, so nothing silently drops off the page.
-- **Manual entries** in `config/manual-releases.json` win over MusicBrainz. When MusicBrainz has the same title by the same artist, the job says so, so the entry can be removed.
-- **Page:** one column, as the owner asked: Upcoming on top, then Last 30 days, which shows only the three most recent releases, one per row, with an expander for the full list, where long archival runs are grouped (owner's request). The heading shows the update time but not the number of artists. An artist with four or more non-studio releases in a list (Grateful Dead's archival series, for example) collapses into one expandable row showing the types and date range, so a new studio album still stands out.
-- **Run time:** the first run took about five minutes because MusicBrainz was slow to answer; later runs skip name resolution. The daily workflow gives the step 20 minutes.
-
-**Use MusicBrainz as the primary source.**
-
-- API root: `https://musicbrainz.org/ws/2/` (add `fmt=json` for JSON)
-- No API key needed.
-- Hard limit of 1 request per second per IP. Throttle every call and back off on HTTP 503.
-- Send a meaningful `User-Agent` header on every request, for example `InterestsDashboard/0.1 ( contact-email )`.
-- Look albums up as **release groups** and read `first-release-date`. That gives the original release date rather than a reissue's.
-- Dates can be partial (`YYYY` or `YYYY-MM`). Store them as strings and display them at the precision given. Do not pad them into full dates.
-- Cache results. Release dates for existing albums do not change, so look each album up once and re-check only upcoming or incomplete entries.
-- The data is community-edited. New announcements can lag by a few days, and obscure releases may have only a year.
-
-**Manual overrides for upcoming albums.** Keep a small hand-edited file (for example `data/manual-releases.json`) for albums announced but not yet in MusicBrainz. Manual entries take priority over fetched data until MusicBrainz catches up.
-
-### 2. Date night restaurant of the week
-
-**How it's built (November 28, 2026)** — changed by the owner: **three picks a week**, not one, and **no distance weighting** (no home location, so the secret and geocoding below are not used).
-
-- **Candidates:** `config/date-night-candidates.json`, 76 places, all active: Downtown LA 38 (including Baby Bistro and Morihiro in Victor Heights), Silver Lake 12, Echo Park 6, Eagle Rock 6, Highland Park 5, Atwater Village 5, Glassell Park 3, Cypress Park 1; 50 proven and 24 new; $$ 28, $$$ 36, $$$$ 10. Bavel and Wife and the Somm are the owner's; the rest were researched in two rounds on November 28, 2026 (the owner asked for more than 15–20, then for more again) from current guides (The Infatuation, Time Out, Resy, Michelin Guide, LA Times, LAist, LAmag and the restaurants' own sites) and each was confirmed open by a mid-2026-or-later source. Each entry has a `checked` note with the source. Eater LA blocks automated fetches, so it wasn't used for checking. The second round found nothing more that qualifies in Cypress Park and only Little Ripper in Glassell Park.
-- The research flagged five entries; the owner kept four of them on November 28, 2026 (Brick Lane, listed $$ without menu prices; Amiga Amore, newest proof of being open March 2026; Henrietta, south edge of Echo Park; Queen's Raw Bar & Grill, on the Eagle Rock / Highland Park line). Still worth a check: Cafe Stella (reopened after a 2024 closure; date unknown). From the second round: Sam's Place (no website, may be order-at-the-bar), Amiguita (the Infatuation suggests $$, Resy lists it as $), Holy Basil Atwater Village and Bobo Thai (casual), Butchr Bar (Echo Park / Westlake edge), Kar Son (tea only until its liquor license comes through), Cole's (weakest date-night case; reopened Nov 2026), Javier's DTLA (chain; weakest open-check), Saade (Infatuation preview only; Instagram is its only link), Hayato (seven seats, sells out on Tock), and Sushi Takeda (its Tock link couldn't be confirmed, so the card links only to the map).
-- **Momed** (3245 Casitas Ave, Atwater Village) was added at the owner's request on November 28, 2026 (open per its own site; $$$).
-- **Neighborhood sweep, November 28, 2026** (issue #5): because the guide-based rounds missed Momed, Silver Lake, Echo Park and Highland Park were swept restaurant by restaurant (Infatuation, Resy, Time Out, Michelin, LAist, LA Mag, The Eastsider and own sites; OpenTable, Yelp and Tock block automated access). Added 18: Silver Lake 9 (Botanica, Night + Market Song, Marco Polo, Sonmari, Izakaya Osen, Greekman's, Seco, Doto, Red Lion Tavern), Echo Park 5 (A Tí, Bacetti — open again at bacetti-la.com, Quarter Sheets Pizza Club, The Hummingbird, El Compadre), Highland Park 4 (Tane Vegan Izakaya, Sōgo Roll Bar, Kiez Küche & Beer Garden, Cow Belly). Totals: 95 active — Downtown LA 38, Silver Lake 21, Echo Park 11, Highland Park 9, Eagle Rock 6, Atwater Village 6, Glassell Park 3, Cypress Park 1.
-  - Edge cases kept: Doto (east side of Hoover St, the East Hollywood line), Greekman's (near the Echo Park line), Kiez Küche (one source says Eagle Rock). Casual end: Red Lion Tavern, Kiez Küche. Weakest open-proof: The Hummingbird. Unconfirmed details: Cow Belly's and Doto's opening years, Sonmari's and Izakaya Osen's price tier, Seco's booking link (left off).
-  - The owner then added Historic Filipinotown, so Grá (1524 Pizarro St; sourdough pizza and natural wine, Michelin-listed; open per its own site) and The Park's Finest (1267 W Temple St; Filipino barbecue; casual) joined: 97 active.
-  - Newly found closed: Cafe Birdie, Carnal, The York, El Arco Iris/Partido, Maximiliano (Highland Park); Mohawk Bend, Elf Cafe, Cosa Buona, Sage, Button Mash, Konbi, Tilda (Echo Park); Sawyer, Mh Zh, Needle, All Day Baby, Bar Restaurant, El Condor until spring 2027 (Silver Lake). Not confirmed open: Bacari Silverlake (worth a manual check), Barbrix, Same Same, Casita del Campo, Michelangelo, The Black Cat, Santo, Masa of Echo Park, Ichijiku, Nativo. Not open yet: Shann Shann, Zui. $, counter or bar-only places are listed in the sweep reports and were left out.
-- **Second sweep and closure re-check, November 29, 2026** (finishes issue #5): three research agents swept Downtown LA (all sub-areas, Victor Heights included), Eagle Rock, Atwater Village, Glassell Park, Cypress Park and Historic Filipinotown, and re-checked all 97 entries for closures (LA closure roundups July–November 2026, Infatuation pages and guides updated October–November, Resy Hit Lists, searches).
-  - **Closures: none of the 97.** Cole's reopened November 18–19 under new owners; Orsa & Winston's "closed" note was its 2020 COVID closure; the Baar Baar that closed is in New York.
-  - **Added 10:** Downtown LA 715 Sushi (Arts District, $$$$), Bar Sawa (Little Tokyo, $$$$), Joint Seafood Butcher's Counter (Little Tokyo, $$$$; eight seats, Fri–Sat 7 pm, BYOB), Le Dräq (Historic Core, $$$; LA Times 101 #43), Hojokban (Arts District, $$$), De La Nonna (Arts District, $$; lively patio); Blair's Eagle Rock ($$$), Wildcrust (York Blvd on the Eagle Rock / Highland Park line, $$), All'Acqua (Atwater Village, $$; open again per a Nov 12 article), Rasarumah (Historic Filipinotown, $$$; just west of Hoover). Left out: Inanna Bar and ÜCA Terraza (rooftop bars), Capri Club (aperitivo bar, walk-in, no recent proof).
-  - **Paused:** Bobo Thai ($ per The Infatuation and OpenTable). Pizzeria Bianco and Pijja Palace kept though The Infatuation lists them as $.
-  - **Flagged entries resolved:** Cafe Stella reopened spring 2026; Sam's Place is a small walk-in wine bar with a full menu, $$ (table service likely, not confirmed); Amiguita $$ (Infatuation); Kar Son is at ROW DTLA, dinner Tue–Sun, still tea only; Sushi Takeda open, booking on Tock (exploretock.com/sushitakeda per Resy, Oct 2026); Saade open since Nov 11 (no full review yet).
-  - **Newly closed (for reference):** Da Prato (Nov 22, 2026), Rossoblu (Nov 1), Sora Craft Kitchen, Everson Royce Bar (closing Dec 20), Father's Office Arts District, Shibumi, Le Petit Paris, Aburiya Toranoko, Sakurako, Cafe Beaujolais. Not open yet: Maison Atwater (spring 2027, worth watching), Yunomi Handroll, Nova's Grill. Worth a manual check (no source after mid-2026): Q Sushi, Joyce, Maison Kanatha (Tock paused), Bottega Louie, Pez Cantina, Nick + Stef's, The Exchange, Tensho.
-  - **Caya** (4741 N Eagle Rock Blvd; sushi and sake bar, opened September 11, 2026 in Mia Sushi's old space; $$$$ per The Infatuation) was added at the owner's request on November 30, 2026, tagged new. No online booking was found (its Instagram says to call or text), so its card shows a Call link. 107 active, Eagle Rock 9.
-  - Totals before Caya: 106 active — Downtown LA 44, Silver Lake 20, Echo Park 11, Highland Park 9, Eagle Rock 8, Atwater Village 7, Glassell Park 3, Historic Filipinotown 3, Cypress Park 1. Weakest open-proof: Ine (newest evidence July 2026), Osusume Fumio and Greekman's (August), Tsubaki, The Hummingbird, Javier's DTLA (listings only).
-- **Baby Bistro** (1027 Alpine St) and **Morihiro** (1115 W Sunset Blvd; moved from Atwater Village in October 2025) are in Victor Heights, which the owner added to the Eastside on November 28, 2026. Baby Bistro was briefly paused before that. Booking pages stand in for websites at Baroo, Kinjiro, Bengara, Brick Lane, Bar Besito and Osusume Fumio.
-- Left out by the research (closed, unconfirmed, $, or outside the eight neighborhoods), for reference: Rossoblu (closing), Yangban, Bar Amá, Alimento, Spoon & Pork, Bowery Bungalow, Bar Moruno, Causita, Ruby Fruit, Good Measure, Cafe Birdie, Otoño, Sonny's Hideaway, Holcomb and Taix (closed); Cha Cha Chá, Orsa & Winston, 71Above, Bar di Bello, The Lonely Oyster, Spina, All'Acqua, Checker Hall and Saade (unconfirmed); Hermon's, Morihiro, Kenbey Sushi and Lingua Franca (outside the area). Second round also left out: Cha Cha Chá, Da Prato, Sora Craft Kitchen, Cabra, Otium, The Lonely Oyster, The Morrison and Ostrich Farm (closed or closing); Le Dräq, Hojokban, Drago Centro, Water Grill, La Boucherie, Cicada, Settecento, Niku X, All'Acqua, The Hummingbird, Bacetti, Bacari Silverlake, The Edendale, Speranza, Hail Mary Pizza and Café Beaujolais (not confirmed open in mid-2026); Lynx, Mitsi, CineOpera, Seco, Baby Battista and several bars (not full restaurants); Yi Cha, Lasita and counter spots ($ or no table service); Sonmari (open, possible extra for Silver Lake).
-- **Picking** (`fetchers/date_night.py`): three picks per week, Monday to Sunday in Los Angeles time, stored with the week in `data/date_night.json`; later runs that week keep them. No repeats until every active candidate has been picked once (a cycle); when fewer than three are left, the leftovers finish the old cycle and the rest of the week starts the new one. Each week includes a new and a proven place and three different neighborhoods where the pool allows, and avoids last week's picks. The order is shuffled with a fixed seed per week. A 20-week simulation with 10 test places picked each exactly six times.
-- **"Refresh" button** (owner, November 30, 2026: "cycle through options if I don't like what's been recommended for the week"; first labeled "Show 3 others", renamed the same day): under the cards, it swaps in three other active candidates, chosen in the browser with the same aims as the weekly pick (three neighborhoods, a new and a proven place where possible), never repeating one already shown that week until the list runs out. "Back to this week's picks" returns to the week's three. The weekly pick, its history and the no-repeat cycle are untouched. `date_night.py` writes every active candidate's card fields to `data/date_night_pool.json` (about 54 KB; already public in the config, and nothing about location), which the page loads only on the first press. What's on screen is remembered for the week in that browser's storage (`restaurants-others`), so phone and desktop keep their own; the page works without storage.
-- `paused: true` skips a candidate without deleting it. Eastside opening and review stories from section 3 whose headlines name no candidate are shown under the cards as "not on your list yet", for the owner to add by hand.
-- Card: name (links to the website, or the map if none), "New" badge, area and neighborhood, cuisine, price, the note, and Map plus Website or Reserve links. Map links are plain Google Maps search URLs (no key).
-- **Reserve links on every card** (owner, November 29, 2026): each card leads with how to book, then Map and Website. 89 of 97 have a `booking` link, found once on each restaurant's own site (its Resy, OpenTable, Tock, SevenRooms, DoorDash, Toast or Google reservation link; the LA location for chains) or, for the 25 the sites didn't show, by research from the Infatuation's review data, Resy's blog and the restaurants' pages. OpenTable, Tock and DoorDash links couldn't be loaded automatically, so they rest on the restaurants' own links and search results. Six are walk-in only (`reservations: "walk-in"`, shown as "Walk-ins only"): L&E Oyster Bar, Colombo's, Sushi Gen, Sam's Place, Spina, Casa Bianca (six or more by phone, cash only). Two have no booking channel online, so the card shows a Call link (`reservations: "phone"`, `phone`): Dada Echo Park and Red Lion Tavern. Berenjak's address was corrected to 1010 S Santa Fe Ave. Booking pages change, so a dead link is a sign to re-check that entry.
-
-
-This is a selection feature more than a data feed. No source publishes "date night pick of the week", so the dashboard has to choose.
-
-**The owner's criteria**
-
-- The pick must be in one of the eight Eastside neighborhoods above.
-- Distance matters. Prefer places closer to the owner's home location. Straight-line distance from coordinates is enough to start. Do not add a routing API without asking.
-- The site is public, so handle distance privately. Read the home location from a GitHub Actions secret, use it only inside the weekly selection job, and never write it, any computed distance, or a distance-ordered list to the repo or the published data. The page shows the pick's neighborhood, not how far it is.
-- New and proven restaurants are both welcome. Aim for a mix over time rather than only one kind.
-- Price: two dollar signs and up (`$$`, `$$$`, `$$$$`). Never pick a `$` place.
-- Cuisine: no limits.
-
-**Starting candidates**
-
-The owner named two restaurants to seed the list. Both are inside his Eastside.
-
-| Restaurant | Address | Neighborhood | Price | Tag |
-|---|---|---|---|---|
-| Bavel | 500 Mateo St, 90013 | Downtown LA (Arts District) | `$$$` | proven |
-| Wife and the Somm | 3416 Verdugo Rd, 90065 | Glassell Park | `$$` | proven |
-
-Addresses and prices come from public listings checked in November 2026. The "proven" tags are an assumption because both have been open for years, so let the owner change them. Both take reservations through OpenTable, so add their booking links.
-
-With only two candidates the weekly pick will alternate between them. Say so on the page or in the job output until the list grows, rather than hiding it.
-
-**How it works**
-
-- **Candidate pool:** a hand-kept config file of restaurants the owner wants to try (for example `config/date-night-candidates.json`), plus new openings from section 3 added as suggestions for the owner to approve. Tag each candidate `new` or `proven`.
-- **Selection:** pick one per week and store the pick with its week, so the page shows the same restaurant all week. Do not re-pick on page load. Weight toward closer candidates, alternate between new and proven where the pool allows, and do not repeat a restaurant until the pool is exhausted. Keep a history file.
-- **No Google Places.** The owner declined to set up a Google Cloud account with a payment card, so there is no automatic lookup of hours, price level, or rating. The pick shows only what the candidates file holds.
-  - Each candidate entry: name, neighborhood, street address, price tier (`$$` to `$$$$`), the `new` or `proven` tag, and optional fields the owner can fill in by hand (website or booking link, cuisine, a short note).
-  - Price tier is entered by hand because nothing looks it up. A suggestion from section 3 cannot become a candidate until the owner approves it and gives it a price tier.
-  - Map link: build a Google Maps search link from the name and address. That is a plain URL and needs no key or account.
-  - Coordinates for the distance weighting: geocode each candidate's address once in the job with a free service that needs no account, and cache the result in a generated file. The US Census Geocoder is the first one to try. Nominatim (OpenStreetMap) is the fallback, within its one-request-per-second policy. Confirm the terms of whichever is used.
-  - If an address will not geocode, fall back to the center of its neighborhood and note it in the job output.
-  - Do not add any service that needs payment details on file without asking the owner first.
-- **Reservations:** Resy and OpenTable have no public API. Link out to the booking page. Do not try to fetch availability.
-
-### 3. New restaurants on the Eastside of LA
-
-**How it's built (November 28, 2026)** — the owner chose Eater LA headlines with the Eastside highlighted.
-
-- Eater LA's feed (`https://la.eater.com/rss/index.xml`, Atom) is live but holds only the **10 newest stories, about four days**, so `fetchers/restaurants.py` runs **daily** and keeps a running list for `keep_days` (60) in `data/restaurants.json`. It stores only headline, date, kind and link, never article text.
-- **Openings** are stories tagged "LA Restaurant Openings" (Eater's own category). **Reviews** ("Dining Reports") are kept only when they're in the Eastside. **Guides and roundups** (category "Dining Out in LA": weekend guides, "best dishes this week", holiday and best-of lists) are kept too, at the owner's request on November 28, 2026, in their own "Guides & roundups" expander (or in the Eastside list when they match). Eater's running roundup ("All the New Restaurant Openings to Know in Los Angeles") is linked under the section, not listed.
-- **Eastside matching** uses only the headline and the story's web address, which nearly always name the neighborhood. Article text often mentions other places in passing (Belle's in Sierra Madre names Highland Park), so it isn't used. Names come from `config/eastside.json`, matched as whole words; bare "Downtown" is excluded so "Downtown Santa Monica" doesn't count, while "DTLA", "Arts District", "Little Tokyo" and the other Downtown sub-areas do.
-- Page: Eastside stories first (neighborhood in the accent color), then "Other LA openings" and "Guides & roundups" behind expanders, then a link to Eater's roundup. Placed above Comedy at the owner's request.
-- Not built yet: the City of LA "newly registered" list below, and The Infatuation / LAist / LA Times checks.
-
-
-Filter everything in this section to the eight neighborhoods above.
-
-Two complementary sources:
-
-- **Editorial RSS feeds (primary).** Food publications cover openings worth knowing about. Parse the feeds, keep items about openings, and match them against the Eastside neighborhood names. Show headline, source, date, and link.
-  - Eater LA has published a feed at `https://la.eater.com/rss/index.xml`. Confirm it is still live.
-  - Check whether The Infatuation, LAist, and the LA Times food section offer feeds. If a publication has no feed, do not scrape its pages. Link to its openings guide as a static reference instead.
-  - Neighborhood matching on article text is fuzzy. Expect misses, and show unmatched opening stories in a collapsed "other LA openings" list rather than dropping them.
-- **City of Los Angeles open data (secondary).** The "Listing of Active Businesses" dataset on `data.lacity.org` (dataset ID `6rrh-rzua`) is a free Socrata API with business name, address, ZIP, NAICS code, council district, and location start date.
-  - Endpoint: `https://data.lacity.org/resource/6rrh-rzua.json` with SoQL filters. Confirm column names from the dataset metadata before writing queries.
-  - Filter to NAICS codes starting with `722` (food services and drinking places), the Eastside ZIP codes, and a recent start date.
-  - Limits to design around: the data refreshes about monthly; a registration date is not an opening date and can lead it by months; results include food businesses that are not sit-down restaurants; and some rows have missing or bad dates.
-  - All eight neighborhoods are inside the City of LA, so the dataset covers them.
-  - Label this list "newly registered" on the page, not "now open".
-
-### 4. Comedy and wrestling in LA
-
-**Changed November 29, 2026: comedy is now one list**, at the owner's request ("save as much clicking as possible"): the next week of shows (two weeks at first; the owner shortened it to one the same day, `window_days` 7 in `config/comedy-venues.json`), three visible and the rest behind an expander, like What's on. The owner approved reading clubs' own calendar pages after a check of each club on November 29, 2026:
-
-| Club | robots.txt | Terms | Calendar in plain HTML | Source now |
-|---|---|---|---|---|
-| Hollywood Improv | allows all | nothing on automated access | yes, with rooms and lineups | `fetchers/comedy_shows.py` reads improv.com/hollywood/calendar/ |
-| Laugh Factory | blocks only /api/, /admin/ | bans scraping "except as authorized … by instructions in a publicly available robots.txt" | yes | **Eventbrite API** instead: its tickets are Eventbrite events (organizer "Laugh Factory Hollywood", 18525142576) |
-| The Upstairs | blocks only /wp-admin/ | none found | yes, on the homepage | `comedy_shows.py` (links go to Tixr) |
-| Dynasty Typewriter | allows all | none found | yes, calendar.dynastytypewriter.com | `comedy_shows.py` |
-| The Elysian | main site blocks AI crawlers by name; calendar.elysiantheater.com allows all | none found | yes, on the calendar subdomain (Opendate) | `comedy_shows.py` (Livestream left out) |
-| The Comedy Store | none (404) | none found | the main calendar shows only about two days (the rest loads with JavaScript), but its week pages (`/calendar/by-week/<Monday>`, Monday to Sunday) have every show | `comedy_shows.py` reads the two or three week pages the window touches (added November 29, 2026) |
-| The Ice House | blocks cart/checkout only; tockify.com's disallows `/api/` | Shopify terms, nothing on automated access | no; the calendar is a Tockify widget | `comedy_shows.py` reads Tockify's iCal feed (owner's choice despite robots.txt; added November 29, 2026) |
-
-Lyric Hyperion (organizer 58553675543), Nico's and Peacock come through Eventbrite too. `comedy_shows.py` makes one request per club per day with the dashboard's generic User-Agent, keeps only name, date, time, room, lineup and link, and reads each club separately: a club whose page fails or stops parsing keeps its last good shows and the page says it couldn't be read. Eventbrite's comedy-club shows are marked `section: "comedy"` so Live music leaves them out. Firecrawl (a paid-tier service with a no-card free plan of 1,000 credits a month) was considered for The Comedy Store and The Ice House and left out for now. First run: Improv 25, Dynasty 21, The Elysian 64, The Upstairs 3 shows in two weeks.
-
-**The Comedy Store joined the list on November 29, 2026** (owner's OK). A Firecrawl test of its calendar found the week pages; a plain fetch of them has the same shows, so no Firecrawl is needed. Each show keeps name, date, time (the time shown, not the one in the link, which can differ), room (Main, Original, Belly) and lineup, and links to the club's show page. First run: 73 shows in two weeks, many of them free potlucks and late-night sets, so it fills most of the list. Sunday Dec 6, 2026 had no shows on its week page; that's the club's listing, not a gap in the reader.
-
-**The Ice House joined the list the same day** (owner's choice). A Firecrawl test showed its homepage calendar is a Tockify widget; Tockify publishes it as an iCal feed (`https://tockify.com/api/feeds/ics/theicehouse`, about 200 events into 2027, with start time, room, price and ticket link). Tockify's robots.txt disallows `/api/` for all bots, which covers the feed; the owner chose to use it anyway, one request a day, rather than a daily Firecrawl read (about 30 credits a month and a key, and the page loads the same Tockify data). Kept: Legendary Room and California Room shows, linked to their Leap Events ticket pages; left out: Social Hour and trivia (Bar & Patio). First run: 25 shows in two weeks. Every comedy club is now in the list; none is link-only.
-
-**Don't Tell Comedy (owner, December 1, 2026): a link only, for now.** Secret pop-up shows: each listing gives only the date, 8 PM start and part of town ("Los Angeles - Silver Lake"); the lineup stays secret and the address is emailed to ticket buyers by 8 AM on the day. Shows often sell out, so it's a plan-ahead night, not a Before/After Dinner drop-in. Its LA page listed about 10 shows over three weeks, three in the owner's area (Frogtown, Silver Lake, DTLA). The owner asked for its shows in the Comedy list, filtered to his Eastside neighborhoods, and approved reading its Los Angeles page despite its terms (August 25, 2026: no "robot, spider, scraper, or other automated means" without written permission; its robots.txt welcomes all crawlers). A reader was written, but the site's firewall (AWS) answers the dashboard's Python requests with 403 "Your request has been blocked" (curl with the same User-Agent got through, so the block is on the client, not the name). Getting around a block isn't done, so the reader was dropped and Don't Tell is in `config/comedy-venues.json` as a link under the Comedy list. Written permission from Don't Tell (info@donttellcomedy.com) would be the way to list its shows; if that comes, keep only Eastside shows (`config/eastside.json`; Frogtown/Elysian Valley isn't in it) and label each row with the neighborhood, "Secret lineup" and its badges (21+, BYOB, Art Gallery).
-
-**Earlier decision, November 28, 2026: comedy is links only.** The page shows a card per venue linking to its own calendar, with no show list and no tracked comedians. The owner added **The Upstairs Comedy Club** (1415 S Los Angeles St, Downtown LA; tickets through Tixr; calendar on its homepage, theupstairsla.com) and **The Ice House** (24 N Mentor Ave, Pasadena; Shopify store, some tickets through ShowClix; calendar on its homepage, icehousecomedy.com). The rest of this subsection is the original plan and the audit, kept for reference in case shows are ever pulled in automatically; the two-week list, tracked comedians and the Eventbrite integration that were built from it were removed the same day (in git history at commit `9c9e141`). The Game Changer Wrestling list below is still planned.
-
-The owner wants shows at these six venues, plus one weekly show at a seventh. Keep them in a config file (for example `config/comedy-venues.json`).
-
-| Venue | Address | Ticketing lead (unverified) |
-|---|---|---|
-| The Comedy Store | 8433 Sunset Blvd, West Hollywood | Sells through its own site calendar |
-| Hollywood Improv | 8162 Melrose Ave | Sells through improv.com; listings have also appeared on TicketWeb |
-| Laugh Factory (Hollywood) | 8001 Sunset Blvd | Has an Eventbrite organizer page |
-| Dynasty Typewriter at The Hayworth | 2511 Wilshire Blvd | Not identified |
-| The Elysian Theater | 1944 Riverside Dr | Sells through its own site |
-| Lyric Hyperion | 2106 Hyperion Ave | Own site (lyrichyperion.com); some shows on Eventbrite |
-| Club Tee Gee (one show only) | 3210 Glendale Blvd, Atwater Village | The owner wants only the weekly Thursday comedy show here, "Peacock: A Comedy Show". It has been listed on Eventbrite, with doors at 7:30pm and the show at 8pm. |
-
-Club Tee Gee is a music venue covered in section 5. In this section, include only its Thursday comedy show and ignore its other events. If no feed exists for the show, enter it once as a repeating weekly entry with a link to its ticket page, and show the lineup only when a source provides it.
-
-**This is the hardest section.** These are independent clubs that mostly sell through their own sites. None was confirmed to appear in the Ticketmaster Discovery API, so do not assume one API covers them. The ticketing leads above come from search results, not from inspecting the sites.
-
-**Step 1: audit each venue before writing any fetcher.** For each one, check in this order and record the result in the venues config:
-
-1. An official calendar feed (iCal or RSS) on the venue's own site
-2. A ticketing-platform API that lists the venue's events (for example Eventbrite's API by organizer or venue, where its terms allow)
-3. Whether the venue's events appear in the Ticketmaster Discovery API (search by venue name; TicketWeb is a Ticketmaster company, so test the Improv there)
-4. Structured event data embedded in the calendar page (schema.org `Event` JSON-LD)
-
-**Step 2: build fetchers only for venues with option 1, 2, or 3.** Option 4 means fetching the venue's page, which counts as scraping. Report what the audit found and ask the owner before using it, and check the site's robots.txt and terms first.
-
-**Venue audit, November 28, 2026** (recorded per venue in `config/comedy-venues.json`)
-
-| Venue | Official feed | Ticketing API | Ticketmaster | Event data in page | Result |
-|---|---|---|---|---|---|
-| The Comedy Store | None | Leap Events (formerly ShowClix); no public API found | Not used | None. The calendar is in the HTML, loaded from an internal endpoint (`/internal/comicshowlist`), which would be scraping | Link card |
-| Hollywood Improv | None | Own site | TicketWeb lead from the plan not seen on the calendar | Only a `ComedyClub` entry, no events | Link card |
-| Laugh Factory | None | None besides Ticketmaster | **Yes**: ticket links go to ticketmaster.com | None | Link card; automatic with a Ticketmaster key |
-| Dynasty Typewriter | None | Own shop at `dynasty.tv` (calendar at `calendar.dynastytypewriter.com`) | Not used | None | Link card |
-| The Elysian | None | Own calendar subdomain; its "shows" link redirects to an unrelated marketing site | Not used | None | Link card |
-| Lyric Hyperion | None (Squarespace iCal export returns the page, not a calendar) | Calendar widget fed by **Eventbrite**; some shows on TicketSpice | Not used | None | Link card; Eventbrite possible |
-| Club Tee Gee (Peacock) | n/a | Peacock is an **Eventbrite** series; the weekly lineup is in its description | n/a | n/a | Weekly entry in `config/manual-shows.json`: Thursdays, doors 7:30 PM, show 8 PM, suggested $10 donation (checked on the Eventbrite page) |
-
-- No venue qualifies under options 1–3 without a key from the owner. Two sources would add shows automatically: **Eventbrite's API** (Lyric Hyperion and Peacock, plus the Peacock lineup; needs a free personal token from an Eventbrite account) and **Ticketmaster's** (Laugh Factory, possibly the Improv; needs a company email, see section 5). Ask the owner before adding either.
-- Option 4 (fetching venue pages) was not used anywhere. Ask the owner before trying it; Lyric Hyperion's `robots.txt` (Squarespace's default) blocks many AI crawlers by name.
-- `fetchers/comedy.py` makes no outside calls: it validates `config/comedy-venues.json` and writes the link cards.
-
-**Eventbrite (built, then removed on November 28, 2026).** It covered Lyric Hyperion (organizer `58553675543`) and Peacock (organizer `19355816876`, with the weekly lineup read from its description). Kept for reference: Eventbrite's API Terms (May 30, 2025) bar storing content about past events (so its data couldn't be committed), require each listing's title and a direct crawlable link, bar using Eventbrite's name or logo, and allow 1,000 calls an hour per token.
-
-**Step 3: fall back to a link.** For any venue with nothing usable, show a card with a link to its calendar. A partly automated section is acceptable.
-
-Other notes:
-
-- Do not use resale marketplaces (SeatGeek, Vivid Seats, and similar) as a data source. Their listings are incomplete for these venues and show resale prices.
-- Ticketmaster Discovery API details, if the audit finds it useful: free key from `developer.ticketmaster.com`, base URL `https://app.ticketmaster.com/discovery/v2/`, default quota 5,000 calls per day at 5 requests per second, paging cap of `size × page` under 1,000. Read its terms on caching and display before storing results.
-- Do not add a general "other LA comedy" list. The owner has not asked for one, and he wants the page kept short. It remains an option if he asks later.
-
-**Tracked comedians**
-
-The owner wants to follow specific comedians, the way he follows specific artists.
-
-- **Starting list: empty.** The owner will add comedians himself later. Create the file with a short commented example of the format, and make the comedy section work normally with no names in it.
-- **List:** one hand-edited file in the repo (for example `config/comedians.json`), names only, following the same rules as the artist files in section 1: easy to edit in GitHub's web editor, validated at the start of each run, and no guessing when a name is ambiguous.
-- **Highlight at his venues:** when a tracked comedian appears in the lineup of a show at one of the owner's venues, mark that show in the two-week list. This depends on the venue source providing performer names. Where a source gives only a show title, match on the title and do not claim a lineup.
-- **Their other shows:** show a tracked comedian's headline shows anywhere in Greater LA (Los Angeles County, as defined in section 5) as soon as they are announced, in a short list of their own, exempt from the two-week window. Ticketmaster's Discovery API, searched by performer, is the first source to try, since touring comedians often play theaters it sells.
-- **Matching:** compare normalized names exactly. Do not use loose matching that could confuse two performers with similar names.
-- **Limits to tell the owner about:** club lineups are often posted only days ahead and change late, drop-in sets are unannounced, and many sources list a show by title without the full lineup. Expect this to catch fewer shows than the artist list does.
-- Normalize every event to: title, performers, venue, start time, price range if given, ticket link, source.
-- **Window: the next two weeks.** The owner wants the list to show only shows in the next 14 days. Keep the number of days in config, and apply it when building the page data so the fetchers can still store more.
-
-**Game Changer Wrestling in Los Angeles**
-
-The owner asked for wrestling to live inside this section, not as a section of its own. Show it as a second list under the comedy list, with its own subheading on the page.
-
-The owner wants announcements of Game Changer Wrestling (GCW) shows in Los Angeles. GCW is an independent wrestling promotion based in New Jersey that tours widely and runs Los Angeles shows several times a year, usually at the Ukrainian Culture Center, 4315 Melrose Ave.
-
-Show two things: a list of announced upcoming LA dates, and recent headlines about those shows (new dates, on-sale times, announced matches).
-
-**Rules for this section**
-
-- Show an LA date as soon as it is announced, however far ahead. The two-week window used for the comedy list and for live music does not apply to wrestling. This is a default that fits "announcements", not something the owner stated.
-- "Los Angeles" means Greater LA, defined as Los Angeles County in section 5.
-- GCW runs dozens of shows a year across the US and abroad. Filter strictly to LA and drop the rest.
-- For each date show: event name, date and time, venue, ticket link, on-sale date if known, and where it streams if the source says.
-
-**Sources to try, in order**
-
-1. **Ticketing.** Which platform GCW currently uses for Los Angeles tickets was not confirmed. An earlier LA show was sold through Eventbrite. Find the current ticket link from GCW's own event pages, then check whether that platform has a feed or API. Also test the Ticketmaster Discovery API by venue and keyword, in case the shows appear there. Quota and base URL are in the comedy notes above.
-   - The venue's own site (`ukrainianculturecenterla.com`) has an events calendar. Check whether it lists GCW shows and offers a calendar export.
-2. **TheSportsDB.** It lists GCW as a league (ID `4611`) with upcoming events and has a free API tier. Check that its events carry a city or venue, since the LA filter depends on that. It is community-maintained, so expect gaps and delays.
-3. **SoCal Uncensored** (`socaluncensored.com`). A Southern California wrestling site that posts event listings for GCW's LA shows. Check for an RSS feed or calendar export. Do not fetch its pages if it has neither.
-4. **Wrestling news feeds.** Sites such as PWInsider, F4W Online, and POST Wrestling report GCW announcements and may offer RSS, including per-tag feeds. Filter items to those mentioning both GCW and Los Angeles, and show headline, source, date, and link only.
-5. **Hand-edited backstop.** Support the same manual shows file used in section 5, since GCW announces first on its own social accounts, which are off limits for scraping.
-
-**Limits to tell the owner about**
-
-- GCW announces dates and matches on social media before anything reaches a ticketing feed or a news site, so the dashboard will usually trail the announcement by hours or days.
-- Cards change often and matches are added up to show day. Show match announcements as news headlines, not as a confirmed card.
-- Cagematch, the main wrestling event database, has no public API. Do not scrape it. A static link to GCW's page there is fine.
-
-**Not included**
-
-- LA Fights, GCW's California sister promotion. The owner says it appears dormant and does not want it.
-- GCW shows outside Los Angeles County.
-- Other wrestling promotions, unless the owner asks.
-
-### 5. Live music
-
-**How it's built (November 28, 2026)** — the owner chose **both**: venues for casual nights ("catch a jazz band with a small cover") and tracked artists for touring acts.
-
-- **Venues** (`config/music-venues.json`), each a link card to its own calendar: Lodge Room (lodgeroomhlp.com; own ticket site), Gold-Diggers (gold-diggers.com/pages/drink#events; DICE), Nico's (nicosla.com/events; Eventbrite, mixed programming), Club Tee Gee (no own site; Songkick venue page), Justine's Wine Bar (justineswinebar.com; didn't respond when checked), Solarc Brewing (solarcbrewing.com/new-events-1; Squarespace, iCal export not turned on), Old Towne Pub in Pasadena (Facebook page only; LA Dead Night's home, irregular Fridays). None has a calendar feed.
-- **Shows file** (`config/music-shows.json`): one-off shows (`date`) or weekly nights (`weekly`, entered once), with optional cover, doors, performers, link, skip dates. This is where nights the owner hears about go, and **where findings from the owner's Muse agent go**: Muse (Meta's agent) watches venues' and artists' Instagram outside this project and the owner pastes what it finds. The dashboard never reads Instagram. If Muse can later write somewhere the daily job can read (a sheet, a doc, email), automating that step is worth revisiting.
-- `fetchers/live_music.py` expands weekly nights into the 14-day window and matches entries against `config/live-artists.json` (name and `also` names as whole words in the title or performers; performers containing "tribute" don't count, so "Peenus (Ween tribute)" isn't Ween). Shows by tracked artists go under **Your artists** however far ahead (one-off shows up to about 13 months); everything else under **Next 14 days**.
-- First entry: "A New Year's Eve Celebration with LA Dead Night Allstars" at Lodge Room, Thu Dec 31 2026, doors 7 PM, show 8 PM, with Peenus (Ween tribute) and Heads of Steele (Steely Dan tribute), all ages (checked on Lodge Room's site).
-- Page placement: after Comedy, before Album releases.
-- **More venues (owner, November 28, 2026):** The Echo, Echoplex, Zebulon, Teragram Ballroom, The Bellwether, The Fonda Theatre, Troubadour, 1720, The Wiltern, The Regent Theater, El Rey Theatre, The Belasco and Permanent Records Roadhouse, so 20 in all. These are not Eastside-only. Echoplex's own domain is for sale, so its card links to The Echo's site; The Regent and Permanent Records Roadhouse links redirect to http pages.
-- **Page layout (owner's request: not a list of venues):** one combined, date-sorted **What's on** list for the next 14 days across all venues (tracked artists starred), then **Coming up: your artists** for tracked shows further out, and all 20 venue links behind a single **All venue calendars** expander (removed November 29, 2026; see below).
-- **Second step: JamBase**, built November 29, 2026, for tracked artists' Greater LA dates and the 20 venues' next two weeks. The plan here was weekly at about 270 calls a month; batching IDs made it cheaper, so it runs daily (see "How the JamBase job works" below). JamBase aggregates Ticketmaster, AXS, DICE and other ticketing sources; its search results already list venues such as 1720.
-  - Checked November 28, 2026: API base `https://api.data.jambase.com/v3/`, key sent as `Authorization: Bearer <key>`; `GET /v3/events?geoMetroId=…` lists events by metro; "Reverse ID Lookup" finds artists by MusicBrainz ID (the album and live-artist lists already resolve MusicBrainz IDs).
-  - **Developer plan** (sign-up at data.jambase.com/pricing → Developer → Choose Plan): $0, non-commercial use, 1,000 calls a month then $0.05 a call billed monthly, events up to 6 months ahead, month-to-month, community support only. It requires a "Powered by JamBase" or "Concert data by JamBase" credit and that each event links through JamBase. The first sign-up screen only asks for an account (separate from a jambase.com fan account). **Checkout needs a card on file** (checked on the account's pricing page, November 29, 2026).
-  - **Free trial:** 14 days, 1,000 calls, all features, no credit card. Good for checking coverage of these venues and artists before choosing the Developer plan.
-  - The owner adds the key as a GitHub Actions secret: `gh secret set JAMBASE_API_KEY --repo mr-norris/interests-dashboard`.
-  - **JamBase must never cost money (the owner, November 29, 2026).** Checked the same day on JamBase's pricing page, FAQ and Developer terms (v1.3.1): on the Developer plan, calls over the 1,000 a month "are billed as overage rather than blocked" ($0.05 each, invoiced early at $150), and there is no spending cap or hard limit the owner can set; the FAQ says to "put a cap in your own code". Only the 14-day trial (and the separate MCP plan, 500 a month) stop at their limit. So the fetcher enforces it, and fails closed:
-    - Before any other call, ask `GET /v3/quota` (free, doesn't count) for calls used this billing period. If it fails or its answer can't be read, make no calls that run and keep the last good data.
-    - Stop for the period at **600 calls**, well under the 1,000 (the plan needs about 270). Each run may use at most the smaller of its own cap (80) and what's left under 600. Count every request before sending it, even though JamBase doesn't charge for errors, and cap pages per query.
-    - No retry loops: at most one retry per request, and a 429 ends the run.
-    - The quota counter is shared by every key on the account, so a local run with the key is held to the same limit. JamBase runs in the daily workflow, in the `data-commit` concurrency group, so two runs never overlap.
-    - Write the quota reading (used, limit, period dates) into the job output and `data/live_music.json`, so a climbing count is visible.
-    - At sign-up, if JamBase asks for a card, stop and ask the owner before going on. Without a card on file, JamBase can't collect an overage, but its terms still allow invoicing one and then suspending access, so the code cap stays the real guard either way.
-  - **How the JamBase job works** (`fetchers/jambase.py`, daily, before `live_music.py`):
-    - API details checked on JamBase's reference pages, November 29, 2026: `GET /v3/events` takes several IDs at once, separated by `|`, in `artistId` and `venueId`, plus `geoStateIso`, `eventType=concert|festival`, `eventDateFrom`/`eventDateTo`, `name` (title keywords), `perPage` up to 100. `startDate` is the venue's local time with no offset; the zone is in `location.address.x-timezone`. Every request also needs a `User-Agent`.
-    - IDs, once: each live artist is resolved to a MusicBrainz ID (same no-guessing rules as the album list), then to a JamBase ID with `/v3/artists/id/musicbrainz:<mbid>`. Each venue is found with `/v3/venues?venueName=…&geoStateIso=US-CA`, exact name only (with the street number to break a tie); `jambase_id` in `config/music-venues.json` overrides. About 70 calls over the first two runs, cached in `data/jambase_ids.json`; misses are re-checked after 30 days.
-    - Searches, each run (about 6 calls): tracked artists in batches of 25, California only, concerts only, six months ahead; artists marked `any_location` (Despacio) worldwide, festivals allowed and shown as "Despacio at [festival]"; `match_title` entries by event title (LA Dead Night is `title_only`, so it isn't looked up as an artist); the 20 venues for the next 14 days. That's about 180 calls a month.
-    - Kept: shows whose city is in `config/la-county.json` (the county's 88 cities plus neighborhoods listings use as the city, written from general knowledge), shows at the owner's venues, and `any_location` artists anywhere. The job output lists California cities it dropped, so a missing city can be added. Cancelled shows are dropped; postponed and rescheduled ones are labeled.
-    - On the page, JamBase shows join the hand-entered ones in What's on and Coming up: your artists; a hand-entered show on the same date at the same venue wins. What's on shows ten rows, with the rest behind an expander. Each JamBase show links to its JamBase event page with `rel="nofollow"`, and "Concert data by JamBase" (linked, nofollow) appears under the section, per JamBase's attribution rules. Shows abroad are given in local time there.
-    - Tested offline with fake answers (quota unreadable → no calls; 600 used → no calls; 590 used → stays within 10; first runs 71 then 10 calls; steady state 6).
-    - **First real runs, November 29, 2026** (trial plan, `limitType` "hard"): 71, 26 and 9 calls, 92 in all; a normal day is about 7, so about 210 a month. About 140 shows kept, mostly the venues' next two weeks.
-      - Artists: 47 of 49 resolve. Eight weren't linked to MusicBrainz on JamBase, so the job falls back to JamBase's artist search by exact name (one match only): Madlib, Dean Ween, Despacio, Tommy Wright III, Pentagram, Darkside. Pentagram and Darkside resolved by name to the only JamBase artist with that exact name, worth a glance if odd shows appear. El-P is pinned with `jambase_id` (JamBase also has an "EL_P"). Soulwax got the hint "Belgian" (MusicBrainz has three). Johnny Blue Skies isn't on JamBase (Sturgill Simpson's entry covers him). LA Dead Night is `title_only`.
-      - Venues: 17 of 20. El Rey Theatre is pinned (JamBase also has one in Chico). The Regent and The Belasco are listed on JamBase as "Regent Theatre" (448 S. Main St) and "Belasco Theater" (1050 S. Hill St), matched by the close-name rule with `jambase_search`. Nico's and Solarc Brewing aren't on JamBase; their link cards stay.
-      - Dropped as outside LA County on the first run: San Francisco, Napa, Del Mar, Solana Beach, Felton.
-    - **Layout (owner, November 29, 2026):** two columns, **Coming up: your artists** on the left (every upcoming show by a tracked artist, however far ahead, each shown once there, as section 5 asks) and **What's on** on the right (other shows at the venues in the next two weeks: ten rows, the rest behind an expander). Below 700 px wide they stack, your artists first. Venue calendars and the JamBase credit sit below both.
-    - **Call count on the page** (owner's request, November 29, 2026): the JamBase credit line also shows calls used this billing period against the 600 stop and when the count resets, e.g. "99 of 600 calls used (resets Sun, Dec 13)". JamBase's own usage emails exist as settings but its Notifications page says delivery "is not enabled yet", and those alerts aren't a spend cap, so this line and the code's cap are the warning.
-    - **Three per list** (owner, November 29, 2026): Coming up: your artists and What's on each show their next three shows, with the rest behind an expander.
-    - **No karaoke or trivia in Who else is playing this week** (owner, December 1, 2026): "Those are pop-in activities not concerts." The page (`renderMusic` in `app.js`) leaves out shows whose kind is karaoke or trivia, or whose title says "karaoke" or "trivia". The title check is needed because some sources don't label them; Verdugo Bar's and Bigfoot Lodge's weekly "Trivia" have no kind. These nights still appear in Before/After Dinner under Misc. Only the display changed: the data still holds them. On December 1 this took 10 of the week's 94 shows off the list. Bingo nights weren't part of the request and still show.
-    - **No comedy in Who else is playing this week** (owner, December 1, 2026): "Comedy should only appear in the comedy sections." `isComedy` in `app.js` counts a show as comedy when its kind is comedy, or when it has no kind and its title says "comedy". Those shows are left out of Who else is playing this week. So they aren't lost, the Comedy section now also lists comedy nights from `data/live_music.json` (the Roadhouse's calendar, hand-entered shows, JamBase), skipping any show already in its list from a club calendar or Eventbrite; before this it showed only the clubs and Eventbrite. Before/After Dinner's Comedy filter is unchanged, and Your favorites in town isn't filtered. Only the display changed. On December 1 this moved Popular Kids Club and Cupid Comedy (both at the Roadhouse) from Live music to Comedy; Nico's and Peacock's comedy were already in Comedy through Eventbrite.
-  - **Game Changer Wrestling in Your artists** (owner, November 29, 2026): added to `config/live-artists.json` with only its announced Los Angeles County shows, however far ahead, under "Coming up: your artists" with a "Wrestling" label. GCW sells its own tickets on Eventbrite (organizer 16962477962; its page showed "Highest In The Room 5" at the Ukrainian Culture Center, Sat Dec 19, 2026), so `eventbrite_shows.py` reads that organizer (`eventbrite_organizers`), keeps shows whose venue city is in `config/la-county.json`, and only titles naming GCW or Game Changer (`eventbrite_title_words`), which leaves out its JCW and Bloodsport events. It's `title_only`, so JamBase isn't asked. This covers the wrestling list planned for section 4 (dates); the news-headline part of that plan isn't built.
-  - **Lucha VaVOOM** (owner, November 30, 2026, issue #16): lucha libre, burlesque and comedy, in `config/live-artists.json` with `kind: "wrestling"`. It now runs as two shows: Miss Rita's Lucha VaVOOM (Ticketmaster; last LA date found was May 3, 2026 at The Regent) and Lucha VaVoom de La Liz (TicketWeb organizer 376363; its next show, "Night of Sinister Seduction" on Dec 5, 2026, is at the Fox Theater in **Pomona**, outside the owner's area, so it isn't shown). Both names contain "Lucha VaVOOM", so one entry matches both by name. Unlike GCW it isn't `title_only`: JamBase lists it as an artist ("Lucha VaVOOM!"), so the daily artist search covers dates JamBase links to it. La Liz titles shows without the name, so Muse watches both Instagram accounts and adds those with `performers: ["Lucha VaVOOM"]` (MUSE.md, job 2). `live_music.py` now gives any show by an artist with a `kind` that label, whichever source found it (it was Eventbrite only).
-  - **Footsie's** (owner, November 29, 2026): 2640 N Figueroa St, Cypress Park; a dive bar with DJ nights and some shows; no calendar of its own (Instagram), so its card links to its Songkick venue page. Searched on JamBase as "Footsies" (`jambase_search`). 21 venues now.
-  - **Secrets for the deploy step:** the hourly and daily workflows call `deploy.yml` with `secrets: inherit`; without it a called workflow gets no secrets, so the Eventbrite step skipped and each automatic publish dropped the Eventbrite shows (found and fixed November 29, 2026).
-  - **The Baked Potato** (owner, November 29, 2026): the Studio City jazz club, 3787 Cahuenga Blvd W; calendar at thebakedpotato.com/events-calendar/; searched on JamBase as "Baked Potato". 22 venues now. Both it and Footsie's resolved on JamBase on the first try, but JamBase listed no shows at either in the next two weeks; The Baked Potato sells through ThunderTix (no API checked) and Footsie's mostly posts DJ nights on Instagram. Checked the same day: none of the venues without JamBase shows (Solarc Brewing, Justine's, Old Towne Pub, Footsie's, The Baked Potato) sells on Eventbrite or DICE; Solarc's nights are listed on ma.to.
-  - **Known gap: shows billed under another name** (found November 29, 2026): Gibby Haynes's Lodge Room date on March 3, 2027 is billed "Love, Gibby; The Singer & Songs of The Butthole Surfers", and JamBase hadn't linked it to his artist page, so the artist search missed it; the venue search only looks 14 days ahead. It was added by hand to `config/music-shows.json` from Lodge Room's site, and "Love, Gibby" is an `also` name. `live_music.py` now also matches tracked names and `also` names in JamBase shows' titles and performers (not only JamBase artist IDs), and maps an `also` name back to the artist. Muse's guide asks it to watch for this.
-  - **Tribute nights don't count** (November 29, 2026, when Neil Young was added): name matching ignores a show's title when it contains "tribute", as it already ignored tribute acts in lineups, so "A Neil Young Tribute" isn't a Neil Young show.
-  - **Weekly venue sweep** (owner, November 29, 2026, to close that gap): once a week `jambase.py` reads all the owner's venues' JamBase listings from two weeks out to six months, keeping only shows whose title or lineup names a tracked artist or an `also` name, or that JamBase links to one. At most `sweep_pages` (30) calls, 100 shows each; skipped and retried the next run if the run's budget can't cover it; its finds are carried forward between sweeps. Expected about 20–25 calls a sweep, so the month comes to roughly 310 calls (210 daily plus about 100 for sweeps), under the 600 stop. Tested offline: the sweep stops at 30 calls, matches "Love, Gibby" to Gibby Haynes, skips when 20 calls were left, and carries its finds forward.
-  - **Blue Note Los Angeles** (owner, November 29, 2026): 6372 Sunset Blvd, Hollywood, next to the Cinerama Dome (opened August 2025); tickets through TicketWeb; searched on JamBase as "Blue Note", where the close-name rule keeps only an LA County match (JamBase also has Blue Note Napa). 23 venues now.
-  - **2220 Arts + Archives and Healing Force of the Universe** (owner, December 1, 2026). Both sell tickets on DICE, which JamBase collects, so their shows come from the daily JamBase venue search with no reader of their own. Each is searched by a shorter name, "2220 Arts" and "Healing Force", so the close-name rule accepts one LA County match (JamBase may spell the "+" as "and"). Neither is a pop-in spot.
-    - 2220 Arts + Archives: 2220 Beverly Blvd, Westlake; a nonprofit space with a lounge, theater and archives, programming concerts, screenings and talks, 21+ when the bar is open. Some free events go out only to its email list.
-    - Healing Force of the Universe: a record store with intimate concerts, at 1200 E Walnut St, Pasadena. Its site (checked December 1, 2026) says it plans to leave Pasadena after this season for G-Son Studios (the Beastie Boys' old studio) on Glendale Blvd in Atwater Village, if fundraising comes through. When it moves, update its address and neighborhood. If JamBase lists the new room as a new venue, delete its entry in `data/jambase_ids.json` so it's searched again.
-    - 31 venues now.
-  - **Resident Advisor** (asked November 29, 2026, for DJ nights): no public API or developer keys; third-party tools use its site's internal GraphQL endpoint, which is scraping, so it isn't used. DJ nights by tracked artists are Muse's job (below).
-  - **Division of work with Muse** (owner, November 29, 2026): [MUSE.md](MUSE.md) tells Muse what JamBase, Eventbrite, the Eater feed and MusicBrainz already cover and what's left for it: Instagram-only venues (Footsie's, Solarc, Old Towne Pub, Justine's, The Baked Potato), tracked DJs' club nights and Despacio, four non-venue music accounts, and album announcements, all added by pull request to `config/music-shows.json` or `config/manual-releases.json`. Each account in `config/instagram-watchlist.json` has `muse` (watch 16, skip 26, hold 22 as of November 30, 2026) and `covered_by`. The 24 restaurant and event accounts are on hold until the owner decides their use. The watchlist came from Muse's pull request #6, cleaned of the owner's name and following data before merging.
-  - **No "All venue calendars" expander** (owner, November 29, 2026): with JamBase and Eventbrite filling What's on, the venue link cards were taken off the page. `calendar_url` stays in `config/music-venues.json` for reference and in case they come back.
-  - **Links go straight to the ticket seller** (owner, November 30, 2026: "the link in any list should go directly to where you buy tickets"). JamBase's attribution rules allow each event to link "its ticket link exactly as the API returns it", with the JamBase page as the fallback, so `jambase.py` saves each show's primary ticket offer (`offers[]` with `url`, `category` marking primary or secondary, and `seller`) and `live_music.py` links that; resale marketplaces (StubHub, Vivid Seats, SeatGeek and others) are skipped, and a show with no ticket link keeps its JamBase page. Links keep `rel="nofollow"`, and JamBase's Ticketmaster links go through its own referral redirect (`ticketmaster.evyy.net`), used as given. First run: all 82 JamBase shows had a ticket link (Ticketmaster 27, AXS 16, DICE 15, TicketWeb 10, OpenDate 6, others 8). The Comedy Store's reader now uses each show's Leap Events "Buy Tickets" link from its week page. Already direct: Eventbrite, The Upstairs (Tixr), The Ice House (Leap Events), the Roadhouse (OpenDate, DICE), The Elysian (its Opendate-run show pages). Still one click from buying: Hollywood Improv and Dynasty Typewriter, whose ticket links are only on each show's own page (reading them would add about 25 page reads a day).
-  - **Permanent Records Roadhouse's own calendar** (owner, November 29, 2026): JamBase listed only its ticketed concerts (13 in two weeks) and missed Music Trivia, Cupid Comedy, a free all-day event and one show; its page (permanentrecordsroadhouse.com, a plain HTML table; no robots.txt, no terms found) lists everything, out to May. `fetchers/venue_pages.py` reads it daily (one request) and `live_music.py` uses it **instead of JamBase** for that venue; a hand-entered show still wins on the same night. Rows saying the venue is closed or "Details coming soon" are skipped; prices are tidied ("$10 advance, $15 at the door"); trivia and comedy nights are labeled. The page lists no karaoke; if the Roadhouse holds karaoke it's announced elsewhere (Instagram), so Muse's watchlist marks it "watch" for non-ticketed nights. First read: 32 listings. Other venues can be added to `READERS` in `venue_pages.py` the same way, after the owner approves each.
-  - **A show's kind is decided in one place** (refactor, December 1, 2026; owner's go-ahead): `classify_show` in `fetchers/common.py`. `live_music.py` (hand-entered shows, venue calendars, JamBase) and `eventbrite_shows.py` call it, `venue_pages.py` uses its title rule (`title_kind`), and every show in the data now carries a `kind`: music (the default), comedy, karaoke, trivia, bingo, wrestling or event. Order: a hand correction in `config/show-kinds.json`; then a specific kind from the source (a club, Eventbrite's category, DICE, a tracked act's own kind); then the words karaoke, trivia or bingo in the title, even when the source files it under music; then "comedy" in the title when the source says nothing; otherwise music. **The page no longer looks at titles**: `app.js` reads `kind` through three small sets (`NOT_CONCERTS`, `MISC_KINDS`, `KIND_LABELS`). Before this the same rules were in three fetchers and three places in `app.js`, and the notes below that say the page checks titles describe that earlier version. Checked on the page before and after: Live music, Comedy and Before/After Dinner listed the same shows in the same order and filters. One visible change: a row's kind label is left off when its title already says it ("Karaoke Night" no longer has "Karaoke" under it). `tests/test_show_kinds.py` (11 checks, standard library `unittest`) covers the rule; `.github/workflows/tests.yml` runs it on pushes that touch `fetchers/`, `tests/` or the corrections file. To change how shows are sorted, change `classify_show` (and its tests) for what a show *is*, and the three sets in `app.js` for where each kind is *shown*.
-  - **Show kinds: hand corrections and a JamBase cross-check** (December 1, 2026). Popular Kids Club at Permanent Records Roadhouse (Dec 2) showed under Music though its DICE page calls it comedy: the Roadhouse's calendar row gives only the name, `venue_pages.py` marks comedy only when the title says "comedy", and the page treats anything unlabeled as music. Two fixes:
-    - `config/show-kinds.json`: hand corrections (title words, optional venue, kind: music, comedy, trivia, karaoke, wrestling or event). They win over every source's kind, in `live_music.py` (JamBase, venue calendars, hand-entered) and `eventbrite_shows.py`. "event" is for nights that are neither music nor comedy (markets, fairs) and sits under Misc. Started with Popular Kids Club (comedy) and Permanent Damage (a free noon-to-8 event, event).
-    - Cross-check: JamBase's venue search asks for concerts only, so in `live_music.py` a venue-calendar row with no kind, at a venue JamBase covers (resolved in `data/jambase_ids.json`), that JamBase doesn't list that night under any shared name (title or lineup, whole words) is marked `unconfirmed` and goes under Misc., not Music; the job output lists these and so does `unconfirmed` in `data/live_music.json`. It runs only on JamBase data under 36 hours old and only inside the window, and skips tracked artists. Against the week of December 1 it flagged exactly Popular Kids Club and Permanent Damage. A real concert JamBase misses would also land under Misc.; a "music" entry in show-kinds fixes that. Venues JamBase doesn't cover (The High Low) aren't checked.
-    - **DICE event types** (built December 1, 2026, owner's choice): DICE has no public API, its US Terms of Use (March 10, 2026) forbid crawling its pages with scripts, and its robots.txt allows general crawlers but blocks AI crawlers (ClaudeBot and others) by name; the owner chose to read it anyway. So Claude doesn't open DICE pages itself: the parser was written from a copy of the Popular Kids Club page the owner saved. In the daily `venue_pages.py` run, a venue-calendar row with no kind whose ticket link goes to DICE (`link.dice.fm` or `dice.fm/event/`), inside the What's on window, gets its DICE page read. A short link that answers with a forwarding page is followed to the `dice.fm/event/` address in it. Each show is read once: the answer is kept as `dice_kind` in `data/venue_pages.json` and reused. There are at most 8 reads a day (`DICE_MAX_PER_RUN`), and only the kind is kept. The kind comes from the event's schema.org JSON-LD `@type` (`ComedyEvent` → comedy; `MusicEvent` or `DanceEvent` → music; any other specific type → event; a plain `Event` decides nothing); the fallback is the page state's `tags_types` value (`culture:comedy` → comedy, `music:…` → music, other → event). Only the comedy form was seen on a real page; the music values are assumed. Comedy and event become the row's kind; music leaves the kind empty, but `live_music.py` then skips the JamBase cross-check for that row. A failed read is logged (`dice` counts in the data) and changes nothing else. **Not yet run against DICE:** the first daily run will show whether DICE's firewall lets the job's requests through. If it answers 403 the way Don't Tell's did, don't work around the block; the hand corrections and the cross-check still apply. The Popular Kids Club entry in `config/show-kinds.json` stays as a backstop.
-  - **Ticketing check, November 29, 2026** (each venue's calendar page, plus the notes above): **Eventbrite**: Nico's (organizer "Baby Battista @ Nico's", 77451581323) and Club Tee Gee's Peacock comedy show (organizer 19355816876). **DICE**: Gold-Diggers, Zebulon, Permanent Records Roadhouse. DICE has no public API, but JamBase already lists all three (11–13 shows each), so DICE needs nothing more. Others: Teragram and The Bellwether link Ticketmaster, 1720 uses Etix, Lodge Room its own ticket site; The Echo, Echoplex, The Wiltern and The Belasco blocked the check (all on JamBase).
-  - **Small venues: comedy and music** (owner, November 29, 2026): for Nico's and Club Tee Gee, What's on lists both comedy and music. `fetchers/eventbrite_shows.py` reads each venue's Eventbrite organizers (the `eventbrite` block in `config/music-venues.json`: `organizers`, `kinds`), keeps the next two weeks, and sorts each show into comedy (title or category says comedy, stand-up, open mic, improv) or music (Eventbrite's Music category, or a music word in the title); anything else, such as wine tastings, is left out. Comedy rows are labeled "Comedy". Per Eventbrite's API terms (no storing past events) it runs in the deploy step and its file is never committed (`.gitignore`); the page merges it in, skipping a show already listed that night at that venue. Free, a few calls per deploy. Uses the owner's `EVENTBRITE_TOKEN` secret, his Eventbrite **Private Token** (the API Key from the same page gives 401). Live November 29, 2026: the first run kept 30 shows in two weeks (Nico's 17 comedy, 11 music; Club Tee Gee's Peacock twice); a wine tasting was correctly left out. The organizer-events endpoint rejects `time_filter` and `page_size` (400), so the job asks with `start_date.range_start`/`range_end` and `only_public`, and an error now includes Eventbrite's own explanation.
-
-
-One date-sorted list of upcoming shows, built from three parts. Label each show with why it appears (venue, wine bar, or tracked artist).
-
-**Part A: venues the owner follows**
-
-| Venue | Address | Ticketing lead (unverified) |
-|---|---|---|
-| Lodge Room | 104 N Avenue 56, Highland Park | At least one show listed Ticketmaster as the official seller, so test the Ticketmaster Discovery API by venue first |
-| Gold-Diggers | 5632 Santa Monica Blvd, East Hollywood | Sells through DICE |
-
-Run the same venue audit as section 4 (official feed, then ticketing-platform API, then Ticketmaster, then embedded event data) and follow the same rules: build a fetcher only where a feed or API exists, ask the owner before fetching a venue's page, and fall back to a link card.
-
-**Part B: wine bars and small rooms with live music**
-
-The owner named four small venues. Two are wine bars, one is a neighborhood bar, and one is a brewery. Keep them in the same venues config as Part A.
-
-| Venue | Address | Neighborhood | What was found (unverified) |
+**What starts the runs.** GitHub skips most of its own scheduled runs, so an outside scheduler starts them and GitHub's schedule is the backup:
+
+- **cron-job.org** (the owner's account; free, no card) calls `POST https://api.github.com/repos/mr-norris/interests-dashboard/actions/workflows/<hourly.yml|daily.yml>/dispatches` with body `{"ref":"main"}`: hourly at the top of the hour, daily at 12:23 AM Los Angeles time. GitHub answers 204.
+- It uses a fine-grained GitHub token named `dashboard-scheduler`, limited to this repo with Actions read and write. It lives only in cron-job.org. **It expires December 31, 2027**; a new one must be pasted into both jobs' `Authorization: Bearer` header by then. If the outside runs stop (cron-job.org emails on failure when that's switched on), the backup takes over.
+- **Backup:** GitHub's cron at :47 each hour and 11:23 UTC daily. Each workflow starts with a `gate` job that, for scheduled runs only, runs `fetchers/fresh.py` and skips the run when the data is fresh (`data/weather.json` under 75 minutes old; `data/health.json` under 20 hours old). Runs started from outside or by hand always go ahead. This keeps the two from doubling up and from spending JamBase calls twice.
+
+**Things that have bitten before:**
+
+- Each fetch workflow commits `data/*.json` to `main` ("Update hourly data"), then calls `deploy.yml` itself with `secrets: inherit`, because pushes made with a workflow's `GITHUB_TOKEN` don't trigger other workflows and a called workflow gets no secrets otherwise.
+- All fetch workflows share the `data-commit` concurrency group so their commits never race. A local `git push` is often rejected because of those commits: `git pull --rebase`, then push.
+- A deploy sometimes fails on a transient Pages error; `deploy.yml` waits 30 seconds and retries once. If that fails too, start a **new** run (`gh workflow run deploy.yml`). Don't use "Re-run failed jobs": it finds two uploads and fails.
+- Pages lets browsers cache files for 10 minutes; the deploy stamps the CSS and JS links with a hash (`?v=…`).
+- GitHub switches off schedules in a public repo after 60 days without activity. That only affects the backup.
+- `main` is protected by a ruleset ("Protect main"): no force pushes, no deletion, no bypasses. It doesn't require pull requests, because the workflows commit data straight to `main`.
+- When checking for the other agent's pull requests, list them with `--state all`; merged ones don't show in the default list.
+
+**Health check** (`fetchers/health.py`, last step of the daily run):
+
+- **fail:** a source's last update errored, or its data is too old (weather and sports 6 hours; daily sources 36; Eventbrite 6, checked on the published file).
+- **warn:** a page reader or feed finds under a third of its usual count (median of its last seven runs, when that's at least 6), which is how a site redesign shows up; also when JamBase nears its 600-call stop.
+- Any problem puts one line under the page title. A problem lasting two daily runs opens a GitHub issue labeled `data-health` (it @mentions the owner so GitHub emails him); the workflow updates it daily and closes it on recovery.
+
+**Secrets:** `JAMBASE_API_KEY`, `EVENTBRITE_TOKEN` (the account's Private Token, not its API Key), `UA_CONTACT` (optional). `.env.example` lists them for local runs.
+
+**Local preview:** `.claude/launch.json` has `dashboard` (`python3 -m http.server 8765`). The preview caches scripts and data, so force a reload after editing.
+
+## Tiles
+
+### Downtown LA weather (`weather.py`, `config/weather.json`, hourly)
+
+- Collapsed: current temperature, conditions label with a small inline icon, today's high and low, reading time, and any active alert (never hidden). Expanded (`<details>`): seven days with conditions, high and low, chance of rain. Expanding fetches nothing.
+- Sources: Open-Meteo forecast API (free, no key; credit required, CC BY 4.0) and National Weather Service alerts (`api.weather.gov`, needs a descriptive `User-Agent`).
+- Fixed public point for Downtown LA (about 34.05, -118.24), never the owner's location. Labeled "Downtown LA". Fahrenheit and mph, Los Angeles time. Flag a reading older than three hours.
+
+### Word of the day (`word_of_day.py`, `config/word-of-day.json`, `config/palabras-mx.json`, daily)
+
+- One English and one Mexican Spanish word: word, part of speech, one-line meaning; the Spanish word also has an English gloss and, expanded, an example sentence.
+- **English:** Wiktionary's Word of the Day feed (CC BY-SA 4.0, credited on the page). Merriam-Webster is ruled out by its terms.
+- **Spanish:** no feed exists, so the list is `config/palabras-mx.json`: 269 entries (everyday, colloquial, vulgar) **drafted by an AI and not yet checked**. No slurs; vulgar words are marked and a config switch excludes them. Each word links to DEM and RAE lookups (link formats unconfirmed; both sites block automated checks).
+- The day's word comes from the date in Los Angeles time: each pass through the list is shuffled with a fixed seed, with no repeats within a pass. The job writes yesterday through seven days ahead, so a late run still shows the right word.
+
+## Sections
+
+### Restaurants (`date_night.py`, `config/date-night-candidates.json`, daily; picks on Mondays)
+
+- **Three picks a week**, Monday to Sunday in Los Angeles time, stored with the week in `data/date_night.json`; later runs that week keep them. No repeats until every active candidate has been picked once. Each week aims for a new and a proven place and three different neighborhoods, and avoids last week's picks.
+- **Candidates:** 108 entries, 107 active (`paused: true` skips one without deleting it). All are in the Eastside (below), priced `$$` or more (never `$`), tagged `new` or `proven`, and each has a `checked` note with its source and date. Downtown LA 44, Silver Lake 20, Echo Park 11, Highland Park 9, Eagle Rock 9, Atwater Village 7, Glassell Park 3, Historic Filipinotown 3, Cypress Park 1.
+- **No distance weighting and no home location**, anywhere.
+- **Card:** name, "New" badge, neighborhood, cuisine, price, note, then how to book first: a `booking` link, or "Walk-ins only" (`reservations: "walk-in"`), or a Call link (`reservations: "phone"`, `phone`); then Map (a plain Google Maps search link, no key) and Website. Resy and OpenTable have no API: link out only. A dead booking link is a sign to re-check that entry.
+- **Refresh button** under the cards swaps in three other active candidates, chosen in the browser with the same aims, without repeating one already shown that week. "Back to this week's picks" returns. It reads `data/date_night_pool.json` (every active candidate's card fields) on first press and remembers what's shown in that browser (`restaurants-others`). The weekly pick and its history are untouched.
+- **"Not on your list yet":** Eastside opening and review stories from the Eater LA feed that name no candidate are listed under the cards, for the owner to add by hand. A suggestion never becomes a candidate without him.
+- No Google Places (it needs a card), so hours, ratings and price are whatever the candidates file holds.
+- The research behind the list (sweeps, closures found, weak entries worth a re-check) is in HISTORY.md, section 2.
+
+### Before/After Dinner (no fetch of its own; `art.py`, `config/galleries.json`, daily)
+
+- **One time-ordered list of evening drop-in options for the next seven nights**, grouped under Tonight, Tomorrow and day headings, with only the time on each row: shows at pop-in venues, plus art openings, talks and events.
+- **Pop-in venues** are those marked `pop_in: true` in `config/music-venues.json`: Nico's, Club Tee Gee, Justine's Wine Bar, Solarc Brewing, Zebulon, Permanent Records Roadhouse, Footsie's, 1642, The Continental Club, The High Low, The Goldfish, Verdugo Bar, Bigfoot Lodge. The page filters the same merged data Live music uses, so one set of jobs fills both.
+- **Art** comes from `config/galleries.json` (44 galleries, 42 events), which Muse adds to by pull request; `art.py` validates it and makes no outside calls. Rows are labeled "Art opening" and so on. An exhibition appears once, on its opening day. **Evening only:** art events starting before 4 PM stay off; an event with no time sorts at 6 PM and shows no time. Galleries take an optional `favorite` flag that only the owner sets.
+- **Filters:** four buttons above the list, **Art, Comedy, Music, Misc.**, each with this week's count. None pressed shows everything; pressing one or more shows only those. Misc. is karaoke, trivia, bingo, other events, and venue-calendar rows not confirmed as music. The choice is remembered in the browser (`tonight-filters`).
+- **On view now:** an expander shown only while Art is pressed, listing exhibitions and past openings that opened before today and haven't reached their `ends` date, closing soonest first. Entries with no `ends` are left out.
+- **Length:** only as many rows as fit beside the restaurant cards (at least three; refit on resize), the rest behind "N more this week".
+- Not built: grouping a night's non-favorite openings by neighborhood into one row.
+
+### Movies (`repertory.py`, `config/repertory.json`, `config/film-directors.json`, daily)
+
+Every screening in the next week (`window_days` 7), three shown and the rest behind an expander.
+
+| Cinema | Source | Terms | Requests a day |
 |---|---|---|---|
-| Nico's | 3111 Glendale Blvd #2, 90039 | Atwater Village | Wine shop and bar with a small theater. Programs stand-up, live music, film, and storytelling through the week, so filter to music. |
-| Club Tee Gee | 3210 Glendale Blvd, 90039 | Atwater Village | Bar and music venue. Its shows appear on concert-listing services including JamBase, so test the JamBase API by venue. Its weekly Thursday comedy show is tracked in section 4, so leave comedy out of this section. |
-| Justine's Wine Bar | 2029 Blake Ave #102, 90039 | Frogtown (Elysian Valley) | Wine bar with vegan Italian food. No music schedule was found, so confirm with the owner what he wants tracked here. |
-| Solarc Brewing | 3505 Eagle Rock Blvd, 90065 | Glassell Park | Brewery and natural wine bar with live improvised music most nights. Events appear on third-party listing sites. Check its own site (solarcbrewing.com) for a calendar or feed. |
+| New Beverly Cinema | Its schedule page (plain HTML) | none found | 1 |
+| Vidiots | Its ticketing system's public listings feed | nothing on automated access | 1 |
+| American Cinematheque (Aero, Egyptian, Los Feliz 3) | The feed its own calendar page loads | **forbid crawling and scraping; the owner chose to read it anyway** | 2 |
+| Academy Museum | Its calendar page, then each screening's page | **call automated access unauthorized; the owner chose to read it anyway** | about 13 |
 
-Notes for these four:
+- Rows mark film prints (35mm, 70mm, 16mm, nitrate), in-person guests and Q&As, and sold-out shows.
+- Left out: members-only Cinematheque screenings, and its Directors Village, Culver and virtual events.
+- `config/film-directors.json` holds five directors (Herzog, Morris, Osorno, Tarantino, Fincher) and their films. The job still records matches as `directors` in the data, but the page no longer shows the star or names. Titles other films share carry `year` and `needs_year`.
 
-- Expect little or no machine-readable data. Small bars rarely sell tickets, and many announce music only on Instagram, which is off limits for scraping.
-- Audit each one anyway. A bar that uses a ticketing or reservations platform may expose events.
-- For the rest, show a link card, and support a hand-edited file (for example `data/manual-shows.json`) so the owner can add nights he hears about. Recurring nights ("jazz every Thursday") can be entered once as a repeating entry.
+### Comedy (`comedy_shows.py`, `comedy.py`, `eventbrite_shows.py`, `config/comedy-venues.json`)
 
-**Part C: shows by artists the owner tracks**
+One list of the next week (`window_days` 7), three shown and the rest behind an expander, then a "Calendars:" line of links.
 
-Upcoming shows by specific artists, at any venue in Greater Los Angeles.
-
-- **Area:** the owner chose Greater LA, giving Pasadena, Long Beach, and Inglewood as examples. Treat that as Los Angeles County. **Narrowed November 29, 2026:** "only events in the greater Los Angeles and Long Beach areas; Pomona should not be included". `config/la-county.json` now leaves out the Pomona Valley (Pomona, Claremont, La Verne, San Dimas, Diamond Bar, Walnut), the Antelope Valley (Lancaster, Palmdale), the Santa Clarita Valley (Santa Clarita, Valencia, Newhall, Saugus, Canyon Country) and Avalon; they're listed under `excluded` for reference. Leave out Orange County, Ventura County, the Inland Empire, and anything farther.
-- Ticketmaster's Los Angeles market is larger than the county, so filter its results by venue city or coordinates after fetching. Keep the area definition in config so the owner can widen it later.
-- One entry, Despacio, is exempt from the area rule. See the notes under "No festivals".
-
-- **Artist list:** the live-shows file described in section 1 (for example `config/live-artists.json`), which is separate from the album list. Resolve its names to MusicBrainz IDs the same way and use the IDs to match artists across sources.
-
-**Starting live-shows list (59 entries, from the owner)**
-
-The owner asked for the album list minus acts that no longer perform, plus four additions.
-
-| Artist | Note for matching |
+| Club | Source |
 |---|---|
-| Freddie Gibbs | |
-| The Alchemist | The hip-hop producer. Counts whenever he appears on a bill, headliner, guest or DJ (owner, November 29, 2026; the headline-only rule was removed). |
-| Madlib | Often billed for DJ sets. |
-| Viagra Boys | |
-| Ween | |
-| Dean Ween | Usually tours as The Dean Ween Group. Include both names. |
-| Willie Nelson | Often headlines touring festival-style bills. Apply the no-festivals rule, and flag these rather than guessing. |
-| Bob Dylan | |
-| Sturgill Simpson | Has toured under both names. Show a date once. |
-| Johnny Blue Skies | Sturgill Simpson's alias. |
-| Earthless | |
-| Natural Child | The Nashville band. |
-| Harvey Sutherland | The Australian producer. |
-| Boris | The Japanese band. Common name, so confirm the match. |
-| Bill Frisell | Plays in many line-ups (trios, duos, guest spots). Include shows billed under his name. |
-| Kaytranada | |
-| King Gizzard & the Lizard Wizard | Added for live shows only. |
-| Fuzz | Added for live shows only. Ty Segall's band (with Charles Moothart and Chad Ubovich), confirmed by the owner. MusicBrainz has 17 artists named Fuzz; the hint "rock 2012" picks this one (USA rock band, formed 2012, members confirmed). |
-| Soulwax | Added for live shows only. Its members also perform as 2manydjs and as part of Despacio, which the owner tracks as separate entries below. |
-| Surprise Chef | Added for live shows only. The Australian instrumental band. |
-| OutKast | Inactive. The owner wants it tracked in case of a reunion, so expect no results for now. |
-| Dead & Company | Added at the owner's request as the Grateful Dead's related touring act. |
-| 2manydjs | The Soulwax members' DJ act. Mostly club nights, which are often sold through platforms Ticketmaster does not cover, so expect gaps. |
-| Despacio | A club night and sound system run by James Murphy and 2manydjs, not a conventional artist. Sources may list it as an event title with no artist entry, so match on event title as well as performer. It often appears inside festivals. The owner made Despacio the one exception to the no-festivals rule, so show a Despacio appearance even when it is part of a festival, as "Despacio at [festival name]". Do not show the rest of that festival. The owner also wants Despacio shown wherever it plays, anywhere in the world, so the Greater LA area rule does not apply to this entry. Show the city and country with each date. |
-| Death Grips | Added for live shows. Activity has been uncertain, so expect few or no results. |
-| Sleaford Mods | Added for live shows. The English duo. |
-| Thundercat | |
-| Daniel Donato | Tours as Daniel Donato's Cosmic Country. Include both names. |
-| Grateful Shred | The Los Angeles Grateful Dead tribute band. |
-| LA Dead Night | Not an artist. A recurring Grateful Dead night, currently at Old Towne Pub, 22 E Holly St, Pasadena. Match on event title and venue. No feed was found, so expect to enter it by hand as a repeating entry, and include the pub in the venue audit. It may change venues, so do not tie it to the pub permanently. |
-| Tommy Wright III | |
-| Danny Brown | |
-| Juicy J | |
-| Three 6 Mafia | The owner wrote "Three Six Mafia". |
-| Project Pat | |
-| El-P | Usually performs as Run the Jewels. |
-| Run the Jewels | |
-| Blake Mills | Often appears as a guest or collaborator. Include shows billed under his name. |
-| Duane Betts | Also tours with band names built on his own, such as Duane Betts & Palmetto Motel. |
-| Lukas Nelson | Earlier billed as Lukas Nelson & Promise of the Real. Include both names. |
-| Grahame Lesh | Often billed as Grahame Lesh & Friends. |
-| Four Tet | Mostly DJ and club sets, often sold through platforms Ticketmaster does not cover, so expect gaps. |
-| Theo Parrish | Mostly DJ and club sets. Expect gaps. |
-| Floating Points | DJ sets and live shows. Expect gaps for club nights. |
-| Pentagram | The American doom metal band with Bobby Liebling, confirmed by the owner. MusicBrainz has 7 artists named Pentagram; the hint "doom metal" picks this one (formed 1971, Liebling listed as a member). |
-| Darkside | Nicolas Jaar & Dave Harrington. Added by the owner on November 28, 2026, for both lists. MusicBrainz lists it as DARKSIDE ("US electronic band from NYC", members include Jaar and Harrington); 22 artists share the name, so the entry has the hint "electronic NYC". |
-| Moodymann | Kenny Dixon Jr., the Detroit house producer and DJ. Added by the owner on November 28, 2026, for both lists (written "Moodyman"; MusicBrainz has that as an alias of Moodymann, and both resolve to the same artist). DJ sets are often sold outside Ticketmaster, so expect gaps for live shows. |
-| Dwight Yoakam | Added for live shows by the owner on November 28, 2026. |
-| Yussef Dayes | The London jazz drummer. Added for live shows by the owner on November 28, 2026. |
-| Wheeler Walker Jr. | Ben Hoffman's outlaw-country persona. Added for live shows by the owner on November 29, 2026. |
-| Gibby Haynes | The Butthole Surfers singer. Added for live shows by the owner on November 29, 2026. |
-| Dave Harrington | Half of Darkside with Nicolas Jaar. Added for live shows by the owner on November 29, 2026. MusicBrainz also has a modern classical composer by this name; the hint "Jaar" picks this one. |
-| Game Changer Wrestling | Added by the owner on November 29, 2026: announced Los Angeles County shows only, from GCW's Eventbrite page (see "Game Changer Wrestling in Your artists" above). |
-| Lucha VaVOOM | Added by the owner on November 30, 2026: lucha libre, burlesque and comedy; both Miss Rita's Lucha VaVOOM and Lucha VaVoom de La Liz, greater LA only, labeled "Wrestling" (see "Lucha VaVOOM" above). |
-| Nu Genea | The Naples duo, formerly Nu Guinea (both names matched). Added by the owner on November 29, 2026. |
-| Joe Russo's Almost Dead | The Grateful Dead–inspired band led by Joe Russo; "JRAD" also matched. Added by the owner on November 29, 2026. |
-| Julian Lage | The jazz guitarist. Added by the owner on November 29, 2026. |
-| Neil Young | Added by the owner on November 29, 2026. MusicBrainz has three; the hint "Canadian" picks the songwriter. Also matched as Neil Young & Crazy Horse and Neil Young and the Chrome Hearts. |
-| Pino Palladino | The bassist, often with Blake Mills. Added by the owner on November 29, 2026. |
-| André 3000 | Also matched as "Andre 3000". Added by the owner on November 29, 2026. |
-| Mike Watt | The San Pedro bassist (Minutemen, fIREHOSE). Added by the owner on December 1, 2026. MusicBrainz has three; the hint "Minutemen" picks him. His band billings (Mike Watt + The Missingmen, Mike Watt and the Secondmen) contain his name, so they match too. |
-| Terry Allen | The Lubbock songwriter and artist. Added by the owner on December 1, 2026. MusicBrainz also has a swing-era singer by this name; the hint "painter" picks the songwriter. Terry Allen & the Panhandle Mystery Band contains his name, so it matches too. |
+| The Comedy Store | `comedy_shows.py` reads its week pages (`/calendar/by-week/<Monday>`); links go to each show's ticket page |
+| The Ice House | `comedy_shows.py` reads Tockify's iCal feed. **Tockify's robots.txt disallows `/api/`; the owner chose to use it anyway.** Bar and patio events are left out |
+| Hollywood Improv, The Upstairs, Dynasty Typewriter, The Elysian | `comedy_shows.py` reads each club's calendar page (The Elysian's calendar subdomain; its livestreams are left out) |
+| Laugh Factory, Lyric Hyperion | Eventbrite organizers, marked `section: "comedy"` |
+| Nico's, Peacock at Club Tee Gee | Eventbrite, through the music venues' organizers |
+| Comedy nights at music venues | From `data/live_music.json` (kind `comedy`), skipped when already listed |
+| Don't Tell Comedy | **Link only.** The owner approved reading its LA page, but its firewall answers the job with 403, and that isn't worked around. Listing its shows needs written permission from Don't Tell; if that comes, keep only Eastside shows |
 
-That makes 62 entries. Left out on purpose because they no longer perform: Waylon Jennings, Prince, and Grateful Dead.
+- One request per club per day; only name, date, time, room, lineup and link are kept.
+- **Comedy appears only in the comedy sections:** here, and under Before/After Dinner's Comedy filter. Never in "Who else is playing this week".
+- No tracked comedians and no general "other LA comedy" list.
 
-An artist with no upcoming shows simply shows nothing. Do not display "no shows found" rows for each one.
-- **Ticketmaster Discovery API (free, start here).** Search events by artist (attraction) within the Los Angeles market. It covers shows Ticketmaster sells, so small-room shows on other platforms will be missing. Quota and base URL are in section 4.
-- **JamBase Data API (broader, may cost money).** It combines Ticketmaster with dozens of other ticketing and venue sources, supports lookups by external IDs such as MusicBrainz, and has an `eventType=concert` filter. It offers a trial and paid plans. Check current pricing and ask the owner before subscribing.
-- **Not available:** the Bandsintown API is limited to artists and their representatives, and Songkick is reported to have stopped issuing keys for hobby projects.
+### Sports (`sports.py`, `config/teams.json`, hourly)
 
-**Source check, November 28, 2026 (before building Part C)**
+- Kansas Jayhawks men's basketball, Kansas City Chiefs, Los Angeles Dodgers, side by side.
+- Each shows its record and standing, **the next game only** (day, date, time in Los Angeles), and an expander with the full schedule and results.
+- Source: ESPN's public site API. No key; undocumented, with no published terms, which the owner accepted. If it breaks, look for an official league feed.
+- No live scores (hourly data would mislead); a game under way shows "In progress". A game with no set time shows the date and "Time TBD". In the offseason, label the record as last season's.
 
-- **Ticketmaster sign-up now needs a company email.** The developer registration form asks for first and last name, company name, company site URL, phone, email and a one-sentence use case, and says requests from personal email addresses (Gmail, Outlook, Yahoo) "will not be approved". No payment fields. Whether the owner can or wants to apply this way is open.
-- Ticketmaster's default quota is now **2 requests per second and 5,000 per day** (not 5 per second as written above). A daily run for 45 artists needs about 100 calls.
-- Ticketmaster General Terms of Use (last updated June 27, 2023): don't cache or store Event Content "other than for reasonable periods in order to provide the service" (a daily refresh fits); remove Event Content within 24 hours if its owner asks; and disclose in a privacy policy or **in the footer of each page** how the app collects, uses, stores and discloses visitor data, including third parties that may set cookies. If Ticketmaster is used, add a footer line saying the page collects no visitor data and loads nothing from third parties.
-- **JamBase Data pricing:** the Developer plan is $0 a month for non-commercial use, with 1,000 calls a month included, then **$0.05 per call**, events up to 6 months ahead, attribution required. Their FAQ: "Calls above that are billed at $0.05 each, so a runaway loop can cost money." That implies a payment method on file, so ask the owner before signing up. Daily runs for 45 artists would be about 1,350 calls a month, over the free quota; a run every three days (about 450) or a hard cap in code would stay inside it. Paid plans start at $500 a month. A 14-day free trial needs no credit card.
-- Part C is on hold until the owner picks a source.
+### Live music (`jambase.py`, `venue_pages.py`, `live_music.py`, `eventbrite_shows.py`)
 
-**No festivals**
+**Two lists, three rows each with the rest behind an expander:**
 
-The owner does not want festivals such as Coachella or Stagecoach in this list.
+- **Your favorites in town:** every upcoming show by a tracked artist, however far ahead, each shown once.
+- **Who else is playing this week:** other concerts at the owner's venues in the next seven days (`window_days` 7 in `config/music-venues.json`). Concerts only: no comedy, karaoke or trivia. (Bingo still shows; the owner didn't ask for it to go.)
 
-- With JamBase, request `eventType=concert`.
-- With Ticketmaster, drop events classified as festivals, and drop anything matching a blocklist kept in config. Start the blocklist with Coachella and Stagecoach.
-- Classification is not always reliable. Also flag multi-day events and events with very large lineups for the blocklist rather than showing them.
-- Default, not confirmed by the owner: small one-day local festivals are excluded too.
-- **One exception: Despacio.** The owner wants Despacio shown even when it appears at a festival. Apply the exception to Despacio only, never to other tracked artists on the same bill.
-- **Despacio is also exempt from the area rule.** The owner wants every Despacio date shown, wherever in the world it is and whether or not it is part of a festival. Build both exemptions as per-artist settings in the live-shows file (for example `any_location` and `allow_festivals`), set only on Despacio, so the general rules stay intact for everyone else.
-- Worldwide Despacio dates will be the hardest thing on this page to catch automatically. Its events are rare, often sold through platforms with no public feed, and may be listed by event title only. Search every available source without the location filter for this one entry, check whether Despacio has an official site or feed with dates, and rely on the hand-edited shows file as the backstop. Tell the owner plainly if no source covers it.
+**The owner's lists:**
 
-**Other notes**
+- `config/music-venues.json`: 31 venues. Not Eastside-only. Fields include `pop_in`, `jambase_id`, `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
+- `config/live-artists.json`: 62 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
+- `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates. A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file.
 
-- **Window: the next two weeks.** The owner wants this list to show only shows in the next 14 days, the same as comedy. **Changed November 29, 2026:** What's on (renamed "Who is playing this week" by the owner the same day) and comedy now look one week ahead (`window_days` 7 in `config/music-venues.json` and `config/comedy-venues.json`); your artists' shows still appear however far ahead. Keep the number of days in config, separately from the comedy setting.
-- **Exception for tracked artists (Part C).** The two-week window applies to Parts A and B only. Show a tracked artist's Greater LA show as soon as it is announced, however far ahead, in its own short list above or beside the two-week list. The owner chose this so he sees shows before they sell out.
-  - Sort that list by show date and mark shows newly added since the last run, so a fresh announcement stands out.
-  - A show inside the two-week window that is also by a tracked artist appears once, in the tracked-artist list.
-  - Show on-sale status or date if the source provides it. Do not guess it.
-- The same show can arrive from more than one source. De-duplicate on date, venue, and headliner.
-- Normalize every show to: headliner, support acts, venue, neighborhood, start time, price range if given, ticket link, source, and reason shown.
-- Do not use resale marketplaces, for the same reasons as section 4.
+**Rules for what counts:**
 
-### 6. New films and documentaries
+- **Area:** greater Los Angeles and Long Beach, kept in `config/la-county.json`. Left out on purpose: the Pomona Valley, Antelope Valley, Santa Clarita Valley and Avalon, plus Orange County, Ventura County and the Inland Empire.
+- **No festivals**, including small one-day local ones.
+- **Despacio is the one exception to both:** shown anywhere in the world and inside festivals ("Despacio at [festival]"), through `any_location` and `allow_festivals`. Shows abroad are given in local time.
+- **Matching:** an artist's name and `also` names as whole words in a show's title or lineup. **Tribute acts and tribute nights don't count.** A tracked artist counts wherever they appear on a bill.
+- Game Changer Wrestling and Lucha VaVOOM are tracked acts with `kind: "wrestling"`, greater LA only, labeled "Wrestling". GCW comes from its own Eventbrite organizer (titles naming GCW only).
 
-**Repertory film (built November 30, 2026, issue #15).** The owner asked for screenings at LA repertory cinemas, separate from new releases: **every screening in the next week**, with his directors' films, film prints and filmmaker Q&As marked, in **its own section** (not in Before/After Dinner). **Changed November 30, 2026:** renamed **Movies**, moved into New restaurants' old spot (left of Comedy), and the page no longer shows the ★ or director names; `repertory.py` still records `directors` in the data in case they come back. Three are shown, the rest behind "N more this week", like Comedy.
+**JamBase** (`jambase.py`, `config/jambase.json`, daily, before `live_music.py`):
 
-| Cinema | Source | robots.txt | Terms | Requests a day |
-|---|---|---|---|---|
-| New Beverly Cinema (Fairfax) | Its schedule page, plain HTML (`thenewbev.com/schedule/`); tickets on Veezi, linked from each program page | allows all | none found | 1 |
-| Vidiots (Eagle Rock) | Its ticketing system's public listings feed (`/wp-json/nj/v1/showtime/listings`), with a direct ticket link per showtime | allows all but `/purchase/` | nothing on automated access | 1 |
-| American Cinematheque (Aero, Egyptian, Los Feliz 3) | The feed its own calendar page loads (`/wp-json/wp/v2/algolia_get_events`, plus `/wp-json/wp/v2/event/taxonomies` for theater, format and event-type names) | allows all | **forbid using the site "to spider, crawl or scrape"**; the owner chose to read it anyway (November 30, 2026) | 2 |
-| Academy Museum (Miracle Mile) | Its calendar page (program data embedded by its Next.js site: titles, dates, "Screenings" type), then each screening's page for showtimes (schema.org `ScreeningEvent`) | allows all | **call "any robot, spider or other automated device or process" unauthorized**; the owner chose to read it anyway (November 30, 2026) | 1 + about 12 |
+- **It must never cost money.** The job fails closed: it asks `GET /v3/quota` first and makes no other call if that fails or can't be read; it stops for the billing period at **600 calls** and at 80 a run; it counts every request before sending; one retry at most; a 429 ends the run. The page shows the count under the section ("N of 600 calls used").
+- **Plan: the 14-day trial, which ends December 13, 2026** (no card; stops by itself at 1,000 calls). The free Developer plan needs a card on file and bills calls over 1,000 a month, so it was not taken. After the 13th the job makes no calls and the page says the JamBase update failed; hand-entered shows, venue calendars and Eventbrite keep working.
+- What it fetches: tracked artists' California concerts six months ahead (filtered to the area), `any_location` artists worldwide, `match_title` entries by title, and the owner's venues for the next week. Once a week it sweeps the venues from two weeks out to six months for shows billed under another name. About 7 calls on a normal day.
+- IDs are resolved once and cached in `data/jambase_ids.json` (artists through MusicBrainz, `fetchers/musicbrainz.py`; venues by exact or close name within the area). Unresolved names are reported, not guessed.
+- **Display terms:** "Concert data by JamBase" linked to jambase.com under the section, and each JamBase show linked to its primary ticket link exactly as the API gives it (its JamBase page when there is none), all with `rel="nofollow"`.
 
-- **Marks:** film prints (35mm, 70mm, 16mm, nitrate) from the Cinematheque's format field or the title ("on 35mm", "in 35mm"); guests from the Cinematheque's event type and card note ("Q&A with filmmaker Paweł Pawlikowski", shown on the row; pre-recorded introductions don't count) or the title ("in person", Academy Museum's "with Jessica Lange", where film titles are italic and names aren't); sold out from New Beverly's listing.
-- **Directors:** `config/film-directors.json` holds the five directors from section 6 with their films, written from general knowledge (it may miss titles; the owner can add them). A screening counts when its title names one of those films or the director. Titles other films share (The Game, Seven, Zodiac, The Killer, Woyzeck…) carry a `year` and `needs_year`, and count only when the cinema gives the year (Vidiots) or decade (Cinematheque). The Further Mis-Adventures of Cliff Booth (Fincher directing Tarantino's script) is listed under both. Section 6 will use the same file once TMDB is set up.
-- Members-only Cinematheque screenings and its Directors Village, Culver and virtual events are left out. The Cinematheque's all-capital titles are put in title case. Each cinema is read on its own and keeps its last good screenings if its schedule fails; the health check watches each one's count.
-- First run (November 30, 2026): New Beverly 12, Cinematheque 32, Vidiots 18, Academy Museum 13 screenings in the week.
+**Venue calendars** (`venue_pages.py`, daily, used instead of JamBase for these venues): Permanent Records Roadhouse's calendar page and The High Low's public events feed. Add a venue to `READERS` only after the owner approves it.
 
-The owner wants to track new films and documentaries by following directors and production studios. Letterboxd was considered first and ruled out as a data source: its API is available by request only, and Letterboxd itself points developers who need general film data to TMDB.
+**Eventbrite** (`eventbrite_shows.py`, at each deploy, never committed): Nico's and Club Tee Gee (comedy and music; anything else, such as a wine tasting, is left out), the two comedy clubs above, and GCW. Its terms require each listing's title and a direct link, bar using Eventbrite's name or logo, and bar storing past events.
 
-**Source: TMDB (The Movie Database) API**
+**Links go straight to the ticket seller** wherever the source provides one. Still one click away: Hollywood Improv and Dynasty Typewriter.
 
-- Free for non-commercial use with attribution. A personal dashboard with no ads or revenue qualifies. The owner needs a free TMDB account to get a key. Confirm that no payment details are required before asking him to sign up.
-- Store the key as a GitHub Actions secret and call TMDB only from the fetch job.
-- Rate limits are generous (on the order of 40 requests per second per IP). A daily run for a few dozen names is far below that. Back off on HTTP 429 anyway.
-- **Attribution is required on the page:** an approved TMDB logo in a credits area and the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." Read the current API terms before publishing.
+### What kind of night a show is
 
-**Lists: two hand-edited files in the repo**
+- **Decided in one place:** `classify_show` in `fetchers/common.py`, covered by `tests/test_show_kinds.py`. Every show in the data carries a `kind`: music (the default), comedy, karaoke, trivia, bingo, wrestling or event. The page only reads `kind`; it never looks at titles.
+- **Order:** a hand correction in `config/show-kinds.json` (title words, optional venue); then a specific kind from the source (a club, Eventbrite's category, DICE, a tracked act's own kind); then the words karaoke, trivia or bingo in the title; then "comedy" in the title when the source says nothing; otherwise music.
+- **Where each kind shows** is three small sets in `assets/app.js`: `NOT_CONCERTS` (left out of Live music), `MISC_KINDS` (Before/After Dinner's Misc.), `KIND_LABELS` (the label on a row, left off when the title already says it).
+- **Cross-check:** a venue-calendar row that is music only by default, at a venue JamBase covers, that JamBase doesn't list that night under any shared name, is marked `unconfirmed` and sits under Misc. The job output lists these. A `music` entry in `config/show-kinds.json` confirms a real concert.
+- **DICE event types:** for a venue-calendar row with no kind whose ticket link goes to DICE, `venue_pages.py` reads that event's DICE page once and keeps only the kind (at most 8 reads a day). **DICE's terms forbid crawling and its robots.txt blocks AI crawlers by name; the owner chose to read it anyway.** Claude doesn't open DICE pages itself. If DICE answers 403, don't work around it.
 
-- `config/film-directors.json` (example name): directors the owner follows.
-- `config/film-studios.json` (example name): production studios the owner follows.
-- Both follow the rules for the artist files in section 1: names only, easy to edit in GitHub's web editor, validated at the start of each run, and no guessing when a name is ambiguous.
-- Resolve each name to a TMDB person ID or company ID in the fetch job and cache the result in a generated file.
-- The studio list starts empty until the owner supplies names. The section must work with either list empty.
+### Eater LA feed (`restaurants.py`, `config/restaurants.json`, daily; not shown as a section)
 
-**Starting director list (5, from the owner)**
+- The feed holds only about four days of stories, so the job runs daily and keeps a running list for 60 days: headline, date, kind and link only, never article text.
+- Its only use on the page is "not on your list yet" under Restaurants. `renderRestaurants` stays in `app.js` in case the section returns.
+- Eastside matching uses only the headline and the story's address, as whole words; bare "Downtown" doesn't count.
 
-| Director | Note for matching |
-|---|---|
-| Werner Herzog | Prolific in both documentaries and narrative features. |
-| Errol Morris | Mostly documentaries, including series. Series are left out unless the owner asks. |
-| Diego Osorno | The Mexican journalist and documentary director, usually credited as Diego Enrique Osorno. Confirm the match. His films may have only a Mexican release listed, so show that date and label the country when no US date exists. |
-| Quentin Tarantino | |
-| David Fincher | Also directs series, which are left out unless the owner asks. |
+## The Eastside (`config/eastside.json`)
 
-**How to fetch**
+Nine neighborhoods, used by Restaurants and the Eater LA matching: Silver Lake, Echo Park, Highland Park, Eagle Rock, Glassell Park, Cypress Park, Atwater Village, Historic Filipinotown, and Downtown LA.
 
-- **Directors:** get each person's movie credits and keep the entries where their crew job is Director. Ask the owner before widening this to producer or writer credits.
-- **Studios:** use the discover endpoint filtered by company ID and release date.
-- **Release dates:** use TMDB's per-country release dates for the United States, which distinguish premiere, limited theatrical, theatrical, digital, physical, and TV releases. Show the type next to the date. A festival premiere is not a general release.
-- **Documentaries:** TMDB marks them with the Documentary genre (ID `99`). Label them on the page so the owner can tell them from narrative features.
-- A film that matches both a tracked director and a tracked studio appears once, showing both reasons.
+- Downtown includes the Arts District, Little Tokyo, Chinatown, Victor Heights, the Historic Core, the Fashion District, South Park, Bunker Hill and the Financial District.
+- Matching uses names and common variants ("DTLA", "Silverlake", "HiFi").
+- Frogtown (Elysian Valley) is **not** in it.
 
-**What to show (defaults, not confirmed by the owner)**
+## Muse
 
-- Upcoming films with an announced US release date, plus films released in the last 60 days. Keep the number of days in config.
-- Films announced with no date yet, in a separate short "announced" list, since directors' next projects are often known long before a date is set.
-- Feature films and feature documentaries. Leave out shorts, music videos, and TV episodes unless the owner asks.
-- For each film: title, director, studio, release date and type, a documentary label where it applies, and a link out.
-- No poster images by default, to keep the page fast. If posters are added later, use TMDB's image service with the required credit.
+Muse is another agent the owner runs outside this project. It watches Instagram and adds what the automatic sources can't see, **by pull request**: weekly nights and one-off shows to `config/music-shows.json`, galleries and openings to `config/galleries.json`. The dashboard itself never reads Instagram.
 
-**Limits to tell the owner about**
-
-- TMDB's company data covers production companies. It does not reliably record distributors. A studio that only distributes a film, without producing it, may not be credited, so those films can be missed. This matters for companies known mainly as distributors. Offer the hand-edited backstop below for those.
-- TMDB is community-edited. Release dates for small films and documentaries are often missing, late, or wrong, and limited releases may list only a festival date.
-- Unannounced and early-stage projects are often absent or incomplete.
-
-**Other notes**
-
-- Support a hand-edited file (for example `data/manual-films.json`) for films the owner hears about before TMDB has them.
-- Link each film to its Letterboxd page as a convenience. Letterboxd has supported links built from a TMDB ID (`https://letterboxd.com/tmdb/<id>`). Confirm that still works. This is a plain link and uses no Letterboxd data.
-- If the owner has a Letterboxd account, his own diary has had a public RSS feed. Showing his recent watches is a possible later addition. Do not build it without asking.
+- Its instructions are [MUSE.md](MUSE.md), which it's told to read from `main` at the start of every run. Keep that file current when sources change. Its schedule is set on its own side, not here.
+- `config/instagram-watchlist.json` marks each of 64 accounts `watch`, `skip` or `hold`, with `covered_by`.
+- Muse must **add to the lists, not replace them**, and must not edit `CLAUDE.md`, `HISTORY.md`, `README.md`, `MUSE.md` or code.
+- Review its pull requests for personal details and for removed entries before the owner merges.
 
 ## Sources ruled out
 
-- **Rate Your Music.** No public API (still unreleased as of August 2026) and the site blocks automated visitors. Do not scrape it.
-- **Instagram and other social pages.** Automated collection breaks Instagram's terms and can get the account restricted. The data is also unstructured (captions and images). Do not build a scraper for it.
-- **Artist websites.** Every site is laid out differently, so they are too fragile to fetch automatically. Use them only as a manual reference for the overrides file.
-- **Yelp API.** Paid only after a 30-day trial, with plans starting around $229 per month. Too expensive for a personal dashboard.
-- **Resy and OpenTable.** No public API. Link out only.
-- **Google Places API.** Needs a Google Cloud account with a payment card on file, which the owner declined.
-- **Ticket resale marketplaces.** Incomplete and priced at resale. See section 4.
-- **Surfline.** No official public API. Link out only.
-- **Bandsintown API.** Access is limited to artists and their representatives.
-- **Songkick API.** Reported to no longer issue keys for hobby projects.
-- **Cagematch.** No public API. Link out only.
-- **Letterboxd API.** Available by request only, and not intended for general film data. Do not scrape the site. Link out only.
+| Source | Why |
+|---|---|
+| Merriam-Webster | Terms forbid republishing and automated gathering |
+| Instagram and other social pages | Terms; unstructured. Muse covers this outside the project |
+| Resident Advisor | No public API; only its internal endpoint, which is scraping |
+| Ticket resale marketplaces | Incomplete and priced at resale |
+| Google Places | Needs a card on file |
+| Yelp API | Paid after a trial |
+| Resy, OpenTable | No public API; link out |
+| Bandsintown, Songkick | Keys not available to hobby projects |
+| Ticketmaster Discovery API | Sign-up needs a company email; JamBase carries its listings |
+| Rate Your Music, Cagematch, Letterboxd, Surfline | No public API; link out at most |
+| TradingView widgets, FRED's S&P 500 | View-time third-party loading; republishing limits |
+| Artist websites | Every one is different; a manual reference only |
 
-## Sports section
+## Removed, with the commit that still has the code
 
-The owner had a sports section before this plan was written and chose to keep it (November 28, 2026). It sits below the top tiles and above the six sections.
+- Sailing (San Pedro) and surfing (County Line) tiles: `6e26978`.
+- S&P 500 tile: `99c03ee`.
+- Album releases section: `a6cb8bb`. `fetchers/musicbrainz.py` stays because JamBase uses it.
+- Comedy's first version (links only, Eventbrite show list, tracked comedians): `9c9e141`.
+- New restaurants as its own section: taken off the page; the fetcher still runs (see above).
 
-- Teams: Kansas Jayhawks men's basketball, Kansas City Chiefs, Los Angeles Dodgers. Kept in `config/teams.json`.
-- Each team shows its overall record (and standing), the next game only (the owner changed this from three to two, then to one, on November 28, 2026, to save space) with day, date, and time in Los Angeles time, and an expander with the full schedule including results.
-- Teams are laid out side by side, wrapping to one column on narrow screens. The owner asked for this layout.
-- **Source:** ESPN's public site API (`site.api.espn.com/apis/site/v2/sports/<sport>/<league>/teams/<id>/schedule`, plus `?seasontype=3` for the postseason). No key. It is undocumented and has no published terms, which the owner accepted. If it breaks, look for an official league feed rather than scraping.
-- **Fetched hourly** in the hourly workflow. The page no longer calls ESPN. Live scores are not shown, because hourly data would make them misleading; a game in progress shows "In progress".
-- ESPN gives games without a set time a placeholder of midnight Eastern with `timeValid: false`. Show the date in Eastern and "Time TBD".
-- In the offseason the default schedule returns next season's games, and the record is last season's final record. Label it that way.
+## Open questions and backlog
 
-## Possible later addition: announcement watcher
-
-The owner is considering Meta's Muse agent to watch a handful of artists' Instagram accounts for album announcements. This is untested. If it is used, it runs outside this codebase and only feeds the manual overrides file. Do not add code that depends on it.
-
-## Open questions for the owner
-
-The owner answered the main questions on November 28, 2026. These are open. New questions that come up during the build go here.
-
-- **Films:** which production studios go in the starting list?
-
-## Defaults set without asking the owner
-
-These were chosen to keep things moving. Each is easy to change, so build them as config settings and mention them to the owner when the relevant section is first shown.
-
-- **Album releases:** no singles, no plain reissues, and a look-back of 30 days (set by the owner).
-- **Festivals:** small one-day local festivals are excluded along with the big ones.
-- **Justine's Wine Bar:** starts as a link card with hand-entered nights, because no music schedule was found.
-- **Comedy:** no general "other LA comedy" list.
-- **Stack:** plain HTML, CSS, and JavaScript for the page, with Python fetch scripts. Confirmed by the owner on November 28, 2026.
-- **Films:** upcoming releases plus the last 60 days, US release dates, director credits only, no posters.
-- **Top tiles:** order is weather, word of the day.
-- **Album releases:** mixtapes are included and labeled.
-- **Word of the day:** vulgar Mexican Spanish words are included but marked, with a switch to turn them off.
+- **JamBase after December 13, 2026:** the owner adds a card himself (the code still stops at 600 calls), or lets it lapse.
+- **Don't Tell Comedy:** listing its shows needs its written permission.
+- **Films (issue #11):** new releases by tracked directors and studios through TMDB. Not built; needs a free TMDB key and the studio list. TMDB requires its logo and a credit notice. The plan is in HISTORY.md, section 6.
+- **Healing Force of the Universe** plans to move from Pasadena to Atwater Village; update its address then, and clear its entry in `data/jambase_ids.json` if JamBase lists the new room separately.
+- **Word of the day:** the Spanish list is still unchecked.
+- **Planned once, never built** (plans in HISTORY.md): wrestling news headlines (section 4), the City of LA "newly registered" restaurants list (section 3), tracked comedians (section 4).
+- **Open issues:** #18 calendar and Partiful (needs private hosting), #17 museum music, #14 Lectures on Tap, #13 Philosophical Society, #12 Adventure club, #11 films, #10 hike of the week, #3 videos, #1 live scores.
+- **Code:** `assets/app.js` is one file of about 1,070 lines; split it if it passes roughly 1,500 or the site gets a second page. Only the show-kind rule has tests.
 
 ## Working agreements
 
-- Ask before adding a new data source. State whether it has an API or feed, its rate limits, its cost, and its terms on automated access.
-- Build one piece end to end (fetch, store, display) before starting the next. Suggested order: the three conditions tiles, starting with Los Angeles weather (free APIs, no keys, quick to verify), the word of the day tile, the S&P 500 widget, album release dates, live music by tracked artist (same lookup code, separate artist file), new restaurants, date night (depends on new restaurants), then one venue audit covering both the comedy clubs and the live music venues, the wrestling list inside section 4 (it reuses the Ticketmaster and news-feed code built earlier), and the films section once the owner has a TMDB key and has supplied names.
-- Design for both a desktop browser (it is the owner's homepage) and a phone screen.
+- Ask before adding a data source or reading a new site (rule 3).
+- Build one piece end to end (fetch, store, display) before starting the next, and verify it in the preview and on the live site before calling it done.
+- Tell the owner plainly when something is AI-drafted, unverified, or only partly covered by its sources.
+- Commit messages say what changed, with no personal details. Edit hand-kept JSON textually so its formatting survives.
+- After a change that alters what a section shows or how it runs, update this file in place, add the dated entry to HISTORY.md, and update README.md and MUSE.md when they're affected.

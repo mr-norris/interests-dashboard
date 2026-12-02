@@ -1,6 +1,6 @@
 """Date night (section 2): three Eastside restaurant picks each week from the owner's candidate list.
 
-No outside service is called. Rules (CLAUDE.md, section 2, as changed by the owner on November 28, 2026):
+No outside service is called. Rules (CLAUDE.md, Restaurants):
   - Candidates come from config/date-night-candidates.json: Eastside only (neighborhoods from
     config/eastside.json), price $$ and up, tagged new or proven. 'paused' entries are skipped.
   - Three picks per week (Monday to Sunday, Los Angeles time), stored with their week so the page shows

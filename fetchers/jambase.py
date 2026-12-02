@@ -283,7 +283,7 @@ def strip_venue(title: str, venue: str | None) -> str:
     return title
 
 
-# Resale marketplaces aren't used (CLAUDE.md, section 4): their offers are skipped.
+# Resale marketplaces aren't used (CLAUDE.md, rule 7): their offers are skipped.
 RESALE = ("stubhub", "vivid", "seatgeek", "tickpick", "ticketnetwork", "viagogo", "gametime", "ticketsnow",
           "ticketcity", "razorgator", "tickets.com", "ticketsmarter", "vividseats", "rukkus")
 

@@ -2,7 +2,7 @@
 
 The owner asked for comedy shows in one list (November 29, 2026). No club has a feed or open API, so this
 reads each club's own public calendar page once a day. The owner approved it club by club after a check of
-each site's robots.txt and terms (CLAUDE.md, section 4):
+each site's robots.txt and terms (CLAUDE.md, Comedy; the checks themselves are in HISTORY.md, section 4):
   - Hollywood Improv   improv.com/hollywood/calendar/        robots allows all; terms say nothing on automated access
   - The Upstairs       theupstairsla.com (homepage list)     robots blocks only /wp-admin/; no terms found
   - Dynasty Typewriter calendar.dynastytypewriter.com        robots allows all; no terms found
