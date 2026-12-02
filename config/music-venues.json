@@ -238,6 +238,22 @@
       "calendar_url": "https://www.bigfootlodge.com/",
       "ticketing": "Cabin-themed bar with karaoke, trivia, DJs and live music; added by the owner on 2026-11-29. Shows come from JamBase if it lists the venue. Checked 2026-11-30: its site lists no events. Nights come from Muse (Instagram).",
       "pop_in": true
+    },
+    {
+      "name": "2220 Arts + Archives",
+      "neighborhood": "Westlake",
+      "address": "2220 Beverly Blvd",
+      "calendar_url": "https://www.2220arts.org/",
+      "jambase_search": "2220 Arts",
+      "ticketing": "Arts nonprofit space with a lounge, theater and archives: adventurous concerts, film screenings and talks, 21+ when the bar is open. Tickets on DICE (dice.fm/venue/2220-arts--archives-bdyv); some free community events go only to its email list. Added by the owner on 2026-12-01; shows come from JamBase, searched as '2220 Arts' because JamBase may spell the '+' as 'and'."
+    },
+    {
+      "name": "Healing Force of the Universe",
+      "neighborhood": "Pasadena",
+      "address": "1200 E Walnut St, Pasadena",
+      "calendar_url": "https://healingforcerecords.com/",
+      "jambase_search": "Healing Force",
+      "ticketing": "Record store with intimate concerts (jazz, experimental, songwriters), tickets on DICE (dice.fm/venue/healing-force-of-the-universe-8l92). Added by the owner on 2026-12-01; shows come from JamBase. Checked 2026-12-01: it plans to leave Pasadena after this season for G-Son Studios on Glendale Blvd in Atwater Village, if its fundraising comes through. When it moves, update the address and neighborhood, and delete its entry in data/jambase_ids.json if JamBase lists the new room as a new venue."
     }
   ]
 }
