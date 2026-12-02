@@ -172,7 +172,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 **The owner's lists:**
 
 - `config/music-venues.json`: 37 venues (31 rooms and bars, 6 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id`, `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
-- `config/live-artists.json`: 62 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
+- `config/live-artists.json`: 65 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
 - `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates. A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file.
 
 **Rules for what counts:**
