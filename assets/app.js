@@ -326,6 +326,12 @@ function allShows(d, ebFile) {
   return (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
+// Comedy belongs only in the comedy sections (owner, December 1, 2026): Comedy, and Before/After Dinner's Comedy
+// filter. A show counts as comedy when its kind says so, or when it has no kind and its title says "comedy".
+function isComedy(s) {
+  return s.kind === "comedy" || (!s.kind && /\bcomedy\b/i.test(s.title || ""));
+}
+
 function renderMusic(file, ebFile) {
   const root = document.getElementById("music-body");
   const meta = document.getElementById("music-meta");
@@ -344,9 +350,9 @@ function renderMusic(file, ebFile) {
   const yours = future.filter(starred);
   // Karaoke and trivia nights are pop-in activities, not concerts (owner, December 1, 2026): they stay in
   // Before/After Dinner (under Misc.) but not here. Matched by the show's kind or its title, since some
-  // sources don't label them.
+  // sources don't label them. Comedy goes to the Comedy section instead (same day).
   const popInActivity = (s) => s.kind === "karaoke" || s.kind === "trivia" || /\b(karaoke|trivia)\b/i.test(s.title || "");
-  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !popInActivity(s));
+  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !popInActivity(s) && !isComedy(s));
 
   const parts = [];
   const cols = el("div", "split music-split");
@@ -623,16 +629,22 @@ if (window.ResizeObserver) {
 
 // One list of comedy for the next week (owner, November 29, 2026; first two weeks, then one): shows read from the clubs' own
 // calendars (data/comedy_shows.json: The Comedy Store, The Ice House, Improv, The Upstairs, Dynasty Typewriter, The Elysian) and comedy
-// from Eventbrite (Laugh Factory, Lyric Hyperion, Nico's, Peacock at Club Tee Gee). A club with no readable
-// calendar would stay as a link under the list.
-function renderComedy(venuesFile, showsFile, ebFile) {
+// from Eventbrite (Laugh Factory, Lyric Hyperion, Nico's, Peacock at Club Tee Gee), plus comedy nights at music
+// venues from data/live_music.json (since December 1, 2026). A club with no readable calendar would stay as a
+// link under the list.
+function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
   const root = document.getElementById("comedy-body");
   const venues = (venuesFile && venuesFile.data && venuesFile.data.venues) || [];
   const read = (showsFile && showsFile.data) || {};
   const now = Date.now() - 2 * 36e5;
   const end = Date.now() + (read.window_days || 14) * 864e5;
   const fromEb = ((ebFile && ebFile.data && ebFile.data.shows) || []).filter((s) => s.kind === "comedy");
-  const all = (read.shows || []).concat(fromEb)
+  // Comedy nights the music jobs found at music venues (the Roadhouse's calendar, hand-entered shows, JamBase), which
+  // Live music no longer lists (owner, December 1, 2026). Skipped when the same show is already here.
+  const key = (s) => `${s.start.slice(0, 10)}|${s.venue}|${s.title.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
+  const have = new Set((read.shows || []).concat(fromEb).map(key));
+  const fromMusic = ((musicFile && musicFile.data && musicFile.data.shows) || []).filter((s) => isComedy(s) && !have.has(key(s)));
+  const all = (read.shows || []).concat(fromEb, fromMusic)
     .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
     .sort((x, y) => new Date(x.start) - new Date(y.start))
     // The section is all comedy, so no "Comedy" label; the room goes after the club's name.
@@ -1035,8 +1047,9 @@ loadData("weather").then(renderWeather).catch((e) => {
 });
 loadData("word_of_day").then(renderWord).catch((e) => showLoadError(document.querySelector("#word-tile .tile-body"), e));
 
-Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loadData("eventbrite_shows").catch(() => null)])
-  .then(([venues, shows, eb]) => renderComedy(venues, shows, eb))
+Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loadData("eventbrite_shows").catch(() => null),
+             loadData("live_music").catch(() => null)])
+  .then(([venues, shows, eb, music]) => renderComedy(venues, shows, eb, music))
   .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("repertory").then(renderRepertory).catch((e) => showLoadError(document.getElementById("repertory-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
