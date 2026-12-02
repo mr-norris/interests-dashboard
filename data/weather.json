@@ -1,77 +1,77 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-01T20:58:23+00:00",
- "last_attempt_at": "2026-12-01T20:58:23+00:00",
+ "fetched_at": "2026-12-02T02:18:33+00:00",
+ "last_attempt_at": "2026-12-02T02:18:33+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-01T12:45:00-08:00",
-   "temperature_f": 61.0,
-   "weather_code": 51,
-   "is_day": true,
-   "wind_mph": 11.2,
-   "wind_dir": "SE"
+   "time": "2026-12-01T18:15:00-08:00",
+   "temperature_f": 57.1,
+   "weather_code": 65,
+   "is_day": false,
+   "wind_mph": 7.9,
+   "wind_dir": "N"
   },
   "daily": [
    {
     "date": "2026-12-01",
     "weather_code": 65,
     "high_f": 63.9,
-    "low_f": 55.0,
+    "low_f": 54.8,
     "precip_prob": 100
    },
    {
     "date": "2026-12-02",
-    "weather_code": 51,
-    "high_f": 64.7,
-    "low_f": 52.8,
-    "precip_prob": 63
+    "weather_code": 53,
+    "high_f": 65.2,
+    "low_f": 52.5,
+    "precip_prob": 47
    },
    {
     "date": "2026-12-03",
-    "weather_code": 53,
-    "high_f": 64.7,
-    "low_f": 55.6,
-    "precip_prob": 52
+    "weather_code": 63,
+    "high_f": 64.0,
+    "low_f": 54.7,
+    "precip_prob": 61
    },
    {
     "date": "2026-12-04",
-    "weather_code": 3,
-    "high_f": 64.0,
-    "low_f": 54.4,
-    "precip_prob": 46
+    "weather_code": 2,
+    "high_f": 65.4,
+    "low_f": 54.8,
+    "precip_prob": 32
    },
    {
     "date": "2026-12-05",
     "weather_code": 3,
-    "high_f": 63.6,
-    "low_f": 52.8,
-    "precip_prob": 5
+    "high_f": 64.9,
+    "low_f": 53.6,
+    "precip_prob": 1
    },
    {
     "date": "2026-12-06",
-    "weather_code": 81,
-    "high_f": 64.3,
-    "low_f": 55.3,
-    "precip_prob": 15
+    "weather_code": 51,
+    "high_f": 65.0,
+    "low_f": 56.0,
+    "precip_prob": 13
    },
    {
     "date": "2026-12-07",
-    "weather_code": 81,
-    "high_f": 63.9,
-    "low_f": 54.1,
-    "precip_prob": 9
+    "weather_code": 63,
+    "high_f": 63.5,
+    "low_f": 53.7,
+    "precip_prob": 13
    }
   ],
   "alerts": [
    {
-    "event": "Special Weather Statement",
-    "headline": "Special Weather Statement issued December 1 at 12:42PM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Moderate",
-    "onset": "2026-12-01T12:42:00-08:00",
-    "ends": "2026-12-01T13:15:00-08:00"
+    "event": "Flash Flood Warning",
+    "headline": "Flash Flood Warning issued December 1 at 1:57PM PST until December 1 at 8:00PM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Severe",
+    "onset": "2026-12-01T13:57:00-08:00",
+    "ends": "2026-12-01T20:00:00-08:00"
    },
    {
     "event": "Flood Watch",
@@ -79,20 +79,6 @@
     "severity": "Severe",
     "onset": "2026-12-01T12:05:00-08:00",
     "ends": "2026-12-01T22:00:00-08:00"
-   },
-   {
-    "event": "Flash Flood Warning",
-    "headline": "Flash Flood Warning issued December 1 at 12:00PM PST until December 1 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Severe",
-    "onset": "2026-12-01T12:00:00-08:00",
-    "ends": "2026-12-01T14:00:00-08:00"
-   },
-   {
-    "event": "Wind Advisory",
-    "headline": "Wind Advisory issued December 1 at 7:05AM PST until December 1 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Moderate",
-    "onset": "2026-12-01T07:05:00-08:00",
-    "ends": "2026-12-01T14:00:00-08:00"
    }
   ],
   "alerts_error": null,

@@ -1,7 +1,7 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-01T20:58:24+00:00",
- "last_attempt_at": "2026-12-01T20:58:24+00:00",
+ "fetched_at": "2026-12-02T02:18:33+00:00",
+ "last_attempt_at": "2026-12-02T02:18:33+00:00",
  "error": null,
  "data": {
   "teams": [
@@ -160,14 +160,14 @@
      {
       "date": "2026-12-02T01:00Z",
       "time_valid": true,
-      "state": "pre",
-      "status": "12/1 - 8:00 PM EST",
+      "state": "in",
+      "status": "20:00 - 2nd",
       "canceled": false,
       "prefix": "vs",
       "opponent": "Northern Iowa",
       "rank": null,
       "tv": "ESPN+",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909790/northern-iowa-kansas",
+      "link": "https://www.espn.com/mens-college-basketball/game?gameId=401909790",
       "postseason": false
      },
      {
