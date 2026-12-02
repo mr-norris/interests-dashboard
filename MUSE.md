@@ -2,7 +2,7 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities, "add, don't replace", and museum music nights, job 5).
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities, "add, don't replace", museum music nights (job 5), and comedy at Largo and Sid The Cat Auditorium (job 6)).
 
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
@@ -53,8 +53,13 @@ The page shows only what happens in the evening over the next seven nights, so w
    ```json
    { "title": "Jazz at LACMA", "venue": "LACMA", "weekly": "Friday", "time": "18:00", "starts": "2027-05-07", "ends": "2027-10-29", "cover": "Free", "link": "https://www.lacma.org/programs/music", "note": "Season dates checked on LACMA's site, 2027-04-20." }
    ```
+6. **Comedy at Largo at the Coronet and Sid The Cat Auditorium.** No automatic source lists comedy at these two rooms: JamBase carries concerts only, and neither room's site is read by a job. Add their comedy nights for the next two weeks to `config/music-shows.json` with `"kind": "comedy"`, which puts them in the Comedy section, and the venue spelled exactly `Largo at the Coronet` or `Sid The Cat Auditorium`. Largo has a show most nights, so keep to two weeks ahead and add the next batch on a later run. Put the billed names in `performers`, and link to the show's own ticket page (See Tickets for Largo, DICE for Sid The Cat). Check each night on the venue's site or the ticket page; if a site refuses the request, don't work around it, and skip that night. Leave concerts at these rooms alone unless `data/jambase.json` shows JamBase isn't listing the room at all.
 
-Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA, and, if JamBase lists them, Largo at the Coronet and Sid The Cat Auditorium); Permanent Records Roadhouse's calendar (read from its own page; only its karaoke and other nights missing from that page are Muse's); Nico's and Peacock (Eventbrite); Game Changer Wrestling (Eventbrite); and comedy, which comes from the clubs' own calendars and Eventbrite. Restaurant and event accounts are on hold until the owner decides what they're for.
+   ```json
+   { "title": "Example Comedian and Friends", "venue": "Largo at the Coronet", "date": "2026-12-12", "time": "20:00", "doors": "19:00", "kind": "comedy", "cover": "$40", "performers": ["Example Comedian"], "link": "https://example.com/tickets", "note": "Checked on the ticket page 2026-12-02." }
+   ```
+
+Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA, and, if JamBase lists them, Largo at the Coronet and Sid The Cat Auditorium); Permanent Records Roadhouse's calendar (read from its own page; only its karaoke and other nights missing from that page are Muse's); Nico's and Peacock (Eventbrite); Game Changer Wrestling (Eventbrite); and comedy at the clubs, which comes from their own calendars and Eventbrite (comedy at Largo and Sid The Cat Auditorium is job 6). Restaurant and event accounts are on hold until the owner decides what they're for.
 
 ## How to add a show
 

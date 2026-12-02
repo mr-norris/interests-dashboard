@@ -149,7 +149,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 | Laugh Factory, Lyric Hyperion | Eventbrite organizers, marked `section: "comedy"` |
 | Nico's, Peacock at Club Tee Gee | Eventbrite, through the music venues' organizers |
 | Comedy nights at music venues | From `data/live_music.json` (kind `comedy`), skipped when already listed |
-| Largo at the Coronet, Sid The Cat Auditorium | **Links only**, on the "Calendars:" line. Largo's site answers the job with 403, which isn't worked around; Sid The Cat's site has no feed and its robots.txt disallows AI crawlers by name, so reading it needs the owner's OK. Their concerts come through Live music when JamBase lists them |
+| Largo at the Coronet, Sid The Cat Auditorium | **Links only**, on the "Calendars:" line. Largo's site answers the job with 403, which isn't worked around; Sid The Cat's site has no feed and its robots.txt disallows AI crawlers by name, so reading it needs the owner's OK. Their concerts come through Live music when JamBase lists them; their comedy nights are entered by Muse in `config/music-shows.json` with `kind: "comedy"` (two weeks ahead) and show in this list |
 | Don't Tell Comedy | **Link only.** The owner approved reading its LA page, but its firewall answers the job with 403, and that isn't worked around. Listing its shows needs written permission from Don't Tell; if that comes, keep only Eastside shows |
 
 - One request per club per day; only name, date, time, room, lineup and link are kept.
@@ -174,7 +174,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 
 - `config/music-venues.json`: 39 venues (33 rooms and bars, 6 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id`, `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
 - `config/live-artists.json`: 65 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
-- `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates. A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file.
+- `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates and `kind` (`comedy` for a comedy night). A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file.
 
 **Rules for what counts:**
 
@@ -222,7 +222,7 @@ Nine neighborhoods, used by Restaurants and the Eater LA matching: Silver Lake, 
 
 ## Muse
 
-Muse is another agent the owner runs outside this project. It watches Instagram and adds what the automatic sources can't see, **by pull request**: weekly nights and one-off shows to `config/music-shows.json`, galleries and openings to `config/galleries.json`. The dashboard itself never reads Instagram.
+Muse is another agent the owner runs outside this project. It watches Instagram and adds what the automatic sources can't see, **by pull request**: weekly nights, one-off shows and comedy nights at Largo and Sid The Cat Auditorium to `config/music-shows.json`, galleries and openings to `config/galleries.json`. The dashboard itself never reads Instagram.
 
 - Its instructions are [MUSE.md](MUSE.md), which it's told to read from `main` at the start of every run. Keep that file current when sources change. Its schedule is set on its own side, not here.
 - `config/instagram-watchlist.json` marks each of 64 accounts `watch`, `skip` or `hold`, with `covered_by`.
