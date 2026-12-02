@@ -24,7 +24,7 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, load_config, run, show_kind_override, show_kind_rules
+from common import DATA_DIR, classify_show, load_config, run, show_kind_override, show_kind_rules
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -138,14 +138,6 @@ def jambase_usage(f: dict) -> dict | None:
             "period_end": q.get("period_end"), "plan": q.get("plan")}
 
 
-def apply_kind(kind: str | None, rules: list[dict], title: str, venue: str) -> str | None:
-    """A hand correction in config/show-kinds.json wins over the source's kind; 'music' means no label."""
-    fixed = show_kind_override(rules, title, venue)
-    if fixed:
-        return None if fixed == "music" else fixed
-    return kind
-
-
 def jambase_concerts(jb_events: list[dict], jb_file: dict, today: date, soon: date) -> tuple[dict, set[str]]:
     """For the concert cross-check (December 1, 2026): JamBase's concert names at each venue it covers, by night,
     and the venues it covers. JamBase's venue search asks for concerts only, so a show on a venue's own calendar
@@ -208,7 +200,7 @@ def fetch() -> dict:
                 "link": s.get("link"),
                 "recurring": bool(s.get("weekly")),
                 "tracked": hits,
-                "kind": apply_kind(s.get("kind") or kind_for(hits, kinds), rules, s["title"], s["venue"]),
+                "kind": classify_show(rules, s["title"], s["venue"], s.get("kind") or kind_for(hits, kinds)),
                 "source": "manual",
             })
 
@@ -232,14 +224,15 @@ def fetch() -> dict:
             continue
         if (day, words(s["venue"])) in manual_keys:
             continue
-        kind = s.get("kind") or kind_for(hits, kinds)
-        fixed = show_kind_override(rules, s["title"], s["venue"])
+        kind = classify_show(rules, s["title"], s["venue"], s.get("kind") or kind_for(hits, kinds))
         row = {"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
                "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
-               "kind": apply_kind(kind, rules, s["title"], s["venue"]), "source": "venue page"}
-        # Cross-check: a row the venue's calendar gives no kind, at a venue JamBase covers, that JamBase doesn't
-        # list as a concert that night under any of its names, isn't shown as music (it sits under Misc.).
-        if (not kind and not fixed and not hits and s.get("dice_kind") != "music" and s["venue"] in jb_covered and day <= soon.isoformat()
+               "kind": kind, "source": "venue page"}
+        # Cross-check: a row that comes out as music only by default (nothing said so: no hand correction, no
+        # DICE event type), at a venue JamBase covers, that JamBase doesn't list as a concert that night under
+        # any of its names, isn't shown as music (it sits under Misc.).
+        if (kind == "music" and not show_kind_override(rules, s["title"], s["venue"]) and not hits
+                and s.get("dice_kind") != "music" and s["venue"] in jb_covered and day <= soon.isoformat()
                 and not billed_alike([s["title"], *s.get("performers", [])], jb_names.get((day, s["venue"]), set()))):
             row["unconfirmed"] = True
             unconfirmed.append(f"{s['title']} ({s['venue']}, {day})")
@@ -280,7 +273,7 @@ def fetch() -> dict:
             "seller": e.get("seller"),
             "recurring": False,
             "tracked": tracked,
-            "kind": apply_kind(kind_for(tracked, kinds), rules, e["title"], venue),
+            "kind": classify_show(rules, e["title"], venue, kind_for(tracked, kinds)),
             "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,
             "source": "jambase",
         })

@@ -20,7 +20,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | **Before/After Dinner**: evening drop-in options for the next seven nights (pop-in bars' shows, comedy, art openings), with Art, Comedy, Music and Misc. filter buttons and an "On view now" list of open exhibitions | No fetch of its own: the page filters the live-music and Eventbrite data to venues marked `pop_in`; `art.py` (no outside calls) builds the art list | `config/music-venues.json` (`pop_in`), `config/galleries.json` (Muse adds to it) | Daily |
 | **Movies**: the next week at New Beverly, the American Cinematheque, Vidiots and the Academy Museum | `repertory.py` (each cinema's own schedule; film prints, guests and sold-out shows marked) | `config/repertory.json`, `config/film-directors.json` | Daily |
 | **Comedy**: one list of the next week | `comedy_shows.py` (reads six clubs' own calendars: The Comedy Store, The Ice House, Hollywood Improv, The Upstairs, Dynasty Typewriter, The Elysian), Eventbrite comedy via `eventbrite_shows.py`, `comedy.py` (calendar links, including Don't Tell Comedy, which is a link only) | `config/comedy-venues.json` | Daily (Eventbrite at each deploy) |
-| **Live music**: your favorites' LA shows however far ahead, and who else is playing this week at your venues | `jambase.py` (JamBase Data), then `live_music.py` (merges hand-entered nights and venue calendars, and sets each show's kind) | `config/live-artists.json`, `config/music-venues.json`, `config/music-shows.json`, `config/show-kinds.json` (hand corrections to a show's kind), `config/jambase.json`, `config/la-county.json` | Daily |
+| **Live music**: your favorites' LA shows however far ahead, and who else is playing this week at your venues | `jambase.py` (JamBase Data), then `live_music.py` (merges hand-entered nights and venue calendars, and sets each show's kind) | `config/live-artists.json`, `config/music-venues.json`, `config/music-shows.json`, `config/show-kinds.json` (hand corrections to a show's kind; the kind itself is decided in one place, `classify_show` in `fetchers/common.py`), `config/jambase.json`, `config/la-county.json` | Daily |
 | Live music: Permanent Records Roadhouse's and The High Low's own calendars (trivia, karaoke, comedy, free nights) | `venue_pages.py` (used instead of JamBase for those two; also reads a show's DICE page once to learn whether it's comedy or music) | — | Daily |
 | Live music and Comedy: small venues on Eventbrite, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
 | Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet") | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
@@ -56,6 +56,12 @@ cd fetchers && for f in weather sports word_of_day comedy comedy_shows art resta
 python3 -m http.server 8765
 ```
 
+Checks (no outside calls):
+
+```bash
+python3 -m unittest discover tests
+```
+
 `jambase.py` and `eventbrite_shows.py` skip themselves unless `JAMBASE_API_KEY` and `EVENTBRITE_TOKEN` are set in your shell (see `.env.example`).
 
 Then open http://localhost:8765. Opening `index.html` directly from disk won't work, because browsers block reading the data files from a `file://` page.
@@ -64,6 +70,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 
 - `hourly.yml`: weather and sports.
 - `daily.yml`: everything else, then the health check.
+- `tests.yml`: runs the checks in `tests/` when the fetchers change. A failure doesn't block updates; GitHub emails you.
 - `deploy.yml`: publishes the site. If a deploy fails on a temporary GitHub error, start a new run from the Actions tab (Run workflow) rather than re-running the failed one. It runs on pushes to `main`, by hand, and at the end of each fetch run.
 
 **What starts the runs.** GitHub skips many of its own scheduled runs (the hourly job was running about three times a day), so an outside scheduler starts them:

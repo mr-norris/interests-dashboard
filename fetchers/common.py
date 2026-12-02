@@ -76,7 +76,18 @@ def load_config(name: str) -> Any:
         raise SystemExit(f"config/{name} is not valid JSON (line {e.lineno}, column {e.colno}): {e.msg}")
 
 
-SHOW_KINDS = {"music", "comedy", "trivia", "karaoke", "wrestling", "event"}
+# What kind of night a show is. This is the one place it's decided (classify_show below); every fetcher that
+# writes shows calls it, and the page only reads the answer. Before December 1, 2026 the same rules were spread
+# over three fetchers and three places in the page's script.
+#   music      a concert or DJ night (the default)
+#   comedy     shown only in the comedy sections
+#   karaoke, trivia   pop-in activities: Before/After Dinner (Misc.), not Live music
+#   bingo      Misc. in Before/After Dinner; still listed in Live music (the owner asked only for karaoke and trivia)
+#   wrestling  labeled on the row
+#   event      neither music nor comedy (a market, a fair): Misc.
+SHOW_KINDS = {"music", "comedy", "trivia", "karaoke", "bingo", "wrestling", "event"}
+# A word in the title that settles the kind, checked in this order, as whole words.
+TITLE_KINDS = [("karaoke", "karaoke"), ("trivia", "trivia"), ("bingo", "bingo")]
 
 
 def _norm(s: str) -> str:
@@ -98,6 +109,33 @@ def show_kind_override(rules: list[dict], title: str, venue: str) -> str | None:
     """The kind a hand correction gives this show, or None."""
     t, v = _norm(title), _norm(venue)
     return next((r["kind"] for r in rules if r["title"] in t and (r["venue"] is None or r["venue"] == v)), None)
+
+
+def title_kind(title: str) -> str | None:
+    """The kind a show's title gives away on its own: karaoke, trivia, bingo or comedy; None when it doesn't say."""
+    t = _norm(title)
+    return next((kind for word, kind in TITLE_KINDS if f" {word} " in t), "comedy" if " comedy " in t else None)
+
+
+def classify_show(rules: list[dict], title: str, venue: str, source_kind: str | None = None) -> str:
+    """The kind of night a show is: always one of SHOW_KINDS. In order:
+
+    1. a hand correction in config/show-kinds.json (rules from show_kind_rules());
+    2. what the source says when it's specific: comedy, wrestling or event (a club's calendar, Eventbrite's
+       category, DICE's event type, a tracked act's own kind), or karaoke, trivia or bingo;
+    3. a word in the title: karaoke, trivia or bingo, even when the source filed it under music;
+    4. "comedy" in the title, when the source gave no kind at all;
+    5. otherwise music.
+    """
+    fixed = show_kind_override(rules, title, venue)
+    if fixed:
+        return fixed
+    if source_kind in SHOW_KINDS and source_kind != "music":
+        return source_kind
+    said = title_kind(title)
+    if said and (said != "comedy" or source_kind is None):
+        return said
+    return "music"
 
 
 def run(source: str, fetch: Callable[[], Any]) -> int:

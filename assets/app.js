@@ -278,10 +278,9 @@ function showRows(list, withYear, timeOnly, noStar) {
     if (s.status) t.append(el("span", "dn-new", s.status));
     main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
     const bits = [];
-    if (s.kind === "comedy") bits.push("Comedy");
-    if (s.kind === "wrestling") bits.push("Wrestling");
-    if (s.kind === "trivia") bits.push("Trivia");
-    if (s.kind === "karaoke") bits.push("Karaoke");
+    // The kind's label, unless the title already says it ("Karaoke Night" needs no "Karaoke" under it).
+    const label = KIND_LABELS[s.kind];
+    if (label && !(s.title || "").toLowerCase().includes(label.toLowerCase())) bits.push(label);
     if (s.kind === "art") bits.push(s.artLabel);
     if (s.extra) bits.push(...s.extra.filter(Boolean));
     if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
@@ -326,10 +325,19 @@ function allShows(d, ebFile) {
   return (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
-// Comedy belongs only in the comedy sections (owner, December 1, 2026): Comedy, and Before/After Dinner's Comedy
-// filter. A show counts as comedy when its kind says so, or when it has no kind and its title says "comedy".
+// What kind of night a show is (music, comedy, karaoke, trivia, bingo, wrestling, event) is decided once, by the
+// daily job: classify_show in fetchers/common.py. The page only reads `kind`; it never looks at a title to guess.
+//   - Comedy belongs only in the comedy sections (owner, December 1, 2026): Comedy, and Before/After Dinner's
+//     Comedy filter.
+//   - Karaoke and trivia nights are pop-in activities, not concerts (owner, same day): Before/After Dinner
+//     (Misc.) but not Live music. Bingo wasn't part of that request, so it still shows in Live music.
+//   - Misc. in Before/After Dinner: karaoke, trivia, bingo, other events, and venue-calendar rows not confirmed
+//     as music (`unconfirmed`, from live_music.py's JamBase cross-check).
+const KIND_LABELS = { comedy: "Comedy", wrestling: "Wrestling", trivia: "Trivia", karaoke: "Karaoke" };
+const NOT_CONCERTS = new Set(["comedy", "karaoke", "trivia"]);
+const MISC_KINDS = new Set(["karaoke", "trivia", "bingo", "event"]);
 function isComedy(s) {
-  return s.kind === "comedy" || (!s.kind && /\bcomedy\b/i.test(s.title || ""));
+  return s.kind === "comedy";
 }
 
 function renderMusic(file, ebFile) {
@@ -348,11 +356,8 @@ function renderMusic(file, ebFile) {
   const starred = (s) => s.tracked && s.tracked.length;
   const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now);
   const yours = future.filter(starred);
-  // Karaoke and trivia nights are pop-in activities, not concerts (owner, December 1, 2026): they stay in
-  // Before/After Dinner (under Misc.) but not here. Matched by the show's kind or its title, since some
-  // sources don't label them. Comedy goes to the Comedy section instead (same day).
-  const popInActivity = (s) => s.kind === "karaoke" || s.kind === "trivia" || /\b(karaoke|trivia)\b/i.test(s.title || "");
-  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !popInActivity(s) && !isComedy(s));
+  // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
+  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
 
   const parts = [];
   const cols = el("div", "split music-split");
@@ -489,16 +494,15 @@ let tonightState = null;
 const TONIGHT_MIN = 3;
 
 // Filters (owner, December 1, 2026): Art, Comedy, Music and Misc. buttons above the list. None pressed shows
-// everything; pressing one or more shows only those kinds. Misc. is karaoke, trivia and bingo nights (by the
-// show's kind or a word in its title), other events (kind "event", from config/show-kinds.json), and venue-calendar
-// rows not confirmed as music (live_music.py's JamBase cross-check); everything else that isn't art or comedy is
-// music. The choice is remembered in this browser.
+// everything; pressing one or more shows only those kinds. Misc. is MISC_KINDS plus unconfirmed rows (see the
+// note above isComedy); everything else that isn't art or comedy is music. The choice is remembered in this
+// browser.
 const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"], ["misc", "Misc."]];
 const TONIGHT_KEY = "tonight-filters";
 function tonightBucket(s) {
   if (s.kind === "art") return "art";
   if (s.kind === "comedy") return "comedy";
-  if (s.kind === "trivia" || s.kind === "karaoke" || s.kind === "event" || s.unconfirmed || /\b(karaoke|trivia|bingo)\b/i.test(s.title || "")) return "misc";
+  if (MISC_KINDS.has(s.kind) || s.unconfirmed) return "misc";
   return "music";
 }
 function tonightLoadFilters() {

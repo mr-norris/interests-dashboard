@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-02T02:22:30+00:00",
- "last_attempt_at": "2026-12-02T02:22:30+00:00",
+ "fetched_at": "2026-12-02T02:36:15+00:00",
+ "last_attempt_at": "2026-12-02T02:36:15+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -27,7 +27,7 @@
     "link": "https://www.instagram.com/solarcbrewing",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -42,7 +42,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -58,7 +58,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -76,7 +76,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -92,7 +92,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -111,7 +111,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -125,7 +125,7 @@
     "link": "https://www.instagram.com/verdugobar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "trivia",
     "source": "manual"
    },
    {
@@ -138,7 +138,7 @@
     "link": "https://www.bigfootlodge.com/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -166,7 +166,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -180,7 +180,7 @@
     "link": "https://www.instagram.com/1642_bar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -195,7 +195,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -224,7 +224,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -242,7 +242,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -260,7 +260,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -276,7 +276,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -292,7 +292,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -310,7 +310,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -324,7 +324,7 @@
     "link": "https://www.bigfootlodge.com/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "trivia",
     "source": "manual"
    },
    {
@@ -340,7 +340,7 @@
     "link": "https://app.opendate.io/e/slouch-records-presents-babe-ruthless-i-hate-babe-ruthless-album-release-show-with-bed-bug-guru-and-ultrabed-december-02-2026-800283",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -381,7 +381,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": "postponed",
     "source": "jambase"
    },
@@ -400,7 +400,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -416,7 +416,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -435,7 +435,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -454,7 +454,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -470,7 +470,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -484,7 +484,7 @@
     "link": "https://www.instagram.com/verdugobar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "bingo",
     "source": "manual"
    },
    {
@@ -499,7 +499,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -515,7 +515,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -535,7 +535,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -551,7 +551,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -568,7 +568,7 @@
     "link": "https://app.opendate.io/e/jesse-detor-with-bloodsugar-kit-major-december-03-2026-788421",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -585,7 +585,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -601,7 +601,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -617,7 +617,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -635,7 +635,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -651,7 +651,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -669,7 +669,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -688,7 +688,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -704,7 +704,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -722,7 +722,7 @@
     "tracked": [
      "Grateful Shred"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -738,7 +738,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -754,7 +754,7 @@
     "seller": "See Tickets",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -785,7 +785,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -801,7 +801,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -821,7 +821,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -837,7 +837,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -851,7 +851,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -866,7 +866,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -882,7 +882,7 @@
     "link": "https://app.opendate.io/e/kids-in-america-october-05-2026-717504",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -901,7 +901,7 @@
     "tracked": [
      "Thundercat"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -919,7 +919,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -935,7 +935,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -954,7 +954,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -972,7 +972,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -991,7 +991,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1009,7 +1009,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1027,7 +1027,7 @@
     "tracked": [
      "Grateful Shred"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1046,7 +1046,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1066,7 +1066,7 @@
     "tracked": [
      "Dwight Yoakam"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1082,7 +1082,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1098,7 +1098,7 @@
     "link": "https://app.opendate.io/e/dale-crover-sister-psycho-december-05-2026-778518",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -1126,7 +1126,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1144,7 +1144,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1160,7 +1160,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1174,7 +1174,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1204,7 +1204,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1218,7 +1218,7 @@
     "link": "https://www.instagram.com/verdugobar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "karaoke",
     "source": "manual"
    },
    {
@@ -1235,7 +1235,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1251,7 +1251,7 @@
     "seller": "See Tickets",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1267,7 +1267,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1283,7 +1283,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1301,7 +1301,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1317,7 +1317,7 @@
     "link": "https://app.opendate.io/e/laands-small-shake-december-06-2026-758579",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -1347,7 +1347,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1361,7 +1361,7 @@
     "link": "https://www.instagram.com/solarcbrewing",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1374,7 +1374,7 @@
     "link": "https://app.opendate.io/e/tommy-stinson-december-07-2026-795250",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -1391,7 +1391,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1407,7 +1407,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1425,7 +1425,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1439,7 +1439,7 @@
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1452,7 +1452,7 @@
     "link": "https://thehighlowbar.com/event/music-mondays-ronan-delisle-trio/",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "venue page"
    },
    {
@@ -1467,7 +1467,7 @@
     "seller": "Venue Website",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1483,7 +1483,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1499,7 +1499,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1513,7 +1513,7 @@
     "link": "https://www.bigfootlodge.com/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "karaoke",
     "source": "manual"
    },
    {
@@ -1526,7 +1526,7 @@
     "link": "https://www.instagram.com/footsiesbar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "karaoke",
     "source": "manual"
    },
    {
@@ -1541,7 +1541,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1555,7 +1555,7 @@
     "link": "https://www.instagram.com/solarcbrewing",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1570,7 +1570,7 @@
     "seller": "See Tickets",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1589,7 +1589,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1607,7 +1607,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1623,7 +1623,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1637,7 +1637,7 @@
     "link": "https://www.instagram.com/verdugobar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "trivia",
     "source": "manual"
    },
    {
@@ -1650,7 +1650,7 @@
     "link": "https://www.bigfootlodge.com/",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1678,7 +1678,7 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1696,7 +1696,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1712,7 +1712,7 @@
     "seller": "Ticketing Site",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1728,7 +1728,7 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1742,7 +1742,7 @@
     "link": "https://www.instagram.com/1642_bar",
     "recurring": true,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1757,7 +1757,7 @@
     "seller": "AXS",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1773,7 +1773,7 @@
     "seller": "TicketWeb",
     "recurring": false,
     "tracked": [],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1793,7 +1793,7 @@
     "tracked": [
      "LA Dead Night"
     ],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1810,7 +1810,7 @@
     "tracked": [
      "Dwight Yoakam"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1828,7 +1828,7 @@
     "tracked": [
      "Nu Genea"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1846,7 +1846,7 @@
     "tracked": [
      "Gibby Haynes"
     ],
-    "kind": null,
+    "kind": "music",
     "source": "manual"
    },
    {
@@ -1863,7 +1863,7 @@
     "tracked": [
      "Daniel Donato"
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    },
@@ -1881,7 +1881,7 @@
     "tracked": [
      "Wheeler Walker Jr."
     ],
-    "kind": null,
+    "kind": "music",
     "status": null,
     "source": "jambase"
    }

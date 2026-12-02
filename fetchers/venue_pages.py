@@ -25,7 +25,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, USER_AGENT, load_config, now_iso, run
+from common import DATA_DIR, USER_AGENT, load_config, now_iso, run, title_kind
 
 LA = ZoneInfo("America/Los_Angeles")
 AHEAD_DAYS = 180
@@ -108,7 +108,7 @@ def permanent_records_roadhouse(today: date) -> list[dict]:
             "cover": cover,
             "performers": acts[1:8],
             "link": link.group(1) if link else "https://www.permanentrecordsroadhouse.com/",
-            "kind": "comedy" if re.search(r"(?i)comedy", title) else ("trivia" if re.search(r"(?i)trivia", title) else None),
+            "kind": title_kind(title),
         })
     return out
 
@@ -138,7 +138,7 @@ def the_high_low(today: date) -> list[dict]:
             "cover": "Free" if cost.lower() == "free" else (cost or None),
             "performers": [],
             "link": e.get("url") or "https://thehighlowbar.com/events/",
-            "kind": "karaoke" if re.search(r"(?i)karaoke", title) else ("trivia" if re.search(r"(?i)trivia", title) else None),
+            "kind": title_kind(title),
         })
     return out
 

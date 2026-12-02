@@ -44,7 +44,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import USER_AGENT, load_config, run, show_kind_override, show_kind_rules
+from common import USER_AGENT, classify_show, load_config, run, show_kind_override, show_kind_rules
 
 LA = ZoneInfo("America/Los_Angeles")
 API = "https://www.eventbriteapi.com/v3/"
@@ -147,9 +147,13 @@ def fetch() -> dict:
                     continue
                 if not (today <= date.fromisoformat(start_local[:10]) <= last) or ev.get("id") in seen:
                     continue
-                kind = show_kind_override(rules, title, v["name"]) or kind_of(ev)  # hand corrections win
-                if kind not in kinds or not same_place(ev, v):
+                # Kept only when it's filed as one of the venue's kinds (a wine tasting is neither comedy nor
+                # music); a hand correction wins. The kind shown on the page comes from the shared rule, so a
+                # karaoke or trivia night Eventbrite files under music is labeled as what it is.
+                filed = show_kind_override(rules, title, v["name"]) or kind_of(ev)
+                if filed not in kinds or not same_place(ev, v):
                     continue
+                kind = classify_show(rules, title, v["name"], kind_of(ev))
                 seen.add(ev.get("id"))
                 shows.append({
                     "title": title,
@@ -232,7 +236,7 @@ def fetch() -> dict:
                     "cover": None,
                     "performers": [],
                     "link": url,
-                    "kind": a.get("kind"),
+                    "kind": classify_show(rules, title, venue.get("name") or "", a.get("kind")),
                     "recurring": False,
                     "tracked": [a["name"]],
                     "source": "eventbrite",
