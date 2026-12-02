@@ -1,14 +1,14 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-02T03:02:49+00:00",
- "last_attempt_at": "2026-12-02T03:02:49+00:00",
+ "fetched_at": "2026-12-02T04:02:53+00:00",
+ "last_attempt_at": "2026-12-02T04:02:53+00:00",
  "error": null,
  "data": {
   "teams": [
    {
     "title": "Kansas Jayhawks",
     "color": "#0051ba",
-    "record": "7-1",
+    "record": "8-1",
     "standing": "1st in Big 12",
     "record_note": null,
     "link": "https://www.espn.com/mens-college-basketball/team/_/id/2305/kansas-jayhawks",
@@ -160,15 +160,20 @@
      {
       "date": "2026-12-02T01:00Z",
       "time_valid": true,
-      "state": "in",
-      "status": "4:48 - 2nd",
+      "state": "post",
+      "status": "Final",
       "canceled": false,
       "prefix": "vs",
       "opponent": "Northern Iowa",
       "rank": null,
       "tv": "ESPN+",
-      "link": "https://www.espn.com/mens-college-basketball/game?gameId=401909790",
-      "postseason": false
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909790/northern-iowa-kansas",
+      "postseason": false,
+      "result": {
+       "wl": "W",
+       "us": "80",
+       "them": "57"
+      }
      },
      {
       "date": "2026-12-06T22:00Z",
