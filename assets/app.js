@@ -342,7 +342,11 @@ function renderMusic(file, ebFile) {
   const starred = (s) => s.tracked && s.tracked.length;
   const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now);
   const yours = future.filter(starred);
-  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s));
+  // Karaoke and trivia nights are pop-in activities, not concerts (owner, December 1, 2026): they stay in
+  // Before/After Dinner (under Misc.) but not here. Matched by the show's kind or its title, since some
+  // sources don't label them.
+  const popInActivity = (s) => s.kind === "karaoke" || s.kind === "trivia" || /\b(karaoke|trivia)\b/i.test(s.title || "");
+  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !popInActivity(s));
 
   const parts = [];
   const cols = el("div", "split music-split");
