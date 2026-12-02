@@ -1,16 +1,16 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-01T21:27:12+00:00",
- "last_attempt_at": "2026-12-01T21:27:12+00:00",
+ "fetched_at": "2026-12-02T02:22:30+00:00",
+ "last_attempt_at": "2026-12-02T02:22:30+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "jambase": {
-   "shows": 79,
-   "fetched_at": "2026-12-01T20:05:39+00:00",
+   "shows": 81,
+   "fetched_at": "2026-12-02T02:22:09+00:00",
    "error": null,
    "usage": {
-    "used": 230,
+    "used": 244,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -153,22 +153,6 @@
     "tracked": [],
     "kind": "karaoke",
     "source": "venue page"
-   },
-   {
-    "title": "Alyssa Grace",
-    "venue": "El Rey Theatre",
-    "start": "2026-12-01T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.axs.com/events/1606989/alyssa-grace-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "recurring": false,
-    "tracked": [],
-    "kind": null,
-    "status": null,
-    "source": "jambase"
    },
    {
     "title": "Darla Hawn",
@@ -529,6 +513,26 @@
     "performers": [],
     "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsquirrel-nut-zippers-christmas-caravan-los-angeles-california-12-03-2026%2Fevent%2F090064C9E83C65CC%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Diego Gaeta",
+    "venue": "2220 Arts + Archives",
+    "start": "2026-12-03T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "Carlos Niño",
+     "Eyvind Kang",
+     "Jessika Kenney"
+    ],
+    "link": "https://link.dice.fm/p2f2d4b2667c?utm_source=jambase",
+    "seller": "DICE",
     "recurring": false,
     "tracked": [],
     "kind": null,
@@ -1468,6 +1472,22 @@
     "source": "jambase"
    },
    {
+    "title": "Telemakus",
+    "venue": "2220 Arts + Archives",
+    "start": "2026-12-07T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://link.dice.fm/t0b937bc76ca?utm_source=jambase",
+    "seller": "DICE",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Nirosta Steel",
     "venue": "Zebulon",
     "start": "2026-12-07T20:00:00-08:00",
@@ -1656,6 +1676,24 @@
     "performers": [],
     "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-pineapple-thief-far-and-wide-los-angeles-california-12-08-2026%2Fevent%2F09006487D9D7F842%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
+    "recurring": false,
+    "tracked": [],
+    "kind": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "L'Rain",
+    "venue": "2220 Arts + Archives",
+    "start": "2026-12-08T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [
+     "ZAYALLCAPS"
+    ],
+    "link": "https://link.dice.fm/i4a04b3d73f4?utm_source=jambase",
+    "seller": "DICE",
     "recurring": false,
     "tracked": [],
     "kind": null,
@@ -2023,6 +2061,18 @@
     "neighborhood": "Atwater Village",
     "calendar_url": "https://www.bigfootlodge.com/",
     "pop_in": true
+   },
+   {
+    "name": "2220 Arts + Archives",
+    "neighborhood": "Westlake",
+    "calendar_url": "https://www.2220arts.org/",
+    "pop_in": false
+   },
+   {
+    "name": "Healing Force of the Universe",
+    "neighborhood": "Pasadena",
+    "calendar_url": "https://healingforcerecords.com/",
+    "pop_in": false
    }
   ]
  }

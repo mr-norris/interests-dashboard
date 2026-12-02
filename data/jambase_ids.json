@@ -517,6 +517,24 @@
    "jambase_name": "Lucha VaVOOM!",
    "status": "resolved by exact name",
    "checked": "2026-11-30"
+  },
+  "Mike Watt|Minutemen|": {
+   "name": "Mike Watt",
+   "mbid": "568203ae-c27b-4990-8997-09c0d5c0de77",
+   "mb_name": "Mike Watt",
+   "jambase": "jambase:49578",
+   "jambase_name": "Mike Watt",
+   "status": "resolved by exact name",
+   "checked": "2026-12-01"
+  },
+  "Terry Allen|painter|": {
+   "name": "Terry Allen",
+   "mbid": "210e5362-c209-4525-8e12-7360376d7239",
+   "mb_name": "Terry Allen",
+   "jambase": "jambase:244448",
+   "jambase_name": "Terry Allen",
+   "status": "resolved by exact name",
+   "checked": "2026-12-01"
   }
  },
  "venues": {
@@ -718,6 +736,20 @@
     "Bigfoot Lodge (3172 Los Feliz Blvd, Los Angeles) jambase:360575",
     "The Bigfoot Lodge (3172 Los Feliz Blvd, Los Angeles) jambase:393924"
    ]
+  },
+  "2220 Arts + Archives": {
+   "jambase": "jambase:8256968",
+   "jambase_name": "2220 Arts + Archives",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-01"
+  },
+  "Healing Force of the Universe": {
+   "jambase": "jambase:11600953",
+   "jambase_name": "Healing Force of the Universe",
+   "city": "Pasadena",
+   "status": "resolved",
+   "checked": "2026-12-01"
   }
  }
 }

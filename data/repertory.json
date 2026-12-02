@@ -1,7 +1,7 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-01T20:05:34+00:00",
- "last_attempt_at": "2026-12-01T20:05:34+00:00",
+ "fetched_at": "2026-12-02T02:22:01+00:00",
+ "last_attempt_at": "2026-12-02T02:22:01+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -338,7 +338,7 @@
     "start": "2026-12-05T11:00:00-08:00",
     "link": "https://www.academymuseum.org/programs/detail/coraline-in-3-d-01a19d92-3c33-469b-139e-2ef8d7af689c",
     "note": null,
-    "sold_out": true,
+    "sold_out": false,
     "cinema": "Academy Museum",
     "print": null,
     "guest": false,
@@ -544,7 +544,7 @@
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-06T10:00:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/everest-the-other-side-12-06-2026/",
-    "note": "Q&A with producer Shannon Dill and cinematographer Clair Popkin",
+    "note": "Q&A with cinematographer Clair Popkin and film participant Jim Morrison. Moderated by Diane Becker.",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -924,28 +924,28 @@
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-01T20:05:34+00:00",
+    "last_ok": "2026-12-02T02:22:02+00:00",
     "screenings": 12,
     "error": null,
     "link": "https://thenewbev.com/schedule/"
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-01T20:05:35+00:00",
+    "last_ok": "2026-12-02T02:22:04+00:00",
     "screenings": 32,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/"
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-01T20:05:36+00:00",
+    "last_ok": "2026-12-02T02:22:04+00:00",
     "screenings": 18,
     "error": null,
     "link": "https://vidiotsfoundation.org/"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-01T20:05:39+00:00",
+    "last_ok": "2026-12-02T02:22:08+00:00",
     "screenings": 12,
     "error": null,
     "link": "https://www.academymuseum.org/calendar"

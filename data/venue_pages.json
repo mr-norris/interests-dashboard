@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-01T20:05:49+00:00",
- "last_attempt_at": "2026-12-01T20:05:49+00:00",
+ "fetched_at": "2026-12-02T02:22:25+00:00",
+ "last_attempt_at": "2026-12-02T02:22:25+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -23,9 +23,10 @@
     "cover": "$15 advance, $17 at the door",
     "performers": [],
     "link": "https://link.dice.fm/J214fa8b0010",
-    "kind": null,
+    "kind": "comedy",
     "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
+    "source": "venue page",
+    "dice_kind": "comedy"
    },
    {
     "title": "Babe Ruthless",
@@ -635,16 +636,21 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-01T20:05:49+00:00",
+    "last_ok": "2026-12-02T02:22:26+00:00",
     "shows": 32,
     "error": null
    },
    "The High Low": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-01T20:05:49+00:00",
     "shows": 21,
-    "error": null
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    }
+  },
+  "dice": {
+   "asked": 1,
+   "found": 1,
+   "failed": 0
   }
  }
 }

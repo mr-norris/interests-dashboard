@@ -1,7 +1,7 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-01T20:05:29+00:00",
- "last_attempt_at": "2026-12-01T20:05:29+00:00",
+ "fetched_at": "2026-12-02T02:21:57+00:00",
+ "last_attempt_at": "2026-12-02T02:21:57+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -716,9 +716,11 @@
     "start": "2026-12-05T19:00:00-08:00",
     "room": "The Main Room",
     "performers": [
-     "Frazer Smith"
+     "Jay Mohr",
+     "Preacher Lawson",
+     "Rick Glassman"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+frazer+smith+and+more+tba/14430044/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+jay+mohr%2c+preacher+lawson%2c+rick+glassman+and+more+tba/14430044/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -869,17 +871,6 @@
     "link": "https://events.leapevents.com/event/930-headliners-2026-december5th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Five After 5",
-    "start": "2026-12-05T22:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/five-after-5-december-05-2026-798907",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1104,7 +1095,7 @@
     "source": "venue page"
    },
    {
-    "title": "Dave Attell",
+    "title": "Dave Attell & Friends",
     "start": "2026-12-07T20:00:00-08:00",
     "room": "Main Room",
     "performers": [
@@ -1336,44 +1327,44 @@
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-01T20:05:32+00:00",
-    "last_ok": "2026-12-01T20:05:32+00:00",
+    "checked": "2026-12-02T02:21:59+00:00",
+    "last_ok": "2026-12-02T02:21:59+00:00",
     "shows": 38,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-01T20:05:32+00:00",
-    "last_ok": "2026-12-01T20:05:32+00:00",
+    "checked": "2026-12-02T02:22:00+00:00",
+    "last_ok": "2026-12-02T02:22:00+00:00",
     "shows": 14,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-01T20:05:32+00:00",
-    "last_ok": "2026-12-01T20:05:32+00:00",
+    "checked": "2026-12-02T02:22:00+00:00",
+    "last_ok": "2026-12-02T02:22:00+00:00",
     "shows": 15,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-01T20:05:33+00:00",
-    "last_ok": "2026-12-01T20:05:33+00:00",
+    "checked": "2026-12-02T02:22:00+00:00",
+    "last_ok": "2026-12-02T02:22:00+00:00",
     "shows": 3,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-01T20:05:33+00:00",
-    "last_ok": "2026-12-01T20:05:33+00:00",
+    "checked": "2026-12-02T02:22:01+00:00",
+    "last_ok": "2026-12-02T02:22:01+00:00",
     "shows": 9,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-01T20:05:34+00:00",
-    "last_ok": "2026-12-01T20:05:34+00:00",
-    "shows": 31,
+    "checked": "2026-12-02T02:22:01+00:00",
+    "last_ok": "2026-12-02T02:22:01+00:00",
+    "shows": 30,
     "error": null
    }
   }

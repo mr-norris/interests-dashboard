@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-01T20:05:39+00:00",
- "last_attempt_at": "2026-12-01T20:05:39+00:00",
+ "fetched_at": "2026-12-02T02:22:09+00:00",
+ "last_attempt_at": "2026-12-02T02:22:09+00:00",
  "error": null,
  "data": {
   "events": [
@@ -156,36 +156,6 @@
     "link": "https://www.jambase.com/show/moruf-gold-diggers-20261201",
     "ticket_link": "https://link.dice.fm/l07b7361cd44?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17033200",
-    "type": "Concert",
-    "title": "Alyssa Grace",
-    "start": "2026-12-01T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Alyssa Grace"
-    ],
-    "performer_ids": [
-     "jambase:16844072"
-    ],
-    "headliner_ids": [
-     "jambase:16844072"
-    ],
-    "link": "https://www.jambase.com/show/alyssa-grace-el-rey-theatre-20261201",
-    "ticket_link": "https://www.axs.com/events/1606989/alyssa-grace-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -716,6 +686,42 @@
     "link": "https://www.jambase.com/show/squirrel-nut-zippers-the-bellwether-20261203",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsquirrel-nut-zippers-christmas-caravan-los-angeles-california-12-03-2026%2Fevent%2F090064C9E83C65CC%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17376443",
+    "type": "Concert",
+    "title": "Diego Gaeta",
+    "start": "2026-12-03T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Diego Gaeta",
+     "Carlos Niño",
+     "Eyvind Kang",
+     "Jessika Kenney"
+    ],
+    "performer_ids": [
+     "jambase:9457391",
+     "jambase:6146464",
+     "jambase:246420",
+     "jambase:9717216"
+    ],
+    "headliner_ids": [
+     "jambase:9457391"
+    ],
+    "link": "https://www.jambase.com/show/diego-gaeta-2220-arts-archives-20261203",
+    "ticket_link": "https://link.dice.fm/p2f2d4b2667c?utm_source=jambase",
+    "seller": "DICE",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -2202,6 +2208,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17204653",
+    "type": "Concert",
+    "title": "Telemakus",
+    "start": "2026-12-07T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Telemakus"
+    ],
+    "performer_ids": [
+     "jambase:10031246"
+    ],
+    "headliner_ids": [
+     "jambase:10031246"
+    ],
+    "link": "https://www.jambase.com/show/telemakus-2220-arts-archives-20261207",
+    "ticket_link": "https://link.dice.fm/t0b937bc76ca?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17227631",
     "type": "Concert",
     "title": "Nirosta Steel",
@@ -2412,6 +2448,38 @@
     "link": "https://www.jambase.com/show/the-pineapple-thief-the-bellwether-20261208",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-pineapple-thief-far-and-wide-los-angeles-california-12-08-2026%2Fevent%2F09006487D9D7F842%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16697995",
+    "type": "Concert",
+    "title": "L'Rain",
+    "start": "2026-12-08T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "L’Rain",
+     "ZAYALLCAPS"
+    ],
+    "performer_ids": [
+     "jambase:3956887",
+     "jambase:11792035"
+    ],
+    "headliner_ids": [
+     "jambase:3956887"
+    ],
+    "link": "https://www.jambase.com/show/lrain-2220-arts-archives-20261208",
+    "ticket_link": "https://link.dice.fm/i4a04b3d73f4?utm_source=jambase",
+    "seller": "DICE",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -2667,14 +2735,14 @@
    }
   ],
   "quota": {
-   "used_before_run": 223,
-   "calls_this_run": 7,
+   "used_before_run": 230,
+   "calls_this_run": 14,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-01T20:05:48+00:00"
+   "checked_at": "2026-12-02T02:22:25+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"

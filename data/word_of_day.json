@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-01T20:05:29+00:00",
- "last_attempt_at": "2026-12-01T20:05:29+00:00",
+ "fetched_at": "2026-12-02T02:21:56+00:00",
+ "last_attempt_at": "2026-12-02T02:21:56+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-22",
-    "word": "plinky-plonky",
-    "pos": "adjective",
-    "definition": "Especially of a musical instrument such as a piano: making sharp, tinny sounds; plinky.",
-    "senses": [
-     "Especially of a musical instrument such as a piano: making sharp, tinny sounds; plinky.",
-     "Having a simple, repetitive, percussive melody.",
-     "(chiefly music, informal) Used to represent a series of sharp, tinny sounds, especially those made by a musical instrument such as a piano: plinkety."
-    ],
-    "link": "https://en.wiktionary.org/wiki/plinky-plonky#English"
-   },
    {
     "date": "2026-11-23",
     "word": "interplay",
@@ -114,6 +102,17 @@
      "(Antarctica) Insomnia due to the lengths of the days and nights in the polar regions."
     ],
     "link": "https://en.wiktionary.org/wiki/big_eye#English"
+   },
+   {
+    "date": "2026-12-02",
+    "word": "degomble",
+    "pos": "verb",
+    "definition": "(transitive) To remove gomble (“accreted or accumulated snow”) from (someone or something), for example, before entering a building.",
+    "senses": [
+     "(transitive) To remove gomble (“accreted or accumulated snow”) from (someone or something), for example, before entering a building.",
+     "(intransitive) To remove gomble."
+    ],
+    "link": "https://en.wiktionary.org/wiki/degomble#English"
    }
   ],
   "english_error": null,
