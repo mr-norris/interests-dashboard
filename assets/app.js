@@ -279,6 +279,7 @@ function showRows(list, withYear, timeOnly, noStar) {
     main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
     const bits = [];
     // The kind's label, unless the title already says it ("Karaoke Night" needs no "Karaoke" under it).
+    if (s.tag) bits.push(s.tag); // the venue's label, e.g. "Museum" (config/music-venues.json)
     const label = KIND_LABELS[s.kind];
     if (label && !(s.title || "").toLowerCase().includes(label.toLowerCase())) bits.push(label);
     if (s.kind === "art") bits.push(s.artLabel);
@@ -479,7 +480,10 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   // The next seven nights in Los Angeles, tonight first (owner, November 29, 2026).
   const days = [];
   for (let i = 0; i < 7; i++) days.push(laDate(new Date(Date.now() + i * 864e5)));
-  const shows = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue)) : [];
+  // Museum nights follow the same evening-only rule as art (4 PM or later); a museum's daytime concerts stay
+  // in Live music only.
+  const laHour = (iso) => Number(new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", hourCycle: "h23" }).format(new Date(iso)));
+  const shows = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && !(s.tag && laHour(s.start) < 16)) : [];
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
@@ -961,6 +965,7 @@ function gameRow(g, opts = {}) {
 
 function renderTeam(t) {
   const sec = el("article", "team");
+  sec.dataset.team = t.title;
   if (t.color && /^#[0-9a-f]{3,8}$/i.test(t.color)) sec.style.setProperty("--team", t.color);
 
   const head = el("div", "team-head");
@@ -1014,11 +1019,31 @@ function renderSports(file) {
   const root = document.getElementById("teams");
   const meta = document.getElementById("sports-meta");
   const teams = (file.data && file.data.teams) || [];
+  // This runs again when the open page re-reads the file (see "Keeping an open page current"), so remember
+  // which full schedules are open and how far each is scrolled, and put them back after the redraw.
+  const open = new Map();
+  root.querySelectorAll("article.team").forEach((a) => {
+    const det = a.querySelector("details.schedule");
+    if (det && det.open) open.set(a.dataset.team, det.querySelector("ul.games").scrollTop);
+  });
+  document.querySelectorAll("#sports .sports-fail").forEach((n) => n.remove());
   root.replaceChildren(...teams.map(renderTeam));
+  root.querySelectorAll("article.team").forEach((a) => {
+    const det = a.querySelector("details.schedule");
+    if (!det || !open.has(a.dataset.team)) return;
+    const list = det.querySelector("ul.games");
+    const top = open.get(a.dataset.team);
+    // Added after renderTeam's own toggle handler (which jumps to the next game), so this one has the last word.
+    det.addEventListener("toggle", () => { list.scrollTop = top; }, { once: true });
+    det.open = true;
+  });
   if (!teams.length) root.append(failureNote(file) || el("p", "note", "No schedule data yet."));
   else {
     const fail = failureNote(file);
-    if (fail) root.before(fail);
+    if (fail) {
+      fail.classList.add("sports-fail");
+      root.before(fail);
+    }
   }
   if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
@@ -1035,6 +1060,38 @@ function renderHealth(file) {
   note.hidden = false;
 }
 
+// ---------- Keeping an open page current ----------
+
+// The page is a browser homepage, so it can sit open for hours (issue #1). Weather and sports are refreshed
+// hourly by the fetch job. The open page re-reads those two files of its own every few minutes and redraws a
+// section when its file has changed. It never calls ESPN or any other outside site, so a score is still only as
+// fresh as the last fetch. It checks only while the tab is visible, and once when the tab is shown again. A
+// tab shown again on a later day reloads, since every list on the page is dated.
+const RECHECK_MS = 5 * 60 * 1000;
+const HOURLY = { weather: renderWeather, sports: renderSports };
+const LOADED_ON = laDate(new Date());
+const drawnStamp = {};
+let lastRecheck = Date.now();
+const fileStamp = (file) => `${file.fetched_at}|${file.last_attempt_at}`;
+
+function drawHourly(name, file) {
+  drawnStamp[name] = fileStamp(file);
+  HOURLY[name](file);
+}
+
+async function recheckHourly() {
+  if (document.hidden) return;
+  lastRecheck = Date.now();
+  for (const name of Object.keys(HOURLY)) {
+    try {
+      const file = await loadData(name);
+      if (fileStamp(file) !== drawnStamp[name]) drawHourly(name, file);
+    } catch (e) {
+      // Offline or mid-deploy: keep what's on screen and try again next time.
+    }
+  }
+}
+
 // ---------- Boot ----------
 
 function showLoadError(where, err) {
@@ -1045,7 +1102,7 @@ function showLoadError(where, err) {
 document.getElementById("today").textContent = fmtLongDay.format(new Date());
 
 loadData("health").then(renderHealth).catch(() => {});
-loadData("weather").then(renderWeather).catch((e) => {
+loadData("weather").then((f) => drawHourly("weather", f)).catch((e) => {
   const body = document.querySelector("#weather-tile .tile-body");
   showLoadError(body, e);
 });
@@ -1070,4 +1127,11 @@ Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => nu
     showLoadError(document.getElementById("music-body"), e);
     showLoadError(document.getElementById("tonight-body"), e);
   });
-loadData("sports").then(renderSports).catch((e) => showLoadError(document.getElementById("teams"), e));
+loadData("sports").then((f) => drawHourly("sports", f)).catch((e) => showLoadError(document.getElementById("teams"), e));
+
+setInterval(recheckHourly, RECHECK_MS);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) return;
+  if (laDate(new Date()) !== LOADED_ON) location.reload(); // a new day: every list on the page is dated
+  else if (Date.now() - lastRecheck >= RECHECK_MS) recheckHourly();
+});

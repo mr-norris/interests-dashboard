@@ -1,5 +1,5 @@
 {
-  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead What's on looks (7: one week, at the owner's request, November 29, 2026; it was 14). Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'pop_in': true puts a venue's shows in the Out tonight section (places to drop in on the night of, supporting date night); its shows still appear in What's on too.",
+  "_help": "Live-music venues (section 5). Each gets a card linking to its own calendar; on the page they sit behind one 'All venue calendars' expander, and the shows themselves appear in one combined 'What's on' list. 'window_days' is how far ahead What's on looks (7: one week, at the owner's request, November 29, 2026; it was 14). Checked on 2026-11-28: none of these has a calendar feed, so shows come from config/music-shows.json (entered by hand, or from what the owner's Muse agent finds on Instagram) and, later, from JamBase for tracked artists. 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true puts a venue's shows in the Out tonight section (places to drop in on the night of, supporting date night); its shows still appear in What's on too.",
   "window_days": 7,
   "venues": [
     {
@@ -254,6 +254,56 @@
       "calendar_url": "https://healingforcerecords.com/",
       "jambase_search": "Healing Force",
       "ticketing": "Record store with intimate concerts (jazz, experimental, songwriters), tickets on DICE (dice.fm/venue/healing-force-of-the-universe-8l92). Added by the owner on 2026-12-01; shows come from JamBase. Checked 2026-12-01: it plans to leave Pasadena after this season for G-Son Studios on Glendale Blvd in Atwater Village, if its fundraising comes through. When it moves, update the address and neighborhood, and delete its entry in data/jambase_ids.json if JamBase lists the new room as a new venue."
+    },
+    {
+      "name": "LACMA",
+      "neighborhood": "Miracle Mile",
+      "address": "5905 Wilshire Blvd",
+      "calendar_url": "https://www.lacma.org/programs/music",
+      "jambase_search": "LACMA",
+      "tag": "Museum",
+      "pop_in": true,
+      "ticketing": "Museum (issue #17, added 2026-12-01). Jazz at LACMA: free, Friday evenings, May to October. Latin Sounds: free, Saturday evenings, Memorial Day weekend to Labor Day weekend (per lacma.org/programs/music, checked 2026-12-01). No calendar feed found; nothing is on in December. Shows come from JamBase if it lists the venue, otherwise from hand-entered season dates (config/music-shows.json) once each season is announced."
+    },
+    {
+      "name": "Natural History Museum",
+      "neighborhood": "Exposition Park",
+      "address": "900 Exposition Blvd",
+      "calendar_url": "https://nhm.org/first-fridays",
+      "jambase_search": "Natural History Museum",
+      "tag": "Museum",
+      "pop_in": true,
+      "ticketing": "Museum (issue #17, added 2026-12-01). First Fridays: ticketed evenings with bands and DJs, 6 to 10 PM, $30 ($20 members); the 2026 season ran the first Fridays of February to May. Checked 2026-12-01: nhm.org/first-fridays still shows 2026 and no 2027 season is announced there (Exposition Park's own calendar lists March 5, 2027, not confirmed by the museum). Often sells out, so it's a plan-ahead night. Enter each date in config/music-shows.json once the museum announces it."
+    },
+    {
+      "name": "Getty Center",
+      "neighborhood": "Brentwood",
+      "address": "1200 Getty Center Dr",
+      "calendar_url": "https://www.getty.edu/whats-on/off-the-405/",
+      "jambase_search": "Getty Center",
+      "tag": "Museum",
+      "pop_in": true,
+      "ticketing": "Museum (issue #17, added 2026-12-01). Off the 405: free summer evening concerts in the courtyard (parking is paid). Checked 2026-12-01: no concerts on its calendar now, and the calendar has no music filter or feed. Shows come from JamBase if it lists the venue, otherwise hand-entered when the summer lineup is announced."
+    },
+    {
+      "name": "Hammer Museum",
+      "neighborhood": "Westwood",
+      "address": "10899 Wilshire Blvd",
+      "calendar_url": "https://hammer.ucla.edu/programs-events",
+      "jambase_search": "Hammer Museum",
+      "tag": "Museum",
+      "pop_in": true,
+      "ticketing": "Museum (issue #17, added 2026-12-01). Free programs all year, with a 'Music & Performance' category and summer concerts. Checked 2026-12-01: no music listed now; no feed found. Shows come from JamBase if it lists the venue, otherwise hand-entered."
+    },
+    {
+      "name": "Skirball Cultural Center",
+      "neighborhood": "Sepulveda Pass",
+      "address": "2701 N Sepulveda Blvd",
+      "calendar_url": "https://www.skirball.org/programs",
+      "jambase_search": "Skirball",
+      "tag": "Museum",
+      "pop_in": true,
+      "ticketing": "Museum (issue #17, added 2026-12-01). Sunset Concerts: free outdoor concerts in summer. Checked 2026-12-01: no music listed for the next weeks (its Martin Luther King Jr. Day Concert page still shows last season's date); no feed found. Shows come from JamBase if it lists the venue, otherwise hand-entered when the season is announced."
     }
   ]
 }

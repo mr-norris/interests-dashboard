@@ -41,6 +41,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 - A line under the page title ("Data check: …") appears only when the daily health check finds a problem.
 - Lists show three rows with the rest behind an expander ("N more this week"), except Before/After Dinner, which is fitted to the height of the restaurant cards beside it.
 - Each reading or list shows its age; a failed source shows its last good data.
+- **An open page keeps itself current** (it's a homepage, so it can sit open for hours): every five minutes while the tab is visible, and when the tab is shown again, it re-reads its own `data/weather.json` and `data/sports.json` and redraws a section whose file changed, keeping open schedules open and scrolled where they were. A tab shown again on a later day reloads. It still never calls an outside site.
 - Keep it fast and short: one small page, no framework, detail behind expanders, and it must work at desktop and phone widths.
 
 ## How it runs
@@ -113,8 +114,9 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 ### Before/After Dinner (no fetch of its own; `art.py`, `config/galleries.json`, daily)
 
 - **One time-ordered list of evening drop-in options for the next seven nights**, grouped under Tonight, Tomorrow and day headings, with only the time on each row: shows at pop-in venues, plus art openings, talks and events.
-- **Pop-in venues** are those marked `pop_in: true` in `config/music-venues.json`: Nico's, Club Tee Gee, Justine's Wine Bar, Solarc Brewing, Zebulon, Permanent Records Roadhouse, Footsie's, 1642, The Continental Club, The High Low, The Goldfish, Verdugo Bar, Bigfoot Lodge. The page filters the same merged data Live music uses, so one set of jobs fills both.
+- **Pop-in venues** are those marked `pop_in: true` in `config/music-venues.json`: Nico's, Club Tee Gee, Justine's Wine Bar, Solarc Brewing, Zebulon, Permanent Records Roadhouse, Footsie's, 1642, The Continental Club, The High Low, The Goldfish, Verdugo Bar, Bigfoot Lodge, and five museums (below). The page filters the same merged data Live music uses, so one set of jobs fills both.
 - **Art** comes from `config/galleries.json` (44 galleries, 42 events), which Muse adds to by pull request; `art.py` validates it and makes no outside calls. Rows are labeled "Art opening" and so on. An exhibition appears once, on its opening day. **Evening only:** art events starting before 4 PM stay off; an event with no time sorts at 6 PM and shows no time. Galleries take an optional `favorite` flag that only the owner sets.
+- **Museum music nights** (issue #17; music only, at the owner's request): LACMA, the Natural History Museum, the Getty Center, the Hammer and the Skirball are venues with `tag: "Museum"`, which labels their rows. In this list a tagged venue's shows appear only from 4 PM; daytime concerts stay in Live music. None of the five has a calendar feed and their series are seasonal (Jazz at LACMA: free Fridays, May to October; Latin Sounds: free Saturdays in summer; NHM First Fridays: ticketed, roughly February to May; Getty Off the 405 and Skirball Sunset Concerts: summer), so nights come from JamBase when it lists them and otherwise from season dates entered in `config/music-shows.json` once the museum announces them. No museum page is read by a job.
 - **Filters:** four buttons above the list, **Art, Comedy, Music, Misc.**, each with this week's count. None pressed shows everything; pressing one or more shows only those. Misc. is karaoke, trivia, bingo, other events, and venue-calendar rows not confirmed as music. The choice is remembered in the browser (`tonight-filters`).
 - **On view now:** an expander shown only while Art is pressed, listing exhibitions and past openings that opened before today and haven't reached their `ends` date, closing soonest first. Entries with no `ends` are left out.
 - **Length:** only as many rows as fit beside the restaurant cards (at least three; refit on resize), the rest behind "N more this week".
@@ -158,7 +160,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 - Kansas Jayhawks men's basketball, Kansas City Chiefs, Los Angeles Dodgers, side by side.
 - Each shows its record and standing, **the next game only** (day, date, time in Los Angeles), and an expander with the full schedule and results.
 - Source: ESPN's public site API. No key; undocumented, with no published terms, which the owner accepted. If it breaks, look for an official league feed.
-- No live scores (hourly data would mislead); a game under way shows "In progress". A game with no set time shows the date and "Time TBD". In the offseason, label the record as last season's.
+- No live scores: the data is fetched hourly, so a score would mislead; a game under way shows "In progress", and a final score appears within about an hour without a reload. Faster game-time updates are an open question (issue #1). A game with no set time shows the date and "Time TBD". In the offseason, label the record as last season's.
 
 ### Live music (`jambase.py`, `venue_pages.py`, `live_music.py`, `eventbrite_shows.py`)
 
@@ -169,7 +171,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 
 **The owner's lists:**
 
-- `config/music-venues.json`: 31 venues. Not Eastside-only. Fields include `pop_in`, `jambase_id`, `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
+- `config/music-venues.json`: 36 venues (31 rooms and bars, 5 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id`, `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
 - `config/live-artists.json`: 62 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
 - `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates. A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file.
 
@@ -259,7 +261,9 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 - **Healing Force of the Universe** plans to move from Pasadena to Atwater Village; update its address then, and clear its entry in `data/jambase_ids.json` if JamBase lists the new room separately.
 - **Word of the day:** the Spanish list is still unchecked.
 - **Planned once, never built** (plans in HISTORY.md): wrestling news headlines (section 4), the City of LA "newly registered" restaurants list (section 3), tracked comedians (section 4).
-- **Open issues:** #18 calendar and Partiful (needs private hosting), #17 museum music, #14 Lectures on Tap, #13 Philosophical Society, #12 Adventure club, #11 films, #10 hike of the week, #3 videos, #1 live scores.
+- **Museum music (issue #17):** the venues and label are built; nothing shows until JamBase lists a night or a season's dates are entered. Enter Jazz at LACMA, Latin Sounds, First Fridays and the summer series when each 2027 season is announced (Muse is asked to watch for them).
+- **Live scores (issue #1):** the open page now picks up each hourly update by itself. Still open: whether to fetch sports every 10 minutes or so while a game is on (a third cron-job.org job, a commit and publish each time, scores shown with their time), which would change the "no live scores" rule.
+- **Other open issues:** #18 calendar and Partiful (needs private hosting), #14 Lectures on Tap, #13 Philosophical Society, #12 Adventure club, #11 films, #10 hike of the week, #3 videos.
 - **Code:** `assets/app.js` is one file of about 1,070 lines; split it if it passes roughly 1,500 or the site gets a second page. Only the show-kind rule has tests.
 
 ## Working agreements

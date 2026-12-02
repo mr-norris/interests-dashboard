@@ -2,7 +2,7 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities, and "add, don't replace").
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities, "add, don't replace", and museum music nights, job 5).
 
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
@@ -48,6 +48,11 @@ The page shows only what happens in the evening over the next seven nights, so w
    { "title": "Opening: Example show", "gallery": "Example Gallery", "date": "2027-01-09", "time": "18:00", "ends": "2027-02-20", "kind": "opening", "link": "https://example.com/show", "note": "Free; checked on the gallery's site 2026-12-01." }
    ```
 
+5. **Museum music nights** (music only): Jazz at LACMA (free, Friday evenings, usually May to October), Latin Sounds at LACMA (free, Saturday evenings in summer), First Fridays at the Natural History Museum (ticketed; the 2026 season ran February to May), Off the 405 at the Getty Center and Sunset Concerts at the Skirball (summer), and music nights at the Hammer Museum. As of 2026-12-01 every one of these is off season and no 2027 dates are announced. When a museum announces a season or a night, add it to `config/music-shows.json` with the venue spelled exactly `LACMA`, `Natural History Museum`, `Getty Center`, `Hammer Museum` or `Skirball Cultural Center` (the page then labels it "Museum"). A series with the same time every week goes in once as `weekly` with `starts` and `ends` dates for the season; nights with their own lineup go in one by one, with the lineup in `performers`. Check dates on the museum's own site, and check `data/jambase.json` first in case the night is already there. Evening only: nights starting before 4 PM don't show in Before/After Dinner. No talks, tours or film.
+
+   ```json
+   { "title": "Jazz at LACMA", "venue": "LACMA", "weekly": "Friday", "time": "18:00", "starts": "2027-05-07", "ends": "2027-10-29", "cover": "Free", "link": "https://www.lacma.org/programs/music", "note": "Season dates checked on LACMA's site, 2027-04-20." }
+   ```
 
 Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The Echo, Echoplex, Teragram, The Bellwether, The Fonda, Troubadour, 1720, The Wiltern, The Regent, El Rey, The Belasco, Blue Note LA); Permanent Records Roadhouse's calendar (read from its own page; only its karaoke and other nights missing from that page are Muse's); Nico's and Peacock (Eventbrite); Game Changer Wrestling (Eventbrite); and comedy, which comes from the clubs' own calendars and Eventbrite. Restaurant and event accounts are on hold until the owner decides what they're for.
 

@@ -179,6 +179,7 @@ def fetch() -> dict:
     soon = today + timedelta(days=window)
     horizon = today + timedelta(days=HORIZON_DAYS)
     known = {v["name"] for v in venues}
+    tags = {v["name"]: v["tag"] for v in venues if v.get("tag")}  # a venue's label on its rows ("Museum")
 
     out = []
     for s in shows:
@@ -201,6 +202,7 @@ def fetch() -> dict:
                 "recurring": bool(s.get("weekly")),
                 "tracked": hits,
                 "kind": classify_show(rules, s["title"], s["venue"], s.get("kind") or kind_for(hits, kinds)),
+                "tag": tags.get(s["venue"]),
                 "source": "manual",
             })
 
@@ -227,7 +229,7 @@ def fetch() -> dict:
         kind = classify_show(rules, s["title"], s["venue"], s.get("kind") or kind_for(hits, kinds))
         row = {"title": s["title"], "venue": s["venue"], "start": s["start"], "doors": None, "cover": s.get("cover"),
                "performers": s.get("performers", []), "link": s.get("link"), "recurring": False, "tracked": hits,
-               "kind": kind, "source": "venue page"}
+               "kind": kind, "tag": tags.get(s["venue"]), "source": "venue page"}
         # Cross-check: a row that comes out as music only by default (nothing said so: no hand correction, no
         # DICE event type), at a venue JamBase covers, that JamBase doesn't list as a concert that night under
         # any of its names, isn't shown as music (it sits under Misc.).
@@ -274,6 +276,7 @@ def fetch() -> dict:
             "recurring": False,
             "tracked": tracked,
             "kind": classify_show(rules, e["title"], venue, kind_for(tracked, kinds)),
+            "tag": tags.get(e.get("venue")),
             "status": e.get("status") if e.get("status") not in (None, "scheduled") else None,
             "source": "jambase",
         })
@@ -286,7 +289,7 @@ def fetch() -> dict:
         "shows": out,
         "unconfirmed": unconfirmed,
         "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"],
-                    "pop_in": bool(v.get("pop_in"))} for v in venues],
+                    "pop_in": bool(v.get("pop_in")), "tag": v.get("tag")} for v in venues],
     }
 
 

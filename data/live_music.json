@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-02T02:36:15+00:00",
- "last_attempt_at": "2026-12-02T02:36:15+00:00",
+ "fetched_at": "2026-12-02T03:40:55+00:00",
+ "last_attempt_at": "2026-12-02T03:40:55+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -28,6 +28,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -43,6 +44,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -59,6 +61,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -77,6 +80,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -93,6 +97,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -112,6 +117,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -126,6 +132,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "trivia",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -139,6 +146,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -152,6 +160,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -167,6 +176,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -181,6 +191,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -196,6 +207,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -210,6 +222,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "comedy",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -225,6 +238,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -243,6 +257,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -261,6 +276,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -277,6 +293,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -293,6 +310,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -311,6 +329,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -325,6 +344,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "trivia",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -341,6 +361,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -354,6 +375,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "trivia",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -367,6 +389,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "comedy",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -382,6 +405,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": "postponed",
     "source": "jambase"
    },
@@ -401,6 +425,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -417,6 +442,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -436,6 +462,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -455,6 +482,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -471,6 +499,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -485,6 +514,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "bingo",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -500,6 +530,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -516,6 +547,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -536,6 +568,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -552,6 +585,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -569,6 +603,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -586,6 +621,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -602,6 +638,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -618,6 +655,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -636,6 +674,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -652,6 +691,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -670,6 +710,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -689,6 +730,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -705,6 +747,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -723,6 +766,7 @@
      "Grateful Shred"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -739,6 +783,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -755,6 +800,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -769,6 +815,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -786,6 +833,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -802,6 +850,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -822,6 +871,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -838,6 +888,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -852,6 +903,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -867,6 +919,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -883,6 +936,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -902,6 +956,7 @@
      "Thundercat"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -920,6 +975,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -936,6 +992,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -955,6 +1012,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -973,6 +1031,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -992,6 +1051,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1010,6 +1070,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1028,6 +1089,7 @@
      "Grateful Shred"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1047,6 +1109,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1067,6 +1130,7 @@
      "Dwight Yoakam"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1083,6 +1147,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1099,6 +1164,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1112,6 +1178,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1127,6 +1194,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1145,6 +1213,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1161,6 +1230,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1175,6 +1245,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1188,6 +1259,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "event",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1205,6 +1277,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1219,6 +1292,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1236,6 +1310,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1252,6 +1327,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1268,6 +1344,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1284,6 +1361,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1302,6 +1380,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1318,6 +1397,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1331,6 +1411,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1348,6 +1429,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1362,6 +1444,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1375,6 +1458,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1392,6 +1476,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1408,6 +1493,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1426,6 +1512,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1440,6 +1527,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1453,6 +1541,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1468,6 +1557,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1484,6 +1574,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1500,6 +1591,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1514,6 +1606,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1527,6 +1620,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1542,6 +1636,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1556,6 +1651,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1571,6 +1667,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1590,6 +1687,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1608,6 +1706,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1624,6 +1723,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1638,6 +1738,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "trivia",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1651,6 +1752,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1664,6 +1766,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
     "source": "venue page"
    },
    {
@@ -1679,6 +1782,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1697,6 +1801,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1713,6 +1818,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1729,6 +1835,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1743,6 +1850,7 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1758,6 +1866,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1774,6 +1883,7 @@
     "recurring": false,
     "tracked": [],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1794,6 +1904,7 @@
      "LA Dead Night"
     ],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1811,6 +1922,7 @@
      "Dwight Yoakam"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1829,6 +1941,7 @@
      "Nu Genea"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1847,6 +1960,7 @@
      "Gibby Haynes"
     ],
     "kind": "music",
+    "tag": null,
     "source": "manual"
    },
    {
@@ -1864,6 +1978,7 @@
      "Daniel Donato"
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    },
@@ -1882,6 +1997,7 @@
      "Wheeler Walker Jr."
     ],
     "kind": "music",
+    "tag": null,
     "status": null,
     "source": "jambase"
    }
@@ -1892,187 +2008,253 @@
     "name": "Lodge Room",
     "neighborhood": "Highland Park",
     "calendar_url": "https://www.lodgeroomhlp.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Gold-Diggers",
     "neighborhood": "East Hollywood",
     "calendar_url": "https://gold-diggers.com/pages/drink#events",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Nico's",
     "neighborhood": "Atwater Village",
     "calendar_url": "https://nicosla.com/events",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Club Tee Gee",
     "neighborhood": "Atwater Village",
     "calendar_url": "https://www.songkick.com/venues/4280339-club-tee-gee",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Justine's Wine Bar",
     "neighborhood": "Elysian Valley (Frogtown)",
     "calendar_url": "https://justineswinebar.com/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Solarc Brewing",
     "neighborhood": "Glassell Park",
     "calendar_url": "https://www.solarcbrewing.com/new-events-1",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Old Towne Pub",
     "neighborhood": "Pasadena",
     "calendar_url": "https://www.facebook.com/oldtownepubmusic/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "The Echo",
     "neighborhood": "Echo Park",
     "calendar_url": "https://www.theecho.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Echoplex",
     "neighborhood": "Echo Park",
     "calendar_url": "https://www.theecho.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Zebulon",
     "neighborhood": "Frogtown",
     "calendar_url": "https://zebulon.la/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Teragram Ballroom",
     "neighborhood": "Westlake",
     "calendar_url": "https://teragramballroom.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "The Bellwether",
     "neighborhood": "Studio City",
     "calendar_url": "https://thebellwetherla.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "The Fonda Theatre",
     "neighborhood": "Hollywood",
     "calendar_url": "https://www.fondatheatre.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Troubadour",
     "neighborhood": "West Hollywood",
     "calendar_url": "https://www.troubadour.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "1720",
     "neighborhood": "Fashion District",
     "calendar_url": "https://1720.la/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "The Wiltern",
     "neighborhood": "Koreatown",
     "calendar_url": "https://www.wiltern.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "The Regent Theater",
     "neighborhood": "Downtown LA",
     "calendar_url": "https://www.theregenttheater.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "El Rey Theatre",
     "neighborhood": "Mid-Wilshire",
     "calendar_url": "https://www.theelrey.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "The Belasco",
     "neighborhood": "Downtown LA",
     "calendar_url": "https://www.thebelasco.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Permanent Records Roadhouse",
     "neighborhood": "Cypress Park",
     "calendar_url": "https://www.permanentrecordsroadhouse.com/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Footsie's",
     "neighborhood": "Cypress Park",
     "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "The Baked Potato",
     "neighborhood": "Studio City",
     "calendar_url": "https://www.thebakedpotato.com/events-calendar/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Blue Note Los Angeles",
     "neighborhood": "Hollywood",
     "calendar_url": "https://www.bluenotejazz.com/la/shows/?calendar_view",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "1642",
     "neighborhood": "Historic Filipinotown",
     "calendar_url": "https://www.instagram.com/1642_bar/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "The Continental Club",
     "neighborhood": "Downtown LA",
     "calendar_url": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "The High Low",
     "neighborhood": "Atwater Village",
     "calendar_url": "https://thehighlowbar.com/events/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "The Goldfish",
     "neighborhood": "Highland Park",
     "calendar_url": "https://www.thegoldfishla.com/events",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Verdugo Bar",
     "neighborhood": "Glassell Park",
     "calendar_url": "https://www.instagram.com/verdugobar",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "Bigfoot Lodge",
     "neighborhood": "Atwater Village",
     "calendar_url": "https://www.bigfootlodge.com/",
-    "pop_in": true
+    "pop_in": true,
+    "tag": null
    },
    {
     "name": "2220 Arts + Archives",
     "neighborhood": "Westlake",
     "calendar_url": "https://www.2220arts.org/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
    },
    {
     "name": "Healing Force of the Universe",
     "neighborhood": "Pasadena",
     "calendar_url": "https://healingforcerecords.com/",
-    "pop_in": false
+    "pop_in": false,
+    "tag": null
+   },
+   {
+    "name": "LACMA",
+    "neighborhood": "Miracle Mile",
+    "calendar_url": "https://www.lacma.org/programs/music",
+    "pop_in": true,
+    "tag": "Museum"
+   },
+   {
+    "name": "Natural History Museum",
+    "neighborhood": "Exposition Park",
+    "calendar_url": "https://nhm.org/first-fridays",
+    "pop_in": true,
+    "tag": "Museum"
+   },
+   {
+    "name": "Getty Center",
+    "neighborhood": "Brentwood",
+    "calendar_url": "https://www.getty.edu/whats-on/off-the-405/",
+    "pop_in": true,
+    "tag": "Museum"
+   },
+   {
+    "name": "Hammer Museum",
+    "neighborhood": "Westwood",
+    "calendar_url": "https://hammer.ucla.edu/programs-events",
+    "pop_in": true,
+    "tag": "Museum"
+   },
+   {
+    "name": "Skirball Cultural Center",
+    "neighborhood": "Sepulveda Pass",
+    "calendar_url": "https://www.skirball.org/programs",
+    "pop_in": true,
+    "tag": "Museum"
    }
   ]
  }
