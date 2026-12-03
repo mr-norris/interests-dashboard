@@ -34,6 +34,23 @@ The page shows only what happens in the evening over the next seven nights, so w
 
 **Before adding anything, check it isn't already there:** search `config/music-shows.json` for the venue and date (or the weekly night), and `config/galleries.json` for the gallery and the show title. Skip it if it's there; fix it in the same pull request if a detail has changed.
 
+## Light run (short-notice nights)
+
+The Wednesday runs look two weeks ahead, which covers anything announced in good time. What they miss is a bar posting on Thursday about Saturday. A light run catches that, and is kept small on purpose so it uses little of Muse's allowance.
+
+**When a run is a light run:** when its instructions say "light run". The owner sets the schedule on Muse's side (suggested: Friday morning, and Monday morning if usage allows). A scheduled run that starts on a Friday or Monday without saying which kind it is, is a light run. Every other run is a full run and follows the rest of this guide.
+
+**A light run does only this:**
+
+1. Read `config/music-shows.json` first, so nights already entered are skipped.
+2. Check the Instagram-only pop-in bars from job 1 whose accounts are on the watchlist (Footsie's, Solarc Brewing, 1642, Verdugo Bar, Justine's Wine Bar, Old Towne Pub; The Continental Club, The Goldfish and Bigfoot Lodge once their handles are known) for **tonight and the next three nights**:
+   - a one-off night that isn't entered yet;
+   - a regular night that's cancelled or moved that week (add the date to that entry's `skip` list; don't delete the entry).
+3. Check Largo at the Coronet and Sid The Cat Auditorium (job 6) for a comedy night in those four nights that isn't entered yet.
+4. If nothing is new, open no pull request and end the run. Otherwise open **one** pull request, titled like "Shows: short-notice nights, Dec 4 to 7". The usual rules for checking each night, and for when Muse may merge, apply unchanged.
+
+**A light run skips everything else:** galleries and openings, museums, tracked artists, the other music accounts, new weekly nights, anything more than three nights ahead, and upkeep of the watchlist. Those wait for Wednesday.
+
 ## Muse's jobs
 
 1. **Instagram-only venues** (`muse: "watch"` in the watchlist): Footsie's, Solarc Brewing, 1642, The Continental Club, Verdugo Bar, The Goldfish, Bigfoot Lodge (find the last two's handles), Old Towne Pub (home of LA Dead Night), Justine's Wine Bar and The Baked Potato. JamBase lists little or nothing at these, and none of them sells on Eventbrite. They're pop-in spots, so their nights feed **Before/After Dinner** and matter most. Add their nights to `config/music-shows.json`; regular nights go in once, as `weekly`. Confirm reported nights before adding them: Verdugo Bar's karaoke (Sundays 7 PM) and weekly comedy showcase, and Bigfoot Lodge's trivia, bingo and music nights. Not needed: The High Low (its own calendar feed is read daily), 1642's Ragtime Tuesday and The Continental Club's weekly nights (already entered).
