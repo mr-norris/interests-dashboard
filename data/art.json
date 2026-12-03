@@ -1,10 +1,18 @@
 {
  "source": "art",
- "fetched_at": "2026-12-03T08:23:29+00:00",
- "last_attempt_at": "2026-12-03T08:23:29+00:00",
+ "fetched_at": "2026-12-03T15:39:02+00:00",
+ "last_attempt_at": "2026-12-03T15:39:02+00:00",
  "error": null,
  "data": {
   "galleries": [
+   {
+    "name": "The Box LA",
+    "neighborhood": "Arts District",
+    "address": null,
+    "link": "https://www.theboxla.com/about",
+    "note": "Closed in 2026 per the gallery site; no openings.",
+    "favorite": false
+   },
    {
     "name": "The Middle Room",
     "neighborhood": "Atwater Village",
@@ -33,7 +41,7 @@
     "name": "John Doe Gallery",
     "neighborhood": "Downtown LA",
     "address": "107 E 11th St, Los Angeles",
-    "link": null,
+    "link": "https://www.johndoegallery.com/",
     "note": "Verify the official site before adding events.",
     "favorite": false
    },
@@ -50,6 +58,14 @@
     "neighborhood": "Downtown LA and West Hollywood",
     "address": null,
     "link": "https://www.hauserwirth.com/locations/los-angeles-downtown/",
+    "note": "Verify the official site before adding events.",
+    "favorite": false
+   },
+   {
+    "name": "BEYOND THE STREETS",
+    "neighborhood": "Fairfax District",
+    "address": "434 N La Brea Ave, Los Angeles",
+    "link": "https://beyondthestreets.com/pages/la-gallery",
     "note": "Verify the official site before adding events.",
     "favorite": false
    },
@@ -73,14 +89,6 @@
     "name": "ALLGORITHIM",
     "neighborhood": null,
     "address": null,
-    "link": null,
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "BEYOND THE STREETS",
-    "neighborhood": null,
-    "address": "434 N La Brea Ave, Los Angeles",
     "link": null,
     "note": "Verify the official site before adding events.",
     "favorite": false
@@ -193,15 +201,15 @@
     "name": "House of Seiko",
     "neighborhood": null,
     "address": "4850 Santa Monica Blvd, Los Angeles",
-    "link": null,
+    "link": "https://houseofseiko.info/exhibitions/",
     "note": "Verify the official site before adding events.",
     "favorite": false
    },
    {
     "name": "HVW8 Gallery",
     "neighborhood": null,
-    "address": null,
-    "link": null,
+    "address": "661 N. Spaulding Ave, Los Angeles, CA 90036",
+    "link": "https://hvw8.com/tag/hvw8-los-angeles/",
     "note": "Verify the official site before adding events.",
     "favorite": false
    },
@@ -216,8 +224,8 @@
    {
     "name": "Keystone Art Space",
     "neighborhood": null,
-    "address": null,
-    "link": null,
+    "address": "338 South Avenue 16, Los Angeles, CA 90031",
+    "link": "https://www.keystoneartspace.com/",
     "note": "Verify the official site before adding events.",
     "favorite": false
    },
@@ -241,7 +249,7 @@
     "name": "La Sena Gallery",
     "neighborhood": null,
     "address": null,
-    "link": null,
+    "link": "https://www.la-sena.com/about",
     "note": "Photography gallery at The Reef LA; viewing by appointment.",
     "favorite": false
    },
@@ -326,18 +334,10 @@
     "favorite": false
    },
    {
-    "name": "The Box LA",
-    "neighborhood": null,
-    "address": null,
-    "link": null,
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
     "name": "Various Small Fires",
     "neighborhood": null,
     "address": null,
-    "link": null,
+    "link": "https://vsf.la/exhibitions/archive",
     "note": "Los Angeles and Orange County; LA openings only.",
     "favorite": false
    },
@@ -785,11 +785,11 @@
     "neighborhood": null,
     "date": "2026-11-21",
     "time": null,
-    "ends": "2027-01-30",
+    "ends": "2026-12-18",
     "kind": "exhibition",
     "favorite": false,
-    "link": "https://www.nightgallery.ca/exhibitions/carla-edwards2",
-    "note": "Dates verified on NIGHT GALLERY homepage, checked 2026-11-30."
+    "link": "https://www.nightgallery.ca/exhibitions/carla-edwards2/press-release",
+    "note": "Dates verified on NIGHT GALLERY press release, checked 2026-12-02: November 21-December 18, 2026."
    },
    {
     "title": "Every Mountain Is an Ocean",
