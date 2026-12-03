@@ -2,7 +2,7 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-03: Muse auto-merges validated dashboard config pull requests; Wednesday full runs and a Friday light run are scheduled).
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-03: Muse auto-merges validated dashboard config pull requests; Wednesday full runs and a Friday light run are scheduled; a weekly job now removes past entries, see "Add to the lists").
 
 Muse's scheduled dashboard runs are Wednesday full runs (one for galleries and openings, and one broader run for the other gap checks in this guide) and a Friday morning light run. All re-read this file from `main` before they start.
 
@@ -30,7 +30,7 @@ The page shows only what happens in the evening over the next seven nights, so w
 3. **One-off nights in the next two weeks** at the bars above and by tracked artists (job 2).
 4. **Already-open exhibitions last, if at all.** The evening list never shows them. As of 2026-12-01, 38 of the 47 art events are exhibitions that were already open, so more of them aren't needed now.
 
-**Add to the lists; don't replace them.** Leave existing entries in `config/galleries.json` and `config/music-shows.json` where they are, including exhibitions that are already open (they fill the "On view now" expander under Before/After Dinner, which needs each one's `ends` date; they were restored on 2026-12-01 after a batch replaced the whole events list). Remove an entry only when it's wrong, cancelled, or over (its `date`, or its `ends` if it has one, has passed), and say so in the pull request.
+**Add to the lists; don't replace them.** Leave existing entries in `config/galleries.json` and `config/music-shows.json` where they are, including exhibitions that are already open (they fill the "On view now" expander under Before/After Dinner, which needs each one's `ends` date; they were restored on 2026-12-01 after a batch replaced the whole events list). Remove an entry only when it's wrong or cancelled, and say so in the pull request. **Entries that are over need no action:** every Monday a dashboard job removes one-off shows two weeks after their `date` and art events two weeks after their last day (`ends`, or `date` when there is no `ends`). So past entries vanishing from `main` between runs is expected; don't add them back. An exhibition with no `ends` is never removed and never shows as on view, so give every exhibition its `ends` date.
 
 **Before adding anything, check it isn't already there:** search `config/music-shows.json` for the venue and date (or the weekly night), and `config/galleries.json` for the gallery and the show title. Skip it if it's there; fix it in the same pull request if a detail has changed.
 

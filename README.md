@@ -26,6 +26,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Live music and Comedy: small venues on Eventbrite, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
 | Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet") | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Data check line under the page title | `health.py` (no outside calls) | — | Daily, last |
+| Nothing on the page: removes one-off shows and art events that ended over two weeks ago from the two hand-kept lists | `cleanup.py` (no outside calls; `--dry-run` shows what would go) | `config/cleanup.json` | Mondays, after the daily data commit |
 
 ## Data accounts and keys
 

@@ -1,0 +1,5 @@
+{
+  "_help": "Weekly cleanup of the hand-kept lists (fetchers/cleanup.py, run by the daily job). On 'weekday' (a day name, Los Angeles time) it removes one-off shows from config/music-shows.json and art events from config/galleries.json that ended more than 'keep_days' days ago (1 to 365). Weekly nights, galleries and exhibitions with no 'ends' are never removed. Removed entries stay in the git history.",
+  "keep_days": 14,
+  "weekday": "Monday"
+}

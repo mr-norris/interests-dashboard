@@ -148,6 +148,28 @@ jobs:
           done
           exit 1
 
+      # Once a week (the day in config/cleanup.json), cut one-off shows and art events that ended over two
+      # weeks ago out of config/music-shows.json and config/galleries.json, which Muse and the owner add to.
+      # It is its own commit, made after the data commit and never forced: if someone changed the same lines
+      # meanwhile, the cleanup is dropped and tries again next week. A failure here stops nothing else.
+      - name: Remove past entries from the hand-kept lists
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          python fetchers/cleanup.py
+          git add config/music-shows.json config/galleries.json
+          if git diff --cached --quiet; then echo "Nothing removed"; exit 0; fi
+          git commit -m "Remove past shows and art events from the hand-kept lists"
+          for i in 1 2; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "Could not push the cleanup; it will try again next week."
+          exit 1
+
   # One issue (label "data-health") for problems lasting two daily runs: opened, updated daily, closed on
   # recovery. GitHub emails the owner about it.
   health-issue:
