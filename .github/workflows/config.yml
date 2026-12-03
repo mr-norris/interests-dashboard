@@ -1,0 +1,107 @@
+name: Rebuild after a config change
+
+# When a file in config/ changes on main (a merged pull request from Muse, or an edit in GitHub's web editor),
+# re-run the steps that only read config/ and data/, commit the result and publish, so the change is on the page
+# in a few minutes instead of after the next daily run.
+# No step here calls an outside site. Sources that are fetched (JamBase, venue calendars, cinemas, clubs, 19hz)
+# still update once a day; a newly tracked artist's shows arrive with the next daily run.
+on:
+  push:
+    branches: [main]
+    paths: ["config/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Its own group, so it never waits behind, or cancels, a queued fetch run. Two config changes close together
+# are safe: each run rebuilds from the latest main, and the commit step retries on a clash.
+concurrency:
+  group: config-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    outputs:
+      failed: ${{ steps.result.outputs.failed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # the newest config, even if another change landed while this run waited
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Each step checks its config file first. On a mistake it keeps the last good data, records the
+      # message in its data file, and is reported by the "check" job below.
+      - name: Comedy links
+        id: comedy
+        continue-on-error: true
+        working-directory: fetchers
+        run: python comedy.py
+
+      - name: Art
+        id: art
+        continue-on-error: true
+        working-directory: fetchers
+        run: python art.py
+
+      # Keeps this week's picks; refreshes the pool behind the Refresh button.
+      - name: Date night
+        id: date_night
+        continue-on-error: true
+        working-directory: fetchers
+        run: python date_night.py
+
+      # Merges the hand-entered shows with the JamBase, venue-calendar and 19hz data already in data/.
+      - name: Live music
+        id: live_music
+        continue-on-error: true
+        working-directory: fetchers
+        run: python live_music.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "Update data after a config change"
+          # On a clash in data/ (a fetch run pushed meanwhile), keep this run's data:
+          # during a rebase, "theirs" is the commit being replayed, i.e. this run's.
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1
+
+      - name: Note which steps failed
+        id: result
+        run: |
+          failed=""
+          [ "${{ steps.comedy.outcome }}" = "failure" ] && failed="$failed config/comedy-venues.json"
+          [ "${{ steps.art.outcome }}" = "failure" ] && failed="$failed config/galleries.json"
+          [ "${{ steps.date_night.outcome }}" = "failure" ] && failed="$failed config/date-night-candidates.json"
+          [ "${{ steps.live_music.outcome }}" = "failure" ] && failed="$failed config/music-shows.json,music-venues.json,live-artists.json"
+          echo "failed=$failed" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: rebuild
+    uses: ./.github/workflows/deploy.yml
+    # Pass the repo's secrets along: the deploy step fetches Eventbrite shows with EVENTBRITE_TOKEN.
+    secrets: inherit
+
+  # Turns the run red (GitHub emails whoever pushed) when a config file didn't pass its check.
+  # The page keeps that section's last good data meanwhile.
+  check:
+    needs: rebuild
+    if: needs.rebuild.outputs.failed != ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::A config file didn't pass its check, so its section kept the last good data. Look at:${{ needs.rebuild.outputs.failed }} (the failed step's log has the message)."
+          exit 1

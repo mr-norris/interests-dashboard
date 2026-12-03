@@ -4,9 +4,12 @@ name: Deploy site
 # Runs on your own pushes to main, by hand, and at the end of every fetch workflow
 # (pushes made by a workflow's GITHUB_TOKEN don't trigger other workflows, so the
 # fetch workflows call this one directly).
+# A push that changes only config/ is left to config.yml, which rebuilds the data first
+# and then calls this workflow, so the site isn't published twice.
 on:
   push:
     branches: [main]
+    paths-ignore: ["config/**"]
   workflow_dispatch:
   workflow_call:
 

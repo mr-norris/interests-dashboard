@@ -75,7 +75,7 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The
    - Times are 24-hour, Los Angeles time.
    - `venue` should match a name in `config/music-venues.json` when it's one of those venues. Any other venue is shown with the name as given.
    - `link` must start with `https://`. Prefer the ticket or venue page over an Instagram post.
-3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". The owner merges it, and the next daily run puts the shows on the page. The job checks the file's format and keeps the last good data if an entry is malformed.
+3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". The owner merges it, and the page is rebuilt within a few minutes of the merge. The job checks the file's format and keeps the last good data if an entry is malformed.
 
 **Which files Muse may change:** `config/music-shows.json` (shows), `config/galleries.json` (galleries and art events) and `config/instagram-watchlist.json` (its own checklist; add to it, don't prune it). To suggest a new pop-in venue, add it to `config/music-venues.json` with `"pop_in": true`, a `neighborhood`, an `address` and an https `calendar_url`. **Don't edit `CLAUDE.md`, `HISTORY.md`, `README.md`, this guide or any code**; say what changed in the pull request description instead, and the owner's other agent updates the docs. (Album releases were removed from the dashboard on 2026-11-29; the owner tracks them elsewhere.)
 

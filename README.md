@@ -72,6 +72,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 - `hourly.yml`: weather and sports.
 - `daily.yml`: everything else, then the health check.
 - `tests.yml`: runs the checks in `tests/` when the fetchers change. A failure doesn't block updates; GitHub emails you.
+- `config.yml`: when a file in `config/` changes on `main`, re-runs the steps that need no outside request (comedy links, art, date night, live music) and publishes, so a merged pull request or a hand edit shows on the page within minutes. A config file that fails its check keeps the last good data and turns the run red.
 - `deploy.yml`: publishes the site. If a deploy fails on a temporary GitHub error, start a new run from the Actions tab (Run workflow) rather than re-running the failed one. It runs on pushes to `main`, by hand, and at the end of each fetch run.
 
 **What starts the runs.** GitHub skips many of its own scheduled runs (the hourly job was running about three times a day), so an outside scheduler starts them:
