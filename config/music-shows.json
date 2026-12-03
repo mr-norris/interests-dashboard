@@ -2,20 +2,6 @@
   "_help": "Live-music nights entered by hand, or pasted from what the owner's Muse agent finds on Instagram. A weekly night has 'weekly' (a day name) and 'time' (24-hour, Los Angeles time); a one-off show has 'date' (YYYY-MM-DD) and 'time'. Optional: 'doors', 'cover' (e.g. \"$10\", \"Free\", \"$45-$85\"), 'link' (https only), 'performers' (list of names), 'starts'/'ends' (YYYY-MM-DD, to limit a weekly night), 'skip' (dates with no show), 'kind' (\"comedy\" for a comedy night, which then shows in the Comedy section; leave it out for music), 'note'. Shows by artists in config/live-artists.json are listed under 'Your artists' however far ahead; everything else shows only in the next two weeks. Example weekly night: { \"title\": \"Jazz night\", \"venue\": \"Nico's\", \"weekly\": \"Thursday\", \"time\": \"20:00\", \"cover\": \"Free\" }",
   "shows": [
     {
-      "title": "A New Year's Eve Celebration with LA Dead Night Allstars",
-      "venue": "Lodge Room",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "doors": "19:00",
-      "performers": [
-        "LA Dead Night Allstars",
-        "Peenus (Ween tribute)",
-        "Heads of Steele (Steely Dan tribute)"
-      ],
-      "link": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
-      "note": "All ages. Checked 2026-11-28."
-    },
-    {
       "title": "Love, Gibby; The Singer & Songs of The Butthole Surfers",
       "venue": "Lodge Room",
       "date": "2027-03-03",
@@ -178,7 +164,7 @@
       "title": "Test entry (not a real show)",
       "venue": "Nico's",
       "date": "2026-12-20",
-      "time": "20:00",
+      "time": "8pm",
       "note": "Test of the pull-request check; never merged."
     }
   ]
