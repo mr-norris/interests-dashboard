@@ -2,9 +2,9 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-03: Muse auto-merges validated dashboard config pull requests; the broader gap checks run weekly on Wednesdays).
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-03: Muse auto-merges validated dashboard config pull requests; Wednesday full runs and a Friday light run are scheduled).
 
-Muse's scheduled dashboard runs are weekly on Wednesdays: one run for galleries and openings, and one broader run for the other gap checks in this guide. Both re-read this file from `main` before they start.
+Muse's scheduled dashboard runs are Wednesday full runs (one for galleries and openings, and one broader run for the other gap checks in this guide) and a Friday morning light run. All re-read this file from `main` before they start.
 
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
@@ -38,7 +38,7 @@ The page shows only what happens in the evening over the next seven nights, so w
 
 The Wednesday runs look two weeks ahead, which covers anything announced in good time. What they miss is a bar posting on Thursday about Saturday. A light run catches that, and is kept small on purpose so it uses little of Muse's allowance.
 
-**When a run is a light run:** when its instructions say "light run". The owner sets the schedule on Muse's side (suggested: Friday morning, and Monday morning if usage allows). A scheduled run that starts on a Friday or Monday without saying which kind it is, is a light run. Every other run is a full run and follows the rest of this guide.
+**When a run is a light run:** when its instructions say "light run". The owner sets the schedule on Muse's side. A Friday morning light run is scheduled; a Monday light run is not added until the first Friday run's usage has been compared with a Wednesday run. A scheduled run that starts on a Friday or Monday without saying which kind it is, is a light run. Every other run is a full run and follows the rest of this guide.
 
 **A light run does only this:**
 
