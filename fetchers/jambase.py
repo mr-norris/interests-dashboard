@@ -10,10 +10,12 @@ fails closed:
   - One retry at most, only for a short rate limit; any other error ends the run.
   - Requests go one at a time, about one a second (the Developer plan's steady rate).
 
-Calls per run, once IDs are known: about seven (artist batches of 25, Despacio worldwide, title searches,
-venue batches, each one page of 100 unless there are more). The first runs also look up each artist's and
-venue's JamBase ID once (about 70 calls, spread over runs by `reserve_for_searches`); results are cached in
-data/jambase_ids.json, and misses are re-checked after `recheck_missing_days`.
+Calls per run, once IDs are known: about eight (artist batches of 25, Despacio worldwide, title searches,
+venue batches of 25, each one page of 100 unless there are more), and a few more on the weekly venue sweep.
+The first runs also look up each artist's and venue's JamBase ID once (about 70 calls, spread over runs by
+`reserve_for_searches`), and so does the first run after an artist or venue is added (one or two calls each);
+results are cached in data/jambase_ids.json, and misses are re-checked after `recheck_missing_days`. The job
+output and the data file say what each run's calls were for.
 
 Artist IDs: the live-artists list is resolved to MusicBrainz IDs (same no-guessing rules as the album list),
 then to JamBase IDs with JamBase's reverse lookup (/v3/artists/id/musicbrainz:<mbid>).
@@ -361,12 +363,20 @@ def fetch() -> dict:
     if client.allowed <= 0:
         raise StopRun(f"{q['usedCalls']} calls used this period, at or past this dashboard's stop of {cfg['period_limit']}; no calls made until {q.get('periodEnd')}")
 
+    spent: dict[str, int] = {}  # this run's calls by purpose, for the job output and the data file
+
+    def tally(purpose: str, since: int) -> int:
+        if client.used > since:
+            spent[purpose] = spent.get(purpose, 0) + client.used - since
+        return client.used
+
     notes: list[str] = []
     ids = load_ids()
     stop_lookups = client.allowed - cfg["reserve_for_searches"]
     resolve_artists(client, artists, ids, today, cfg, stop_lookups, notes)
     resolve_venues(client, venues, ids, today, cfg, stop_lookups, notes, la_names)
     save_ids(ids)
+    mark = tally("one-time ID lookups", 0)
 
     by_jb = {}  # JamBase artist ID -> our live-artists entry
     for a in artists:
@@ -384,9 +394,11 @@ def fetch() -> dict:
         for ev in search(client, {"artistId": "|".join(local_ids[i:i + BATCH]), "geoStateIso": cfg["state"],
                                   "eventType": "concert", "eventDateFrom": today.isoformat(), "eventDateTo": horizon}):
             raw.append((ev, "artist"))
+    mark = tally("tracked artists", mark)
     for i in range(0, len(world_ids), BATCH):
         for ev in search(client, {"artistId": "|".join(world_ids[i:i + BATCH]), "eventDateFrom": today.isoformat(), "eventDateTo": horizon}):
             raw.append((ev, "artist-anywhere"))
+    mark = tally("artists anywhere", mark)
     for a in artists:
         if a.get("match_title"):
             params = {"name": a["name"], "eventDateFrom": today.isoformat(), "eventDateTo": horizon}
@@ -394,11 +406,13 @@ def fetch() -> dict:
                 params["geoStateIso"] = cfg["state"]
             for ev in search(client, params):
                 raw.append((ev, f"title:{a['name']}"))
+    mark = tally("title searches", mark)
     vids = list(venue_ids)
     for i in range(0, len(vids), BATCH):
         for ev in search(client, {"venueId": "|".join(vids[i:i + BATCH]), "eventType": "concert",
                                   "eventDateFrom": today.isoformat(), "eventDateTo": (today + timedelta(days=window)).isoformat()}):
             raw.append((ev, "venue"))
+    mark = tally("venues this week", mark)
 
     # Weekly sweep of the owner's venues past the two-week window, out to `lookahead_days`, keeping only shows
     # that name a tracked artist (owner, November 29, 2026). It catches shows JamBase lists at the venue but
@@ -420,6 +434,7 @@ def fetch() -> dict:
                 raw.append((ev, "venue-sweep"))
         swept = True
         last_sweep = today.isoformat()
+        mark = tally("weekly venue sweep", mark)
     elif vids and sweep_due:
         notes.append(f"venue sweep skipped: not enough calls left this run for {cfg['sweep_pages']}; it will try again next run")
 
@@ -481,11 +496,13 @@ def fetch() -> dict:
               + ", ".join(f"{c} ({k})" for c, k in sorted(dropped.items())), file=sys.stderr)
     for line in notes:
         print(f"[jambase] {line}", file=sys.stderr)
-    print(f"[jambase] {client.used} calls this run; {len(events)} shows kept", file=sys.stderr)
+    print(f"[jambase] {client.used} calls this run ({', '.join(f'{n} {p}' for p, n in spent.items()) or 'none'}); "
+          f"{len(events)} shows kept", file=sys.stderr)
 
     return {
         "events": sorted(events.values(), key=lambda e: e["start"]),
-        "quota": {"used_before_run": q["usedCalls"], "calls_this_run": client.used, "stop_at": cfg["period_limit"],
+        "quota": {"used_before_run": q["usedCalls"], "calls_this_run": client.used, "calls_by_purpose": spent,
+                  "stop_at": cfg["period_limit"],
                   "free_quota": q.get("quota"), "period_start": q.get("periodStart"), "period_end": q.get("periodEnd"),
                   "plan": q.get("plan"), "checked_at": now_iso()},
         "unresolved_artists": sorted({e.get("name") for e in ids["artists"].values() if not e.get("jambase")} - {None}),
