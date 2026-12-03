@@ -2,7 +2,9 @@
 
 Muse watches Instagram for the dashboard's owner and adds what it finds to this repository. Several sources already feed the dashboard automatically. This guide says what they cover, so Muse checks only what they can't see.
 
-**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-01: "Do these first" priorities, "add, don't replace", museum music nights (job 5), and comedy at Largo and Sid The Cat Auditorium (job 6)).
+**Read this file fresh from `main` at the start of every run.** It changes as sources are added (last updated 2026-12-03: Muse auto-merges validated dashboard config pull requests; the broader gap checks run weekly on Wednesdays).
+
+Muse's scheduled dashboard runs are weekly on Wednesdays: one run for galleries and openings, and one broader run for the other gap checks in this guide. Both re-read this file from `main` before they start.
 
 **This repository is public.** Everything in it, including commit messages, pull request titles and descriptions, and unmerged branches, can be read by anyone. Never write the owner's name, email, home location, employer, or anything about the owner's own Instagram activity (who he follows, likes or engages with). Describe sources by what they are ("Cypress Park dive bar with DJ nights"), not by how they were found.
 
@@ -75,9 +77,9 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The
    - Times are 24-hour, Los Angeles time.
    - `venue` should match a name in `config/music-venues.json` when it's one of those venues. Any other venue is shown with the name as given.
    - `link` must start with `https://`. Prefer the ticket or venue page over an Instagram post.
-3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". The owner merges it, and the page is rebuilt within a few minutes of the merge. The job checks the file's format and keeps the last good data if an entry is malformed.
+3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". Muse merges it after reading the pull request and changed files back and confirming the change is valid, mergeable, limited to the allowed files, free of personal details, and has no unintended removals. If any check fails, Muse leaves the pull request open for the owner. The page is rebuilt within a few minutes of the merge. The job checks the file's format and keeps the last good data if an entry is malformed.
 
-**Which files Muse may change:** `config/music-shows.json` (shows), `config/galleries.json` (galleries and art events) and `config/instagram-watchlist.json` (its own checklist; add to it, don't prune it). To suggest a new pop-in venue, add it to `config/music-venues.json` with `"pop_in": true`, a `neighborhood`, an `address` and an https `calendar_url`. **Don't edit `CLAUDE.md`, `HISTORY.md`, `README.md`, this guide or any code**; say what changed in the pull request description instead, and the owner's other agent updates the docs. (Album releases were removed from the dashboard on 2026-11-29; the owner tracks them elsewhere.)
+**Which files Muse may change:** `config/music-shows.json` (shows), `config/galleries.json` (galleries and art events) and `config/instagram-watchlist.json` (its own checklist; add to it, don't prune it). To suggest a new pop-in venue, add it to `config/music-venues.json` with `"pop_in": true`, a `neighborhood`, an `address` and an https `calendar_url`. **Don't edit `CLAUDE.md`, `HISTORY.md`, `README.md`, this guide or any code**; say what changed in the pull request description instead, and the owner's other agent updates the docs. Exception: when the owner explicitly asks Muse to update this guide so the other agent can read the current arrangement, Muse may edit `MUSE.md` in its own pull request. (Album releases were removed from the dashboard on 2026-11-29; the owner tracks them elsewhere.)
 
 **Pull requests:**
 - Start each branch from the latest `main`. Muse's first two pull requests conflicted because they were built on an older copy.
