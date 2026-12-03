@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-02T08:23:20+00:00",
- "last_attempt_at": "2026-12-02T08:23:20+00:00",
+ "fetched_at": "2026-12-03T08:23:18+00:00",
+ "last_attempt_at": "2026-12-03T08:23:18+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-23",
-    "word": "interplay",
-    "pos": "noun",
-    "definition": "(uncountable) Mutual or reciprocal interaction between people or things; (countable) an instance of this.",
-    "senses": [
-     "(uncountable) Mutual or reciprocal interaction between people or things; (countable) an instance of this.",
-     "(intransitive) Of two or more people or things: to mutually or reciprocally interact."
-    ],
-    "link": "https://en.wiktionary.org/wiki/interplay#English"
-   },
    {
     "date": "2026-11-24",
     "word": "transfect",
@@ -113,21 +102,20 @@
      "(intransitive) To remove gomble."
     ],
     "link": "https://en.wiktionary.org/wiki/degomble#English"
+   },
+   {
+    "date": "2026-12-03",
+    "word": "grax",
+    "pos": "noun",
+    "definition": "(often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil.",
+    "senses": [
+     "(often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil."
+    ],
+    "link": "https://en.wiktionary.org/wiki/grax#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-01",
-    "word": "consentido",
-    "pos": "adjetivo, sustantivo",
-    "meaning_es": "Mimado; persona favorita.",
-    "gloss_en": "pampered; favorite",
-    "example": "Es la consentida de su abuelo.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/consentido",
-    "rae_link": "https://dle.rae.es/consentido"
-   },
    {
     "date": "2026-12-02",
     "word": "amolado",
@@ -215,6 +203,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/popote",
     "rae_link": "https://dle.rae.es/popote"
+   },
+   {
+    "date": "2026-12-10",
+    "word": "chocar",
+    "pos": "verbo",
+    "meaning_es": "Desagradar mucho.",
+    "gloss_en": "to annoy, to bug",
+    "example": "Me choca que lleguen tarde.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/chocar",
+    "rae_link": "https://dle.rae.es/chocar"
    }
   ],
   "spanish_list_size": 269,

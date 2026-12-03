@@ -1,228 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-02T08:23:28+00:00",
- "last_attempt_at": "2026-12-02T08:23:28+00:00",
+ "fetched_at": "2026-12-03T08:23:29+00:00",
+ "last_attempt_at": "2026-12-03T08:23:29+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17028408",
-    "type": "Concert",
-    "title": "Alyssa Grace",
-    "start": "2026-12-02T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Troubadour",
-    "venue_id": "jambase:62865",
-    "city": "West Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Alyssa Grace"
-    ],
-    "performer_ids": [
-     "jambase:16844072"
-    ],
-    "headliner_ids": [
-     "jambase:16844072"
-    ],
-    "link": "https://www.jambase.com/show/alyssa-grace-the-troubadour-20261202",
-    "ticket_link": "https://www.axs.com/events/1607308/alyssa-grace-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17314924",
-    "type": "Concert",
-    "title": "Madeleine Mayi",
-    "start": "2026-12-02T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Madeleine Mayi",
-     "Florrie"
-    ],
-    "performer_ids": [
-     "jambase:5929266",
-     "jambase:6941078"
-    ],
-    "headliner_ids": [
-     "jambase:5929266"
-    ],
-    "link": "https://www.jambase.com/show/madeleine-mayi-gold-diggers-20261202",
-    "ticket_link": "https://link.dice.fm/r7e912361b3d",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17129369",
-    "type": "Concert",
-    "title": "campthehills",
-    "start": "2026-12-02T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "campthehills",
-     "Babe Dylan"
-    ],
-    "performer_ids": [
-     "jambase:17075677",
-     "jambase:16717150"
-    ],
-    "headliner_ids": [
-     "jambase:17075677"
-    ],
-    "link": "https://www.jambase.com/show/campthehills-the-echo-20261202",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-events-presents-campthehills-babe-dylan-los-angeles-california-12-02-2026%2Fevent%2F0900652F2CC36415&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17440216",
-    "type": "Concert",
-    "title": "Snoh Aalegra",
-    "start": "2026-12-02T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Snoh Aalegra"
-    ],
-    "performer_ids": [
-     "jambase:3474194"
-    ],
-    "headliner_ids": [
-     "jambase:3474194"
-    ],
-    "link": "https://www.jambase.com/show/snoh-aalegra-el-rey-theatre-20261202",
-    "ticket_link": "https://www.axs.com/events/1699941/snoh-aalegra-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324274",
-    "type": "Concert",
-    "title": "UNKLE",
-    "start": "2026-12-02T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "UNKLE"
-    ],
-    "performer_ids": [
-     "jambase:248527"
-    ],
-    "headliner_ids": [
-     "jambase:248527"
-    ],
-    "link": "https://www.jambase.com/show/unkle-lodge-room-20261202",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/unkle-presents-unkle-sounds-north-america-tour-2026/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17418370",
-    "type": "Concert",
-    "title": "Devon Ross",
-    "start": "2026-12-02T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Devon Ross",
-     "Fat Lady Sang"
-    ],
-    "performer_ids": [
-     "jambase:11641661",
-     "jambase:15929656"
-    ],
-    "headliner_ids": [
-     "jambase:11641661"
-    ],
-    "link": "https://www.jambase.com/show/devon-ross-zebulon-20261202",
-    "ticket_link": "https://link.dice.fm/Jc792666a506?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17432876",
-    "type": "Concert",
-    "title": "bed bug guru",
-    "start": "2026-12-02T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "bed bug guru",
-     "Babe Ruthless"
-    ],
-    "performer_ids": [
-     "jambase:10906253",
-     "jambase:14770500"
-    ],
-    "headliner_ids": [
-     "jambase:10906253"
-    ],
-    "link": "https://www.jambase.com/show/bed-bug-guru-permanent-records-roadhouse-20261202",
-    "ticket_link": "https://app.opendate.io/e/slouch-records-presents-babe-ruthless-i-hate-babe-ruthless-album-release-show-with-bed-bug-guru-and-ultrabed-december-02-2026-800283?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17012801",
     "type": "Concert",
@@ -409,6 +191,36 @@
     ],
     "link": "https://www.jambase.com/show/ben-dunnill-gold-diggers-20261203",
     "ticket_link": "https://link.dice.fm/S3efd41d0f45?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17135505",
+    "type": "Concert",
+    "title": "Laura Itandehui",
+    "start": "2026-12-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Laura Itandehui"
+    ],
+    "performer_ids": [
+     "jambase:13369706"
+    ],
+    "headliner_ids": [
+     "jambase:13369706"
+    ],
+    "link": "https://www.jambase.com/show/laura-itandehui-sid-the-cat-auditorium-20261203",
+    "ticket_link": "https://link.dice.fm/v7bc8769869a?utm_source=jambase",
     "seller": "DICE",
     "why": "venue",
     "tracked": [],
@@ -1620,6 +1432,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17432326",
+    "type": "Concert",
+    "title": "J Mascis",
+    "start": "2026-12-06T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "J Mascis"
+    ],
+    "performer_ids": [
+     "jambase:43938"
+    ],
+    "headliner_ids": [
+     "jambase:43938"
+    ],
+    "link": "https://www.jambase.com/show/j-mascis-sid-the-cat-auditorium-20261206",
+    "ticket_link": "https://link.dice.fm/gaae0cf358a1?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17058015",
     "type": "Concert",
     "title": "Elijah Fox",
@@ -2360,6 +2202,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17447783",
+    "type": "Concert",
+    "title": "Julia Cumming",
+    "start": "2026-12-09T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Julia Cumming"
+    ],
+    "performer_ids": [
+     "jambase:9113929"
+    ],
+    "headliner_ids": [
+     "jambase:9113929"
+    ],
+    "link": "https://www.jambase.com/show/julia-cumming-sid-the-cat-auditorium-20261209",
+    "ticket_link": "https://link.dice.fm/pae65de3844f?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17393283",
     "type": "Concert",
     "title": "Coffin Prick",
@@ -2544,6 +2416,466 @@
     "anywhere": false
    },
    {
+    "id": "jambase:16867801",
+    "type": "Concert",
+    "title": "The String Cheese Incident",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The String Cheese Incident"
+    ],
+    "performer_ids": [
+     "jambase:41115"
+    ],
+    "headliner_ids": [
+     "jambase:41115"
+    ],
+    "link": "https://www.jambase.com/show/the-string-cheese-incident-the-wiltern-20261210",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-string-cheese-incident-just-keep-los-angeles-california-12-10-2026%2Fevent%2F09006504CD69A75A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17275273",
+    "type": "Concert",
+    "title": "Tiger La Flor",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tiger La Flor"
+    ],
+    "performer_ids": [
+     "jambase:17273411"
+    ],
+    "headliner_ids": [
+     "jambase:17273411"
+    ],
+    "link": "https://www.jambase.com/show/tiger-la-flor-permanent-records-roadhouse-20261210",
+    "ticket_link": "https://link.dice.fm/r253630c5854?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17111991",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341624&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286505",
+    "type": "Concert",
+    "title": "The Frights",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Frights",
+     "The Sols"
+    ],
+    "performer_ids": [
+     "jambase:2072700",
+     "jambase:8882571"
+    ],
+    "headliner_ids": [
+     "jambase:2072700"
+    ],
+    "link": "https://www.jambase.com/show/the-frights-echoplex-20261210",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-frights-you-are-going-to-los-angeles-california-12-10-2026%2Fevent%2F09006555E8E54F49&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16833984",
+    "type": "Concert",
+    "title": "June McDoom",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "June McDoom",
+     "Eliana Glass"
+    ],
+    "performer_ids": [
+     "jambase:9128264",
+     "jambase:13286119"
+    ],
+    "headliner_ids": [
+     "jambase:9128264"
+    ],
+    "link": "https://www.jambase.com/show/june-mcdoom-the-echo-20261210",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjune-mcdoom-with-eliana-glass-los-angeles-california-12-10-2026%2Fevent%2F090064F8C68BA8BB%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17176968",
+    "type": "Concert",
+    "title": "The Rescues",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Rescues",
+     "Garrison Starr"
+    ],
+    "performer_ids": [
+     "jambase:257728",
+     "jambase:42808"
+    ],
+    "headliner_ids": [
+     "jambase:257728"
+    ],
+    "link": "https://www.jambase.com/show/the-rescues-the-troubadour-20261210",
+    "ticket_link": "https://www.axs.com/events/1644180/the-rescues-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17065839",
+    "type": "Concert",
+    "title": "Labiahead (Tribute to Radiohead)",
+    "start": "2026-12-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Labiahead (Tribute to Radiohead)"
+    ],
+    "performer_ids": [
+     "jambase:15181325"
+    ],
+    "headliner_ids": [
+     "jambase:15181325"
+    ],
+    "link": "https://www.jambase.com/show/labiahead-tribute-to-radiohead-teragram-ballroom-20261210",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Flpr-presents-labiahead-california-tour-2026-los-angeles-california-12-10-2026%2Fevent%2F09006528F419E915&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16951485",
+    "type": "Concert",
+    "title": "The Womack Sisters",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Womack Sisters"
+    ],
+    "performer_ids": [
+     "jambase:9785502"
+    ],
+    "headliner_ids": [
+     "jambase:9785502"
+    ],
+    "link": "https://www.jambase.com/show/the-womack-sisters-el-rey-theatre-20261210",
+    "ticket_link": "https://www.axs.com/events/1575288/the-womack-sisters-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16951232",
+    "type": "Concert",
+    "title": "Wishy",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Wishy",
+     "The Umbrellas"
+    ],
+    "performer_ids": [
+     "jambase:11449389",
+     "jambase:5945457"
+    ],
+    "headliner_ids": [
+     "jambase:11449389"
+    ],
+    "link": "https://www.jambase.com/show/wishy-lodge-room-20261210",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/wishy-natures-pill-tour/",
+    "seller": "Ticketing Site",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17383528",
+    "type": "Concert",
+    "title": "Leafblower",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Leafblower"
+    ],
+    "performer_ids": [
+     "jambase:13355442"
+    ],
+    "headliner_ids": [
+     "jambase:13355442"
+    ],
+    "link": "https://www.jambase.com/show/leafblower-zebulon-20261210",
+    "ticket_link": "https://link.dice.fm/Zaed192bbb00?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16986158",
+    "type": "Concert",
+    "title": "Stephen Lynch at Largo at the Coronet",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Largo at the Coronet",
+    "venue_id": "jambase:73366",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Stephen Lynch"
+    ],
+    "performer_ids": [
+     "jambase:237216"
+    ],
+    "headliner_ids": [
+     "jambase:237216"
+    ],
+    "link": "https://www.jambase.com/show/stephen-lynch-largo-at-the-coronet-20261210",
+    "ticket_link": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzA0MTc1OjE4/clickthru?utm_source=jambase",
+    "seller": "See Tickets",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17175472",
+    "type": "Concert",
+    "title": "Full Crate",
+    "start": "2026-12-10T20:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Full Crate"
+    ],
+    "performer_ids": [
+     "jambase:5344942"
+    ],
+    "headliner_ids": [
+     "jambase:5344942"
+    ],
+    "link": "https://www.jambase.com/show/full-crate-regent-theatre-20261210",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffull-crate-jam-live-at-the-los-angeles-california-12-10-2026%2Fevent%2F0900653DE60F2EFF&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16879133",
+    "type": "Concert",
+    "title": "Frost Children",
+    "start": "2026-12-10T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Frost Children",
+     "kuru"
+    ],
+    "performer_ids": [
+     "jambase:8680344",
+     "jambase:8905768"
+    ],
+    "headliner_ids": [
+     "jambase:8680344"
+    ],
+    "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261210",
+    "ticket_link": "https://www.axs.com/events/1559114/frost-children-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17397501",
+    "type": "Concert",
+    "title": "The Technicolors",
+    "start": "2026-12-10T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Technicolors"
+    ],
+    "performer_ids": [
+     "jambase:50886"
+    ],
+    "headliner_ids": [
+     "jambase:50886"
+    ],
+    "link": "https://www.jambase.com/show/the-technicolors-permanent-records-roadhouse-20261210",
+    "ticket_link": "https://app.opendate.io/e/the-technicolors-december-10-2026-799725?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17111988",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-10T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341654&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17482375",
     "type": "Concert",
     "title": "Dwight Yoakam",
@@ -2673,14 +3005,14 @@
    }
   ],
   "quota": {
-   "used_before_run": 242,
-   "calls_this_run": 14,
+   "used_before_run": 256,
+   "calls_this_run": 16,
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-02T08:23:45+00:00"
+   "checked_at": "2026-12-03T08:23:49+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"
@@ -2695,6 +3027,7 @@
   ],
   "dropped_cities": {
    "San Francisco": 11,
+   "Valley Center": 1,
    "Pomona": 1,
    "Felton": 1,
    "Del Mar": 1,

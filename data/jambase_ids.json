@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -535,6 +535,42 @@
    "jambase_name": "Terry Allen",
    "status": "resolved by exact name",
    "checked": "2026-12-01"
+  },
+  "Iggy Pop||": {
+   "name": "Iggy Pop",
+   "mbid": "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
+   "mb_name": "Iggy Pop",
+   "jambase": "jambase:45603",
+   "jambase_name": "Iggy Pop",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-03"
+  },
+  "Joy Orbison||": {
+   "name": "Joy Orbison",
+   "mbid": "8542f9a4-bd91-4066-91cf-359d2d9950db",
+   "mb_name": "Joy Orbison",
+   "jambase": "jambase:48888",
+   "jambase_name": "Joy Orbison",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-03"
+  },
+  "Ry Cooder||": {
+   "name": "Ry Cooder",
+   "mbid": "a4e2650b-938b-4b72-95bc-6e229cd34601",
+   "mb_name": "Ry Cooder",
+   "jambase": "jambase:44373",
+   "jambase_name": "Ry Cooder",
+   "status": "resolved by exact name",
+   "checked": "2026-12-03"
+  },
+  "DJ Harvey||": {
+   "name": "DJ Harvey",
+   "mbid": "65153226-ebd3-4f4e-b0b6-2dff99af7d1a",
+   "mb_name": "DJ Harvey",
+   "jambase": "jambase:47740",
+   "jambase_name": "DJ Harvey",
+   "status": "resolved by exact name",
+   "checked": "2026-12-03"
   }
  },
  "venues": {
@@ -651,7 +687,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -791,6 +827,20 @@
    "city": "Los Angeles",
    "status": "resolved",
    "checked": "2026-12-02"
+  },
+  "Largo at the Coronet": {
+   "jambase": "jambase:73366",
+   "jambase_name": "Largo at the Coronet",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-03"
+  },
+  "Sid The Cat Auditorium": {
+   "jambase": "jambase:14900619",
+   "jambase_name": "Sid the Cat Auditorium",
+   "city": "South Pasadena",
+   "status": "resolved",
+   "checked": "2026-12-03"
   }
  }
 }

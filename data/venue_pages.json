@@ -1,36 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-02T08:23:45+00:00",
- "last_attempt_at": "2026-12-02T08:23:45+00:00",
+ "fetched_at": "2026-12-03T08:23:49+00:00",
+ "last_attempt_at": "2026-12-03T08:23:49+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Popular Kids Club",
-    "start": "2026-12-02T19:00:00-08:00",
-    "doors": null,
-    "cover": "$15 advance, $17 at the door",
-    "performers": [],
-    "link": "https://link.dice.fm/J214fa8b0010",
-    "kind": "comedy",
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page",
-    "dice_kind": "comedy"
-   },
-   {
-    "title": "Babe Ruthless",
-    "start": "2026-12-02T21:30:00-08:00",
-    "doors": null,
-    "cover": "$10 advance, $15 at the door",
-    "performers": [
-     "Bed Bug Guru",
-     "Ultrabed"
-    ],
-    "link": "https://app.opendate.io/e/slouch-records-presents-babe-ruthless-i-hate-babe-ruthless-album-release-show-with-bed-bug-guru-and-ultrabed-december-02-2026-800283",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
    {
     "title": "Music Trivia",
     "start": "2026-12-03T18:00:00-08:00",
@@ -197,6 +171,20 @@
     "source": "venue page"
    },
    {
+    "title": "Ashwin Prasanna",
+    "start": "2026-12-09T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Alley Girl",
+     "Noah Nash (Uni Boys)"
+    ],
+    "link": "https://dice-media.imgix.net/attachments/2026-11-17/34528a4a-d887-4011-bc15-864dbef5d10e.jpg?rect=0%2C80%2C4500%2C4500&auto=format%2Ccompress&q=40&w=328&h=328&fit=crop&crop=faces%2Ccenter&dpr=2",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "Tiger Le Flor",
     "start": "2026-12-10T18:00:00-08:00",
     "doors": null,
@@ -205,7 +193,8 @@
     "link": "https://link.dice.fm/N5120577da9e",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
+    "source": "venue page",
+    "dice_kind": "music"
    },
    {
     "title": "The Technicolors",
@@ -487,6 +476,28 @@
     "source": "venue page"
    },
    {
+    "title": "Friday Night Karaoke w/ GG",
+    "start": "2027-01-01T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-01/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
+    "title": "Karaoke Night w/ KJ Yonny",
+    "start": "2027-01-02T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2027-01-02/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Perennial",
     "start": "2027-01-07T18:00:00-08:00",
     "doors": null,
@@ -611,6 +622,17 @@
     "source": "venue page"
    },
    {
+    "title": "Clem Snide",
+    "start": "2027-05-08T18:00:00-07:00",
+    "doors": null,
+    "cover": "$20",
+    "performers": [],
+    "link": "https://app.opendate.io/e/clem-snide-may-08-2027-804374",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "KFM",
     "start": "2027-05-20T21:00:00-07:00",
     "doors": null,
@@ -625,19 +647,19 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-02T08:23:45+00:00",
+    "last_ok": "2026-12-03T08:23:49+00:00",
     "shows": 32,
     "error": null
    },
    "The High Low": {
-    "ok": false,
-    "last_ok": "2026-12-01T20:05:49+00:00",
-    "shows": 20,
-    "error": "ValueError: not the events feed: HTTP 202, text/html, 273 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
+    "ok": true,
+    "last_ok": "2026-12-03T08:23:50+00:00",
+    "shows": 22,
+    "error": null
    }
   },
   "dice": {
-   "asked": 0,
+   "asked": 1,
    "found": 1,
    "failed": 0
   }

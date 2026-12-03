@@ -1,11 +1,11 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-02T22:42:22+00:00",
- "last_attempt_at": "2026-12-02T22:42:22+00:00",
+ "fetched_at": "2026-12-03T08:23:53+00:00",
+ "last_attempt_at": "2026-12-03T08:23:53+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 451,
+  "events": 473,
   "shows": [
    {
     "title": "Thundercat: Distracted Af Tour",
