@@ -41,7 +41,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import musicbrainz
-from common import DATA_DIR, USER_AGENT, load_config, now_iso, run
+from common import DATA_DIR, USER_AGENT, load_config, now_iso, run, venue_jambase_ids
 
 API = "https://api.data.jambase.com/v3/"
 LA = ZoneInfo("America/Los_Angeles")
@@ -209,8 +209,11 @@ def resolve_artists(client: Client, artists: list[dict], ids: dict, today: date,
 
 def resolve_venues(client: Client, venues: list[dict], ids: dict, today: date, cfg: dict, stop_at: int, notes: list[str], la_names: set[str]) -> None:
     for v in venues:
-        if v.get("jambase_id"):
-            ids["venues"][v["name"]] = {"jambase": v["jambase_id"], "status": "set in config", "checked": today.isoformat()}
+        pinned = venue_jambase_ids(v)
+        if pinned:
+            # More than one ID: JamBase lists the room twice. All of them are searched; shows take the config name.
+            ids["venues"][v["name"]] = {"jambase": pinned[0], **({"jambase_also": pinned[1:]} if pinned[1:] else {}),
+                                        "status": "set in config", "checked": today.isoformat()}
             continue
         entry = ids["venues"].get(v["name"])
         if not due(entry, today, cfg["recheck_missing_days"]) or client.used >= stop_at:
@@ -349,6 +352,8 @@ def fetch() -> dict:
         raise SystemExit("config/jambase.json: period_limit must stay well under JamBase's free 1,000 calls")
     artists = load_config("live-artists.json").get("artists", [])
     venues = load_config("music-venues.json").get("venues", [])
+    for v in venues:
+        venue_jambase_ids(v)  # a malformed 'jambase_id' stops the job here, before any call
     la = load_config("la-county.json")
     la_names = {norm(n) for n in la.get("cities", []) + la.get("communities", [])}
     today = datetime.now(LA).date()
@@ -385,7 +390,9 @@ def fetch() -> dict:
             by_jb[e["jambase"]] = a
     local_ids = [j for j, a in by_jb.items() if not a.get("any_location")]
     world_ids = [j for j, a in by_jb.items() if a.get("any_location")]
-    venue_ids = {e["jambase"]: name for name, e in ids["venues"].items() if e.get("jambase") and name in {v["name"] for v in venues}}
+    venue_names = {v["name"] for v in venues}
+    venue_ids = {j: name for name, e in ids["venues"].items() if e.get("jambase") and name in venue_names
+                 for j in [e["jambase"], *e.get("jambase_also", [])]}
 
     horizon = (today + timedelta(days=cfg["lookahead_days"])).isoformat()
     window = int(load_config("music-venues.json").get("window_days", 14))
@@ -441,6 +448,7 @@ def fetch() -> dict:
     name_map = {n: a["name"] for a in artists for n in [a["name"], *a.get("also", [])]}
     events: dict[str, dict] = {}
     dropped: dict[str, int] = {}
+    listed_at: dict[tuple, str] = {}  # (venue, start, title) -> event ID, for venues with two JamBase entries
     for ev, why in raw:
         n = normalize(ev, why)
         if not n or not n["id"]:
@@ -481,6 +489,8 @@ def fetch() -> dict:
             continue
         if at_venue:
             n["venue"] = at_venue  # the owner's name for it
+            if listed_at.setdefault((at_venue, n["start"], norm(n["title"])), n["id"]) != n["id"]:
+                continue  # the same show under the venue's second JamBase entry
         n["tracked"] = sorted(set(tracked) | set(events.get(n["id"], {}).get("tracked", [])))
         n["at_followed_venue"] = bool(at_venue) or events.get(n["id"], {}).get("at_followed_venue", False)
         n["anywhere"] = anywhere and not in_la

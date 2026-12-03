@@ -26,7 +26,7 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, classify_show, load_config, run, show_kind_override, show_kind_rules
+from common import DATA_DIR, classify_show, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -50,6 +50,7 @@ def load_venues() -> tuple[list[dict], int]:
             raise SystemExit(f"config/music-venues.json: venue {i} needs a 'name'")
         if not str(v.get("calendar_url", "")).startswith("https://"):
             raise SystemExit(f"config/music-venues.json: {v['name']} needs a 'calendar_url' starting with https://")
+        venue_jambase_ids(v)  # stops on a malformed 'jambase_id', here and in the pull-request check
     return venues, int(cfg.get("window_days", 14))
 
 

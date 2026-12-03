@@ -76,6 +76,21 @@ def load_config(name: str) -> Any:
         raise SystemExit(f"config/{name} is not valid JSON (line {e.lineno}, column {e.colno}): {e.msg}")
 
 
+def venue_jambase_ids(venue: dict) -> list[str]:
+    """A venue's 'jambase_id' in config/music-venues.json: one ID, or a list when JamBase has more than one
+    entry for the same room (Bigfoot Lodge has two at one address; the owner asked for both, December 3, 2026).
+    Empty when none is set. Stops with a clear message on anything that isn't "jambase:<number>"."""
+    raw = venue.get("jambase_id")
+    if raw is None:
+        return []
+    out = [raw] if isinstance(raw, str) else raw
+    if (not isinstance(out, list) or not out
+            or not all(isinstance(x, str) and x.startswith("jambase:") and x[8:].isdigit() for x in out)):
+        raise SystemExit(f"config/music-venues.json: {venue.get('name')}: 'jambase_id' must be \"jambase:<number>\" "
+                         "or a list of them")
+    return list(dict.fromkeys(out))
+
+
 # What kind of night a show is. This is the one place it's decided (classify_show below); every fetcher that
 # writes shows calls it, and the page only reads the answer. Before December 1, 2026 the same rules were spread
 # over three fetchers and three places in the page's script.
