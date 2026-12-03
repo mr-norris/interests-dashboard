@@ -83,5 +83,61 @@ class Parse(unittest.TestCase):
         self.assertFalse(nz.in_area("", area))
 
 
+class Select(unittest.TestCase):
+    """What the reader keeps: tracked artists' shows, and nights at the owner's venues."""
+
+    AREA = {"los angeles", "hollywood"}
+    VENUES = {"fonda theatre": "The Fonda Theatre", "gold diggers": "Gold-Diggers", "1720": "1720"}
+    ARTISTS = [{"name": "Four Tet"}, {"name": "DJ Harvey", "allow_festivals": True}]
+
+    def ev(self, title, venue, city="Hollywood/Los Angeles", multi_day=False):
+        return {"title": title, "venue": venue, "city": city, "start": "2027-03-05T21:00:00-08:00",
+                "multi_day": multi_day, "cover": None, "link": None}
+
+    def keep(self, *events):
+        return nz.select(list(events), self.ARTISTS, self.AREA, self.VENUES)
+
+    def test_venue_key(self):
+        self.assertEqual(nz.venue_key("The Fonda Theatre"), "fonda theatre")
+        self.assertEqual(nz.venue_key("Gold-Diggers"), nz.venue_key("Gold Diggers"))
+        self.assertEqual(nz.venue_key("The"), "the")
+
+    def test_night_at_a_listed_venue(self):
+        shows, _, _, unsure = self.keep(self.ev("Some DJ", "Fonda Theatre"), self.ev("Another DJ", "Gold Diggers"))
+        self.assertEqual([s["at_venue"] for s in shows], ["The Fonda Theatre", "Gold-Diggers"])
+        self.assertEqual([s["tracked"] for s in shows], [[], []])
+        self.assertEqual(unsure, [])
+
+    def test_other_venues_are_dropped(self):
+        shows, _, _, _ = self.keep(self.ev("Some DJ", "Some Club"))
+        self.assertEqual(shows, [])
+
+    def test_tracked_artist_elsewhere_is_kept(self):
+        shows, _, _, _ = self.keep(self.ev("Four Tet b2b Someone", "Some Club"))
+        self.assertEqual((shows[0]["tracked"], shows[0]["at_venue"]), (["Four Tet"], None))
+
+    def test_tracked_artist_at_a_listed_venue(self):
+        shows, _, _, _ = self.keep(self.ev("Four Tet", "1720"))
+        self.assertEqual((shows[0]["tracked"], shows[0]["at_venue"]), (["Four Tet"], "1720"))
+
+    def test_same_name_outside_the_area_is_not_the_venue(self):
+        shows, _, _, _ = self.keep(self.ev("Some DJ", "Fonda Theatre", city="San Diego"))
+        self.assertEqual(shows, [])
+
+    def test_a_longer_name_is_reported_not_counted(self):
+        shows, _, _, unsure = self.keep(self.ev("Some DJ", "1720 Warehouse Annex"))
+        self.assertEqual(shows, [])
+        self.assertEqual(unsure, ["1720 Warehouse Annex (Hollywood/Los Angeles) for 1720"])
+
+    def test_no_festivals_at_venues(self):
+        shows, _, _, _ = self.keep(self.ev("Winter Fest: Many DJs", "1720"), self.ev("Weekender", "1720", multi_day=True))
+        self.assertEqual(shows, [])
+
+    def test_tribute_night(self):
+        # A tribute isn't the tracked artist; at a listed venue it is still a night there.
+        shows, _, _, _ = self.keep(self.ev("Four Tet Tribute Night", "Some Club"), self.ev("Four Tet Tribute Night", "1720"))
+        self.assertEqual([(s["tracked"], s["at_venue"]) for s in shows], [([], "1720")])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -5,8 +5,9 @@ so shows come from config/music-shows.json: nights the owner hears about, or wha
 finds on Instagram (Muse runs outside this project; the dashboard never reads Instagram), plus JamBase
 (data/jambase.json, written by fetchers/jambase.py just before this runs): tracked artists' LA County dates,
 Despacio anywhere, and the next two weeks at the owner's venues. A hand-entered show wins over a JamBase
-show on the same date at the same venue. Tracked artists' club nights from 19hz.info (data/nineteen_hz.json,
-written by fetchers/nineteen_hz.py) are added when no other source already has that artist that day.
+show on the same date at the same venue. Club nights from 19hz.info (data/nineteen_hz.json, written by
+fetchers/nineteen_hz.py) are added: a tracked artist's when no other source already has that artist that day,
+and a night at one of the owner's venues when no other source lists the same bill there that night.
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name, 'also' names, matched as whole words in the title
@@ -297,24 +298,38 @@ def fetch() -> dict:
         })
         jb_count += 1
 
-    # 19hz.info (nineteen_hz.py): tracked artists' club nights, for the DJ sets the sources above miss. That job
-    # keeps only shows billing a tracked artist. A show is skipped here when one of its artists already has a
-    # row that day from another source (JamBase's rows carry structured ticket links), or when a hand-entered
-    # show is at that venue that night.
+    # 19hz.info (nineteen_hz.py): club nights, for the DJ sets the sources above miss. That job keeps shows
+    # billing a tracked artist and, since December 3, 2026, nights at the owner's venues.
+    #   - A tracked artist's show is skipped when one of its artists already has a row that day from another
+    #     source (JamBase's rows carry structured ticket links).
+    #   - A night at one of the owner's venues (no tracked artist) is shown only inside the window, and skipped
+    #     when a row already there that night shares a billed name with it ("Hostile: Space Wizard, Hydraulix"
+    #     is JamBase's "Space Wizard"), or when the venue's shows come from its own calendar page. A different
+    #     bill the same night is kept: it may be a late club night after a concert.
+    #   - Either kind is skipped when a hand-entered show is at that venue that night.
     hz_shows, hz_file = load_19hz()
     current = set(names.values())
     config_name = {venue_key(v["name"]): v["name"] for v in venues}
     taken = {(x["start"][:10], t) for x in out for t in x.get("tracked") or []}
     manual_nights = {(x["start"][:10], venue_key(x["venue"])) for x in out if x["source"] == "manual"}
+    billed_there: dict[tuple[str, str], set[str]] = {}
+    for x in out:
+        billed_there.setdefault((x["start"][:10], venue_key(x["venue"])), set()).update(
+            words(n) for n in [x["title"], *x.get("performers", [])] if n.strip())
     hz_count = 0
     for s in hz_shows:
         day = s["start"][:10]
         tracked = [t for t in s.get("tracked", []) if t in current]  # an artist since removed from the list drops out
-        if not tracked or day < today.isoformat() or day > horizon.isoformat():
+        night = (day, venue_key(s["venue"]))
+        known_name = config_name.get(night[1])
+        if day < today.isoformat() or night in manual_nights:
             continue
-        if any((day, t) in taken for t in tracked) or (day, venue_key(s["venue"])) in manual_nights:
+        if tracked:
+            if day > horizon.isoformat() or any((day, t) in taken for t in tracked):
+                continue
+        elif (not known_name or day > soon.isoformat() or known_name in page_venues
+              or billed_alike([s["title"]], billed_there.get(night, set()))):
             continue
-        known_name = config_name.get(venue_key(s["venue"]))
         city = (s.get("city") or "") if s.get("anywhere") else re.split(r"[/,]", s.get("city") or "")[0].strip()
         venue = known_name or ", ".join(x for x in (s["venue"], city) if x)
         out.append({
@@ -332,6 +347,7 @@ def fetch() -> dict:
             "source": "19hz",
         })
         taken.update((day, t) for t in tracked)
+        billed_there.setdefault(night, set()).add(words(s["title"]))
         hz_count += 1
 
     out.sort(key=lambda x: datetime.fromisoformat(x["start"]))

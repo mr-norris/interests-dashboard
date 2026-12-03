@@ -1,13 +1,13 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-03T20:35:37+00:00",
- "last_attempt_at": "2026-12-03T20:35:37+00:00",
+ "fetched_at": "2026-12-03T20:54:42+00:00",
+ "last_attempt_at": "2026-12-03T20:54:42+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "nineteen_hz": {
-   "shows": 0,
-   "fetched_at": "2026-12-03T08:23:53+00:00",
+   "shows": 5,
+   "fetched_at": "2026-12-03T20:54:41+00:00",
    "error": null
   },
   "jambase": {
@@ -318,6 +318,20 @@
     "source": "jambase"
    },
    {
+    "title": "Machine Club: Dave Aju w/ Stacy & Gina",
+    "venue": "Club Tee Gee",
+    "start": "2026-12-03T22:00:00-08:00",
+    "doors": null,
+    "cover": "free",
+    "performers": [],
+    "link": "https://restlessnites.com/events/machineclub123",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "Baby G",
     "venue": "Gold-Diggers",
     "start": "2026-12-03T22:30:00-08:00",
@@ -580,6 +594,20 @@
     "kind": "music",
     "tag": null,
     "source": "manual"
+   },
+   {
+    "title": "C*Nty Classics Dance Party, Shana Sarett & Vince Rossi",
+    "venue": "Zebulon",
+    "start": "2026-12-04T22:00:00-08:00",
+    "doors": null,
+    "cover": "free",
+    "performers": [],
+    "link": "https://dice.fm/event/6ab08754473e14000154bc19",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "Yasiin Bey (Mos Def)",
@@ -1209,6 +1237,20 @@
     "source": "jambase"
    },
    {
+    "title": "Midwxst",
+    "venue": "The Echo",
+    "start": "2026-12-07T19:00:00-08:00",
+    "doors": null,
+    "cover": "$16-34",
+    "performers": [],
+    "link": "https://www.ticketmaster.com/echoe-presents-midwxst-los-angeles-california-12-07-2026/event/09006547A3209FD3",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "50/50 Salsa & Bachata Night",
     "venue": "The Continental Club",
     "start": "2026-12-07T20:00:00-08:00",
@@ -1401,6 +1443,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Demola",
+    "venue": "Teragram Ballroom",
+    "start": "2026-12-08T19:00:00-08:00",
+    "doors": null,
+    "cover": "$49-73",
+    "performers": [],
+    "link": "https://www.ticketmaster.com/demola-los-angeles-california-12-08-2026/event/09006545B5F99CFC",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "Trivia",
@@ -1990,6 +2046,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "a very cater 2 u holiday - 2000s and House Dance",
+    "venue": "Gold-Diggers",
+    "start": "2026-12-10T22:30:00-08:00",
+    "doors": null,
+    "cover": "free",
+    "performers": [],
+    "link": "https://link.dice.fm/c568e429f12d",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "A New Year's Eve Celebration with LA Dead Night Allstars",

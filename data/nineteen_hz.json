@@ -1,12 +1,67 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-03T08:23:53+00:00",
- "last_attempt_at": "2026-12-03T08:23:53+00:00",
+ "fetched_at": "2026-12-03T20:54:41+00:00",
+ "last_attempt_at": "2026-12-03T20:54:41+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
   "events": 473,
   "shows": [
+   {
+    "title": "Machine Club: Dave Aju w/ Stacy & Gina",
+    "venue": "Club Tee Gee",
+    "city": "Los Angeles",
+    "start": "2026-12-03T22:00:00-08:00",
+    "cover": "free",
+    "link": "https://restlessnites.com/events/machineclub123",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Club Tee Gee"
+   },
+   {
+    "title": "The Hellp",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-04T20:00:00-08:00",
+    "cover": "$42-226",
+    "link": "https://www.axs.com/events/1504717/the-hellp-3rd-show-added-tickets?cid=afffboea",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Hostile: Space Wizard, Hydraulix, Mushroom Cloud, Digitist",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2026-12-04T21:00:00-08:00",
+    "cover": "$27.81",
+    "link": "https://dice.fm/event/6ad0f77fdf0b670001dc630d",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "C*Nty Classics Dance Party, Shana Sarett & Vince Rossi",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2026-12-04T22:00:00-08:00",
+    "cover": "free",
+    "link": "https://dice.fm/event/6ab08754473e14000154bc19",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
+    "title": "Book Of Love",
+    "venue": "The Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2026-12-05T19:00:00-08:00",
+    "cover": "All ages",
+    "link": "https://www.ticketmaster.com/book-of-love-los-angeles-california-12-05-2026/event/09006482E035DEED",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
+   },
    {
     "title": "Thundercat: Distracted Af Tour",
     "venue": "The Hollywood Palladium",
@@ -17,10 +72,430 @@
     "tracked": [
      "Thundercat"
     ],
-    "anywhere": false
+    "anywhere": false,
+    "at_venue": null
+   },
+   {
+    "title": "The Hellp",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-05T20:00:00-08:00",
+    "cover": "$60",
+    "link": "https://www.axs.com/events/1497771/the-hellp-2nd-show-added-tickets?cid=afffboea",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Emancipator - Chrysalis Tour",
+    "venue": "El Rey Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-05T21:00:00-08:00",
+    "cover": "$31-38",
+    "link": "https://www.axs.com/events/1541157",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "El Rey Theatre"
+   },
+   {
+    "title": "Omaks",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2026-12-05T21:00:00-08:00",
+    "cover": "$13.68-34.93",
+    "link": "https://wl.eventim.us/event/OMAKS-Los-Angeles-CA/709459?afflky=SteveVerdugo",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "The Hellp",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-06T20:00:00-08:00",
+    "cover": "$50-71",
+    "link": "https://www.axs.com/events/1497645/the-hellp-tickets?cid=afffboea",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Midwxst",
+    "venue": "The Echo",
+    "city": "Los Angeles",
+    "start": "2026-12-07T19:00:00-08:00",
+    "cover": "$16-34",
+    "link": "https://www.ticketmaster.com/echoe-presents-midwxst-los-angeles-california-12-07-2026/event/09006547A3209FD3",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Echo"
+   },
+   {
+    "title": "Demola",
+    "venue": "The Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2026-12-08T19:00:00-08:00",
+    "cover": "$49-73",
+    "link": "https://www.ticketmaster.com/demola-los-angeles-california-12-08-2026/event/09006545B5F99CFC",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
+   },
+   {
+    "title": "Frost Children",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-09T20:00:00-08:00",
+    "cover": "$101-239",
+    "link": "https://www.axs.com/events/1559243/frost-children-3rd-show-added-tickets?cid=afffboea",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Full Crate",
+    "venue": "The Regent Theater",
+    "city": "Los Angeles",
+    "start": "2026-12-10T20:30:00-08:00",
+    "cover": "$19-28",
+    "link": "https://www.ticketmaster.com/event/0900653DE60F2EFF",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Regent Theater"
+   },
+   {
+    "title": "Frost Children",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-10T21:00:00-08:00",
+    "cover": "$117-220",
+    "link": "https://www.axs.com/events/1559114/frost-children-tickets?cid=afffboea",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "a very cater 2 u holiday - 2000s and House Dance",
+    "venue": "Gold Diggers",
+    "city": "Los Angeles",
+    "start": "2026-12-10T22:30:00-08:00",
+    "cover": "free",
+    "link": "https://link.dice.fm/c568e429f12d",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Gold-Diggers"
+   },
+   {
+    "title": "Cyberpunk 2077 : Resist and Disorder",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2026-12-11T20:00:00-08:00",
+    "cover": "$15.45",
+    "link": "https://dice.fm/event/6abc33b6e26fe50001b6cc29",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Reverberation Radio DJ Night",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2026-12-11T22:00:00-08:00",
+    "cover": "free",
+    "link": "https://dice.fm/event/6a5e9577cb9a860001b01b8a",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
+    "title": "Bloodrave Wonderland",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2026-12-12T21:00:00-08:00",
+    "cover": "$27.81",
+    "link": "https://dice.fm/event/6add7d423d073200014c5dcd",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Baby Jane",
+    "venue": "El Rey Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-17T20:00:00-08:00",
+    "cover": "$33",
+    "link": "https://www.axs.com/events/1599953",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "El Rey Theatre"
+   },
+   {
+    "title": "Rave Jesus - Rave Revival Fall Tour",
+    "venue": "Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2026-12-19T19:00:00-08:00",
+    "cover": "$27-81",
+    "link": "https://www.ticketmaster.com/event/0900651AA110608F",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
+   },
+   {
+    "title": "The Egyptian Lover",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2026-12-31T20:00:00-08:00",
+    "cover": "$32 pre",
+    "link": "https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tickets",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
+    "title": "Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate",
+    "venue": "The Belasco",
+    "city": "Los Angeles",
+    "start": "2026-12-31T20:00:00-08:00",
+    "cover": "$37-172",
+    "link": "https://www.universe.com/events/category-vol-004-decadence-nye-tickets-ZD3094?ref=tickets&utm_source=categoryparty.com&utm_medium=website&utm_campaign=decadence",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Belasco"
+   },
+   {
+    "title": "Blade Rave",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-02T21:00:00-08:00",
+    "cover": "$24-41",
+    "link": "https://www.etix.com/ticket/p/83367151",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Josh Fawaz",
+    "venue": "El Rey Theatre",
+    "city": "Los Angeles",
+    "start": "2027-01-09T20:00:00-08:00",
+    "cover": "$28.75-38+",
+    "link": "https://ra.co/events/2568057",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "El Rey Theatre"
+   },
+   {
+    "title": "Twinsick",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2027-01-15T21:00:00-08:00",
+    "cover": "$36-44",
+    "link": "https://www.axs.com/events/1607302",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Backrooms Rave: Level 003 w/ Melissa Brooks",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-16T22:00:00-08:00",
+    "cover": "$10+",
+    "link": "https://www.eventbrite.com/e/backrooms-rave-los-angeles-tickets-2005033039796",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Klangkarussell",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-23T21:00:00-08:00",
+    "cover": "$40+",
+    "link": "https://ra.co/events/2568701",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "George Clanton Meets Espirit",
+    "venue": "The Wiltern",
+    "city": "Los Angeles",
+    "start": "2027-01-30T19:00:00-08:00",
+    "cover": "$35+",
+    "link": "https://www.ticketmaster.com/event/090065441DB66657",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Wiltern"
+   },
+   {
+    "title": "Lotus",
+    "venue": "Lodge Room",
+    "city": "Los Angeles",
+    "start": "2027-02-05T18:30:00-08:00",
+    "cover": "$35+",
+    "link": "https://www.lodgeroomhlp.com/shows/lotus/",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Lodge Room"
+   },
+   {
+    "title": "Paul Oakenfold + The Crystal Method",
+    "venue": "The Bellwether",
+    "city": "Los Angeles",
+    "start": "2027-02-05T20:00:00-08:00",
+    "cover": "$59+",
+    "link": "https://www.ticketmaster.com/paul-oakenfold-the-crystal-method-los-angeles-california-02-05-2027/event/09006549EA024312",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Bellwether"
+   },
+   {
+    "title": "Louie Vega & The Elements of Life",
+    "venue": "The Regent Theater",
+    "city": "Los Angeles",
+    "start": "2027-02-05T21:00:00-08:00",
+    "cover": "$72-104+",
+    "link": "https://sms.play.rsvp/drop/fusicology-presents-louie-vega-the-elements-of-l",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Regent Theater"
+   },
+   {
+    "title": "Riot Shift + Dionysus",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-02-05T21:00:00-08:00",
+    "cover": "$26 b4 11 / $23-39",
+    "link": "https://posh.vip/e/trinity-presents-riot-shift-la-debut",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Odezenne",
+    "venue": "The Echo",
+    "city": "Los Angeles",
+    "start": "2027-02-06T19:00:00-08:00",
+    "cover": "$27",
+    "link": "https://www.ticketmaster.com/event/0900628EB27D19D9",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Echo"
+   },
+   {
+    "title": "Artifakts + Parkbreezy",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-02-06T21:00:00-08:00",
+    "cover": "$28",
+    "link": "https://dice.fm/event/l8pwqp-system-error-artifakts-parkbreezy-6th-feb-1720-los-angeles-tickets",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Dennett",
+    "venue": "El Rey Theatre",
+    "city": "Los Angeles",
+    "start": "2027-02-13T21:00:00-08:00",
+    "cover": "$29-33",
+    "link": "https://www.axs.com/events/1474769",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "El Rey Theatre"
+   },
+   {
+    "title": "Two Lanes",
+    "venue": "Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2027-02-19T19:00:00-08:00",
+    "cover": "$30-35",
+    "link": "https://www.ticketmaster.com/event/09006555B72BD862",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
+   },
+   {
+    "title": "Modeselektor",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-02-20T21:00:00-08:00",
+    "cover": "$42.53",
+    "link": "https://dice.fm/event/6acfe12ae5ae0c00018f3bf4",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Sylvan Esso",
+    "venue": "The Wiltern",
+    "city": "Los Angeles",
+    "start": "2027-02-26T19:00:00-08:00",
+    "cover": "$55+",
+    "link": "https://www.ticketmaster.com/event/090064C98DE65781",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Wiltern"
+   },
+   {
+    "title": "Capyac",
+    "venue": "Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2027-02-27T19:00:00-08:00",
+    "cover": "$33",
+    "link": "https://www.ticketmaster.com/event/09006565F80E4B8F",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
+   },
+   {
+    "title": "1tbsp",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2027-03-06T21:00:00-08:00",
+    "cover": "$41-48",
+    "link": "https://www.axs.com/events/1683809",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "VNV Nation",
+    "venue": "The Belasco",
+    "city": "Los Angeles",
+    "start": "2027-03-20T19:00:00-07:00",
+    "cover": "All ages",
+    "link": "https://www.ticketmaster.com/event/0900634AE6286D6D",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Belasco"
+   },
+   {
+    "title": "Mersiv w/ Scarlet House & 2lot",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2027-03-20T21:00:00-07:00",
+    "cover": "$41-48",
+    "link": "https://www.axs.com/events/1674905",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Kid Francescoli: A Kind Wave Tour",
+    "venue": "Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2027-03-24T19:00:00-07:00",
+    "cover": "$44+",
+    "link": "https://www.ticketmaster.com/event/090064BBC257BA1B",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
    }
   ],
   "near_misses": [],
-  "outside_area": []
+  "outside_area": [],
+  "unsure_venues": []
  }
 }

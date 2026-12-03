@@ -1,13 +1,18 @@
-"""Live music: tracked artists' club nights from 19hz.info's Southern California listing.
+"""Live music: club nights from 19hz.info's Southern California listing, for tracked artists and the owner's venues.
 
 The owner approved this source on December 2, 2026, to cover DJ nights that JamBase misses, including nights
 listed only on Resident Advisor (which has no public API). 19hz.info is a hand-kept listing of electronic
 music events. Checked the same day: no API or feed, no robots.txt (404), no terms or rule on automated access
 on the listing page, and the page loads with the dashboard's generic User-Agent.
 
-One request a day reads the listing page (one plain HTML table of a few hundred events). Only events that
-bill an artist from config/live-artists.json are kept: title, date, time, venue, city, price and ticket link.
-Everything else on the page is counted and dropped.
+One request a day reads the listing page (one plain HTML table of a few hundred events). Two kinds of event
+are kept (title, date, time, venue, city, price and ticket link): those that bill an artist from
+config/live-artists.json, and, since December 3, 2026 (the owner: "keep any night at a venue on the list"),
+those at a venue in config/music-venues.json. Everything else on the page is counted and dropped.
+
+A venue counts only when its name on the listing is the config name, ignoring case, punctuation and a leading
+"The" ("Fonda Theatre", "Gold Diggers"), and the event's city is in the area. A name that only contains a
+config name is reported in the job output, not guessed.
 
 A name counts only when it stands as its own billed act: at the start or end of the title or next to a
 separator (a comma, a colon, "b2b", "w/", "with" and so on), with nothing but filler such as "all night long"
@@ -16,7 +21,8 @@ a tracked name but fail that test are reported as near misses.
 
 Kept: shows in greater Los Angeles and Long Beach (config/la-county.json), plus shows anywhere on the page by
 artists marked 'any_location'. Multi-day events and titles that say "festival" are left out unless the artist
-is marked 'allow_festivals'. Tribute nights don't count.
+is marked 'allow_festivals'. A tribute night doesn't count as a tracked artist's show; at one of the owner's
+venues it is still a night there.
 
 Run daily, before live_music.py. Writes data/nineteen_hz.json.
 """
@@ -175,22 +181,30 @@ def in_area(city: str, names: set[str]) -> bool:
     return any(" ".join(name_words(part)) in names for part in re.split(r"[/,]", city))
 
 
-def fetch() -> dict:
-    artists = load_config("live-artists.json").get("artists", [])
-    area = area_names()
-    today = datetime.now(LA).date().isoformat()
-    events = [e for e in parse(get(URL)) if e["start"][:10] >= today]
-    if len(events) < MIN_EVENTS:
-        raise ValueError(f"only {len(events)} events found on the page; its layout may have changed")
+def venue_key(s: str) -> str:
+    """A venue's name for comparing with config/music-venues.json: no case, punctuation or leading "The"."""
+    w = name_words(s)
+    return " ".join(w[1:] if w[:1] == ["the"] and len(w) > 1 else w)
 
-    shows, near, outside = [], [], []
+
+def select(events: list[dict], artists: list[dict], area: set[str], venues: dict[str, str]) -> tuple[list, list, list, list]:
+    """The events to keep (a tracked artist is billed, or the venue is one of the owner's), then three lists for
+    the job output: tracked names that appear but not as their own act, tracked artists' shows outside the area,
+    and listing venues whose name only contains one of the owner's venue names. `venues` maps venue_key(name)
+    to the name in config/music-venues.json."""
+    shows, near, outside, unsure = [], [], [], set()
     for e in events:
-        if " tribute " in f" {' '.join(name_words(e['title']))} ":
-            continue
+        tribute = " tribute " in f" {' '.join(name_words(e['title']))} "
         festival = e["multi_day"] or bool(re.search(r"(?i)\bfest(ival)?\b", e["title"]))
         local = in_area(e["city"], area)
+        key = venue_key(e["venue"])
+        at_venue = venues.get(key) if local and not festival else None
+        if local and not at_venue and key not in venues:
+            for k, name in venues.items():
+                if re.search(rf"\b{re.escape(k)}\b", key):
+                    unsure.add(f"{e['venue']} ({e['city']}) for {name}")
         hits, anywhere = [], False
-        for a in artists:
+        for a in [] if tribute else artists:
             results = [billed(e["title"], n) for n in [a["name"], *a.get("also", [])]]
             if True in results:
                 if festival and not a.get("allow_festivals"):
@@ -202,18 +216,35 @@ def fetch() -> dict:
                 anywhere = anywhere or (not local and bool(a.get("any_location")))
             elif None in results and local:
                 near.append(f"{a['name']}: {e['title'][:80]} @ {e['venue']} ({e['start'][:10]})")
-        if hits:
+        if hits or at_venue:
             shows.append({"title": e["title"], "venue": e["venue"], "city": e["city"], "start": e["start"],
-                          "cover": e["cover"], "link": e["link"], "tracked": sorted(set(hits)), "anywhere": anywhere})
+                          "cover": e["cover"], "link": e["link"], "tracked": sorted(set(hits)), "anywhere": anywhere,
+                          "at_venue": at_venue})
+    shows.sort(key=lambda s: s["start"])
+    return shows, near, outside, sorted(unsure)
 
+
+def fetch() -> dict:
+    artists = load_config("live-artists.json").get("artists", [])
+    venues = {venue_key(v["name"]): v["name"] for v in load_config("music-venues.json").get("venues", []) if v.get("name")}
+    area = area_names()
+    today = datetime.now(LA).date().isoformat()
+    events = [e for e in parse(get(URL)) if e["start"][:10] >= today]
+    if len(events) < MIN_EVENTS:
+        raise ValueError(f"only {len(events)} events found on the page; its layout may have changed")
+
+    shows, near, outside, unsure = select(events, artists, area, venues)
     print(f"[nineteen_hz] {len(events)} events on the page, {sum(in_area(e['city'], area) for e in events)} in the area, "
-          f"{len(shows)} by tracked artists", file=sys.stderr)
+          f"{sum(1 for s in shows if s['tracked'])} by tracked artists, "
+          f"{sum(1 for s in shows if s['at_venue'])} at the owner's venues", file=sys.stderr)
     if near:
         print("[nineteen_hz] a tracked name appears but not as its own billed act (not counted): " + "; ".join(near), file=sys.stderr)
     if outside:
         print("[nineteen_hz] tracked artists' shows outside greater LA and Long Beach (not shown): " + "; ".join(outside), file=sys.stderr)
-    shows.sort(key=lambda s: s["start"])
-    return {"url": URL, "events": len(events), "shows": shows, "near_misses": near, "outside_area": outside}
+    if unsure:
+        print("[nineteen_hz] venue names that only contain one of the owner's venue names (not counted): " + "; ".join(unsure), file=sys.stderr)
+    return {"url": URL, "events": len(events), "shows": shows, "near_misses": near, "outside_area": outside,
+            "unsure_venues": unsure}
 
 
 if __name__ == "__main__":
