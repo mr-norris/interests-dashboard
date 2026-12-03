@@ -261,6 +261,7 @@
       "address": "5905 Wilshire Blvd",
       "calendar_url": "https://www.lacma.org/programs/music",
       "jambase_search": "LACMA",
+      "jambase_id": "jambase:65412",
       "tag": "Museum",
       "pop_in": true,
       "ticketing": "Museum (issue #17, added 2026-12-01). Jazz at LACMA: free, Friday evenings, May to October. Latin Sounds: free, Saturday evenings, Memorial Day weekend to Labor Day weekend (per lacma.org/programs/music, checked 2026-12-01). No calendar feed found; nothing is on in December. Shows come from JamBase if it lists the venue, otherwise from hand-entered season dates (config/music-shows.json) once each season is announced."
