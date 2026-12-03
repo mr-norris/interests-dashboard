@@ -82,6 +82,7 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The
 **Pull requests:**
 - Start each branch from the latest `main`. Muse's first two pull requests conflicted because they were built on an older copy.
 - Keep each one small and focused (one batch of shows, or one batch of galleries), and open it as soon as the batch is ready.
+- Each pull request that changes `config/` gets an automatic comment listing what it adds, removes and changes, and a failed check when a file is malformed. If the check is red, or the comment lists removals the batch didn't intend, fix the branch; the comment updates on the next push.
 - Commit messages and titles say what was added ("Shows: Solarc and Footsie's, week of Dec 7"), never where the list came from.
 
 ## Sources not to use automatically

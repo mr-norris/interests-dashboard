@@ -1,0 +1,74 @@
+name: Check a config pull request
+
+# For a pull request that changes config/ (Muse's batches of shows and galleries): posts one comment saying
+# which entries it adds, removes and changes, whether each changed file passes its job's check, and what is
+# worth a second look (removed entries, files outside config/, an email address, wording about how
+# something was found). The owner still reads the diff and merges; this only makes that quicker.
+# The run turns red when a file isn't valid JSON or fails its check. Nothing here calls an outside site.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths: ["config/**"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+# A newer push to the same pull request replaces a check still running on the older one.
+concurrency:
+  group: config-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    steps:
+      # The script and the checks come from the branch being merged into (main), never from the pull
+      # request, whose files are only read as data.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch the pull request's commits
+        run: git fetch --no-tags origin "+refs/pull/${{ github.event.pull_request.number }}/head:refs/remotes/pr/head"
+
+      # The title and description go in as environment variables, never into the command line.
+      - name: Summarize and check
+        id: summary
+        continue-on-error: true
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: python fetchers/pr_summary.py --head refs/remotes/pr/head --out "$RUNNER_TEMP/summary.md"
+
+      - name: Show it on the run page
+        if: always()
+        run: if [ -f "$RUNNER_TEMP/summary.md" ]; then cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # One comment per pull request, updated in place on later pushes. A pull request from a fork gets a
+      # read-only token, so there the comment is skipped and the summary is on the run page only.
+      - name: Post or update the comment
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          [ -f "$RUNNER_TEMP/summary.md" ] || exit 0
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+                 --jq '.[] | select(.body | startswith("<!-- config-summary -->")) | .id' | head -1)
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$RUNNER_TEMP/summary.md" >/dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@"$RUNNER_TEMP/summary.md" >/dev/null
+          fi
+
+      - name: Fail when a file didn't pass
+        if: steps.summary.outcome == 'failure'
+        run: |
+          echo "::error::A config file isn't valid JSON or failed its check. The comment on the pull request says which."
+          exit 1
