@@ -173,6 +173,13 @@
       ],
       "link": "https://www.thebroad.org/events/venue-ether-performance-series",
       "note": "Live beat-making and sampling. In the lobby, 6 to 8 PM; free with general admission. Checked on The Broad's site 2026-12-01."
+    },
+    {
+      "title": "Test entry (not a real show)",
+      "venue": "Nico's",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "note": "Test of the pull-request check; never merged."
     }
   ]
 }
