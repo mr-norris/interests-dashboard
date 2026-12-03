@@ -1241,6 +1241,44 @@
       "source_basis": "Pop-in venue (added 2026-11-30); its site shows only hours, and nights are announced on Instagram and Facebook. Handle confirmed in search results."
     },
     {
+      "username": "thegoldfishla",
+      "name": "The Goldfish",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "Highland Park",
+      "check_for": [
+        "live events and DJ nights",
+        "regular weekly nights",
+        "DICE on-sale posts"
+      ],
+      "source_basis": "Pop-in venue at 5043 York Blvd (added 2026-11-30). Its events page listed nothing upcoming on 2026-11-30 and it sells through DICE when it has shows. Handle supplied by the owner on 2026-12-03; not checked against the profile."
+    },
+    {
+      "username": "bigfootlodge",
+      "name": "Bigfoot Lodge",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "Atwater Village",
+      "check_for": [
+        "one-off music and DJ nights",
+        "changes to its weekly karaoke, bluegrass and trivia nights",
+        "bingo"
+      ],
+      "source_basis": "Pop-in venue at 3172 Los Feliz Blvd (added 2026-11-30). Its site lists no events; its weekly nights were entered from its Instagram on 2026-12-01. Handle supplied by the owner on 2026-12-03; not checked against the profile."
+    },
+    {
       "username": "missritasluchavavoom",
       "name": "Miss Rita's Lucha VaVOOM",
       "section": "live_music",
@@ -1295,22 +1333,6 @@
         "date_night"
       ],
       "note": "Pop-in venue at 116 W 4th St, Downtown LA, with jazz and DJ nights; no website found. Find its Instagram handle and watch it."
-    },
-    {
-      "name": "The Goldfish",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "note": "Pop-in venue at 5043 York Blvd (added 2026-11-30). Its events page says 'No upcoming events' and it sells through DICE when it does; find its Instagram handle and watch it for nights."
-    },
-    {
-      "name": "Bigfoot Lodge",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "note": "Pop-in venue at 3172 Los Feliz Blvd (added 2026-11-30). Its site lists no events, though it runs trivia, bingo, karaoke, DJs and live music; find its Instagram handle and watch it."
     }
   ]
 }
