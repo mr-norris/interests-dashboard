@@ -1,17 +1,17 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-04T13:00:40+00:00",
- "last_attempt_at": "2026-12-04T13:00:40+00:00",
+ "fetched_at": "2026-12-04T14:00:30+00:00",
+ "last_attempt_at": "2026-12-04T14:00:30+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-04T05:00:00-08:00",
-   "temperature_f": 54.9,
+   "time": "2026-12-04T06:00:00-08:00",
+   "temperature_f": 53.5,
    "weather_code": 0,
    "is_day": false,
-   "wind_mph": 8.2,
+   "wind_mph": 7.7,
    "wind_dir": "NNW"
   },
   "daily": [
