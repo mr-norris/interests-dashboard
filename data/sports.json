@@ -1,7 +1,7 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-04T03:00:29+00:00",
- "last_attempt_at": "2026-12-04T03:00:29+00:00",
+ "fetched_at": "2026-12-04T04:00:30+00:00",
+ "last_attempt_at": "2026-12-04T04:00:30+00:00",
  "error": null,
  "data": {
   "teams": [
@@ -687,7 +687,7 @@
       "date": "2026-12-04T01:15Z",
       "time_valid": true,
       "state": "in",
-      "status": "15:00 - 3rd",
+      "status": "2:00 - 4th",
       "canceled": false,
       "prefix": "at",
       "opponent": "Rams",
