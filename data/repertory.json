@@ -1,86 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-03T08:23:23+00:00",
- "last_attempt_at": "2026-12-03T08:23:23+00:00",
+ "fetched_at": "2026-12-04T08:23:18+00:00",
+ "last_attempt_at": "2026-12-04T08:23:18+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "4 Months, 3 Weeks and 2 Days",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-03T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/4-months-3-weeks-and-2-days-12-03-2026/",
-    "note": "Q&A with filmmaker Cristian Mungiu",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": []
-   },
-   {
-    "title": "Take Me Home",
-    "venue": "Vidiots",
-    "start": "2026-12-03T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4964612/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-03T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-3-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": true,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ]
-   },
-   {
-    "title": "Daisies",
-    "venue": "Vidiots",
-    "start": "2026-12-03T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4998209/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Wuthering Heights in 4K",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-03T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/wuthering-heights-01a1ad9c-bb3b-b734-fc8b-ddaaf1c7a9d8",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Ishtar",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-03T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/ishtar-12-03-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
    {
     "title": "The Match Factory Girl",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -685,7 +610,7 @@
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-07T17:45:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/listen-12-07-2026/",
-    "note": "Q&A with filmmaker Taliesin Black-Brown and subject Hank Lentfer",
+    "note": "Q&A with filmmaker Taliesin Black-Brown and subject Hank Lentfer. Moderated by Matt Carey.",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -724,7 +649,7 @@
     "venue": "Aero Theatre (Cinematheque)",
     "start": "2026-12-07T19:30:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/fatherland-last-resort-12-07-2026/",
-    "note": "Q&A with filmmaker Paweł Pawlikowski",
+    "note": "Q&A with filmmaker Paweł Pawlikowski. Moderated by Sacha Gervasi.",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -858,6 +783,18 @@
     ]
    },
    {
+    "title": "PROJECT HAIL MARY in 70mm / THE CABIN IN THE WOODS",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-09T19:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/project-hail-mary-in-70mm-the-cabin-in-the-woods-12-09-2026/",
+    "note": "Q&A with screenwriter Drew Goddard",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "70mm",
+    "guest": true,
+    "directors": []
+   },
+   {
     "title": "The Jungle Book",
     "venue": "Academy Museum · Ted Mann",
     "start": "2026-12-09T19:30:00-08:00",
@@ -866,6 +803,18 @@
     "sold_out": false,
     "cinema": "Academy Museum",
     "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Army of Darkness",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-09T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/army-of-darkness-12-09-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
     "guest": false,
     "directors": []
    },
@@ -907,33 +856,218 @@
     "print": null,
     "guest": true,
     "directors": []
+   },
+   {
+    "title": "Cloverfield",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-10T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/cloverfield-12-10-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Black Christmas",
+    "venue": "New Beverly",
+    "start": "2026-12-11T14:00:00-08:00",
+    "link": "https://thenewbev.com/program/december-11-black-christmas-friday-matinee/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Nosferatu: A Symphony of Horror",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-11T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/nosferatu-a-symphony-of-horror-01a19dc4-31f0-ff20-daed-b7a9887a4082",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Paris, Texas",
+    "venue": "Vidiots",
+    "start": "2026-12-11T15:15:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4942886/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Mouse",
+    "venue": "Vidiots",
+    "start": "2026-12-11T15:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5003316/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "To Live and Die in L.A.",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-11T16:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/to-live-and-die-in-la-12-11-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Mouse",
+    "venue": "Vidiots",
+    "start": "2026-12-11T18:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5003310/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-11T19:00:00-08:00",
+    "link": "https://thenewbev.com/program/december-11-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ]
+   },
+   {
+    "title": "Tight Lettuce",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-11T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/tight-lettuce-12-11-2026/",
+    "note": "Q&A with filmmaker Harrison Houde and co-writer and actor Dakota Daulby",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "The Holiday",
+    "venue": "Vidiots",
+    "start": "2026-12-11T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918276/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "I Play Rocky / Rocky",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-11T19:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/i-play-rocky-rocky-12-11-2026/",
+    "note": "Q&A with filmmaker and producer Peter Farrelly, actors Anthony Ippolito, PJ Byrne and Jay Duplass and ROCKY producer Irw",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "The Martian",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-11T21:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/the-martian-12-11-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Wildwood",
+    "venue": "Vidiots",
+    "start": "2026-12-11T21:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5003312/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "In Bruges",
+    "venue": "Vidiots",
+    "start": "2026-12-11T21:55:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918277/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "The Hateful Eight (Multiplex Version)",
+    "venue": "New Beverly",
+    "start": "2026-12-11T23:59:00-08:00",
+    "link": "https://thenewbev.com/program/december-11-the-hateful-eight-midnight-show/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino"
+    ]
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-03T08:23:23+00:00",
-    "screenings": 12,
+    "last_ok": "2026-12-04T08:23:18+00:00",
+    "screenings": 14,
     "error": null,
     "link": "https://thenewbev.com/schedule/"
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-03T08:23:25+00:00",
-    "screenings": 29,
+    "last_ok": "2026-12-04T08:23:20+00:00",
+    "screenings": 34,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/"
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-03T08:23:25+00:00",
-    "screenings": 18,
+    "last_ok": "2026-12-04T08:23:20+00:00",
+    "screenings": 22,
     "error": null,
     "link": "https://vidiotsfoundation.org/"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-03T08:23:29+00:00",
+    "last_ok": "2026-12-04T08:23:23+00:00",
     "screenings": 14,
     "error": null,
     "link": "https://www.academymuseum.org/calendar"

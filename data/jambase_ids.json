@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -687,7 +687,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -765,13 +765,12 @@
    "candidates": []
   },
   "Bigfoot Lodge": {
-   "jambase": null,
-   "status": "ambiguous",
-   "checked": "2026-11-30",
-   "candidates": [
-    "Bigfoot Lodge (3172 Los Feliz Blvd, Los Angeles) jambase:360575",
-    "The Bigfoot Lodge (3172 Los Feliz Blvd, Los Angeles) jambase:393924"
-   ]
+   "jambase": "jambase:360575",
+   "jambase_also": [
+    "jambase:393924"
+   ],
+   "status": "set in config",
+   "checked": "2026-12-04"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -788,10 +787,9 @@
    "checked": "2026-12-01"
   },
   "LACMA": {
-   "jambase": null,
-   "status": "not on JamBase",
-   "checked": "2026-12-02",
-   "candidates": []
+   "jambase": "jambase:65412",
+   "status": "set in config",
+   "checked": "2026-12-04"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",

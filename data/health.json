@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-03T08:23:54+00:00",
- "last_attempt_at": "2026-12-03T08:23:54+00:00",
+ "fetched_at": "2026-12-04T08:23:36+00:00",
+ "last_attempt_at": "2026-12-04T08:23:36+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -126,36 +126,36 @@
     15,
     15,
     15,
-    15,
     13,
-    17
+    17,
+    16
    ],
    "comedy:The Upstairs Comedy Club": [
     3,
     3,
     3,
     3,
-    3,
     2,
+    1,
     1
    ],
    "comedy:Dynasty Typewriter": [
     10,
     10,
-    10,
     9,
     9,
     11,
-    11
+    11,
+    12
    ],
    "comedy:The Elysian": [
-    32,
     32,
     32,
     31,
     30,
     34,
-    35
+    35,
+    36
    ],
    "venue:Permanent Records Roadhouse": [
     32,
@@ -164,43 +164,43 @@
     32,
     32,
     32,
-    32
+    30
    ],
    "jambase:events": [
-    82,
     82,
     82,
     85,
     87,
     85,
-    96
+    96,
+    97
    ],
    "eventbrite:Lyric Hyperion": [
-    21,
     20,
     20,
     20,
     19,
     21,
-    24
+    24,
+    22
    ],
    "eventbrite:Laugh Factory": [
+    15,
+    15,
+    14,
+    14,
     16,
-    15,
-    15,
-    14,
-    14,
     16,
     16
    ],
    "eventbrite:Nico's": [
     19,
     19,
-    19,
     20,
     20,
     19,
-    18
+    18,
+    16
    ],
    "eventbrite:Club Tee Gee": [
     1,
@@ -208,8 +208,8 @@
     1,
     1,
     1,
-    1,
-    2
+    2,
+    1
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
     1,
@@ -223,11 +223,11 @@
    "comedy:The Comedy Store": [
     39,
     39,
-    39,
     38,
     38,
     39,
-    39
+    39,
+    40
    ],
    "comedy:The Ice House": [
     14,
@@ -235,48 +235,53 @@
     14,
     14,
     14,
-    14,
-    16
+    16,
+    19
    ],
    "venue:The High Low": [
-    22,
     22,
     22,
     21,
     21,
     20,
-    22
+    22,
+    23
    ],
    "cinema:New Beverly Cinema": [
     12,
     12,
     12,
     12,
-    12
+    12,
+    14
    ],
    "cinema:American Cinematheque": [
     31,
     32,
     32,
     31,
-    29
+    29,
+    34
    ],
    "cinema:Vidiots": [
     18,
     18,
     18,
     18,
-    18
+    18,
+    22
    ],
    "cinema:Academy Museum": [
     13,
     12,
     12,
     13,
+    14,
     14
    ],
    "19hz:events": [
-    473
+    473,
+    503
    ]
   }
  }

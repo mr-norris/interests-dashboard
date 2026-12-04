@@ -1,23 +1,12 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-03T20:54:41+00:00",
- "last_attempt_at": "2026-12-03T20:54:41+00:00",
+ "fetched_at": "2026-12-04T08:23:35+00:00",
+ "last_attempt_at": "2026-12-04T08:23:35+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 473,
+  "events": 503,
   "shows": [
-   {
-    "title": "Machine Club: Dave Aju w/ Stacy & Gina",
-    "venue": "Club Tee Gee",
-    "city": "Los Angeles",
-    "start": "2026-12-03T22:00:00-08:00",
-    "cover": "free",
-    "link": "https://restlessnites.com/events/machineclub123",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Club Tee Gee"
-   },
    {
     "title": "The Hellp",
     "venue": "Fonda Theatre",
@@ -142,6 +131,17 @@
     "at_venue": "Teragram Ballroom"
    },
    {
+    "title": "Mark Guiliana - Beat Music",
+    "venue": "Lodge Room",
+    "city": "Los Angeles",
+    "start": "2026-12-08T19:00:00-08:00",
+    "cover": "$32",
+    "link": "https://www.lodgeroomhlp.com/shows/mark-guiliana-beat-music/",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Lodge Room"
+   },
+   {
     "title": "Frost Children",
     "venue": "Fonda Theatre",
     "city": "Los Angeles",
@@ -195,6 +195,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
+   },
+   {
+    "title": "Frost Children",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2026-12-11T21:00:00-08:00",
+    "cover": "$95+",
+    "link": "https://www.axs.com/events/1559242/frost-children-2nd-show-added-tickets?cid=afffboea",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
    },
    {
     "title": "Reverberation Radio DJ Night",

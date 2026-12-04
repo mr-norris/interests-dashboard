@@ -1,46 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-03T08:23:49+00:00",
- "last_attempt_at": "2026-12-03T08:23:49+00:00",
+ "fetched_at": "2026-12-04T08:23:33+00:00",
+ "last_attempt_at": "2026-12-04T08:23:33+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Music Trivia",
-    "start": "2026-12-03T18:00:00-08:00",
-    "doors": null,
-    "cover": "$5 per player",
-    "performers": [],
-    "link": "https://www.permanentrecordsroadhouse.com/",
-    "kind": "trivia",
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Cupid Comedy",
-    "start": "2026-12-03T18:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://app.opendate.io/e/cupid-comedy-singles-holiday-party-december-03-2026-797060",
-    "kind": "comedy",
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Jesse Detor",
-    "start": "2026-12-03T21:00:00-08:00",
-    "doors": null,
-    "cover": "$10",
-    "performers": [
-     "Bloodsugar",
-     "Kit Major"
-    ],
-    "link": "https://app.opendate.io/e/jesse-detor-with-bloodsugar-kit-major-december-03-2026-788421",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
    {
     "title": "Friday Night Karaoke w/ GG",
     "start": "2026-12-04T21:00:00-08:00",
@@ -181,6 +145,17 @@
     ],
     "link": "https://dice-media.imgix.net/attachments/2026-11-17/34528a4a-d887-4011-bc15-864dbef5d10e.jpg?rect=0%2C80%2C4500%2C4500&auto=format%2Ccompress&q=40&w=328&h=328&fit=crop&crop=faces%2Ccenter&dpr=2",
     "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "start": "2026-12-10T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
    },
@@ -498,6 +473,17 @@
     "source": "venue page"
    },
    {
+    "title": "Heavy Karaoke w/ Jack",
+    "start": "2027-01-03T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2027-01-03/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Perennial",
     "start": "2027-01-07T18:00:00-08:00",
     "doors": null,
@@ -647,19 +633,19 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-03T08:23:49+00:00",
-    "shows": 32,
+    "last_ok": "2026-12-04T08:23:34+00:00",
+    "shows": 30,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-03T08:23:50+00:00",
-    "shows": 22,
+    "last_ok": "2026-12-04T08:23:35+00:00",
+    "shows": 23,
     "error": null
    }
   },
   "dice": {
-   "asked": 1,
+   "asked": 0,
    "found": 1,
    "failed": 0
   }

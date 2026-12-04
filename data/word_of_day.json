@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-03T08:23:18+00:00",
- "last_attempt_at": "2026-12-03T08:23:18+00:00",
+ "fetched_at": "2026-12-04T08:23:14+00:00",
+ "last_attempt_at": "2026-12-04T08:23:14+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-24",
-    "word": "transfect",
-    "pos": "verb",
-    "definition": "To introduce into (a eukaryotic cell) foreign material, especially a nucleic acid such as deoxyribonucleic acid (DNA) or ribonucleic acid (RNA), originally using a virus and thus causing infection of the cell, and now also through artificial methods to incorporate the nucleic acid into the cell genome.",
-    "senses": [
-     "To introduce into (a eukaryotic cell) foreign material, especially a nucleic acid such as deoxyribonucleic acid (DNA) or ribonucleic acid (RNA), originally using a virus and thus causing infection of the cell, and now also through artificial methods to incorporate the nucleic acid into the cell genome.",
-     "To introduce (foreign material, especially a nucleic acid, or genetic material) into a eukaryotic cell."
-    ],
-    "link": "https://en.wiktionary.org/wiki/transfect#English"
-   },
    {
     "date": "2026-11-25",
     "word": "itinerant",
@@ -112,21 +101,21 @@
      "(often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil."
     ],
     "link": "https://en.wiktionary.org/wiki/grax#English"
+   },
+   {
+    "date": "2026-12-04",
+    "word": "hang, draw and quarter",
+    "pos": "verb",
+    "definition": "(criminal law, historical) To execute (someone) by hanging until nearly dead, followed by drawing (“disembowelling”) (and often castration as well), and quartering (“cutting the body into four parts”) (which may include beheading), especially as a punishment for high treason.",
+    "senses": [
+     "(criminal law, historical) To execute (someone) by hanging until nearly dead, followed by drawing (“disembowelling”) (and often castration as well), and quartering (“cutting the body into four parts”) (which may include beheading), especially as a punishment for high treason.",
+     "(figurative, hyperbolic) To savagely attack, or to attempt to destroy the reputation of, (someone or something); also, to severely punish or scold (someone)."
+    ],
+    "link": "https://en.wiktionary.org/wiki/hang%2C_draw_and_quarter#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-02",
-    "word": "amolado",
-    "pos": "adjetivo",
-    "meaning_es": "Fastidiado, en mala situación.",
-    "gloss_en": "in a bad way, broke",
-    "example": "Ando amolado de dinero.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/amolar",
-    "rae_link": "https://dle.rae.es/amolar"
-   },
    {
     "date": "2026-12-03",
     "word": "chido",
@@ -214,6 +203,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/chocar",
     "rae_link": "https://dle.rae.es/chocar"
+   },
+   {
+    "date": "2026-12-11",
+    "word": "¿cómo ves?",
+    "pos": "locución",
+    "meaning_es": "¿Qué opinas?",
+    "gloss_en": "what do you think?",
+    "example": "Vamos a Puebla el sábado, ¿cómo ves?",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/ver",
+    "rae_link": "https://dle.rae.es/ver"
    }
   ],
   "spanish_list_size": 269,
