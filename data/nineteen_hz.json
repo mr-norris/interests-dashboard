@@ -1,45 +1,12 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-04T08:23:35+00:00",
- "last_attempt_at": "2026-12-04T08:23:35+00:00",
+ "fetched_at": "2026-12-05T08:23:39+00:00",
+ "last_attempt_at": "2026-12-05T08:23:39+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 503,
+  "events": 465,
   "shows": [
-   {
-    "title": "The Hellp",
-    "venue": "Fonda Theatre",
-    "city": "Los Angeles",
-    "start": "2026-12-04T20:00:00-08:00",
-    "cover": "$42-226",
-    "link": "https://www.axs.com/events/1504717/the-hellp-3rd-show-added-tickets?cid=afffboea",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Fonda Theatre"
-   },
-   {
-    "title": "Hostile: Space Wizard, Hydraulix, Mushroom Cloud, Digitist",
-    "venue": "1720",
-    "city": "Los Angeles",
-    "start": "2026-12-04T21:00:00-08:00",
-    "cover": "$27.81",
-    "link": "https://dice.fm/event/6ad0f77fdf0b670001dc630d",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "1720"
-   },
-   {
-    "title": "C*Nty Classics Dance Party, Shana Sarett & Vince Rossi",
-    "venue": "Zebulon",
-    "city": "Los Angeles",
-    "start": "2026-12-04T22:00:00-08:00",
-    "cover": "free",
-    "link": "https://dice.fm/event/6ab08754473e14000154bc19",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Zebulon"
-   },
    {
     "title": "Book Of Love",
     "venue": "The Teragram Ballroom",

@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-04T08:23:23+00:00",
- "last_attempt_at": "2026-12-04T08:23:23+00:00",
+ "fetched_at": "2026-12-05T08:23:25+00:00",
+ "last_attempt_at": "2026-12-05T08:23:25+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "Your Los Angeles Restaurant Weekend Guide: December 4",
+    "link": "https://la.eater.com/where-to-eat/308916/your-los-angeles-restaurant-weekend-guide-december-4",
+    "published": "2026-12-04T19:38:24+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "The Hottest New Restaurants in Los Angeles",
     "link": "https://la.eater.com/maps/best-new-restaurants-los-angeles-heatmap",

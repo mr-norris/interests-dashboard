@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-04T08:23:33+00:00",
- "last_attempt_at": "2026-12-04T08:23:33+00:00",
+ "fetched_at": "2026-12-05T08:23:35+00:00",
+ "last_attempt_at": "2026-12-05T08:23:35+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Friday Night Karaoke w/ GG",
-    "start": "2026-12-04T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2026-12-04/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Kids in America",
     "start": "2026-12-05T18:00:00-08:00",
@@ -243,7 +232,8 @@
     "link": "https://link.dice.fm/L83d2594b709",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
+    "source": "venue page",
+    "dice_kind": "music"
    },
    {
     "title": "Karaoke Night w/ KJ Yonny",
@@ -633,20 +623,20 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-04T08:23:34+00:00",
+    "last_ok": "2026-12-05T08:23:36+00:00",
     "shows": 30,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-04T08:23:35+00:00",
-    "shows": 23,
+    "last_ok": "2026-12-05T08:23:37+00:00",
+    "shows": 22,
     "error": null
    }
   },
   "dice": {
-   "asked": 0,
-   "found": 1,
+   "asked": 1,
+   "found": 2,
    "failed": 0
   }
  }

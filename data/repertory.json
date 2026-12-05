@@ -1,148 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-04T08:23:18+00:00",
- "last_attempt_at": "2026-12-04T08:23:18+00:00",
+ "fetched_at": "2026-12-05T08:23:20+00:00",
+ "last_attempt_at": "2026-12-05T08:23:20+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "The Match Factory Girl",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-04T13:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/the-match-factory-girl-12-04-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Eyes Wide Shut",
-    "venue": "New Beverly",
-    "start": "2026-12-04T14:00:00-08:00",
-    "link": "https://thenewbev.com/program/december-4-eyes-wide-shut-friday-matinee/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Days of Heaven",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-04T16:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/days-of-heaven-12-04-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-04T19:00:00-08:00",
-    "link": "https://thenewbev.com/program/december-4-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": true,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ]
-   },
-   {
-    "title": "Disney's Hexed",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-04T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/hexed-12-04-2026/",
-    "note": "Q&A with directors Fawn Veerasunthorn and Jason Hand, co-director Josie Trinidad, producer Roy Conli, p.g.a. and writer ",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": []
-   },
-   {
-    "title": "Opening Night on 35mm",
-    "venue": "Vidiots",
-    "start": "2026-12-04T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4941362/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": "35mm",
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Fjord / R.M.N.",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-04T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/fjord-12-04-2026/",
-    "note": "Q&A with filmmaker Cristian Mungiu",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": []
-   },
-   {
-    "title": "Minnie and Moskowitz in 4K",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-04T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/minnie-and-moskowitz-01a19e29-5d99-a14b-60a4-98744d82d372",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "964 Pinocchio",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-04T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/964-pinocchio-12-04-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Christmas Evil",
-    "venue": "Vidiots",
-    "start": "2026-12-04T22:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4918266/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "The Hateful Eight (Multiplex Version)",
-    "venue": "New Beverly",
-    "start": "2026-12-04T23:59:00-08:00",
-    "link": "https://thenewbev.com/program/december-4-the-hateful-eight-midnight-show/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino"
-    ]
-   },
    {
     "title": "Tender Loving Care",
     "venue": "Aero Theatre (Cinematheque)",
@@ -831,6 +694,18 @@
     "directors": []
    },
    {
+    "title": "Queen at Sea",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-10T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/queen-at-sea-12-10-2026/",
+    "note": "Virtual Q&A with filmmaker Lance Hammer",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "venue": "New Beverly",
     "start": "2026-12-10T19:30:00-08:00",
@@ -862,6 +737,18 @@
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-10T22:00:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/cloverfield-12-10-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Mccabe & MRS. Miller",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-11T13:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/mccabe-and-mrs-miller-12-11-2026/",
     "note": null,
     "sold_out": false,
     "cinema": "American Cinematheque",
@@ -1041,34 +928,214 @@
     "directors": [
      "Quentin Tarantino"
     ]
+   },
+   {
+    "title": "ParaNorman in 3D",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-12T11:00:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/para-norman-in-3-d-01a19d92-bdb4-f254-7c39-9417fe7901d3",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Film Girlz Brunch Presents Film Girlz Fest",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-12T13:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/film-girlz-brunch-presents-film-girlz-fest-12-12-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Nausicaä of the Valley of the Wind (English Dubbed)",
+    "venue": "Vidiots",
+    "start": "2026-12-12T13:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918278/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Wildwood",
+    "venue": "Vidiots",
+    "start": "2026-12-12T14:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5003325/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Pakeezah (The Pure One) in 4K",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-12T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/pakeezah-the-pure-one-01a19e32-637b-9d61-5b5a-e8a288f572af",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Beyond the Hills",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-12T16:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/beyond-the-hills-12-12-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Grumpy Old Men on 35mm",
+    "venue": "Vidiots",
+    "start": "2026-12-12T16:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918280/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": "35mm",
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Mouse",
+    "venue": "Vidiots",
+    "start": "2026-12-12T17:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5003326/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Alice Doesn't Live Here Anymore",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-12T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/alice-doesnt-live-here-anymore-12-12-2026/",
+    "note": "Introduction by biographer and author Mark Binelli",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "Vidiots Hornyfest - Body Heat on 35mm",
+    "venue": "Vidiots",
+    "start": "2026-12-12T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918281/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": "35mm",
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Behemoth! / Michael Clayton",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-12T19:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/behemoth-michael-clayton-12-12-2026/",
+    "note": "Q&A with filmmaker Tony Gilroy",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "Kubo and the Two Strings with Live Orchestra",
+    "venue": "Academy Museum · David Geffen",
+    "start": "2026-12-12T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/kubo-and-the-two-strings-01a19efa-b3d0-a0db-3560-0ebf73aa8501",
+    "note": null,
+    "sold_out": true,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "Mouse",
+    "venue": "Vidiots",
+    "start": "2026-12-12T20:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5033421/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Twin Peaks: Fire Walk with Me",
+    "venue": "Vidiots",
+    "start": "2026-12-12T21:45:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5039863/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Escape From L.A.",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-12T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/escape-from-la-12-12-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": []
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-04T08:23:18+00:00",
-    "screenings": 14,
-    "error": null,
+    "screenings": 11,
+    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "link": "https://thenewbev.com/schedule/"
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-04T08:23:20+00:00",
-    "screenings": 34,
+    "last_ok": "2026-12-05T08:23:21+00:00",
+    "screenings": 36,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/"
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-04T08:23:20+00:00",
-    "screenings": 22,
+    "last_ok": "2026-12-05T08:23:22+00:00",
+    "screenings": 27,
     "error": null,
     "link": "https://vidiotsfoundation.org/"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-04T08:23:23+00:00",
-    "screenings": 14,
+    "last_ok": "2026-12-05T08:23:25+00:00",
+    "screenings": 16,
     "error": null,
     "link": "https://www.academymuseum.org/calendar"
    }

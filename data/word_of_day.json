@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-04T08:23:14+00:00",
- "last_attempt_at": "2026-12-04T08:23:14+00:00",
+ "fetched_at": "2026-12-05T08:23:16+00:00",
+ "last_attempt_at": "2026-12-05T08:23:16+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-25",
-    "word": "itinerant",
-    "pos": "adjective",
-    "definition": "Habitually travelling from place to place.",
-    "senses": [
-     "Habitually travelling from place to place.",
-     "(figurative)",
-     "One who habitually travels from place to place."
-    ],
-    "link": "https://en.wiktionary.org/wiki/itinerant#English"
-   },
    {
     "date": "2026-11-26",
     "word": "pumpkin chunkin'",
@@ -112,21 +100,20 @@
      "(figurative, hyperbolic) To savagely attack, or to attempt to destroy the reputation of, (someone or something); also, to severely punish or scold (someone)."
     ],
     "link": "https://en.wiktionary.org/wiki/hang%2C_draw_and_quarter#English"
+   },
+   {
+    "date": "2026-12-05",
+    "word": "hanukkiah",
+    "pos": "noun",
+    "definition": "(Judaism) A nine-branched menorah holding eight candles and a shamash (“candle for lighting the other candles”), used during Hanukkah.",
+    "senses": [
+     "(Judaism) A nine-branched menorah holding eight candles and a shamash (“candle for lighting the other candles”), used during Hanukkah."
+    ],
+    "link": "https://en.wiktionary.org/wiki/hanukkiah#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-03",
-    "word": "chido",
-    "pos": "adjetivo",
-    "meaning_es": "Bonito, bueno o agradable.",
-    "gloss_en": "cool",
-    "example": "¡Qué chido está tu cuarto!",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/chido",
-    "rae_link": "https://dle.rae.es/chido"
-   },
    {
     "date": "2026-12-04",
     "word": "chapulín",
@@ -214,6 +201,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/ver",
     "rae_link": "https://dle.rae.es/ver"
+   },
+   {
+    "date": "2026-12-12",
+    "word": "tenis",
+    "pos": "sustantivo",
+    "meaning_es": "Zapatos deportivos.",
+    "gloss_en": "sneakers",
+    "example": "Ponte tenis, vamos a caminar mucho.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/tenis",
+    "rae_link": "https://dle.rae.es/tenis"
    }
   ],
   "spanish_list_size": 269,

@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-04T08:23:36+00:00",
- "last_attempt_at": "2026-12-04T08:23:36+00:00",
+ "fetched_at": "2026-12-05T08:23:41+00:00",
+ "last_attempt_at": "2026-12-05T08:23:41+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -110,6 +110,14 @@
     "since": null
    },
    {
+    "key": "reader:New Beverly Cinema",
+    "label": "New Beverly Cinema's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>; showing the last good shows",
+    "streak": 1,
+    "since": "2026-12-05T08:23:41+00:00"
+   },
+   {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
@@ -118,43 +126,43 @@
     "since": null
    }
   ],
-  "problems": 0,
+  "problems": 1,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
     15,
     15,
     15,
-    15,
     13,
     17,
-    16
+    16,
+    14
    ],
    "comedy:The Upstairs Comedy Club": [
     3,
     3,
     3,
-    3,
     2,
     1,
-    1
+    1,
+    0
    ],
    "comedy:Dynasty Typewriter": [
     10,
-    10,
     9,
     9,
     11,
     11,
-    12
+    12,
+    13
    ],
    "comedy:The Elysian": [
-    32,
     32,
     31,
     30,
     34,
     35,
+    36,
     36
    ],
    "venue:Permanent Records Roadhouse": [
@@ -163,52 +171,52 @@
     32,
     32,
     32,
-    32,
+    30,
     30
    ],
    "jambase:events": [
-    82,
     82,
     85,
     87,
     85,
     96,
-    97
+    97,
+    100
    ],
    "eventbrite:Lyric Hyperion": [
-    20,
     20,
     20,
     19,
     21,
     24,
-    22
+    22,
+    23
    ],
    "eventbrite:Laugh Factory": [
     15,
-    15,
     14,
     14,
+    16,
     16,
     16,
     16
    ],
    "eventbrite:Nico's": [
     19,
-    19,
     20,
     20,
     19,
     18,
-    16
+    16,
+    15
    ],
    "eventbrite:Club Tee Gee": [
     1,
     1,
     1,
     1,
-    1,
     2,
+    1,
     1
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
@@ -222,30 +230,30 @@
    ],
    "comedy:The Comedy Store": [
     39,
-    39,
     38,
     38,
     39,
     39,
-    40
+    40,
+    42
    ],
    "comedy:The Ice House": [
     14,
     14,
     14,
     14,
-    14,
     16,
+    19,
     19
    ],
    "venue:The High Low": [
-    22,
     22,
     21,
     21,
     20,
     22,
-    23
+    23,
+    22
    ],
    "cinema:New Beverly Cinema": [
     12,
@@ -253,7 +261,8 @@
     12,
     12,
     12,
-    14
+    14,
+    11
    ],
    "cinema:American Cinematheque": [
     31,
@@ -261,7 +270,8 @@
     32,
     31,
     29,
-    34
+    34,
+    36
    ],
    "cinema:Vidiots": [
     18,
@@ -269,7 +279,8 @@
     18,
     18,
     18,
-    22
+    22,
+    27
    ],
    "cinema:Academy Museum": [
     13,
@@ -277,11 +288,13 @@
     12,
     13,
     14,
-    14
+    14,
+    16
    ],
    "19hz:events": [
     473,
-    503
+    503,
+    465
    ]
   }
  }
