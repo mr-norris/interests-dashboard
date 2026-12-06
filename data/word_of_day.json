@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-05T08:23:16+00:00",
- "last_attempt_at": "2026-12-05T08:23:16+00:00",
+ "fetched_at": "2026-12-06T08:23:24+00:00",
+ "last_attempt_at": "2026-12-06T08:23:24+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-26",
-    "word": "pumpkin chunkin'",
-    "pos": "noun",
-    "definition": "(originally and chiefly US, informal) The informal sport of hurling a pumpkin as far as possible by mechanical means.",
-    "senses": [
-     "(originally and chiefly US, informal) The informal sport of hurling a pumpkin as far as possible by mechanical means."
-    ],
-    "link": "https://en.wiktionary.org/wiki/pumpkin_chunkin%27#English"
-   },
    {
     "date": "2026-11-27",
     "word": "Lancashire hotpot",
@@ -110,21 +100,21 @@
      "(Judaism) A nine-branched menorah holding eight candles and a shamash (“candle for lighting the other candles”), used during Hanukkah."
     ],
     "link": "https://en.wiktionary.org/wiki/hanukkiah#English"
+   },
+   {
+    "date": "2026-12-06",
+    "word": "shamash",
+    "pos": "noun",
+    "definition": "A sexton or warden of a synagogue.",
+    "senses": [
+     "A sexton or warden of a synagogue.",
+     "(by extension)"
+    ],
+    "link": "https://en.wiktionary.org/wiki/shamash#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-04",
-    "word": "chapulín",
-    "pos": "sustantivo",
-    "meaning_es": "Saltamontes.",
-    "gloss_en": "grasshopper",
-    "example": "En Oaxaca comimos chapulines con limón.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/chapul%C3%ADn",
-    "rae_link": "https://dle.rae.es/chapul%C3%ADn"
-   },
    {
     "date": "2026-12-05",
     "word": "¿qué onda?",
@@ -212,6 +202,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/tenis",
     "rae_link": "https://dle.rae.es/tenis"
+   },
+   {
+    "date": "2026-12-13",
+    "word": "ándale",
+    "pos": "interjección",
+    "meaning_es": "Expresa acuerdo o sirve para apurar a alguien.",
+    "gloss_en": "that's it; hurry up",
+    "example": "Ándale, que se nos va el camión.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/%C3%A1ndale",
+    "rae_link": "https://dle.rae.es/%C3%A1ndale"
    }
   ],
   "spanish_list_size": 269,

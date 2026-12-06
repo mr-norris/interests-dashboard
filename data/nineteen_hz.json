@@ -1,69 +1,12 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-05T08:23:39+00:00",
- "last_attempt_at": "2026-12-05T08:23:39+00:00",
+ "fetched_at": "2026-12-06T08:23:52+00:00",
+ "last_attempt_at": "2026-12-06T08:23:52+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 465,
+  "events": 521,
   "shows": [
-   {
-    "title": "Book Of Love",
-    "venue": "The Teragram Ballroom",
-    "city": "Los Angeles",
-    "start": "2026-12-05T19:00:00-08:00",
-    "cover": "All ages",
-    "link": "https://www.ticketmaster.com/book-of-love-los-angeles-california-12-05-2026/event/09006482E035DEED",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Teragram Ballroom"
-   },
-   {
-    "title": "Thundercat: Distracted Af Tour",
-    "venue": "The Hollywood Palladium",
-    "city": "Los Angeles",
-    "start": "2026-12-05T19:00:00-08:00",
-    "cover": "$54",
-    "link": "https://www.ticketmaster.com/thundercat-distracted-af-tour-hollywood-california-12-05-2026/event/090064E88ABF42B0",
-    "tracked": [
-     "Thundercat"
-    ],
-    "anywhere": false,
-    "at_venue": null
-   },
-   {
-    "title": "The Hellp",
-    "venue": "Fonda Theatre",
-    "city": "Los Angeles",
-    "start": "2026-12-05T20:00:00-08:00",
-    "cover": "$60",
-    "link": "https://www.axs.com/events/1497771/the-hellp-2nd-show-added-tickets?cid=afffboea",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Fonda Theatre"
-   },
-   {
-    "title": "Emancipator - Chrysalis Tour",
-    "venue": "El Rey Theatre",
-    "city": "Los Angeles",
-    "start": "2026-12-05T21:00:00-08:00",
-    "cover": "$31-38",
-    "link": "https://www.axs.com/events/1541157",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "El Rey Theatre"
-   },
-   {
-    "title": "Omaks",
-    "venue": "1720",
-    "city": "Los Angeles",
-    "start": "2026-12-05T21:00:00-08:00",
-    "cover": "$13.68-34.93",
-    "link": "https://wl.eventim.us/event/OMAKS-Los-Angeles-CA/709459?afflky=SteveVerdugo",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "1720"
-   },
    {
     "title": "The Hellp",
     "venue": "Fonda Theatre",
@@ -208,6 +151,17 @@
     "at_venue": "El Rey Theatre"
    },
    {
+    "title": "Rhythms *N* Grooves w/ Agraybe, Naomi Green, Saish K @ Baby Battista",
+    "venue": "Nico's",
+    "city": "Los Angeles",
+    "start": "2026-12-18T20:00:00-08:00",
+    "cover": "free",
+    "link": "https://ra.co/events/2598625",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Nico's"
+   },
+   {
     "title": "Rave Jesus - Rave Revival Fall Tour",
     "venue": "Teragram Ballroom",
     "city": "Los Angeles",
@@ -241,12 +195,45 @@
     "at_venue": "The Belasco"
    },
    {
+    "title": "Abstract Nye Feat. Kozlov, Evissimax, Katha, Kyrxmi",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2026-12-31T21:00:00-08:00",
+    "cover": "$23 pre",
+    "link": "https://ra.co/events/2586628",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
+    "venue": "The Regent Theater",
+    "city": "Los Angeles",
+    "start": "2027-01-01T20:00:00-08:00",
+    "cover": "$13-36",
+    "link": "https://www.ticketmaster.com/event/09006570BFFB88AC",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Regent Theater"
+   },
+   {
     "title": "Blade Rave",
     "venue": "1720",
     "city": "Los Angeles",
     "start": "2027-01-02T21:00:00-08:00",
     "cover": "$24-41",
     "link": "https://www.etix.com/ticket/p/83367151",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Stan Christ",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-08T21:00:00-08:00",
+    "cover": "$14 b4 1030 / $17-28+",
+    "link": "https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432",
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
@@ -373,6 +360,17 @@
     "at_venue": "1720"
    },
    {
+    "title": "Fleetmac Wood Presents Rumours Rave: 50 Years Of Rotation",
+    "venue": "Lodge Room",
+    "city": "Los Angeles",
+    "start": "2027-02-06T21:00:00-08:00",
+    "cover": "$39",
+    "link": "https://www.lodgeroomhlp.com/shows/fleetmac-wood-50th-anniversary-of-rumours/",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Lodge Room"
+   },
+   {
     "title": "Dennett",
     "venue": "El Rey Theatre",
     "city": "Los Angeles",
@@ -470,10 +468,25 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "Teragram Ballroom"
+   },
+   {
+    "title": "Klangphonics",
+    "venue": "The Bellwether",
+    "city": "Los Angeles",
+    "start": "2027-04-22T19:00:00-07:00",
+    "cover": "$48.6",
+    "link": "https://www.ticketmaster.com/klangphonics-the-zest-tour-los-angeles-california-04-22-2027/event/09006564EE132984",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Bellwether"
    }
   ],
   "near_misses": [],
-  "outside_area": [],
-  "unsure_venues": []
+  "outside_area": [
+   "Boris: SWXCH Year One w/ Boris, Asphodele, James Axon, Kitty Logic  (Warehouse, 2026-12-26)"
+  ],
+  "unsure_venues": [
+   "Little Joy Echo Park (Los Angeles) for The Echo"
+  ]
  }
 }

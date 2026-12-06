@@ -1,522 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-05T08:23:26+00:00",
- "last_attempt_at": "2026-12-05T08:23:26+00:00",
+ "fetched_at": "2026-12-06T08:23:32+00:00",
+ "last_attempt_at": "2026-12-06T08:23:32+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17412491",
-    "type": "Concert",
-    "title": "Kids in America",
-    "start": "2026-12-05T18:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Kids in America",
-     "Dana McCoy"
-    ],
-    "performer_ids": [
-     "jambase:11144724",
-     "jambase:17412415"
-    ],
-    "headliner_ids": [
-     "jambase:11144724"
-    ],
-    "link": "https://www.jambase.com/show/kids-in-america-permanent-records-roadhouse-20261205",
-    "ticket_link": "https://app.opendate.io/e/kids-in-america-dana-mccoy-december-05-2026-717504?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16732827",
-    "type": "Concert",
-    "title": "Thundercat",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Hollywood Palladium",
-    "venue_id": "jambase:62932",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Thundercat",
-     "fera"
-    ],
-    "performer_ids": [
-     "jambase:286258",
-     "jambase:8482978"
-    ],
-    "headliner_ids": [
-     "jambase:286258"
-    ],
-    "link": "https://www.jambase.com/show/thundercat-hollywood-palladium-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthundercat-distracted-af-tour-hollywood-california-12-05-2026%2Fevent%2F090064E88ABF42B0%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "artist",
-    "tracked": [
-     "Thundercat"
-    ],
-    "at_followed_venue": false,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16332267",
-    "type": "Concert",
-    "title": "Angine de Poitrine",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Wiltern",
-    "venue_id": "jambase:62766",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Angine de Poitrine",
-     "zouz"
-    ],
-    "performer_ids": [
-     "jambase:13819899",
-     "jambase:10031550"
-    ],
-    "headliner_ids": [
-     "jambase:13819899"
-    ],
-    "link": "https://www.jambase.com/show/angine-de-poitrine-the-wiltern-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fangine-de-poitrine-los-angeles-california-12-05-2026%2Fevent%2F090064AEEF92CF1B&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16120910",
-    "type": "Concert",
-    "title": "Book Of Love",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Teragram Ballroom",
-    "venue_id": "jambase:73662",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Book Of Love"
-    ],
-    "performer_ids": [
-     "jambase:53072"
-    ],
-    "headliner_ids": [
-     "jambase:53072"
-    ],
-    "link": "https://www.jambase.com/show/book-of-love-teragram-ballroom-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fbook-of-love-los-angeles-california-12-05-2026%2Fevent%2F09006482E035DEED&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17144759",
-    "type": "Concert",
-    "title": "COOL HEAT",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "COOL HEAT",
-     "BOYO",
-     "Sunder"
-    ],
-    "performer_ids": [
-     "jambase:10980021",
-     "jambase:4026980",
-     "jambase:233021"
-    ],
-    "headliner_ids": [
-     "jambase:10980021"
-    ],
-    "link": "https://www.jambase.com/show/cool-heat-gold-diggers-20261205",
-    "ticket_link": "https://link.dice.fm/sfa1d5ee83d8?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16987409",
-    "type": "Concert",
-    "title": "Omni",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Omni",
-     "Sunday Mourners"
-    ],
-    "performer_ids": [
-     "jambase:2437571",
-     "jambase:10985911"
-    ],
-    "headliner_ids": [
-     "jambase:2437571"
-    ],
-    "link": "https://www.jambase.com/show/omni-zebulon-20261205",
-    "ticket_link": "https://link.dice.fm/ue6bea3b128d?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16743261",
-    "type": "Concert",
-    "title": "Fireworks",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Echoplex",
-    "venue_id": "jambase:64280",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Fireworks",
-     "Stateside",
-     "Holy Blade"
-    ],
-    "performer_ids": [
-     "jambase:46089",
-     "jambase:4109609",
-     "jambase:12676260"
-    ],
-    "headliner_ids": [
-     "jambase:46089"
-    ],
-    "link": "https://www.jambase.com/show/fireworks-echoplex-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffireworks-with-stateside-holy-blade-los-angeles-california-12-05-2026%2Fevent%2F090064EBC9B0A170%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16948762",
-    "type": "Concert",
-    "title": "Nightmare Of You",
-    "start": "2026-12-05T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Nightmare Of You",
-     "Anthony Family"
-    ],
-    "performer_ids": [
-     "jambase:246180",
-     "jambase:13742916"
-    ],
-    "headliner_ids": [
-     "jambase:246180"
-    ],
-    "link": "https://www.jambase.com/show/nightmare-of-you-the-echo-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnightmare-of-you-los-angeles-california-12-05-2026%2Fevent%2F09006514DF55DA83&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16917706",
-    "type": "Concert",
-    "title": "Grateful Shred",
-    "start": "2026-12-05T19:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Bellwether",
-    "venue_id": "jambase:10001134",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Grateful Shred"
-    ],
-    "performer_ids": [
-     "jambase:3151302"
-    ],
-    "headliner_ids": [
-     "jambase:3151302"
-    ],
-    "link": "https://www.jambase.com/show/grateful-shred-the-bellwether-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgrateful-shred-holiday-homecoming-125-los-angeles-california-12-05-2026%2Fevent%2F090064F4BA997F8A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [
-     "Grateful Shred"
-    ],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16978370",
-    "type": "Concert",
-    "title": "Insomnium",
-    "start": "2026-12-05T19:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Regent Theater",
-    "venue_id": "jambase:67270",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Insomnium",
-     "Amorphis",
-     "Hinayana"
-    ],
-    "performer_ids": [
-     "jambase:44964",
-     "jambase:255541",
-     "jambase:4753211"
-    ],
-    "headliner_ids": [
-     "jambase:44964"
-    ],
-    "link": "https://www.jambase.com/show/insomnium-regent-theatre-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Finsomnium-amorphis-los-angeles-california-12-05-2026%2Fevent%2F09006515C0B0C35F%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17012755",
-    "type": "Concert",
-    "title": "Dwight Yoakam",
-    "start": "2026-12-05T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Terrace Theatre",
-    "venue_id": "jambase:63931",
-    "city": "Long Beach",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Dwight Yoakam",
-     "Wynn Williams"
-    ],
-    "performer_ids": [
-     "jambase:43711",
-     "jambase:4291310"
-    ],
-    "headliner_ids": [
-     "jambase:43711"
-    ],
-    "link": "https://www.jambase.com/show/dwight-yoakam-terrace-theatre-20261205",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdwight-yoakam-long-beach-california-12-05-2026%2Fevent%2F0B006523EC937D46%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "artist",
-    "tracked": [
-     "Dwight Yoakam"
-    ],
-    "at_followed_venue": false,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16586467",
-    "type": "Concert",
-    "title": "The Hellp",
-    "start": "2026-12-05T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Fonda Theatre",
-    "venue_id": "jambase:62535",
-    "city": "Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Hellp"
-    ],
-    "performer_ids": [
-     "jambase:7995928"
-    ],
-    "headliner_ids": [
-     "jambase:7995928"
-    ],
-    "link": "https://www.jambase.com/show/the-hellp-the-fonda-theatre-20261205",
-    "ticket_link": "https://www.axs.com/events/1497771/the-hellp-2nd-show-added-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16812372",
-    "type": "Concert",
-    "title": "Emancipator",
-    "start": "2026-12-05T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Emancipator"
-    ],
-    "performer_ids": [
-     "jambase:47141"
-    ],
-    "headliner_ids": [
-     "jambase:47141"
-    ],
-    "link": "https://www.jambase.com/show/emancipator-el-rey-theatre-20261205",
-    "ticket_link": "https://www.axs.com/events/1541157/emancipator-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324285",
-    "type": "Concert",
-    "title": "Jonathan Richman",
-    "start": "2026-12-05T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Jonathan Richman",
-     "Tommy Larkins"
-    ],
-    "performer_ids": [
-     "jambase:42054",
-     "jambase:47667"
-    ],
-    "headliner_ids": [
-     "jambase:42054"
-    ],
-    "link": "https://www.jambase.com/show/jonathan-richman-lodge-room-20261205",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/live-on-stage-jonathan-richman-featuring-tommy-larkins-on-the-drums-2/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17301874",
-    "type": "Concert",
-    "title": "OMAKS",
-    "start": "2026-12-05T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "1720",
-    "venue_id": "jambase:3764321",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "OMAKS"
-    ],
-    "performer_ids": [
-     "jambase:9492635"
-    ],
-    "headliner_ids": [
-     "jambase:9492635"
-    ],
-    "link": "https://www.jambase.com/show/omaks-1720-20261205",
-    "ticket_link": "https://link.dice.fm/j6f4cf984e6d?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17213987",
-    "type": "Concert",
-    "title": "Dale Crover",
-    "start": "2026-12-05T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Dale Crover"
-    ],
-    "performer_ids": [
-     "jambase:5029048"
-    ],
-    "headliner_ids": [
-     "jambase:5029048"
-    ],
-    "link": "https://www.jambase.com/show/dale-crover-permanent-records-roadhouse-20261205",
-    "ticket_link": "https://app.opendate.io/e/dale-crover-sister-psycho-december-05-2026-778518?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:16993407",
     "type": "Concert",
@@ -2998,6 +2486,415 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17364071",
+    "type": "Concert",
+    "title": "Dying Fetus",
+    "start": "2026-12-13T12:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dying Fetus",
+     "Cro-Mags",
+     "Fury"
+    ],
+    "performer_ids": [
+     "jambase:243409",
+     "jambase:47846",
+     "jambase:42254"
+    ],
+    "headliner_ids": [
+     "jambase:243409"
+    ],
+    "link": "https://www.jambase.com/show/dying-fetus-belasco-theater-20261213",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-13-2026%2Fevent%2F09006564C1D9BFCA%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16680880",
+    "type": "Concert",
+    "title": "Crush 40",
+    "start": "2026-12-13T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Crush 40"
+    ],
+    "performer_ids": [
+     "jambase:16088764"
+    ],
+    "headliner_ids": [
+     "jambase:16088764"
+    ],
+    "link": "https://www.jambase.com/show/crush-40-regent-theatre-20261213",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcrush-40-speed-of-sound-unplugged-los-angeles-california-12-13-2026%2Fevent%2F090064DD989C6CE5&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16770418",
+    "type": "Concert",
+    "title": "Emmure",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Emmure",
+     "Suicide Silence"
+    ],
+    "performer_ids": [
+     "jambase:249488",
+     "jambase:45190"
+    ],
+    "headliner_ids": [
+     "jambase:249488"
+    ],
+    "link": "https://www.jambase.com/show/emmure-1720-20261213",
+    "ticket_link": "https://link.dice.fm/wa7f6d2de856",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17305246",
+    "type": "Concert",
+    "title": "The Heeters",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Heeters",
+     "Motenko"
+    ],
+    "performer_ids": [
+     "jambase:13753423",
+     "jambase:7494538"
+    ],
+    "headliner_ids": [
+     "jambase:13753423"
+    ],
+    "link": "https://www.jambase.com/show/the-heeters-permanent-records-roadhouse-20261213",
+    "ticket_link": "https://app.opendate.io/e/the-heeters-motenko-december-13-2026-751109?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16379335",
+    "type": "Concert",
+    "title": "DragonForce",
+    "start": "2026-12-13T18:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DragonForce",
+     "Ensiferum",
+     "Rhapsody of Fire"
+    ],
+    "performer_ids": [
+     "jambase:43949",
+     "jambase:252826",
+     "jambase:284355"
+    ],
+    "headliner_ids": [
+     "jambase:43949"
+    ],
+    "link": "https://www.jambase.com/show/dragonforce-the-wiltern-20261213",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdragonforce-inhuman-rampage-20th-anniversary-los-angeles-california-12-13-2026%2Fevent%2F090064B457451F33%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17111969",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper"
+    ],
+    "performer_ids": [
+     "jambase:3621380"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261213",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341644&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16579873",
+    "type": "Concert",
+    "title": "Victor Wooten and The Wooten Brothers",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Victor Wooten",
+     "The Wooten Brothers"
+    ],
+    "performer_ids": [
+     "jambase:41185",
+     "jambase:221722"
+    ],
+    "headliner_ids": [
+     "jambase:41185",
+     "jambase:221722"
+    ],
+    "link": "https://www.jambase.com/show/victor-wooten-teragram-ballroom-20261213",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fvictor-wooten-the-wooten-brothers-los-angeles-california-12-13-2026%2Fevent%2F090064D1AA0A9E03%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17024220",
+    "type": "Concert",
+    "title": "Brother Ali",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brother Ali"
+    ],
+    "performer_ids": [
+     "jambase:42145"
+    ],
+    "headliner_ids": [
+     "jambase:42145"
+    ],
+    "link": "https://www.jambase.com/show/brother-ali-el-rey-theatre-20261213",
+    "ticket_link": "http://www.theelrey.com?utm_source=jambase",
+    "seller": "Venue Website",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17019342",
+    "type": "Concert",
+    "title": "Mondo Cozmo",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mondo Cozmo",
+     "Bitch Camp"
+    ],
+    "performer_ids": [
+     "jambase:2789703",
+     "jambase:17325406"
+    ],
+    "headliner_ids": [
+     "jambase:2789703"
+    ],
+    "link": "https://www.jambase.com/show/mondo-cozmo-the-troubadour-20261213",
+    "ticket_link": "https://www.axs.com/events/1601826/mondo-cozmo-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17117283",
+    "type": "Concert",
+    "title": "Chris Farren",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Chris Farren"
+    ],
+    "performer_ids": [
+     "jambase:53630"
+    ],
+    "headliner_ids": [
+     "jambase:53630"
+    ],
+    "link": "https://www.jambase.com/show/chris-farren-the-echo-20261213",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fchris-farren-los-angeles-california-12-13-2026%2Fevent%2F09006537F03361A6&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17346324",
+    "type": "Concert",
+    "title": "The Mastersons",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Mastersons"
+    ],
+    "performer_ids": [
+     "jambase:49468"
+    ],
+    "headliner_ids": [
+     "jambase:49468"
+    ],
+    "link": "https://www.jambase.com/show/the-mastersons-gold-diggers-20261213",
+    "ticket_link": "https://link.dice.fm/ic4b087f9515?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324305",
+    "type": "Concert",
+    "title": "Allah-Las",
+    "start": "2026-12-13T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Allah-Las",
+     "Sepe"
+    ],
+    "performer_ids": [
+     "jambase:49730",
+     "jambase:14255365"
+    ],
+    "headliner_ids": [
+     "jambase:49730"
+    ],
+    "link": "https://www.jambase.com/show/allah-las-lodge-room-20261213",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/allah-las-4/",
+    "seller": "Ticketing Site",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16557283",
+    "type": "Concert",
+    "title": "Tiny Habits",
+    "start": "2026-12-13T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tiny Habits"
+    ],
+    "performer_ids": [
+     "jambase:8849844"
+    ],
+    "headliner_ids": [
+     "jambase:8849844"
+    ],
+    "link": "https://www.jambase.com/show/tiny-habits-the-fonda-theatre-20261213",
+    "ticket_link": "https://www.axs.com/events/1480632/tiny-habits-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17482375",
     "type": "Concert",
     "title": "Dwight Yoakam",
@@ -3054,7 +2951,7 @@
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Nu Genea"
     ],
@@ -3086,7 +2983,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Daniel Donato"
     ],
@@ -3118,7 +3015,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -3127,20 +3024,21 @@
    }
   ],
   "quota": {
-   "used_before_run": 278,
-   "calls_this_run": 8,
+   "used_before_run": 286,
+   "calls_this_run": 15,
    "calls_by_purpose": {
     "tracked artists": 3,
     "artists anywhere": 1,
     "title searches": 2,
-    "venues this week": 2
+    "venues this week": 2,
+    "weekly venue sweep": 7
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-05T08:23:35+00:00"
+   "checked_at": "2026-12-06T08:23:50+00:00"
   },
   "unresolved_artists": [
    "Johnny Blue Skies"
@@ -3152,7 +3050,7 @@
    "Verdugo Bar"
   ],
   "dropped_cities": {
-   "San Francisco": 11,
+   "San Francisco": 10,
    "Valley Center": 1,
    "Pomona": 1,
    "Felton": 1,
@@ -3160,6 +3058,6 @@
    "Solana Beach": 1,
    "Napa": 1
   },
-  "last_venue_sweep": "2026-11-29"
+  "last_venue_sweep": "2026-12-06"
  }
 }

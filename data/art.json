@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-05T08:23:25+00:00",
- "last_attempt_at": "2026-12-05T08:23:25+00:00",
+ "fetched_at": "2026-12-06T08:23:32+00:00",
+ "last_attempt_at": "2026-12-06T08:23:32+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -408,18 +408,6 @@
     "note": "Verified on Michael Kohn Gallery exhibition page, checked 2026-11-30."
    },
    {
-    "title": "Split Water",
-    "gallery": "La Loma",
-    "neighborhood": null,
-    "date": "2026-10-24",
-    "time": "17:00",
-    "ends": "2026-12-05",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.lalomaprojects.com/tessa",
-    "note": "Opening verified on La Loma project page; Dec 5 end date verified on Curate LA listing, checked 2026-11-30."
-   },
-   {
     "title": "Dreams of Falling",
     "gallery": "ALLGORITHIM",
     "neighborhood": null,
@@ -454,18 +442,6 @@
     "favorite": false,
     "link": "https://deitch.com/los-angeles/",
     "note": "Verified on Jeffrey Deitch Los Angeles page checked 2026-11-30; 925 N. Orange Drive."
-   },
-   {
-    "title": "Leslie Shows",
-    "gallery": "GGLA (Guerrero Gallery)",
-    "neighborhood": null,
-    "date": "2026-10-31",
-    "time": null,
-    "ends": "2026-12-05",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.guerrerogallery.com/leslieshows",
-    "note": "Verified on GGLA exhibition page checked 2026-11-30."
    },
    {
     "title": "Farah Al Qasimi: Rubberneck",

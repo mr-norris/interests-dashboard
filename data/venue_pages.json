@@ -1,47 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-05T08:23:35+00:00",
- "last_attempt_at": "2026-12-05T08:23:35+00:00",
+ "fetched_at": "2026-12-06T08:23:50+00:00",
+ "last_attempt_at": "2026-12-06T08:23:50+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Kids in America",
-    "start": "2026-12-05T18:00:00-08:00",
-    "doors": null,
-    "cover": "$15",
-    "performers": [
-     "Dana McCoy"
-    ],
-    "link": "https://app.opendate.io/e/kids-in-america-october-05-2026-717504",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Dale Crover",
-    "start": "2026-12-05T21:00:00-08:00",
-    "doors": null,
-    "cover": "$10",
-    "performers": [
-     "Sister Psycho"
-    ],
-    "link": "https://app.opendate.io/e/dale-crover-sister-psycho-december-05-2026-778518",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Karaoke Night w/ KJ Yonny",
-    "start": "2026-12-05T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2026-12-05/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Permanent Damage",
     "start": "2026-12-06T12:00:00-08:00",
@@ -474,6 +437,17 @@
     "source": "venue page"
    },
    {
+    "title": "Karaoke w/ Cousin Vinny!",
+    "start": "2027-01-05T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2027-01-05/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Perennial",
     "start": "2027-01-07T18:00:00-08:00",
     "doors": null,
@@ -623,19 +597,19 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-05T08:23:36+00:00",
-    "shows": 30,
+    "last_ok": "2026-12-06T08:23:50+00:00",
+    "shows": 28,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-05T08:23:37+00:00",
+    "last_ok": "2026-12-06T08:23:52+00:00",
     "shows": 22,
     "error": null
    }
   },
   "dice": {
-   "asked": 1,
+   "asked": 0,
    "found": 2,
    "failed": 0
   }
