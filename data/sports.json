@@ -1,7 +1,7 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-06T22:00:33+00:00",
- "last_attempt_at": "2026-12-06T22:00:33+00:00",
+ "fetched_at": "2026-12-06T23:00:34+00:00",
+ "last_attempt_at": "2026-12-06T23:00:34+00:00",
  "error": null,
  "data": {
   "teams": [
@@ -178,14 +178,14 @@
      {
       "date": "2026-12-06T22:00Z",
       "time_valid": true,
-      "state": "pre",
-      "status": "12/6 - 5:00 PM EST",
+      "state": "in",
+      "status": "Halftime",
       "canceled": false,
       "prefix": "vs",
       "opponent": "Missouri",
       "rank": null,
       "tv": "ESPN",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909791/kansas-missouri",
+      "link": "https://www.espn.com/mens-college-basketball/game?gameId=401909791",
       "postseason": false
      },
      {
