@@ -284,6 +284,12 @@
       "instagram": "wildingcrangallery",
       "note": "Verify the official site before adding events.",
       "link": "https://wildingcran.com/exhibitions"
+    },
+    {
+      "name": "Reef",
+      "neighborhood": "Downtown LA",
+      "address": "1933 S. Broadway, Los Angeles",
+      "note": "Event venue, not a gallery; hosts the Show LA art fair. show-la.com styles its name as \"7eef\"."
     }
   ],
   "events": [
@@ -678,10 +684,10 @@
     {
       "date": "2026-12-10",
       "ends": "2026-12-13",
-      "gallery": "7eef, 1933 S. Broadway",
+      "gallery": "Reef",
       "kind": "event",
       "link": "https://www.show-la.com/",
-      "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at 7eef, 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening.",
+      "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at Reef (styled \"7eef\" on the site), 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening.",
       "time": "17:00",
       "title": "Show LA art fair"
     }
