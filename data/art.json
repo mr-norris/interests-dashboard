@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-07T18:13:38+00:00",
- "last_attempt_at": "2026-12-07T18:13:38+00:00",
+ "fetched_at": "2026-12-07T18:20:29+00:00",
+ "last_attempt_at": "2026-12-07T18:20:29+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -43,6 +43,14 @@
     "address": "107 E 11th St, Los Angeles",
     "link": "https://www.johndoegallery.com/",
     "note": "Verify the official site before adding events.",
+    "favorite": false
+   },
+   {
+    "name": "Reef",
+    "neighborhood": "Downtown LA",
+    "address": "1933 S. Broadway, Los Angeles",
+    "link": null,
+    "note": "Event venue, not a gallery; hosts the Show LA art fair. show-la.com styles its name as \"7eef\".",
     "favorite": false
    },
    {
@@ -793,15 +801,15 @@
    },
    {
     "title": "Show LA art fair",
-    "gallery": "7eef, 1933 S. Broadway",
-    "neighborhood": null,
+    "gallery": "Reef",
+    "neighborhood": "Downtown LA",
     "date": "2026-12-10",
     "time": "17:00",
     "ends": "2026-12-13",
     "kind": "event",
     "favorite": false,
     "link": "https://www.show-la.com/",
-    "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at 7eef, 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening."
+    "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at Reef (styled \"7eef\" on the site), 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening."
    },
    {
     "title": "Noah Malone: Outlet",
