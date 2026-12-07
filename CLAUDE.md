@@ -176,7 +176,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 **The owner's lists:**
 
 - `config/music-venues.json`: 39 venues (33 rooms and bars, 6 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id` (one ID, or a list when JamBase has two entries for the same room, as for Bigfoot Lodge), `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
-- `config/live-artists.json`: 66 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
+- `config/live-artists.json`: 67 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
 - `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates and `kind` (`comedy` for a comedy night). A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file; the weekly cleanup removes one-off shows two weeks after their date.
 
 **Rules for what counts:**
@@ -185,6 +185,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 - **No festivals**, including small one-day local ones.
 - **Despacio is the one exception to both:** shown anywhere in the world and inside festivals ("Despacio at [festival]"), through `any_location` and `allow_festivals`. Shows abroad are given in local time.
 - **Matching:** an artist's name and `also` names as whole words in a show's title or lineup. **Tribute acts and tribute nights don't count.** A tracked artist counts wherever they appear on a bill.
+- Andrew Callaghan (with Channel 5 as an `also` name) is a tracked act with `kind: "event"`: his live shows are variety nights, not concerts, so `match_title` also searches JamBase by his name. "Channel 5" is matched only in titles and lineups, never looked up on its own (MusicBrainz has two unrelated acts by that name).
 - Game Changer Wrestling and Lucha VaVOOM are tracked acts with `kind: "wrestling"`, greater LA only, labeled "Wrestling". GCW comes from its own Eventbrite organizer (titles naming GCW only).
 
 **JamBase** (`jambase.py`, `config/jambase.json`, daily, before `live_music.py`):
