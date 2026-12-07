@@ -1,39 +1,39 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-07T14:00:35+00:00",
- "last_attempt_at": "2026-12-07T15:00:37+00:00",
- "error": "RuntimeError: GET https://api.open-meteo.com/v1/forecast failed: HTTP Error 429: Too Many Requests",
+ "fetched_at": "2026-12-07T16:00:45+00:00",
+ "last_attempt_at": "2026-12-07T16:00:45+00:00",
+ "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-07T06:00:00-08:00",
-   "temperature_f": 47.7,
+   "time": "2026-12-07T08:00:00-08:00",
+   "temperature_f": 52.3,
    "weather_code": 0,
-   "is_day": false,
-   "wind_mph": 2.9,
-   "wind_dir": "N"
+   "is_day": true,
+   "wind_mph": 4.8,
+   "wind_dir": "WNW"
   },
   "daily": [
    {
     "date": "2026-12-07",
     "weather_code": 0,
-    "high_f": 71.1,
-    "low_f": 47.5,
+    "high_f": 71.4,
+    "low_f": 46.3,
     "precip_prob": 0
    },
    {
     "date": "2026-12-08",
     "weather_code": 0,
-    "high_f": 74.4,
-    "low_f": 49.2,
+    "high_f": 74.9,
+    "low_f": 49.7,
     "precip_prob": 0
    },
    {
     "date": "2026-12-09",
     "weather_code": 0,
     "high_f": 75.4,
-    "low_f": 59.1,
+    "low_f": 53.5,
     "precip_prob": 0
    },
    {
