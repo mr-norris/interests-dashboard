@@ -35,7 +35,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 | Row 2, left | **Movies** | The next week at four repertory cinemas (code calls it `repertory`) |
 | Row 2, right | **Comedy** | The next week of comedy |
 | Then | **Sports** | Three teams side by side |
-| Then | **Live music** | "Your favorites in town" (left) and "Who else is playing this week" (right) |
+| Then | **Live music** | "My Picks" (left) and "Who else is playing this week" (right) |
 | Footer | Credits | Required source credits, plus a courtesy credit to 19hz.info |
 
 - A line under the page title ("Data check: …") appears only when the daily health check finds a problem.
@@ -170,7 +170,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 
 **Two lists, three rows each with the rest behind an expander:**
 
-- **Your favorites in town:** every upcoming show by a tracked artist, however far ahead, each shown once.
+- **My Picks:** every upcoming show by a tracked artist, however far ahead, each shown once.
 - **Who else is playing this week:** other concerts at the owner's venues in the next seven days (`window_days` 7 in `config/music-venues.json`). Concerts only: no comedy, karaoke or trivia. (Bingo still shows; the owner didn't ask for it to go.)
 
 **The owner's lists:**
