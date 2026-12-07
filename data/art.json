@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-07T08:23:23+00:00",
- "last_attempt_at": "2026-12-07T08:23:23+00:00",
+ "fetched_at": "2026-12-07T18:13:38+00:00",
+ "last_attempt_at": "2026-12-07T18:13:38+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -790,6 +790,18 @@
     "favorite": false,
     "link": "https://www.faheykleingallery.com/exhibitions/ruven-afanador3",
     "note": "Verified 2026-12-01 on Fahey/Klein Gallery exhibition page: December 3, 2026 through January 23, 2027; Artist Reception Thursday, December 3, 7pm to 9pm."
+   },
+   {
+    "title": "Show LA art fair",
+    "gallery": "7eef, 1933 S. Broadway",
+    "neighborhood": null,
+    "date": "2026-12-10",
+    "time": "17:00",
+    "ends": "2026-12-13",
+    "kind": "event",
+    "favorite": false,
+    "link": "https://www.show-la.com/",
+    "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at 7eef, 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening."
    },
    {
     "title": "Noah Malone: Outlet",
