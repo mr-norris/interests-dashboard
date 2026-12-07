@@ -227,11 +227,11 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 
 ## The Eastside (`config/eastside.json`)
 
-Nine neighborhoods, used by Restaurants and the Eater LA matching: Silver Lake, Echo Park, Highland Park, Eagle Rock, Glassell Park, Cypress Park, Atwater Village, Historic Filipinotown, and Downtown LA.
+Ten neighborhoods, used by Restaurants and the Eater LA matching: Silver Lake, Echo Park, Highland Park, Eagle Rock, Glassell Park, Cypress Park, Atwater Village, Historic Filipinotown, Frogtown, and Downtown LA.
 
 - Downtown includes the Arts District, Little Tokyo, Chinatown, Victor Heights, the Historic Core, the Fashion District, South Park, Bunker Hill and the Financial District.
-- Matching uses names and common variants ("DTLA", "Silverlake", "HiFi").
-- Frogtown (Elysian Valley) is **not** in it.
+- Frogtown is also matched as Elysian Valley. No restaurant candidate is in Frogtown yet.
+- Matching uses names and common variants ("DTLA", "Silverlake", "HiFi", "Elysian Valley").
 
 ## Muse
 
