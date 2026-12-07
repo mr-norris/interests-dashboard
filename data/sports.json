@@ -1,14 +1,14 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-07T00:00:33+00:00",
- "last_attempt_at": "2026-12-07T00:00:33+00:00",
+ "fetched_at": "2026-12-07T01:00:30+00:00",
+ "last_attempt_at": "2026-12-07T01:00:30+00:00",
  "error": null,
  "data": {
   "teams": [
    {
     "title": "Kansas Jayhawks",
     "color": "#0051ba",
-    "record": "8-1",
+    "record": "9-1",
     "standing": "1st in Big 12",
     "record_note": null,
     "link": "https://www.espn.com/mens-college-basketball/team/_/id/2305/kansas-jayhawks",
@@ -178,15 +178,20 @@
      {
       "date": "2026-12-06T22:00Z",
       "time_valid": true,
-      "state": "in",
-      "status": "2:42 - 2nd",
+      "state": "post",
+      "status": "Final",
       "canceled": false,
       "prefix": "vs",
       "opponent": "Missouri",
       "rank": null,
       "tv": "ESPN",
-      "link": "https://www.espn.com/mens-college-basketball/game?gameId=401909791",
-      "postseason": false
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909791/kansas-missouri",
+      "postseason": false,
+      "result": {
+       "wl": "W",
+       "us": "97",
+       "them": "64"
+      }
      },
      {
       "date": "2026-12-13T01:00Z",
