@@ -1,45 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-06T08:23:50+00:00",
- "last_attempt_at": "2026-12-06T08:23:50+00:00",
+ "fetched_at": "2026-12-07T08:23:33+00:00",
+ "last_attempt_at": "2026-12-07T08:23:33+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Permanent Damage",
-    "start": "2026-12-06T12:00:00-08:00",
-    "doors": null,
-    "cover": "Free",
-    "performers": [],
-    "link": "https://app.opendate.io/e/permanent-damage-9-december-06-2026-800288",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "LANNDS",
-    "start": "2026-12-06T21:00:00-08:00",
-    "doors": null,
-    "cover": "$10 advance, $15 at the door",
-    "performers": [
-     "Small Shake"
-    ],
-    "link": "https://app.opendate.io/e/laands-small-shake-december-06-2026-758579",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Heavy Karaoke w/ Jack",
-    "start": "2026-12-06T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2026-12-06/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Tommy Stinson",
     "start": "2026-12-07T18:00:00-08:00",
@@ -437,6 +402,17 @@
     "source": "venue page"
    },
    {
+    "title": "Music Mondays: Julian Singh",
+    "start": "2027-01-04T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/music-mondays-julian-singh/",
+    "kind": null,
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Karaoke w/ Cousin Vinny!",
     "start": "2027-01-05T20:00:00-08:00",
     "doors": null,
@@ -597,13 +573,13 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-06T08:23:50+00:00",
-    "shows": 28,
+    "last_ok": "2026-12-07T08:23:33+00:00",
+    "shows": 26,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-06T08:23:52+00:00",
+    "last_ok": "2026-12-07T08:23:34+00:00",
     "shows": 22,
     "error": null
    }

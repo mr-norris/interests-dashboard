@@ -1,23 +1,12 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-06T08:23:52+00:00",
- "last_attempt_at": "2026-12-06T08:23:52+00:00",
+ "fetched_at": "2026-12-07T08:23:34+00:00",
+ "last_attempt_at": "2026-12-07T08:23:34+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 521,
+  "events": 519,
   "shows": [
-   {
-    "title": "The Hellp",
-    "venue": "Fonda Theatre",
-    "city": "Los Angeles",
-    "start": "2026-12-06T20:00:00-08:00",
-    "cover": "$50-71",
-    "link": "https://www.axs.com/events/1497645/the-hellp-tickets?cid=afffboea",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Fonda Theatre"
-   },
    {
     "title": "Midwxst",
     "venue": "The Echo",
@@ -474,7 +463,7 @@
     "venue": "The Bellwether",
     "city": "Los Angeles",
     "start": "2027-04-22T19:00:00-07:00",
-    "cover": "$48.6",
+    "cover": "$48.60",
     "link": "https://www.ticketmaster.com/klangphonics-the-zest-tour-los-angeles-california-04-22-2027/event/09006564EE132984",
     "tracked": [],
     "anywhere": false,

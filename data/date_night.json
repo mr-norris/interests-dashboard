@@ -1,63 +1,66 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-06T08:23:32+00:00",
- "last_attempt_at": "2026-12-06T08:23:32+00:00",
+ "fetched_at": "2026-12-07T08:23:23+00:00",
+ "last_attempt_at": "2026-12-07T08:23:23+00:00",
  "error": null,
  "data": {
-  "week": "2026-11-30",
+  "week": "2026-12-07",
   "picks": [
    {
-    "name": "Hojokban",
+    "name": "La Morocha",
     "neighborhood": "Downtown LA",
     "area": "Arts District",
     "price": "$$$",
     "tag": "new",
-    "cuisine": "Modern Korean",
-    "note": "Seoul import (opened Nov 2025) with a stylish room, soju cocktails and creative shared Korean plates; The Infatuation calls it a splashy night out.",
+    "cuisine": "Baja seafood, live fire",
+    "note": "The first US restaurant from the chef behind Fauna, with a Baja wine list and a patio.",
     "website": null,
-    "booking": "https://www.opentable.co.uk/r/hojokban-la-los-angeles",
+    "booking": "https://resy.com/cities/los-angeles-ca/venues/la-morocha",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Hojokban%2C%20734%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=La%20Morocha%2C%20532%20Mateo%20St%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Cafe Stella",
-    "neighborhood": "Silver Lake",
-    "area": null,
-    "price": "$$$",
-    "tag": "proven",
-    "cuisine": "French bistro",
-    "note": "A classic, slightly scruffy Sunset Junction bistro whose courtyard is made for a long dinner.",
-    "website": "https://cafestella.com",
-    "booking": "https://www.opentable.com/r/cafe-stella-los-angeles",
-    "reservations": null,
-    "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Stella%2C%203932%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "Little Ripper",
-    "neighborhood": "Glassell Park",
+    "name": "The Hummingbird",
+    "neighborhood": "Echo Park",
     "area": null,
     "price": "$$",
     "tag": "proven",
-    "cuisine": "Australian / natural wine bar",
-    "note": "A bungalow cafe that turns into a relaxed natural-wine bar with dinner most evenings, plus a patio.",
-    "website": "https://www.littleripper.la/",
-    "booking": "https://www.sevenrooms.com/explore/littleripperla/reservations/create/search/",
+    "cuisine": "Peruvian-Nikkei ceviche",
+    "note": "Ricardo Zarate's lively little ceviche house, with live music and a counter view of the cooks.",
+    "website": "https://thehummingbirdla.com",
+    "booking": "https://www.opentable.com/r/the-hummingbird-ceviche-house-los-angeles",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Little%20Ripper%2C%204155%20Verdugo%20Rd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hummingbird%2C%201600%20N%20Alvarado%20St%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Kiez Küche & Beer Garden",
+    "neighborhood": "Highland Park",
+    "area": null,
+    "price": "$$",
+    "tag": "proven",
+    "cuisine": "German beer garden",
+    "note": "A lively biergarten with a heated patio, for sharing schnitzel and steins on a playful night out.",
+    "website": "https://www.kiezla.com/",
+    "booking": "https://tables.toasttab.com/restaurants/7aa3f4d9-4877-421f-a69f-2a4ff9979188/findTime",
+    "reservations": null,
+    "phone": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Kiez%20K%C3%BCche%20%26%20Beer%20Garden%2C%204939%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 107,
-  "left_this_cycle": 101,
+  "left_this_cycle": 98,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
    "Tsubaki",
    "Hojokban",
    "Cafe Stella",
-   "Little Ripper"
+   "Little Ripper",
+   "La Morocha",
+   "The Hummingbird",
+   "Kiez Küche & Beer Garden"
   ],
   "history": [
    {
@@ -74,6 +77,14 @@
      "Hojokban",
      "Cafe Stella",
      "Little Ripper"
+    ]
+   },
+   {
+    "week": "2026-12-07",
+    "picks": [
+     "La Morocha",
+     "The Hummingbird",
+     "Kiez Küche & Beer Garden"
     ]
    }
   ],

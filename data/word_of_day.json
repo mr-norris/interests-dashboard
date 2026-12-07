@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-06T08:23:24+00:00",
- "last_attempt_at": "2026-12-06T08:23:24+00:00",
+ "fetched_at": "2026-12-07T08:23:16+00:00",
+ "last_attempt_at": "2026-12-07T08:23:16+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-27",
-    "word": "Lancashire hotpot",
-    "pos": "noun",
-    "definition": "(uncountable) A stew of lamb or mutton and onions topped with sliced potatoes baked in a pot; (countable) a dish of this.",
-    "senses": [
-     "(uncountable) A stew of lamb or mutton and onions topped with sliced potatoes baked in a pot; (countable) a dish of this."
-    ],
-    "link": "https://en.wiktionary.org/wiki/Lancashire_hotpot#English"
-   },
    {
     "date": "2026-11-28",
     "word": "birl",
@@ -111,21 +101,20 @@
      "(by extension)"
     ],
     "link": "https://en.wiktionary.org/wiki/shamash#English"
+   },
+   {
+    "date": "2026-12-07",
+    "word": "archisynagogue",
+    "pos": "noun",
+    "definition": "(Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles during services.",
+    "senses": [
+     "(Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles during services."
+    ],
+    "link": "https://en.wiktionary.org/wiki/archisynagogue#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-05",
-    "word": "¿qué onda?",
-    "pos": "locución",
-    "meaning_es": "Saludo informal: ¿qué tal?",
-    "gloss_en": "what's up?",
-    "example": "¿Qué onda? ¿Cómo te fue en el examen?",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/onda",
-    "rae_link": "https://dle.rae.es/onda"
-   },
    {
     "date": "2026-12-06",
     "word": "tiradero",
@@ -213,6 +202,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/%C3%A1ndale",
     "rae_link": "https://dle.rae.es/%C3%A1ndale"
+   },
+   {
+    "date": "2026-12-14",
+    "word": "marcar",
+    "pos": "verbo",
+    "meaning_es": "Llamar por teléfono.",
+    "gloss_en": "to call",
+    "example": "Márcame cuando llegues.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/marcar",
+    "rae_link": "https://dle.rae.es/marcar"
    }
   ],
   "spanish_list_size": 269,
