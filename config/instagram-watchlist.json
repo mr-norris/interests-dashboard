@@ -1333,6 +1333,20 @@
         "date_night"
       ],
       "note": "Pop-in venue at 116 W 4th St, Downtown LA, with jazz and DJ nights; no website found. Find its Instagram handle and watch it."
+    },
+    {
+      "name": "Andrew Callaghan",
+      "dashboard_sections": [
+        "live_music"
+      ],
+      "note": "Tracked act in config/live-artists.json (added 2026-12-07): the journalist and comedian behind Channel 5. Find his Instagram handle, verify it against an official site link, then move him to 'accounts' with muse: watch, covered_by: [\"jambase (partly)\"], check_for: show announcements, on-sale posts. See MUSE.md, job 2."
+    },
+    {
+      "name": "Channel 5",
+      "dashboard_sections": [
+        "live_music"
+      ],
+      "note": "Andrew Callaghan's outlet (formerly All Gas No Brakes); its live shows are billed under the Channel 5 name. Find its Instagram handle, verify it against an official site link, then move it to 'accounts' with muse: watch, as for Andrew Callaghan above. Several unrelated accounts and acts share the name: don't guess."
     }
   ]
 }
