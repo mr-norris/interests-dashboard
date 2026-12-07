@@ -1,7 +1,7 @@
 {
  "source": "sports",
- "fetched_at": "2026-12-07T18:00:38+00:00",
- "last_attempt_at": "2026-12-07T18:00:38+00:00",
+ "fetched_at": "2026-12-07T19:00:33+00:00",
+ "last_attempt_at": "2026-12-07T19:00:33+00:00",
  "error": null,
  "data": {
   "teams": [
@@ -201,7 +201,7 @@
       "canceled": false,
       "prefix": "at",
       "opponent": "UConn",
-      "rank": 16,
+      "rank": 20,
       "tv": "Fox",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909792/kansas-uconn",
       "postseason": false
@@ -279,7 +279,7 @@
       "canceled": false,
       "prefix": "at",
       "opponent": "BYU",
-      "rank": 21,
+      "rank": 19,
       "tv": "ESPN",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922788/kansas-byu",
       "postseason": false
@@ -370,7 +370,7 @@
       "canceled": false,
       "prefix": "vs",
       "opponent": "Texas Tech",
-      "rank": 9,
+      "rank": 8,
       "tv": "ABC",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922712/texas-tech-kansas",
       "postseason": false
@@ -422,7 +422,7 @@
       "canceled": false,
       "prefix": "at",
       "opponent": "Arizona",
-      "rank": 6,
+      "rank": 13,
       "tv": "ESPN",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922736/kansas-arizona",
       "postseason": false
