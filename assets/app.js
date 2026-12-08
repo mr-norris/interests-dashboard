@@ -297,6 +297,56 @@ function showRows(list, withYear, timeOnly, noStar) {
 }
 
 // The next few shows, then the rest behind an expander (owner: three per list, November 29, 2026).
+// ---------- Neighborhood filter ----------
+
+// One button per Eastside neighborhood above the sections (owner, December 7, 2026; issue #27). Pressing one or
+// more narrows Restaurants, Before/After Dinner, Movies and Comedy to those neighborhoods; Live music and Sports
+// are left alone. The choice is never stored, so every visit starts with everything showing. The page only
+// compares names: the daily jobs give each venue, cinema and art row its neighborhood as `hood` (the button's
+// name, or nothing when the place is elsewhere).
+const hoodFilter = new Set();
+const venueHoods = new Map(); // venue or club name → its Eastside neighborhood
+const hoodRedraws = {};       // section → the function that redraws it for the current choice
+let hoodOrder = [];
+const inHoods = (hood) => !hoodFilter.size || (!!hood && hoodFilter.has(hood));
+function noteVenueHoods(venues) {
+  for (const v of venues || []) if (v.hood) venueHoods.set(v.name, v.hood);
+}
+// "Highland Park", "Highland Park or Eagle Rock", then "these neighborhoods".
+function hoodPhrase() {
+  const names = hoodOrder.filter((n) => hoodFilter.has(n));
+  return names.length <= 2 ? names.join(" or ") : "these neighborhoods";
+}
+function drawHoodFilters(names) {
+  const bar = document.getElementById("hood-filters");
+  if (!bar || !Array.isArray(names) || !names.length || bar.childNodes.length) return;
+  hoodOrder = names;
+  const clear = el("button", "hood-clear", "Clear");
+  clear.type = "button";
+  const changed = () => {
+    for (const b of bar.querySelectorAll("button[data-hood]")) b.setAttribute("aria-pressed", hoodFilter.has(b.dataset.hood) ? "true" : "false");
+    clear.hidden = !hoodFilter.size;
+    for (const redraw of Object.values(hoodRedraws)) {
+      try { redraw(); } catch (e) { console.error(e); }
+    }
+  };
+  const buttons = names.map((name) => {
+    const b = el("button", "hood-filter", name);
+    b.type = "button";
+    b.dataset.hood = name;
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => {
+      if (hoodFilter.has(name)) hoodFilter.delete(name); else hoodFilter.add(name);
+      changed();
+    });
+    return b;
+  });
+  clear.hidden = true;
+  clear.addEventListener("click", () => { hoodFilter.clear(); changed(); });
+  bar.replaceChildren(...buttons, clear);
+  bar.hidden = false;
+}
+
 const MUSIC_FIRST = 3;
 function appendShort(box, list, withYear, moreLabel, noStar) {
   const ul = el("ul", "rel-list");
@@ -432,6 +482,7 @@ function artAsShows(artFile) {
     noTime: !e.time,
     link: e.link,
     kind: "art",
+    hood: e.hood,
     // The note stays in the data (Muse's checking notes) but not on the row.
     artLabel: [ART[e.kind] || "Art", e.ends ? `on view until ${dayLabel(e.ends)}` : null].filter(Boolean).join(" · "),
     tracked: [],
@@ -475,6 +526,7 @@ function zonedIso(dateIso, hhmm) {
 
 function renderOutTonight(musicFile, ebFile, artFile) {
   const d = musicFile && musicFile.data;
+  noteVenueHoods(d && d.venues);
   const spots = ((d && d.venues) || []).filter((v) => v.pop_in).map((v) => v.name);
   const now = Date.now() - 3 * 36e5;
   // The next seven nights in Los Angeles, tonight first (owner, November 29, 2026).
@@ -483,13 +535,14 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   // Museum nights follow the same evening-only rule as art (4 PM or later); a museum's daytime concerts stay
   // in Live music only.
   const laHour = (iso) => Number(new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", hourCycle: "h23" }).format(new Date(iso)));
-  const shows = d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && !(s.tag && laHour(s.start) < 16)) : [];
+  const shows = (d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && !(s.tag && laHour(s.start) < 16)) : [])
+    .map((s) => ({ ...s, hood: venueHoods.get(s.venue) }));
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
   tonightState = { items, days, onView: artOnView(artFile), filters: tonightLoadFilters() };
-  drawTonightFilters();
-  fitTonight();
+  hoodRedraws.tonight = () => { drawTonightFilters(); fitTonight(); };
+  hoodRedraws.tonight();
 }
 
 // The list is only as long as the three Date night cards beside it (owner, November 29, 2026); the rest of
@@ -518,8 +571,13 @@ function tonightLoadFilters() {
 function tonightSaveFilters(set) {
   try { localStorage.setItem(TONIGHT_KEY, JSON.stringify([...set])); } catch (e) { /* storage unavailable */ }
 }
+// The week's rows in the chosen neighborhoods (all of them when none is pressed), before the kind filters.
+function tonightInHoods() {
+  return hoodFilter.size ? tonightState.items.filter((s) => inHoods(s.hood)) : tonightState.items;
+}
 function tonightItems() {
-  const { items, filters } = tonightState;
+  const { filters } = tonightState;
+  const items = tonightInHoods();
   return filters.size ? items.filter((s) => filters.has(tonightBucket(s))) : items;
 }
 // The buttons sit in their own bar above the list, so a redraw of the list never moves focus off them.
@@ -533,7 +591,8 @@ function drawTonightFilters() {
     bar.setAttribute("aria-label", "Show only");
     root.before(bar);
   }
-  const { items, filters } = tonightState;
+  const { filters } = tonightState;
+  const items = tonightInHoods(); // the counts follow the neighborhood filter
   const counts = {};
   for (const s of items) counts[tonightBucket(s)] = (counts[tonightBucket(s)] || 0) + 1;
   const buttons = TONIGHT_FILTERS.map(([key, label]) => {
@@ -571,7 +630,7 @@ function drawTonight(shownCount) {
   const { days, filters } = tonightState;
   const items = tonightItems();
   // Exhibitions on view appear only while the Art button is pressed (owner, December 1, 2026).
-  const onView = filters.has("art") ? tonightState.onView : [];
+  const onView = filters.has("art") ? tonightState.onView.filter((e) => inHoods(e.hood)) : [];
   // Keep an expander open across a redraw (the list refits whenever the cards beside it change size).
   const wasOpen = (cls) => { const d = root.querySelector(`details.${cls}`); return !!(d && d.open); };
   const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
@@ -579,7 +638,8 @@ function drawTonight(shownCount) {
   const rest = items.slice(shownCount);
   const NOUN = { art: "art", comedy: "comedy", music: "music", misc: "karaoke, trivia or bingo" };
   const names = TONIGHT_FILTERS.filter(([key]) => filters.has(key)).map(([key]) => NOUN[key]);
-  const none = filters.size ? `No ${names.join(" or ")} listed this week.` : "Nothing listed this week.";
+  const where = hoodFilter.size ? ` in ${hoodPhrase()}` : "";
+  const none = filters.size ? `No ${names.join(" or ")} listed${where} this week.` : `Nothing listed${where} this week.`;
   const parts = items.length ? tonightGroups(shown, days) : [el("p", "note", none)];
   if (rest.length) {
     const more = el("details", "schedule tonight-more");
@@ -643,6 +703,9 @@ if (window.ResizeObserver) {
 function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
   const root = document.getElementById("comedy-body");
   const venues = (venuesFile && venuesFile.data && venuesFile.data.venues) || [];
+  noteVenueHoods(venues);
+  noteVenueHoods(musicFile && musicFile.data && musicFile.data.venues);
+  hoodRedraws.comedy = () => renderComedy(venuesFile, showsFile, ebFile, musicFile);
   const read = (showsFile && showsFile.data) || {};
   const now = Date.now() - 2 * 36e5;
   const end = Date.now() + (read.window_days || 14) * 864e5;
@@ -654,6 +717,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
   const fromMusic = ((musicFile && musicFile.data && musicFile.data.shows) || []).filter((s) => isComedy(s) && !have.has(key(s)));
   const all = (read.shows || []).concat(fromEb, fromMusic)
     .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
+    .filter((s) => inHoods(venueHoods.get(s.venue)))
     .sort((x, y) => new Date(x.start) - new Date(y.start))
     // The section is all comedy, so no "Comedy" label; the room goes after the club's name.
     .map((s) => ({ ...s, kind: null, venue: [s.venue, s.room].filter(Boolean).join(" · ") }));
@@ -664,7 +728,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
     appendShort(box, all, false, (n) => `${n} more this week`, true);
     parts.push(box);
   } else {
-    parts.push(el("p", "note", "No comedy listed for the next week yet."));
+    parts.push(el("p", "note", hoodFilter.size ? `No comedy in ${hoodPhrase()} this week.` : "No comedy listed for the next week yet."));
   }
 
   // Clubs whose calendar couldn't be read this time: say so, so a stale list is visible.
@@ -697,10 +761,12 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
 function renderRepertory(file) {
   const root = document.getElementById("repertory-body");
   const d = (file && file.data) || {};
+  hoodRedraws.repertory = () => renderRepertory(file);
   const now = Date.now() - 36e5;
   const end = Date.now() + (d.window_days || 7) * 864e5;
   const list = (d.screenings || [])
     .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
+    .filter((s) => inHoods(((d.cinemas || {})[s.cinema] || {}).hood))
     .map((s) => ({
       ...s,
       status: s.sold_out ? "Sold out" : null,
@@ -712,7 +778,7 @@ function renderRepertory(file) {
     appendShort(box, list, false, (n) => `${n} more this week`, true); // no star or director names (owner, November 30, 2026)
     parts.push(box);
   } else {
-    parts.push(el("p", "note", "No screenings listed for the next week yet."));
+    parts.push(el("p", "note", hoodFilter.size ? `No screenings in ${hoodPhrase()} this week.` : "No screenings listed for the next week yet."));
   }
   const cinemas = Object.entries(d.cinemas || {});
   for (const [name, c] of cinemas) {
@@ -815,6 +881,7 @@ function renderDateNight(file) {
       more.disabled = true;
       try {
         const pool = await dnPoolFor(d.week);
+        if (hoodFilter.size) return; // a neighborhood was pressed while the list loaded
         const seen = new Set([...weekNames, ...((state && state.seen) || [])]);
         let left = pool.filter((p) => !seen.has(p.name));
         if (left.length < 3) { // everyone's been shown: start over, still skipping the week's picks and what's on screen
@@ -856,14 +923,75 @@ function renderDateNight(file) {
     root.replaceChildren(...[fail, ul, foot].filter(Boolean));
   };
 
-  draw(d.picks || []);
-  // Other places shown earlier this week in this browser come back after a reload.
-  if (state && state.shown && state.shown.length) {
-    dnPoolFor(d.week).then((pool) => {
-      const cards = state.shown.map((n) => pool.find((p) => p.name === n)).filter(Boolean);
-      if (cards.length) draw(cards);
-    }).catch(() => {});
-  }
+  // With no neighborhood pressed: the week's picks, or the other places shown earlier this week in this browser.
+  const usual = () => {
+    draw(d.picks || []);
+    if (state && state.shown && state.shown.length) {
+      dnPoolFor(d.week).then((pool) => {
+        const cards = state.shown.map((n) => pool.find((p) => p.name === n)).filter(Boolean);
+        if (cards.length && !hoodFilter.size) draw(cards);
+      }).catch(() => {});
+    }
+  };
+
+  // Neighborhood filter (issue #27): with one or more neighborhoods pressed, three places drawn at random from
+  // every active candidate there, and Refresh draws three more. A new choice starts fresh; clearing it brings
+  // back the week's picks. Nothing here is stored, and the weekly pick and its history are untouched.
+  let hoodSel = "", hoodSeen = [], hoodShown = [];
+  const drawHoods = (cards, list, repeats) => {
+    const ul = el("ul", "dn-cards");
+    for (const p of cards) ul.append(dnCard(p));
+    const foot = el("p", "dn-foot");
+    const where = hoodPhrase();
+    if (list.length > cards.length) {
+      const controls = el("span", "dn-controls");
+      const more = el("button", "dn-refresh", "Refresh");
+      more.type = "button";
+      more.addEventListener("click", () => { more.disabled = true; pickHoods(); });
+      controls.append(more);
+      foot.append(controls);
+    }
+    let line;
+    if (!list.length) line = `No places on your list in ${where}.`;
+    else if (list.length <= cards.length) line = list.length === 1 ? `The only place on your list in ${where}.` : `All ${list.length} places on your list in ${where}.`;
+    else if (repeats) line = `You've now seen all ${list.length} places on your list in ${where}. Refresh starts the round again.`;
+    else line = `${cards.length} of the ${list.length} places on your list in ${where}, drawn at random. This week's picks are unchanged.`;
+    foot.append(el("span", null, line));
+    root.replaceChildren(...[failureNote(file), ul, foot].filter(Boolean));
+  };
+  const pickHoods = async () => {
+    const sel = [...hoodFilter].sort().join("|");
+    let pool;
+    try { pool = await dnPoolFor(d.week); } catch (e) {
+      dnPool = null; // try the file again on the next press
+      root.replaceChildren(el("p", "err", "Couldn't load the full list of places."));
+      return;
+    }
+    if (sel !== [...hoodFilter].sort().join("|")) return; // the choice changed while the list loaded; that press draws
+    if (sel !== hoodSel) { hoodSel = sel; hoodSeen = []; hoodShown = []; }
+    const list = pool.filter((p) => hoodFilter.has(p.neighborhood));
+    const shuffle = (a) => a.slice().sort(() => Math.random() - 0.5);
+    const want = Math.min(3, list.length);
+    const left = list.filter((p) => !hoodSeen.includes(p.name));
+    let pick, repeats = false;
+    if (left.length > want) { // not what's on screen, where possible (the first draw of a new round)
+      const fresh = left.filter((p) => !hoodShown.includes(p.name));
+      pick = shuffle(fresh.length >= want ? fresh : left).slice(0, want);
+    }
+    else { // the last of them: fill up from the rest (not what's on screen, where possible) and start the round again
+      const rest = list.filter((p) => !left.includes(p));
+      const fresh = rest.filter((p) => !hoodShown.includes(p.name));
+      pick = [...left, ...shuffle(fresh.length >= want - left.length ? fresh : rest).slice(0, want - left.length)];
+      repeats = list.length > want;
+    }
+    hoodSeen = repeats ? [] : [...hoodSeen, ...pick.map((p) => p.name)];
+    hoodShown = pick.map((p) => p.name);
+    drawHoods(pick, list, repeats);
+  };
+
+  drawHoodFilters(d.neighborhoods);
+  hoodRedraws.datenight = () => { if (hoodFilter.size) pickHoods(); else { hoodSel = ""; usual(); } };
+  hoodRedraws.datenight();
   if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
 

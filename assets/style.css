@@ -283,18 +283,25 @@ details.schedule li.next { font-weight: 600; }
 /* Before/After Dinner: pop-in shows and art openings in one list, sharing the Live music list styles. */
 .sub-h { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 10px 0 4px; }
 /* Before/After Dinner: tighter day groups (owner, November 29, 2026). */
-/* Before/After Dinner filters: Art, Comedy, Music. A pressed button fills with the accent color. */
+/* Filter buttons: Before/After Dinner's (Art, Comedy, Music, Misc.) and the neighborhood filter above the sections.
+   A pressed button fills with the accent color. */
 .tonight-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
-.tonight-filter {
+.tonight-filter, .hood-filter {
   font: inherit; font-size: 0.75rem; line-height: 1.3; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
   color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer;
   display: inline-flex; align-items: center; gap: 6px;
 }
 .tonight-filter .count { font-weight: 400; letter-spacing: 0; font-variant-numeric: tabular-nums; }
-.tonight-filter:hover { color: var(--fg); border-color: var(--accent); }
-.tonight-filter[aria-pressed="true"] { color: var(--surface); background: var(--accent); border-color: var(--accent); }
-.tonight-filter:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tonight-filter:hover, .hood-filter:hover { color: var(--fg); border-color: var(--accent); }
+.tonight-filter[aria-pressed="true"], .hood-filter[aria-pressed="true"] { color: var(--surface); background: var(--accent); border-color: var(--accent); }
+.tonight-filter:focus-visible, .hood-filter:focus-visible, .hood-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #tonight-body { gap: 0; }
+/* Neighborhood filter: one row of buttons that wraps, with a plain "Clear" after them while any is pressed. */
+.hood-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 20px 0 -4px; }
+.hood-filters[hidden] { display: none; }
+.hood-clear { font: inherit; font-size: 0.8125rem; color: var(--muted); background: none; border: 0; padding: 6px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.hood-clear:hover { color: var(--fg); }
+.hood-clear[hidden] { display: none; }
 #tonight-body .sub-h { margin: 8px 0 0; }
 #tonight-body > details.schedule { margin-top: 10px; }
 /* On view now: a long list, so it scrolls inside its own box like the sports schedules. */

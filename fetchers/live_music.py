@@ -26,7 +26,7 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, classify_show, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
+from common import DATA_DIR, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -352,6 +352,7 @@ def fetch() -> dict:
         hz_count += 1
 
     out.sort(key=lambda x: datetime.fromisoformat(x["start"]))
+    hoods = eastside_names()
     return {
         "window_days": window,
         "nineteen_hz": {"shows": hz_count, "fetched_at": hz_file.get("fetched_at"), "error": hz_file.get("error")} if hz_file else None,
@@ -359,8 +360,9 @@ def fetch() -> dict:
                     "usage": jambase_usage(jb_file)} if jb_file else None,
         "shows": out,
         "unconfirmed": unconfirmed,
-        "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "calendar_url": v["calendar_url"],
-                    "pop_in": bool(v.get("pop_in")), "tag": v.get("tag")} for v in venues],
+        # 'hood' is the venue's Eastside neighborhood under the name the page's filter buttons use, or None.
+        "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "hood": eastside_hood(v.get("neighborhood"), hoods),
+                    "calendar_url": v["calendar_url"], "pop_in": bool(v.get("pop_in")), "tag": v.get("tag")} for v in venues],
     }
 
 

@@ -25,6 +25,11 @@
     </details>
   </section>
 
+  <!-- Neighborhood filter (owner, December 7, 2026; issue #27): one button per Eastside neighborhood, filled in by the
+       page from data/date_night.json. Pressing one or more narrows Restaurants, Before/After Dinner, Movies and Comedy
+       to those neighborhoods; Live music and Sports are left alone. Nothing is remembered between visits. -->
+  <div class="hood-filters" id="hood-filters" role="group" aria-label="Show only these neighborhoods" hidden></div>
+
   <!-- Date night (left; shown as "Restaurants" since November 30, 2026, at the owner's request) and Before/After Dinner (right) share a row; they stack on narrow screens.
        Before/After Dinner: the next seven nights of shows at the pop-in venues and art openings, in one list. -->
   <div class="split">

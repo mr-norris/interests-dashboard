@@ -10,12 +10,13 @@ from __future__ import annotations
 
 import sys
 
-from common import load_config, run
+from common import eastside_hood, eastside_names, load_config, run
 
 
 def fetch() -> dict:
     cfg = load_config("comedy-venues.json")
     venues = cfg.get("venues") if isinstance(cfg, dict) else None
+    hoods = eastside_names()
     if not isinstance(venues, list) or not venues:
         raise SystemExit("config/comedy-venues.json needs a non-empty 'venues' list")
     cards, seen = [], set()
@@ -32,6 +33,7 @@ def fetch() -> dict:
         cards.append({
             "name": name,
             "neighborhood": v.get("neighborhood"),
+            "hood": eastside_hood(v.get("neighborhood"), hoods),  # for the page's neighborhood filter
             "calendar_url": url,
             "only_show": v.get("only_show"),
         })

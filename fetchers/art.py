@@ -64,6 +64,7 @@ def fetch() -> dict:
         raise SystemExit("config/galleries.json needs 'galleries' and 'events' lists (they can be empty)")
 
     names = eastside_names()
+    eastside = set(names.values())
     seen, out_galleries = set(), []
     for i, g in enumerate(galleries, 1):
         name = (g.get("name") or "").strip()
@@ -109,6 +110,8 @@ def fetch() -> dict:
             "title": e["title"],
             "gallery": e["gallery"],
             "neighborhood": own or (g or {}).get("neighborhood"),
+            # The same name when it's one of the Eastside neighborhoods, else None: what the page's filter compares.
+            "hood": (own or (g or {}).get("neighborhood")) if (own or (g or {}).get("neighborhood")) in eastside else None,
             "date": start.isoformat(),
             "time": e.get("time"),
             "ends": ends.isoformat() if e.get("ends") else None,

@@ -31,7 +31,7 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, USER_AGENT, get_json, load_config, now_iso, run
+from common import DATA_DIR, USER_AGENT, eastside_hood, eastside_names, get_json, load_config, now_iso, run
 
 LA = ZoneInfo("America/Los_Angeles")
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -305,6 +305,12 @@ def fetch() -> dict:
     if not any(v["ok"] for v in cinemas.values()) and not screenings:
         raise RuntimeError("no cinema's schedule could be read")
     screenings.sort(key=lambda s: s["start"])
+    # Each cinema's Eastside neighborhood, or None, for the page's neighborhood filter (issue #27). The American
+    # Cinematheque has none: its theaters are in Santa Monica, Hollywood and Los Feliz.
+    hoods = eastside_names()
+    for c in cfg.get("cinemas", []):
+        if c["name"] in cinemas:
+            cinemas[c["name"]]["hood"] = eastside_hood(c.get("neighborhood"), hoods)
     return {"window_days": window, "screenings": screenings, "cinemas": cinemas}
 
 

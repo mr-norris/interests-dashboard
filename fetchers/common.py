@@ -66,6 +66,26 @@ def get_json(url: str, *, headers: dict[str, str] | None = None, timeout: int = 
     raise RuntimeError(f"GET {url.split('?')[0]} failed: {last}")
 
 
+def eastside_names() -> dict:
+    """Every name and variant in config/eastside.json, squashed to letters and digits, mapped to its neighborhood's name."""
+    squash = lambda t: "".join(ch for ch in t.casefold() if ch.isalnum())  # noqa: E731
+    return {squash(n): hood["name"] for hood in load_config("eastside.json").get("neighborhoods", [])
+            for n in [hood["name"], *hood.get("names", [])]}
+
+
+def eastside_hood(raw, names: dict) -> str | None:
+    """The Eastside neighborhood a place's 'neighborhood' text names, for the page's neighborhood filter (issue #27);
+    None when the place is elsewhere. A sub-area counts as its neighborhood, and so does either half of a name
+    with brackets: "Downtown LA (Fashion District)" and "Chinatown" are Downtown LA, "Elysian Valley" is Frogtown."""
+    if not isinstance(raw, str):
+        return None
+    for part in [raw, *raw.replace(")", "(").split("(")]:
+        hit = names.get("".join(ch for ch in part.casefold() if ch.isalnum()))
+        if hit:
+            return hit
+    return None
+
+
 def load_config(name: str) -> Any:
     path = CONFIG_DIR / name
     try:
