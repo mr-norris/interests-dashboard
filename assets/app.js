@@ -1126,7 +1126,6 @@ function renderDrinks(file) {
     const left = avail.filter((b) => !seen.includes(b.name));
     let pick;
     if (left.length >= want) pick = drinksChoose(left, !filters.size);
-    else if (!want) pick = [];
     else { // everyone's been shown: finish with the leftovers, fill up from the rest (not what's on screen, where possible), start over
       const rest = avail.filter((b) => !left.includes(b));
       const fresh = rest.filter((b) => !onScreen.includes(b.name));
