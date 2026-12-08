@@ -8,6 +8,11 @@ validates the file and writes what the page needs:
   - events that haven't ended: openings and one-day events from today on, and exhibitions still on view
     (their 'ends' date is today or later), up to `AHEAD_DAYS` out.
 
+Each event carries a neighborhood: its own 'neighborhood' when it has one (for a gallery with more than one
+Los Angeles space), otherwise its gallery's. A sub-area the Eastside list files under a neighborhood is
+written as that neighborhood (Chinatown and the Arts District become Downtown LA), so the page has one name
+for each place. Galleries and events left with none are listed in the job output.
+
 Run daily. Writes data/art.json.
 """
 
@@ -24,6 +29,26 @@ AHEAD_DAYS = 60
 KINDS = {"opening", "exhibition", "talk", "event"}
 
 
+def squash(text: str) -> str:
+    return "".join(ch for ch in text.casefold() if ch.isalnum())
+
+
+def eastside_names() -> dict:
+    """Every name and variant in config/eastside.json, squashed, mapped to its neighborhood's name."""
+    cfg = load_config("eastside.json")
+    return {squash(n): hood["name"] for hood in cfg.get("neighborhoods", []) for n in [hood["name"], *hood.get("names", [])]}
+
+
+def neighborhood(item: dict, label: str, names: dict) -> str | None:
+    """An entry's 'neighborhood', as the page names it; None when it has none."""
+    raw = item.get("neighborhood")
+    if raw is None:
+        return None
+    if not isinstance(raw, str) or not raw.strip():
+        raise SystemExit(f"config/galleries.json: {label} neighborhood must be a name, like \"Highland Park\"")
+    return names.get(squash(raw), raw.strip())
+
+
 def day(value: str, label: str) -> date:
     try:
         return date.fromisoformat(value)
@@ -38,6 +63,7 @@ def fetch() -> dict:
     if not isinstance(galleries, list) or not isinstance(events, list):
         raise SystemExit("config/galleries.json needs 'galleries' and 'events' lists (they can be empty)")
 
+    names = eastside_names()
     seen, out_galleries = set(), []
     for i, g in enumerate(galleries, 1):
         name = (g.get("name") or "").strip()
@@ -50,7 +76,10 @@ def fetch() -> dict:
             raise SystemExit(f"config/galleries.json: {name} link must start with https://")
         if "favorite" in g and not isinstance(g["favorite"], bool):
             raise SystemExit(f"config/galleries.json: {name} favorite must be true or false")
-        out_galleries.append({**{k: g.get(k) for k in ("name", "neighborhood", "address", "link", "note")}, "favorite": bool(g.get("favorite"))})
+        if "address" in g and (not isinstance(g["address"], str) or not g["address"].strip()):
+            raise SystemExit(f"config/galleries.json: {name} address must be a street address")
+        out_galleries.append({**{k: g.get(k) for k in ("name", "address", "link", "note")},
+                              "neighborhood": neighborhood(g, name, names), "favorite": bool(g.get("favorite"))})
     out_galleries.sort(key=lambda g: ((g.get("neighborhood") or "~").casefold(), g["name"].casefold()))
 
     today = datetime.now(LA).date()
@@ -72,13 +101,14 @@ def fetch() -> dict:
                 datetime.strptime(e["time"], "%H:%M")
             except ValueError:
                 raise SystemExit(f"config/galleries.json: {label} time must look like 19:00")
+        own = neighborhood(e, label, names)
         if ends < today or start > last:
             continue
         g = next((x for x in out_galleries if x["name"].casefold() == e["gallery"].casefold()), None)
         out_events.append({
             "title": e["title"],
             "gallery": e["gallery"],
-            "neighborhood": (g or {}).get("neighborhood"),
+            "neighborhood": own or (g or {}).get("neighborhood"),
             "date": start.isoformat(),
             "time": e.get("time"),
             "ends": ends.isoformat() if e.get("ends") else None,
@@ -88,6 +118,14 @@ def fetch() -> dict:
             "note": e.get("note"),
         })
     out_events.sort(key=lambda e: (e["date"], e.get("time") or ""))
+
+    bare = [g["name"] for g in out_galleries if not g["neighborhood"]]
+    if bare:
+        print(f"[art] {len(bare)} galleries have no neighborhood: {', '.join(bare)}", file=sys.stderr)
+    lost = [f"{e['title']} ({e['gallery']})" for e in out_events if not e["neighborhood"]]
+    if lost:
+        print(f"[art] {len(lost)} events have no neighborhood (set one on the event or its gallery): "
+              f"{'; '.join(lost)}", file=sys.stderr)
     return {"galleries": out_galleries, "events": out_events}
 
 

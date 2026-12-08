@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "fetchers"))
 
-from pr_summary import MARKER, diff_file, diff_items, ident, md, private_flags, render  # noqa: E402
+from pr_summary import MARKER, diff_file, diff_items, gallery_flags, ident, md, private_flags, render  # noqa: E402
 
 SHOW = {"title": "Jazz night", "venue": "Nico's", "weekly": "Thursday", "time": "20:00"}
 ONE_OFF = {"title": "Four Tet (DJ set)", "venue": "Footsie's", "date": "2027-01-16", "time": "22:00"}
@@ -74,6 +74,44 @@ class Flags(unittest.TestCase):
         self.assertEqual(private_flags("x", {"note": "Announced on the venue's Instagram, 2026-12-01.",
                                              "link": "https://www.instagram.com/examplebar"}), [])
         self.assertEqual(private_flags("x", {**ONE_OFF, "performers": ["Four Tet"]}), [])
+
+
+class GalleryFlags(unittest.TestCase):
+    PATH = "config/galleries.json"
+    PLACED = {"name": "Example Gallery", "neighborhood": "Highland Park", "address": "123 Example St"}
+
+    def flags(self, before, after, path=PATH):
+        return gallery_flags(path, diff_file(before, after), after)
+
+    def test_a_new_gallery_needs_an_address_and_a_neighborhood(self):
+        flags = self.flags({"galleries": []}, {"galleries": [{"name": "Bare Gallery", "instagram": "bare"}]})
+        self.assertEqual(len(flags), 1)
+        self.assertIn("no address or neighborhood", flags[0])
+        flags = self.flags({"galleries": []}, {"galleries": [{"name": "Half Gallery", "neighborhood": "Echo Park"}]})
+        self.assertIn("has no address.", flags[0])
+
+    def test_a_complete_gallery_and_its_event_pass(self):
+        after = {"galleries": [self.PLACED], "events": [OPENING]}
+        self.assertEqual(self.flags({"galleries": [], "events": []}, after), [])
+
+    def test_a_new_event_needs_a_neighborhood_from_somewhere(self):
+        bare = {"name": "Example Gallery"}
+        before = {"galleries": [bare], "events": []}
+        flags = self.flags(before, {"galleries": [bare], "events": [OPENING]})
+        self.assertEqual(len(flags), 1)
+        self.assertIn("no neighborhood", flags[0])
+        # Its own neighborhood is enough: a gallery with two spaces, or no fixed address.
+        self.assertEqual(self.flags(before, {"galleries": [bare], "events": [{**OPENING, "neighborhood": "Hollywood"}]}), [])
+        # So is a venue that isn't in the galleries list at all, when the event names one.
+        elsewhere = {**OPENING, "gallery": "Some Warehouse", "neighborhood": "Frogtown"}
+        self.assertEqual(self.flags(before, {"galleries": [bare], "events": [elsewhere]}), [])
+
+    def test_existing_entries_and_other_files_are_left_alone(self):
+        bare = {"name": "Old Gallery"}
+        old_event = {**OPENING, "gallery": "Old Gallery"}
+        state = {"galleries": [bare], "events": [old_event]}
+        self.assertEqual(self.flags(state, {**state, "events": [{**old_event, "time": "18:00"}]}), [])
+        self.assertEqual(self.flags({"shows": []}, {"shows": [SHOW]}, path="config/music-shows.json"), [])
 
 
 class Render(unittest.TestCase):

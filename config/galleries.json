@@ -1,10 +1,10 @@
 {
-  "_help": "Art galleries and their openings, for the Out tonight section (supports date night). Muse, the owner's Instagram agent, adds to this file by pull request (see MUSE.md); the owner can too. 'galleries': name (required), neighborhood, address, link (https: the gallery's own site), instagram (handle, no @), favorite (true for galleries the owner cares most about; the owner sets this, not Muse; favorites' openings always get their own row on the page, and others may be grouped by neighborhood on busy nights), note. 'events': title, gallery (a name from 'galleries', or any venue), date (YYYY-MM-DD; the opening or first day), optional time (24-hour, Los Angeles), ends (YYYY-MM-DD, last day on view), kind ('opening', 'exhibition', 'talk', 'event'), link (https), note. An opening shows from a week before its date; an exhibition with 'ends' shows as on view until then. Add openings with an evening reception (and talks or events in the evening), not every daytime exhibition change. Verify every date on the gallery's own site or an official listing before adding it.",
+  "_help": "Art galleries and their openings, for the Before/After Dinner section (next to Restaurants). Muse, the owner's Instagram agent, adds to this file by pull request (see MUSE.md); the owner can too. 'galleries': name (required), neighborhood and address (give both for every new gallery, taken from the gallery's own site; see below), link (https: the gallery's own site), instagram (handle, no @), favorite (true for galleries the owner cares most about; the owner sets this, not Muse; favorites' openings always get their own row on the page, and others may be grouped by neighborhood on busy nights), note. 'neighborhood' is the name the page uses: one of the Eastside names in config/eastside.json when the gallery is there (a sub-area counts as its neighborhood, so Chinatown, the Arts District and Little Tokyo are \"Downtown LA\" and Elysian Valley is \"Frogtown\"; the job rewrites those), otherwise the ordinary name (Hollywood, Fairfax, Mid-City, West Hollywood). Decide it from the street address, not the ZIP code. 'events': title, gallery (a name from 'galleries', or any venue), date (YYYY-MM-DD; the opening or first day), optional time (24-hour, Los Angeles), ends (YYYY-MM-DD, last day on view), kind ('opening', 'exhibition', 'talk', 'event'), link (https), note, and optional neighborhood, which overrides the gallery's: set it on every event at a gallery with more than one Los Angeles space (Hauser & Wirth, François Ghebaly) or with no fixed address, and on an event held somewhere other than the gallery. An opening shows from a week before its date; an exhibition with 'ends' shows as on view until then. Add openings with an evening reception (and talks or events in the evening), not every daytime exhibition change. Verify every date on the gallery's own site or an official listing before adding it.",
   "galleries": [
     {
       "name": "ALLGORITHIM",
       "instagram": "allgorithim",
-      "note": "Verify the official site before adding events."
+      "note": "Its own site gives no street address (ALLGORITHIM House, Los Angeles, by appointment) and other listings disagree, so no neighborhood is set here: give each event its own 'neighborhood' from the official listing for that show. Verify the official site before adding events."
     },
     {
       "name": "Authorized Dealer Gallery",
@@ -17,20 +17,22 @@
       "name": "BEYOND THE STREETS",
       "instagram": "beyondthestreetsart",
       "address": "434 N La Brea Ave, Los Angeles",
-      "neighborhood": "Fairfax District",
+      "neighborhood": "Fairfax",
       "link": "https://beyondthestreets.com/pages/la-gallery",
       "note": "Verify the official site before adding events."
     },
     {
       "name": "BLUM",
       "instagram": "blum_gallery",
+      "neighborhood": "Culver City",
+      "address": "2727 S La Cienega Blvd, Los Angeles, CA 90034",
       "link": "https://www.blum-gallery.com",
       "note": "Verify the official site before adding events."
     },
     {
       "name": "Charlie James Gallery",
       "instagram": "charliejamesgallery",
-      "neighborhood": "Chinatown",
+      "neighborhood": "Downtown LA",
       "address": "969 Chung King Rd, Los Angeles",
       "note": "Verify the official site before adding events.",
       "link": "https://www.cjamesgallery.com/exhibitions"
@@ -38,11 +40,12 @@
     {
       "name": "Danziger Gallery",
       "instagram": "danzigergallery",
-      "note": "New York and Los Angeles; LA openings only."
+      "note": "New York and Los Angeles; LA openings only. Its site lists Los Angeles as by appointment with no street address, so no neighborhood is set here: give each event its own 'neighborhood'."
     },
     {
       "name": "David Kordansky Gallery",
       "instagram": "davidkordanskygallery",
+      "neighborhood": "Mid-City",
       "address": "5130 W Edgewood Pl, Los Angeles",
       "note": "Verify the official site before adding events.",
       "link": "https://www.davidkordanskygallery.com/exhibitions"
@@ -50,66 +53,83 @@
     {
       "name": "David Zwirner – Art Gallery",
       "instagram": "davidzwirner",
+      "neighborhood": "Melrose Hill",
+      "address": "606 and 616 N Western Ave, Los Angeles, CA 90004",
       "note": "Global account with a Los Angeles location; LA openings only.",
       "link": "https://www.davidzwirner.com/galleries/los-angeles"
     },
     {
       "name": "Fahey/Klein Gallery",
       "instagram": "faheykleingallery",
+      "neighborhood": "Fairfax",
+      "address": "148 N La Brea Ave, Los Angeles, CA 90036",
       "note": "Verify the official site before adding events.",
       "link": "https://www.faheykleingallery.com/exhibitions"
     },
     {
       "name": "Fellowship Gallery",
       "instagram": "fellowship.xyz",
-      "note": "LA space on Sunset Blvd; LA openings only."
+      "note": "As of 2026-12-07 its site says it has no fixed gallery and lists no Los Angeles space (London and Marrakech only), so no neighborhood is set here. Add an event only with its venue's own 'neighborhood'."
     },
     {
       "name": "FERNBERGER",
       "instagram": "fernbergergallery",
+      "neighborhood": "Melrose Hill",
       "address": "747 N Western Avenue, Los Angeles, CA 90029",
       "note": "Verify the official site before adding events."
     },
     {
       "name": "François Ghebaly",
       "instagram": "francoisghebaly",
-      "note": "Los Angeles, New York and Beverly Hills; LA openings only.",
+      "neighborhood": "Downtown LA",
+      "address": "2245 E Washington Blvd, Los Angeles, CA 90021",
+      "note": "Two Los Angeles spaces: 2245 E Washington Blvd (Downtown LA, the address here) and 417 N Camden Dr, Beverly Hills. Give each event its own 'neighborhood'. Also New York; LA openings only.",
       "link": "https://ghebaly.com/exhibitions"
     },
     {
       "name": "Gagosian",
       "instagram": "gagosian",
+      "neighborhood": "Beverly Hills",
+      "address": "456 N Camden Dr, Beverly Hills, CA 90210",
       "note": "Global account; LA openings only.",
       "link": "https://gagosian.com/exhibitions"
     },
     {
       "name": "Gemini G.E.L.",
       "instagram": "geminigel",
+      "neighborhood": "Beverly Grove",
+      "address": "8365 Melrose Ave, Los Angeles, CA 90069",
       "note": "Verify the official site before adding events.",
       "link": "https://www.geminigel.com/60th/"
     },
     {
       "name": "Good Mother Gallery",
       "instagram": "goodmothergallery",
+      "neighborhood": "West Adams",
+      "address": "5103 W Adams Blvd, Los Angeles, CA 90016",
       "note": "Verify the official site before adding events.",
       "link": "https://goodmothergallery.com/exhibitions"
     },
     {
       "name": "GGLA (Guerrero Gallery)",
       "instagram": "guerrerogallery",
+      "neighborhood": "Glassell Park",
+      "address": "3407 Verdugo Rd, Los Angeles, CA 90065",
       "note": "Verify the official site before adding events.",
       "link": "https://www.guerrerogallery.com"
     },
     {
       "name": "Hauser & Wirth Los Angeles",
       "instagram": "hauserwirthlosangeles",
-      "neighborhood": "Downtown LA and West Hollywood",
-      "note": "Verify the official site before adding events.",
+      "address": "901 E 3rd St, Los Angeles, CA 90013",
+      "neighborhood": "Downtown LA",
+      "note": "Two Los Angeles spaces: 901 E 3rd St (Downtown LA, the address here) and 8980 Santa Monica Blvd, West Hollywood. Give each event its own 'neighborhood'. Verify the official site before adding events.",
       "link": "https://www.hauserwirth.com/locations/los-angeles-downtown/"
     },
     {
       "name": "House of Seiko",
       "instagram": "houseofseiko",
+      "neighborhood": "East Hollywood",
       "address": "4850 Santa Monica Blvd, Los Angeles",
       "link": "https://houseofseiko.info/exhibitions/",
       "note": "Verify the official site before adding events."
@@ -117,6 +137,7 @@
     {
       "name": "HVW8 Gallery",
       "instagram": "hvw8gallery",
+      "neighborhood": "Fairfax",
       "address": "661 N. Spaulding Ave, Los Angeles, CA 90036",
       "link": "https://hvw8.com/tag/hvw8-los-angeles/",
       "note": "Verify the official site before adding events."
@@ -124,6 +145,8 @@
     {
       "name": "Jeffrey Deitch",
       "instagram": "jeffreydeitchgallery",
+      "neighborhood": "Hollywood",
+      "address": "925 N Orange Dr and 7000 Santa Monica Blvd, Los Angeles",
       "note": "New York and Los Angeles; LA openings only.",
       "link": "https://deitch.com/los-angeles/"
     },
@@ -138,6 +161,7 @@
     {
       "name": "Keystone Art Space",
       "instagram": "keystoneartla",
+      "neighborhood": "Lincoln Heights",
       "address": "338 South Avenue 16, Los Angeles, CA 90031",
       "link": "https://www.keystoneartspace.com/",
       "note": "Verify the official site before adding events."
@@ -153,6 +177,7 @@
     {
       "name": "la BEAST gallery",
       "instagram": "la_beast_gallery",
+      "neighborhood": "Cypress Park",
       "address": "831 Cypress Ave, Los Angeles, CA",
       "note": "Verify the official site before adding events.",
       "link": "https://labeastgallery.com/exhibitions"
@@ -160,49 +185,63 @@
     {
       "name": "La Sena Gallery",
       "instagram": "la_sena_gallery",
+      "neighborhood": "Downtown LA",
+      "address": "1933 S Broadway, Floor 12, Los Angeles, CA 90007",
       "link": "https://www.la-sena.com/about",
       "note": "Photography gallery at The Reef LA; viewing by appointment."
     },
     {
       "name": "La Loma",
       "instagram": "lalomagallery",
+      "neighborhood": "Highland Park",
+      "address": "6516 N Figueroa St, Los Angeles, CA 90042",
       "note": "Verify the official site before adding events.",
       "link": "https://www.lalomaprojects.com"
     },
     {
       "name": "Matthew Brown Gallery",
       "instagram": "matthewbrowngallery",
+      "neighborhood": "Hollywood",
+      "address": "1145 Seward St, Los Angeles",
       "note": "Verify the official site before adding events.",
       "link": "https://www.matthewbrowngallery.com/exhibitions"
     },
     {
       "name": "Moskowitz Bayse",
       "instagram": "moskowitzbayse",
+      "neighborhood": "Hollywood",
+      "address": "743 N La Brea Ave, Los Angeles, CA 90038",
       "note": "Verify the official site before adding events.",
       "link": "https://www.moskowitzbayse.com"
     },
     {
       "name": "MutMuz Gallery",
       "instagram": "mutmuzgallery",
-      "neighborhood": "Chinatown",
+      "address": "971 Chung King Rd, Los Angeles, CA 90012",
+      "neighborhood": "Downtown LA",
       "note": "Verify the official site before adding events.",
       "link": "https://www.mutmuzgallery.com/events"
     },
     {
       "name": "NIGHT GALLERY",
       "instagram": "nightgallery",
+      "neighborhood": "Downtown LA",
+      "address": "2050 Imperial St, Los Angeles, CA 90021",
       "note": "Verify the official site before adding events.",
       "link": "https://www.nightgallery.ca/exhibitions"
     },
     {
       "name": "OCHI",
       "instagram": "ochigallery",
+      "neighborhood": "Melrose Hill",
+      "address": "605 N Western Ave, Los Angeles, CA 90004",
       "note": "Verify the official site before adding events.",
       "link": "https://ochigallery.com/exhibitions"
     },
     {
       "name": "One Trick Pony Gallery",
       "instagram": "onetrickponygallery",
+      "neighborhood": "Hollywood",
       "address": "1187 N Western Ave, Los Angeles",
       "link": "https://www.onetrickponygallery.com/",
       "note": "Verify the official site before adding events."
@@ -210,12 +249,15 @@
     {
       "name": "Parker Gallery",
       "instagram": "parker.gallery",
+      "neighborhood": "Hollywood",
+      "address": "6700 Melrose Ave, Los Angeles, CA 90038",
       "note": "Verify the official site before adding events.",
       "link": "https://parkergallery.com/exhibitions"
     },
     {
       "name": "Philip Martin Gallery",
       "instagram": "philipmartingallery",
+      "neighborhood": "Glassell Park",
       "address": "3342 Verdugo Road, Los Angeles",
       "note": "Verify the official site before adding events.",
       "link": "https://philipmartingallery.com/exhibitions"
@@ -223,18 +265,23 @@
     {
       "name": "Regen Projects",
       "instagram": "regenprojects",
+      "neighborhood": "Hollywood",
+      "address": "6750 Santa Monica Blvd, Los Angeles, CA 90038",
       "note": "Verify the official site before adding events.",
       "link": "https://www.regenprojects.com/exhibitions"
     },
     {
       "name": "Roberts Projects",
       "instagram": "robertsprojects",
+      "neighborhood": "Mid-Wilshire",
+      "address": "442 S La Brea Ave, Los Angeles, CA 90036",
       "note": "Verify the official site before adding events.",
       "link": "https://www.robertsprojectsla.com/exhibitions"
     },
     {
       "name": "Gallery SADE Los Angeles",
       "instagram": "sadelosangeles",
+      "neighborhood": "Lincoln Heights",
       "address": "204 S Ave 19, Los Angeles, CA 90031",
       "link": "https://sade-la.com/",
       "note": "Verify the official site before adding events."
@@ -242,15 +289,17 @@
     {
       "name": "Sebastian Gladstone Gallery",
       "instagram": "sebastiangladstone",
+      "neighborhood": "Hollywood",
+      "address": "6916 Santa Monica Blvd, Los Angeles, CA 90038",
       "note": "Los Angeles and New York; LA openings only.",
       "link": "https://sebastiangladstone.com/exhibitions"
     },
     {
       "name": "The Box LA",
       "instagram": "theboxla",
-      "neighborhood": "Arts District",
+      "neighborhood": "Downtown LA",
       "link": "https://www.theboxla.com/about",
-      "note": "Closed in 2026 per the gallery site; no openings."
+      "note": "Closed in 2026 per the gallery site; no openings. Was in the Arts District."
     },
     {
       "name": "The Middle Room",
@@ -271,17 +320,20 @@
       "name": "Various Small Fires",
       "instagram": "vsf",
       "link": "https://vsf.la/exhibitions/archive",
-      "note": "Los Angeles and Orange County; LA openings only."
+      "note": "Los Angeles and Orange County; LA openings only. As of 2026-12-07 its site shows only a mailing address, so no neighborhood is set here: give each event its own 'neighborhood'."
     },
     {
       "name": "WEBBER",
       "instagram": "webber_gallery",
+      "neighborhood": "Downtown LA",
       "link": "https://www.webberrepresents.com/exhibitions",
-      "note": "Verify the official site before adding events."
+      "note": "Its site places the Los Angeles space (Webber 939) in the Arts District and gives no street address. Verify the official site before adding events."
     },
     {
       "name": "WILDING CRAN GALLERY",
       "instagram": "wildingcrangallery",
+      "neighborhood": "Melrose Hill",
+      "address": "607 N Western Ave, Los Angeles, CA 90004",
       "note": "Verify the official site before adding events.",
       "link": "https://wildingcran.com/exhibitions"
     },
@@ -305,6 +357,7 @@
     {
       "title": "Night Window: David Smith Spray Paintings, 1958–1964",
       "gallery": "Hauser & Wirth Los Angeles",
+      "neighborhood": "West Hollywood",
       "date": "2026-09-17",
       "ends": "2027-01-16",
       "kind": "exhibition",
@@ -379,6 +432,7 @@
     {
       "title": "Farah Al Qasimi: Rubberneck",
       "gallery": "François Ghebaly",
+      "neighborhood": "Beverly Hills",
       "date": "2026-11-04",
       "ends": "2026-12-12",
       "kind": "exhibition",
@@ -571,6 +625,7 @@
     {
       "title": "Community Impact Media: Documentaries from Film Students of Cal State LA",
       "gallery": "Hauser & Wirth Los Angeles",
+      "neighborhood": "Downtown LA",
       "date": "2026-11-17",
       "ends": "2027-03-28",
       "kind": "exhibition",
@@ -598,6 +653,7 @@
     {
       "title": "CH3–CH2–O–CH2–CH3",
       "gallery": "François Ghebaly",
+      "neighborhood": "Downtown LA",
       "date": "2026-11-21",
       "ends": "2027-01-02",
       "kind": "exhibition",

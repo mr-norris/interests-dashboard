@@ -4,7 +4,8 @@ The owner's other agent (Muse) adds shows and galleries by pull request, and the
 because everything merged is public. This writes the review aid: per config file, which entries were
 added, removed or changed; whether each changed file still passes its job's own check; and a few things
 worth a second look (removed entries, files outside config/, an email address, wording about how
-something was found).
+something was found; a new gallery with no address or neighborhood, or a new art event that ends up with
+no neighborhood).
 
 It runs in .github/workflows/config-check.yml from the copy of this script on main, never from the pull
 request's own code. It reads both versions of each file with `git show`, makes no outside request, and
@@ -131,6 +132,24 @@ def private_flags(where: str, value) -> list[str]:
     return flags
 
 
+def gallery_flags(path: str, d: dict, after) -> list[str]:
+    """New galleries missing an address or neighborhood, and new art events left with no neighborhood (its
+    own, or its gallery's). The page files art by neighborhood, so each new one needs it (MUSE.md, job 4)."""
+    if path != "config/galleries.json" or not isinstance(after, dict):
+        return []
+    flags = []
+    for key, item in d["lists"].get("galleries", {}).get("added", []):
+        missing = [f for f in ("address", "neighborhood") if not (isinstance(item, dict) and item.get(f))]
+        if missing:
+            flags.append(f"New gallery \"{md(key)}\" has no {' or '.join(missing)}. Both come from the gallery's own site.")
+    hoods = {str(g.get("name", "")).casefold(): g.get("neighborhood")
+             for g in after.get("galleries") or [] if isinstance(g, dict)}
+    for key, item in d["lists"].get("events", {}).get("added", []):
+        if isinstance(item, dict) and not item.get("neighborhood") and not hoods.get(str(item.get("gallery", "")).casefold()):
+            flags.append(f"New art event \"{md(key)}\" has no neighborhood: its gallery has none, so set one on the event.")
+    return flags
+
+
 # ---------- writing it up ----------
 
 def md(text) -> str:
@@ -216,7 +235,8 @@ def render(files: dict, checks: list, other_files: list[str], unparsed: list[str
     look += flags
     out.append("**Worth a look before merging**")
     out += [f"- {x}" for x in look] or ["- Nothing flagged. This is a quick scan for removed entries, stray files, "
-                                        "email addresses and a few phrases; it doesn't replace reading the diff."]
+                                        "email addresses, a few phrases and art entries with no neighborhood; "
+                                        "it doesn't replace reading the diff."]
     out += ["", "_Merging rebuilds the page within a few minutes._"]
     text = "\n".join(out) + "\n"
     return text if len(text) < 60000 else text[:60000] + "\n\n…(cut short)\n"
@@ -294,6 +314,7 @@ def main() -> int:
         d = diff_file(before, after)
         if d["lists"] or d["settings"]:
             files[path] = d
+        flags += gallery_flags(path, d, after)
         for name, part in d["lists"].items():
             for key, item in part["added"]:
                 flags += private_flags(f"`{path}`, new entry \"{md(key)}\"", item)
