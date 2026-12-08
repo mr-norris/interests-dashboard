@@ -1,10 +1,23 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-08T05:43:05+00:00",
- "last_attempt_at": "2026-12-08T05:43:05+00:00",
+ "fetched_at": "2026-12-08T07:19:07+00:00",
+ "last_attempt_at": "2026-12-08T07:19:07+00:00",
  "error": null,
  "data": {
   "week": "2026-12-07",
+  "neighborhoods": [
+   "Silver Lake",
+   "Echo Park",
+   "Highland Park",
+   "Eagle Rock",
+   "Glassell Park",
+   "Cypress Park",
+   "Atwater Village",
+   "Downtown LA",
+   "Historic Filipinotown",
+   "Frogtown",
+   "Lincoln Heights"
+  ],
   "picks": [
    {
     "name": "La Morocha",

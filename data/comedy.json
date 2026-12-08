@@ -1,79 +1,91 @@
 {
  "source": "comedy",
- "fetched_at": "2026-12-08T05:43:04+00:00",
- "last_attempt_at": "2026-12-08T05:43:04+00:00",
+ "fetched_at": "2026-12-08T07:19:06+00:00",
+ "last_attempt_at": "2026-12-08T07:19:06+00:00",
  "error": null,
  "data": {
   "venues": [
    {
     "name": "The Comedy Store",
     "neighborhood": "West Hollywood",
+    "hood": null,
     "calendar_url": "https://thecomedystore.com/calendar",
     "only_show": null
    },
    {
     "name": "Hollywood Improv",
     "neighborhood": "Fairfax",
+    "hood": null,
     "calendar_url": "https://improv.com/hollywood/calendar/",
     "only_show": null
    },
    {
     "name": "Laugh Factory",
     "neighborhood": "Hollywood",
+    "hood": null,
     "calendar_url": "https://www.laughfactory.com/clubs/hollywood/shows",
     "only_show": null
    },
    {
     "name": "The Upstairs Comedy Club",
     "neighborhood": "Downtown LA (Fashion District)",
+    "hood": "Downtown LA",
     "calendar_url": "https://theupstairsla.com/",
     "only_show": null
    },
    {
     "name": "The Ice House",
     "neighborhood": "Pasadena",
+    "hood": null,
     "calendar_url": "https://icehousecomedy.com/",
     "only_show": null
    },
    {
     "name": "Dynasty Typewriter",
     "neighborhood": "Westlake",
+    "hood": null,
     "calendar_url": "https://calendar.dynastytypewriter.com/",
     "only_show": null
    },
    {
     "name": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "hood": "Frogtown",
     "calendar_url": "https://www.elysiantheater.com/",
     "only_show": null
    },
    {
     "name": "Lyric Hyperion",
     "neighborhood": "Silver Lake",
+    "hood": "Silver Lake",
     "calendar_url": "https://lyrichyperion.com/tickets",
     "only_show": null
    },
    {
     "name": "Club Tee Gee",
     "neighborhood": "Atwater Village",
+    "hood": "Atwater Village",
     "calendar_url": "https://www.eventbrite.com/e/peacock-a-comedy-show-at-club-tee-gee-tickets-795708043177",
     "only_show": "Peacock: A Comedy Show"
    },
    {
     "name": "Don't Tell Comedy",
     "neighborhood": "Secret locations",
+    "hood": null,
     "calendar_url": "https://www.donttellcomedy.com/cities/los-angeles/",
     "only_show": null
    },
    {
     "name": "Largo at the Coronet",
     "neighborhood": "Beverly Grove",
+    "hood": null,
     "calendar_url": "https://largo-la.com/",
     "only_show": null
    },
    {
     "name": "Sid The Cat Auditorium",
     "neighborhood": "South Pasadena",
+    "hood": null,
     "calendar_url": "https://www.sidthecatauditorium.com/",
     "only_show": null
    }
