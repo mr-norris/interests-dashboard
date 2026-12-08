@@ -56,6 +56,13 @@ jobs:
         working-directory: fetchers
         run: python date_night.py
 
+      # Keeps this week's picks; refreshes the list behind the filter buttons and Refresh.
+      - name: Drinks
+        id: drinks
+        continue-on-error: true
+        working-directory: fetchers
+        run: python drinks.py
+
       # Merges the hand-entered shows with the JamBase, venue-calendar and 19hz data already in data/.
       - name: Live music
         id: live_music
@@ -86,6 +93,7 @@ jobs:
           [ "${{ steps.comedy.outcome }}" = "failure" ] && failed="$failed config/comedy-venues.json"
           [ "${{ steps.art.outcome }}" = "failure" ] && failed="$failed config/galleries.json"
           [ "${{ steps.date_night.outcome }}" = "failure" ] && failed="$failed config/date-night-candidates.json"
+          [ "${{ steps.drinks.outcome }}" = "failure" ] && failed="$failed config/drinks.json"
           [ "${{ steps.live_music.outcome }}" = "failure" ] && failed="$failed config/music-shows.json,music-venues.json,live-artists.json"
           echo "failed=$failed" >> "$GITHUB_OUTPUT"
 

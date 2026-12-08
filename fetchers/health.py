@@ -33,7 +33,7 @@ HISTORY = 7
 # (data file, label, max age in hours)
 FRESHNESS = [
     ("weather", "Weather", 6), ("sports", "Sports", 6), ("word_of_day", "Word of the day", 36),
-    ("restaurants", "New restaurants (Eater LA)", 36), ("date_night", "Date night", 36), ("art", "Art", 36),
+    ("restaurants", "New restaurants (Eater LA)", 36), ("date_night", "Date night", 36), ("drinks", "Drinks", 36), ("art", "Art", 36),
     ("comedy", "Comedy venue list", 36), ("comedy_shows", "Comedy calendars", 36), ("venue_pages", "Venue calendars", 36),
     ("jambase", "JamBase", 36), ("live_music", "Live music", 36), ("repertory", "Repertory film", 36),
     ("nineteen_hz", "19hz.info listing", 36),

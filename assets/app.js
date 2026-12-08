@@ -995,6 +995,180 @@ function renderDateNight(file) {
   if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
 
+// ---------- Drinks ----------
+
+// Three Eastside bar picks a week (owner, December 7, 2026; issue #28), with four filter buttons. None pressed
+// shows the week's picks; pressing one or more shows three bars of those types from the whole list, and Refresh
+// swaps in three others. The list is data/drinks_pool.json, read on the first press. The filter choice, and what
+// is on screen this week, are remembered in this browser. The section also follows the neighborhood buttons
+// (issue #27): with any pressed, the three bars come from those neighborhoods, and the type buttons narrow further.
+const DRINK_TYPES = [["wine", "Wine bars", "Wine bar"], ["cocktails", "Cocktails", "Cocktails"], ["beer", "Beer", "Beer"], ["bars", "Bars", "Bar"]];
+const DRINKS_FILTER_KEY = "drinks-filters";
+const DRINKS_KEY = "drinks-others";
+let drinksPool = null;
+function drinksPoolLoad() {
+  if (!drinksPool) drinksPool = loadData("drinks_pool").then((f) => (f && f.bars) || []);
+  return drinksPool;
+}
+function drinksLoad(key, fallback) {
+  try { const v = JSON.parse(localStorage.getItem(key) || "null"); return v === null ? fallback : v; } catch (e) { return fallback; }
+}
+function drinksSave(key, value) {
+  try { if (value) localStorage.setItem(key, JSON.stringify(value)); else localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
+}
+// Up to three bars from the list: three neighborhoods, and three types too when no filter narrows them.
+function drinksChoose(list, mixTypes) {
+  if (list.length <= 3) return list.slice();
+  let best = null;
+  for (let i = 0; i < 300; i++) {
+    const pick = list.slice().sort(() => Math.random() - 0.5).slice(0, 3);
+    const hoods = new Set(pick.map((b) => b.neighborhood)).size;
+    const types = mixTypes ? new Set(pick.map((b) => b.types[0])).size : 3;
+    if (hoods === 3 && types === 3) return pick;
+    if (!best || hoods * 2 + types > best[0]) best = [hoods * 2 + types, pick];
+  }
+  return best[1];
+}
+function drinksCard(b) {
+  const li = el("li", "dn-card");
+  const name = el("span", "dn-name");
+  name.append(safeLink(b.website || b.map, b.name));
+  const metaLine = el("span", "dn-meta");
+  metaLine.append(el("span", "hood", b.area ? `${b.area}, ${b.neighborhood}` : b.neighborhood));
+  const kinds = (b.types || []).map((t) => (DRINK_TYPES.find(([key]) => key === t) || [])[2]).filter(Boolean);
+  metaLine.append(` · ${[...kinds, b.price].filter(Boolean).join(" · ")}`);
+  li.append(name, metaLine);
+  if (b.note) li.append(el("p", "dn-note", b.note));
+  const links = el("span", "dn-links");
+  if (b.booking) links.append(safeLink(b.booking, "Reserve"));
+  links.append(safeLink(b.map, "Map"));
+  if (b.website && b.website !== b.booking) links.append(safeLink(b.website, "Website"));
+  li.append(links);
+  return li;
+}
+
+function renderDrinks(file) {
+  const root = document.getElementById("drinks-body");
+  const meta = document.getElementById("drinks-meta");
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
+    return;
+  }
+  const weekNames = (d.picks || []).map((b) => b.name);
+  const saved = drinksLoad(DRINKS_FILTER_KEY, []);
+  const filters = new Set((Array.isArray(saved) ? saved : []).filter((k) => DRINK_TYPES.some(([key]) => key === k)));
+  let state = drinksLoad(DRINKS_KEY, null); // { week, sel: pressed filters, shown: [names on screen], seen: [names shown this week] }
+  if (!state || state.week !== d.week) state = null;
+  // What's pressed, types and neighborhoods together: a change in either starts a fresh draw.
+  const selection = () => [[...filters].sort().join(","), [...hoodFilter].sort().join(",")].filter(Boolean).join(" in ");
+  const narrowed = () => filters.size > 0 || hoodFilter.size > 0;
+  const matches = (b) => (!filters.size || (b.types || []).some((t) => filters.has(t))) && inHoods(b.neighborhood);
+  let onScreen = [];
+
+  // cards: what to show; list: every bar matching the pressed filters (null while the week's picks are up).
+  const draw = (cards, list, problem) => {
+    onScreen = cards.map((b) => b.name);
+    const ul = el("ul", "dn-cards");
+    for (const b of cards) ul.append(drinksCard(b));
+    const foot = el("p", "dn-foot");
+    const controls = el("span", "dn-controls");
+    if (!list || list.length > cards.length) {
+      const more = el("button", "dn-refresh", "Refresh");
+      more.type = "button";
+      more.addEventListener("click", () => { more.disabled = true; update(true); });
+      controls.append(more);
+    }
+    if (list && !narrowed()) {
+      const back = el("button", "dn-back", "Back to this week's picks");
+      back.type = "button";
+      back.addEventListener("click", () => { state = null; drinksSave(DRINKS_KEY, null); draw(d.picks || [], null); });
+      controls.append(back);
+    }
+    if (controls.childNodes.length) foot.append(controls);
+    let line;
+    if (problem) line = problem;
+    else if (!list) line = `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} bars left before any repeat.`;
+    else if (!narrowed()) line = `Other bars from your list of ${d.pool_size}, shown in this browser only. This week's picks are unchanged.`;
+    else {
+      const what = `${filters.size ? " of that kind" : ""}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""}`;
+      if (!list.length) line = `No bars${what} on your list yet.`;
+      else if (list.length <= cards.length) line = list.length === 1 ? `The only bar${what} on your list.` : `All ${list.length} bars${what} on your list.`;
+      else line = `${cards.length} of the ${list.length} bars${what} on your list. Refresh shows others.`;
+    }
+    foot.append(el("span", null, line));
+    const fail = failureNote(file);
+    root.replaceChildren(...[fail, ul, foot].filter(Boolean));
+  };
+
+  // Decide what the current filters show. `refresh` asks for three bars not yet shown this week.
+  const update = async (refresh) => {
+    const sel = selection();
+    const mine = state && state.sel === sel ? state : null;
+    if (!narrowed() && !refresh && !(mine && mine.shown.length)) { draw(d.picks || [], null); return; }
+    let pool;
+    try { pool = await drinksPoolLoad(); } catch (e) {
+      drinksPool = null; // try the file again on the next press
+      draw(d.picks || [], null, "Couldn't load the full list; showing this week's picks.");
+      return;
+    }
+    if (sel !== selection()) return; // a filter was pressed while the list loaded; that press draws
+    const list = pool.filter(matches);
+    if (!refresh && mine && mine.shown.length) {
+      const cards = mine.shown.map((n) => list.find((b) => b.name === n)).filter(Boolean);
+      if (cards.length) { draw(cards, list); return; }
+    }
+    // With nothing pressed the week's picks never come up under Refresh, as with Restaurants.
+    const skip = new Set(narrowed() ? [] : weekNames);
+    const avail = list.filter((b) => !skip.has(b.name));
+    const want = Math.min(3, avail.length);
+    let seen = mine ? mine.seen.slice() : [];
+    const left = avail.filter((b) => !seen.includes(b.name));
+    let pick;
+    if (left.length >= want) pick = drinksChoose(left, !filters.size);
+    else if (!want) pick = [];
+    else { // everyone's been shown: finish with the leftovers, fill up from the rest (not what's on screen, where possible), start over
+      const rest = avail.filter((b) => !left.includes(b));
+      const fresh = rest.filter((b) => !onScreen.includes(b.name));
+      const from = fresh.length >= want - left.length ? fresh : rest;
+      pick = [...left, ...from.slice().sort(() => Math.random() - 0.5).slice(0, want - left.length)];
+      seen = [];
+    }
+    state = { week: d.week, sel, shown: pick.map((b) => b.name), seen: [...seen, ...pick.map((b) => b.name)] };
+    drinksSave(DRINKS_KEY, state);
+    draw(pick, list);
+  };
+
+  // The buttons sit in their own bar above the cards, so a redraw never moves focus off them.
+  let bar = document.getElementById("drinks-filters");
+  if (!bar) {
+    bar = el("div", "drinks-filters");
+    bar.id = "drinks-filters";
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Show only");
+    root.before(bar);
+  }
+  bar.replaceChildren(...DRINK_TYPES.map(([key, label]) => {
+    const b = el("button", "drinks-filter");
+    b.type = "button";
+    b.dataset.filter = key;
+    b.setAttribute("aria-pressed", filters.has(key) ? "true" : "false");
+    b.append(label, el("span", "count", String((d.counts && d.counts[key]) || 0)));
+    b.addEventListener("click", () => {
+      if (filters.has(key)) filters.delete(key); else filters.add(key);
+      drinksSave(DRINKS_FILTER_KEY, [...filters]);
+      b.setAttribute("aria-pressed", filters.has(key) ? "true" : "false");
+      update(false);
+    });
+    return b;
+  }));
+
+  draw(d.picks || [], null);
+  hoodRedraws.drinks = () => update(false);
+  if (narrowed() || (state && state.sel === "" && state.shown.length)) update(false);
+  if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
+}
+
 // ---------- New restaurants ----------
 
 function storyRows(list) {
@@ -1242,6 +1416,7 @@ Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loa
   .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("repertory").then(renderRepertory).catch((e) => showLoadError(document.getElementById("repertory-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
+loadData("drinks").then(renderDrinks).catch((e) => showLoadError(document.getElementById("drinks-body"), e));
 // New restaurants is off the page (owner, November 30, 2026); renderRestaurants is kept for reuse.
 // loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;

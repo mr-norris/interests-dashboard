@@ -92,6 +92,13 @@ jobs:
         working-directory: fetchers
         run: python date_night.py
 
+      # Picks three Eastside bars once a week (Monday) from config/drinks.json; later runs that week keep them.
+      # No outside requests.
+      - name: Drinks
+        continue-on-error: true
+        working-directory: fetchers
+        run: python drinks.py
+
       # JamBase: tracked artists' LA County dates, Despacio anywhere, and two weeks at the owner's venues.
       # Must never cost money: it checks JamBase's free quota count first and stops at 600 calls a period
       # (and 80 a run), well under the 1,000 free ones. Skipped when the secret isn't set.

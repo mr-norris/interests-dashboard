@@ -37,6 +37,7 @@ VALIDATORS = {
     "comedy.py": ("Comedy links", {"config/comedy-venues.json"}),
     "art.py": ("Art", {"config/galleries.json"}),
     "date_night.py": ("Restaurants", {"config/date-night-candidates.json", "config/eastside.json"}),
+    "drinks.py": ("Drinks", {"config/drinks.json", "config/eastside.json"}),
     "live_music.py": ("Live music", {"config/music-shows.json", "config/music-venues.json",
                                      "config/live-artists.json", "config/show-kinds.json",
                                      "config/la-county.json"}),
