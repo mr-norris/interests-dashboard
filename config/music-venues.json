@@ -174,6 +174,14 @@
       "pop_in": true
     },
     {
+      "name": "The Airliner",
+      "neighborhood": "Lincoln Heights",
+      "address": "2419 N Broadway",
+      "calendar_url": "https://www.barairliner.com/upcoming-events",
+      "ticketing": "Historic bar with cocktails, natural wine and Asian bar food, and an upstairs sound room for bands and DJ nights. Added by the owner on 2026-12-07 (issue #34). Checked 2026-12-07: its own calendar page is stale (newest events December 2025) and its robots.txt disallows the calendar's feed formats, so no reader was built. Concerts come from JamBase, which lists the venue, and club nights from 19hz.info.",
+      "pop_in": true
+    },
+    {
       "name": "The Baked Potato",
       "neighborhood": "Studio City",
       "address": "3787 Cahuenga Blvd W",

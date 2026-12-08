@@ -1347,6 +1347,14 @@
         "live_music"
       ],
       "note": "Andrew Callaghan's outlet (formerly All Gas No Brakes); its live shows are billed under the Channel 5 name. Find its Instagram handle, verify it against an official site link, then move it to 'accounts' with muse: watch, as for Andrew Callaghan above. Several unrelated accounts and acts share the name: don't guess."
+    },
+    {
+      "name": "The Airliner",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "note": "Pop-in venue at 2419 N Broadway, Lincoln Heights (added 2026-12-07). JamBase lists its concerts and 19hz.info its club nights, so watch it only for what those miss: karaoke, comedy and other one-off nights. A search on 2026-12-07 showed an account named airlinerbar giving the venue's address; verify it against an official link, then move it to 'accounts' with muse: watch and covered_by: [\"jambase\", \"19hz.info\"]. Its own site's calendar is stale."
     }
   ]
 }
