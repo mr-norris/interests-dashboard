@@ -1,0 +1,677 @@
+{
+  "_help": "The owner's bars for the Drinks section (issue #28): three are picked each week by fetchers/drinks.py, and the page's Wine bars, Cocktails, Beer and Bars buttons and Refresh draw from the whole list. Each bar needs 'name', 'address', 'neighborhood' (one of the names in config/eastside.json) and 'type': one of wine, cocktails, beer, bars, or a list of them with the best fit first. Optional: 'note' (one line shown on the card), 'website' and 'booking' (https links), 'price' ($ to $$$$), 'area' (a sub-area shown before the neighborhood), 'checked' (how and when it was verified; not shown), and 'paused': true to skip a bar without deleting it. A bar is added only with the owner's OK.",
+  "picks_per_week": 3,
+  "bars": [
+    {
+      "name": "Briciola",
+      "address": "3131 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "wine",
+      "note": "Small Italian bistro and wine bar on Sunset.",
+      "website": "https://briciolasilverlake.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. Map category is 'Bistro'; that it works for a glass of wine without dinner was not checked."
+    },
+    {
+      "name": "Bar Besito",
+      "address": "1710 Silver Lake Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "wine",
+      "note": "Spanish wine and tapas bar.",
+      "website": "https://barbesito.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. A second map listing, 'Bar Siesta', sits at the same address with no reviews, and Eater's Silver Lake guide names Bar Siesta at 1710 Silver Lake Blvd. One may be a rename of the other; not resolved."
+    },
+    {
+      "name": "Amiguita",
+      "address": "3510 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "wine",
+      "note": "Caribbean restaurant with a wine list, in the former Ruby Fruit space.",
+      "website": "https://www.amiguitala.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. Map category is only 'Caribbean restaurant'; nothing read today confirms it as a wine bar."
+    },
+    {
+      "name": "Seco",
+      "address": "3820 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "wine",
+      "note": "Natural-leaning wine bar with small plates.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a restaurant pick on the dashboard. Its only listed website is a social page, so website is null."
+    },
+    {
+      "name": "The Thirsty Crow",
+      "address": "2939 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "cocktails",
+      "note": "Saloon-style whiskey and cocktail bar with a busy happy hour.",
+      "website": "https://www.thirstycrowbar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only; no 2026 guide read."
+    },
+    {
+      "name": "4100 Bar",
+      "address": "1087 Manzanita St",
+      "neighborhood": "Silver Lake",
+      "type": "bars",
+      "note": "Dark, couch-filled neighborhood bar at Sunset Junction.",
+      "website": "https://www.4100bar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Zip is 90029, at the Sunset Junction edge of Silver Lake; listed under Silver Lake by the map search and review sites, not by a guide read today."
+    },
+    {
+      "name": "Cha Cha Lounge",
+      "address": "2375 Glendale Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "bars",
+      "note": "Loud tiki-roofed bar with foosball, a photo booth and DJs.",
+      "website": "https://chachalounge.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Red Lion Tavern",
+      "address": "2366 Glendale Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "beer",
+      "note": "German tavern with a rooftop beer garden, steins and sausages.",
+      "website": "https://www.redliontavern.net",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a restaurant pick on the dashboard. Already a restaurant candidate on the dashboard."
+    },
+    {
+      "name": "Bar Stella",
+      "address": "3930 Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "type": "cocktails",
+      "note": "Cocktail bar attached to Cafe Stella at Sunset Junction.",
+      "website": "https://cafestella.com/barstella",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Map rating is 3.7 from 83 reviews. Cafe Stella is already a restaurant candidate on the dashboard."
+    },
+    {
+      "name": "Butchr Bar",
+      "address": "301 Glendale Blvd",
+      "neighborhood": "Echo Park",
+      "type": "wine",
+      "note": "Butcher shop and steak restaurant with a wine bar.",
+      "website": "https://butchr.bar/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. 301 Glendale Blvd is at the southern edge of Echo Park, near Historic Filipinotown and Westlake; kept as Echo Park to match the dashboard."
+    },
+    {
+      "name": "Bar Flores",
+      "address": "1542 Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "type": "cocktails",
+      "note": "Upstairs Latin cocktail bar with a back deck and a long mezcal list.",
+      "website": "https://www.barflores.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Bar Henry",
+      "address": "1228 Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "type": "cocktails",
+      "note": "Low-lit, noir-looking cocktail bar at the Downtown end of Sunset.",
+      "website": "https://barhenry.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. 1228 Sunset is close to Victor Heights; The Infatuation files it under Echo Park."
+    },
+    {
+      "name": "El Prado",
+      "address": "1805 Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "type": ["wine", "beer"],
+      "note": "Wood-paneled natural wine and craft beer bar with vinyl DJs.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. No website on its map listing."
+    },
+    {
+      "name": "Bar Bandini",
+      "address": "2150 Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "type": "wine",
+      "note": "Narrow, stripped-down natural wine bar with beer on tap and snacks.",
+      "website": "https://www.barbandini.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "The Semi-Tropic",
+      "address": "1412 Glendale Blvd",
+      "neighborhood": "Echo Park",
+      "type": ["cocktails", "beer"],
+      "note": "All-day cafe-bar with cocktails, craft beer and small plates.",
+      "website": "https://thesemitropic.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only; types inferred from its map description."
+    },
+    {
+      "name": "Lowboy",
+      "address": "1540 Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "type": "cocktails",
+      "note": "Patio cocktail bar with smashburgers, downstairs from Bar Flores.",
+      "website": "https://lowboybar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Little Joy",
+      "address": "1477 Sunset Blvd",
+      "neighborhood": "Echo Park",
+      "type": "bars",
+      "note": "Scruffy jukebox dive with pool tables and cheap beer.",
+      "website": "https://littlejoy.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only. Map name is 'Little Joy Cocktails'."
+    },
+    {
+      "name": "Ototo",
+      "address": "1360 Allison Ave",
+      "neighborhood": "Echo Park",
+      "type": "wine",
+      "note": "Sake bar from the Tsubaki team with Japanese drinking snacks.",
+      "website": "https://www.ototo.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. It is a sake bar, which none of the four types fits; filed under wine as the nearest. Tsubaki next door is a restaurant candidate on the dashboard."
+    },
+    {
+      "name": "The Goldfish",
+      "address": "5043 York Blvd",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Cocktail bar with Thai and Indonesian food, arcade games and live music.",
+      "website": "https://www.thegoldfishla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "Sam's Place",
+      "address": "5530 Monte Vista St",
+      "neighborhood": "Highland Park",
+      "type": "wine",
+      "note": "Wine bar and restaurant just off Figueroa.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a restaurant pick on the dashboard. No website on its map listing."
+    },
+    {
+      "name": "La Cuevita",
+      "address": "5922 N Figueroa St",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Mezcal-leaning cocktail bar with a large patio and Sunday jazz.",
+      "website": "https://www.lacuevitabar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "The Hermosillo",
+      "address": "5125 York Blvd",
+      "neighborhood": "Highland Park",
+      "type": ["beer", "wine"],
+      "note": "Taproom for Highland Park Brewery with wine, bar food and a patio.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Gold Line",
+      "address": "5607 N Figueroa St",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Vinyl listening bar with thousands of records and cocktails.",
+      "website": "https://goldlinebar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Good Housekeeping",
+      "address": "5631 N Figueroa St",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Semi-hidden cocktail bar behind The Arroyo Club, with a nightly DJ.",
+      "website": "https://www.goodhousekeepinghlp.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Shares the street address 5631 N Figueroa with The Arroyo Club (same phone on both listings)."
+    },
+    {
+      "name": "Checker Hall",
+      "address": "104 N Ave 56",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Cocktail bar and Mediterranean restaurant beside the Lodge Room.",
+      "website": "https://www.checkerhall.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a restaurant pick on the dashboard. Already a restaurant candidate on the dashboard."
+    },
+    {
+      "name": "Johnny's Cocktails & Hi-Fi",
+      "address": "5006 York Blvd",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Old York Blvd dive reopened as an all-black vinyl bar with a hi-fi system.",
+      "website": "https://www.johnnysla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. A place that changed character: The Infatuation says it was a dive for 50-plus years before the hi-fi relaunch. Only 43 map reviews under the new listing."
+    },
+    {
+      "name": "Palomino",
+      "address": "5630 N Figueroa St",
+      "neighborhood": "Highland Park",
+      "type": "cocktails",
+      "note": "Calmer vinyl bar from the Gold Line team, across the street from it.",
+      "website": "https://palominobarla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. New: 19 map reviews. Opening year not found."
+    },
+    {
+      "name": "Capri Club",
+      "address": "4604 Eagle Rock Blvd",
+      "neighborhood": "Eagle Rock",
+      "type": "cocktails",
+      "note": "Italian aperitivo bar with spritzes, amari and snacks.",
+      "website": "https://capriclublosangeles.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Walt's Bar",
+      "address": "4680 Eagle Rock Blvd",
+      "neighborhood": "Eagle Rock",
+      "type": ["beer", "bars"],
+      "note": "Beer-and-wine bar with pinball and hot dogs in an old plumbing shop.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Its only listed website is a social page, so website is null."
+    },
+    {
+      "name": "The Fable",
+      "address": "1630 Colorado Blvd",
+      "neighborhood": "Eagle Rock",
+      "type": ["bars", "beer"],
+      "note": "Wood-paneled pub with a fireplace, craft beer, darts and karaoke.",
+      "website": "https://www.thefable.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only."
+    },
+    {
+      "name": "Western Station Beer and Wine",
+      "address": "2305 Colorado Blvd",
+      "neighborhood": "Eagle Rock",
+      "type": ["beer", "wine"],
+      "note": "Small beer and wine bar on Colorado Blvd.",
+      "website": "https://www.westernstationbeerandwine.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only (44 reviews); what it serves is inferred from its name."
+    },
+    {
+      "name": "Solarc Brewing",
+      "address": "3505 N Eagle Rock Blvd",
+      "neighborhood": "Glassell Park",
+      "type": "beer",
+      "note": "Small brewery taproom known for gruits and botanical beers.",
+      "website": "https://www.solarcbrewing.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard. Beer style in the note is from general knowledge, not a source read today."
+    },
+    {
+      "name": "Verdugo Bar",
+      "address": "3408 Verdugo Rd",
+      "neighborhood": "Glassell Park",
+      "type": ["beer", "bars"],
+      "note": "Craft beer bar with a big patio, DJs and food trucks.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "Wife and the Somm",
+      "address": "3416 Verdugo Rd",
+      "neighborhood": "Glassell Park",
+      "type": "wine",
+      "note": "Wine bar, bottle shop and Californian small plates next to Verdugo Bar.",
+      "website": "https://www.wifeandthesomm.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a restaurant pick on the dashboard."
+    },
+    {
+      "name": "Little Ripper",
+      "address": "4155 Verdugo Rd",
+      "neighborhood": "Glassell Park",
+      "type": "wine",
+      "note": "Australian cafe that turns wine bar in the evening.",
+      "website": "https://www.littleripper.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. Evening wine hours were not checked."
+    },
+    {
+      "name": "The Grant",
+      "address": "3515 N Eagle Rock Blvd",
+      "neighborhood": "Glassell Park",
+      "type": ["cocktails", "bars"],
+      "note": "Neighborhood cocktail bar beside Solarc and Dunsmoor.",
+      "website": "https://www.thegrantbarla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. The only guide naming it is from 2023; current status rests on the map listing."
+    },
+    {
+      "name": "Permanent Records Roadhouse",
+      "address": "1906 Cypress Ave",
+      "neighborhood": "Cypress Park",
+      "type": ["bars", "beer"],
+      "note": "Record shop with a beer-and-wine bar, a patio and live bands.",
+      "website": "https://www.permanentrecordsla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "Footsie's",
+      "address": "2640 N Figueroa St",
+      "neighborhood": "Cypress Park",
+      "type": "bars",
+      "note": "Dim neighborhood bar with a jukebox, pool table and patio.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard. Map listing spells it 'Footsies'; its only listed website is a social page, so website is null. The Infatuation files it under Lincoln Heights; the dashboard has it as Cypress Park."
+    },
+    {
+      "name": "Barra Santos",
+      "address": "1215 Cypress Ave",
+      "neighborhood": "Cypress Park",
+      "type": "wine",
+      "note": "Small Portuguese wine bar with petiscos and a short cocktail list.",
+      "website": "https://www.barrasantosla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. Already a restaurant candidate on the dashboard. The cocktail list in the note is from general knowledge, not checked today."
+    },
+    {
+      "name": "Nico's",
+      "address": "3111 Glendale Blvd #2",
+      "neighborhood": "Atwater Village",
+      "type": "wine",
+      "note": "Wine shop with a small wine bar and a back room for comedy and music.",
+      "website": "https://nicosla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard. The map has two listings in the same suite: 'nico's' (wine store, wine bar) and 'baby battista' (wine bar, comedy club), both using nicosla.com. Eater's wine bar guide (Oct 2025) lists the bar as Baby Battista."
+    },
+    {
+      "name": "Club Tee Gee",
+      "address": "3210 Glendale Blvd",
+      "neighborhood": "Atwater Village",
+      "type": "bars",
+      "note": "Long-running neighborhood dive with cocktails, a back room and regular shows.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard. No website on its map listing."
+    },
+    {
+      "name": "The High Low",
+      "address": "3000 Los Feliz Blvd",
+      "neighborhood": "Atwater Village",
+      "type": "bars",
+      "note": "Neighborhood bar with a full bar and a calendar of live music.",
+      "website": "https://thehighlowbar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a pop-in venue on the dashboard. Type is inferred from the map category ('Bar'); no guide read for it."
+    },
+    {
+      "name": "Bigfoot Lodge",
+      "address": "3172 Los Feliz Blvd",
+      "neighborhood": "Atwater Village",
+      "type": ["bars", "cocktails"],
+      "note": "Log-cabin themed bar with novelty cocktails, DJs and bingo nights.",
+      "website": "https://www.bigfootlodge.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "The Roost",
+      "address": "3100 Los Feliz Blvd",
+      "neighborhood": "Atwater Village",
+      "type": "bars",
+      "note": "Red-lit old-school dive with a jukebox and Thai food.",
+      "website": "https://www.theroostcocktails.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only. Map name is 'The Roost Cocktails'."
+    },
+    {
+      "name": "The Continental Club",
+      "address": "116 W 4th St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Basement cocktail lounge in the Historic Core with live music and dancing.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a pop-in venue on the dashboard. Map categories include dance club and event venue, so some nights it runs more as a club than a bar. Map gives the address as '116 4th St' (no W). No website on the listing."
+    },
+    {
+      "name": "Bar Sawa",
+      "address": "111 San Pedro St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Eight-seat Little Tokyo counter pairing Edomae sushi omakase with Japanese-style cocktails and whisky.",
+      "website": "https://barsawa.us/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing; not otherwise resolved. Also a restaurant pick on the dashboard. Probably not a drinks-only stop. Its own site describes an eight-seat omakase counter booked by reservation, and says nothing about seating guests for drinks alone. It also calls itself a 'night bar'. The owner chose to include it."
+    },
+    {
+      "name": "Everson Royce Bar",
+      "address": "1936 E 7th St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Arts District cocktail bar with a big back patio and a well-known burger.",
+      "website": "https://www.erbla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Death & Co",
+      "address": "818 E 3rd St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Arts District outpost of the New York cocktail bar, below street level.",
+      "website": "https://www.deathandcompany.com/location/dtla/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. One of several Death & Co locations nationally; included because current guides rank it."
+    },
+    {
+      "name": "The Let's Go! Disco & Cocktail Club",
+      "address": "710 E 4th Pl",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Italian-disco themed Arts District cocktail lounge.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Map rating is 3.7 from 60 reviews despite the guide rankings. No website on the listing."
+    },
+    {
+      "name": "The Wolves",
+      "address": "519 S Spring St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Ornate Historic Core cocktail bar with house-made liqueurs.",
+      "website": "https://thewolvesdtla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Steep After Dark",
+      "address": "970 N Broadway #112",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Chinatown tea house that serves tea-based cocktails in the evening.",
+      "website": "https://www.steepla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Listed on the map as 'Steep LA' (tea house). Eater says the cocktail hours run Wednesday to Sunday nights; check before going."
+    },
+    {
+      "name": "Apotheke",
+      "address": "1746 N Spring St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Apothecary-themed cocktail bar with a patio north of Chinatown.",
+      "website": "https://www.apothekemixology.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Time Out files it under Chinatown; the address is in the industrial strip north of it by the State Historic Park. Branch of a New York bar."
+    },
+    {
+      "name": "Wolf & Crane",
+      "address": "366 E 2nd St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Little Tokyo bar focused on Japanese whisky and highballs.",
+      "website": "https://www.wolfandcranebar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only."
+    },
+    {
+      "name": "Seven Grand",
+      "address": "515 W 7th St",
+      "neighborhood": "Downtown LA",
+      "type": "cocktails",
+      "note": "Second-floor whiskey bar with hunting-lodge decor and a very long list.",
+      "website": "https://www.sevengrandbars.com/la",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Current status rests on the map listing; the guide that names it is from 2024. Has sister bars in other cities."
+    },
+    {
+      "name": "Café Triste",
+      "address": "980 N Broadway",
+      "neighborhood": "Downtown LA",
+      "type": "wine",
+      "note": "Chinatown natural wine bar with small plates.",
+      "website": "https://www.cafetristela.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Kippered",
+      "address": "361 S Broadway",
+      "neighborhood": "Downtown LA",
+      "type": "wine",
+      "note": "Historic Core wine and tinned-fish bar from the DTLA Cheese team.",
+      "website": "https://www.dtlacheese.com/about-4",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Good Clean Fun",
+      "address": "868 S Olive St",
+      "neighborhood": "Downtown LA",
+      "type": "wine",
+      "note": "Natural wine bar, bottle shop and daytime cafe in South Park.",
+      "website": "https://gcfwines.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. 'South Park' is my reading of the address, not from a source."
+    },
+    {
+      "name": "Highland Park Brewery",
+      "address": "1220 N Spring St",
+      "neighborhood": "Downtown LA",
+      "type": "beer",
+      "note": "The brewery's large Chinatown taproom, with food.",
+      "website": "https://hpb.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Name is easy to misfile: this is the Chinatown brewery, not in Highland Park. Its Highland Park outlet is The Hermosillo, listed separately."
+    },
+    {
+      "name": "Boomtown Brewery",
+      "address": "700 Jackson St",
+      "neighborhood": "Downtown LA",
+      "type": "beer",
+      "note": "Warehouse brewery taproom with games, art and events in the Arts District.",
+      "website": "https://www.boomtownbrew.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only."
+    },
+    {
+      "name": "Tony's Saloon",
+      "address": "2017 E 7th St",
+      "neighborhood": "Downtown LA",
+      "type": "bars",
+      "note": "Arts District dive with pool, ping-pong and a patio.",
+      "website": "https://www.tonyssaloon.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Melody Lounge",
+      "address": "939 N Hill St",
+      "neighborhood": "Downtown LA",
+      "type": ["bars", "beer"],
+      "note": "Lantern-lit Chinatown bar with craft beer, cocktails and DJs.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only; its only listed website is a social page, so website is null."
+    },
+    {
+      "name": "1642",
+      "address": "1642 W Temple St",
+      "neighborhood": "Historic Filipinotown",
+      "type": ["wine", "beer"],
+      "note": "Candlelit beer-and-wine bar with live music nights.",
+      "website": "https://www.1642bar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard. The Infatuation tags it Echo Park and describes it as on the Echo Park / Historic Filipinotown edge."
+    },
+    {
+      "name": "Thunderbolt",
+      "address": "1263 W Temple St",
+      "neighborhood": "Historic Filipinotown",
+      "type": "cocktails",
+      "note": "Neighborhood cocktail bar with Southern snacks and a deep Madeira list.",
+      "website": "https://www.thunderboltla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Borderline between two of the eleven, not in or out of the area: Time Out and The Infatuation's tag say Echo Park; The Infatuation's Eastside guide and a 2026 bar ranking file it under Historic Filipinotown. Filed as Historic Filipinotown."
+    },
+    {
+      "name": "Shim Sham",
+      "address": "3123 Beverly Blvd",
+      "neighborhood": "Historic Filipinotown",
+      "type": ["cocktails", "bars"],
+      "note": "Relaxed cocktail-and-beer neighborhood bar in the former Genever space.",
+      "website": "https://shimshamla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "Crawfords",
+      "address": "2616 Beverly Blvd",
+      "neighborhood": "Historic Filipinotown",
+      "type": ["bars", "beer"],
+      "note": "Beer-and-wine dive with pool tables and fried chicken.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. The guide naming it is from 2023; current status rests on the map listing. No website on the listing."
+    },
+    {
+      "name": "Jōdo Saké Bar",
+      "address": "2126 W Temple St",
+      "neighborhood": "Historic Filipinotown",
+      "type": "wine",
+      "note": "Casual sake bar with small plates and a hi-fi listening setup.",
+      "website": "https://jodosakebar.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing; not otherwise resolved. Address conflict: the map listing and the bar's own site put it in Historic Filipinotown (2126 W Temple St), but The Infatuation prints 800 N Alameda St (Union Station) for 'Jodo Sake Bar'. Could be a second site, a move or a guide error; not resolved. New (30 map reviews). Sake fits none of the four types; filed under wine."
+    },
+    {
+      "name": "Justine's Wine Bar",
+      "address": "2029 Blake Ave #102",
+      "neighborhood": "Frogtown",
+      "type": "wine",
+      "note": "Small wine bar with a short food menu near the river path.",
+      "website": "https://www.justines.shop/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue and a restaurant pick on the dashboard. No website on its map listing."
+    },
+    {
+      "name": "Zebulon",
+      "address": "2478 Fletcher Dr",
+      "neighborhood": "Frogtown",
+      "type": "bars",
+      "note": "Music venue with a front cafe-bar and patio open on show nights.",
+      "website": "https://zebulon.la/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a pop-in venue on the dashboard. Primarily a concert venue; whether the bar is worth a visit with no show on was not checked."
+    },
+    {
+      "name": "Frogtown Brewery",
+      "address": "2931 Gilroy St",
+      "neighborhood": "Frogtown",
+      "type": "beer",
+      "note": "Neighborhood brewery taproom near the LA River bike path.",
+      "website": "https://www.frogtownbrewery.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only."
+    },
+    {
+      "name": "The Airliner",
+      "address": "2419 N Broadway",
+      "neighborhood": "Lincoln Heights",
+      "type": ["cocktails", "wine"],
+      "note": "Revived historic bar with cocktails, natural wine, a patio and upstairs events.",
+      "website": "https://www.barairliner.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "Benny Boy Brewing",
+      "address": "1821 Daly St",
+      "neighborhood": "Lincoln Heights",
+      "type": "beer",
+      "note": "Brewery and cider house with a large outdoor yard.",
+      "website": "https://bennyboybrewing.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Map lists it at '1821 N Daly St'."
+    },
+    {
+      "name": "Plush Cellar",
+      "address": "2420 Daly St",
+      "neighborhood": "Lincoln Heights",
+      "type": "bars",
+      "note": "New neighborhood bar across from Zizou.",
+      "website": "https://www.plushcellarla.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Only 3 map reviews, so very new or little visited; what it pours was not confirmed. The sweep in issue #34 recorded it as a neighborhood bar since 1962 with karaoke on Wednesdays; the two accounts don't agree."
+    },
+    {
+      "name": "Barbara's at the Brewery",
+      "address": "620 Moulton Ave #110",
+      "neighborhood": "Lincoln Heights",
+      "type": ["beer", "bars"],
+      "note": "Family-run bar and grill inside the Brewery artist colony, with craft beer.",
+      "website": "https://www.barbarasatthebrewery.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site."
+    },
+    {
+      "name": "The Office Bar & Grill",
+      "address": "2412 N Broadway",
+      "neighborhood": "Lincoln Heights",
+      "type": "bars",
+      "note": "Broadway bar and grill with karaoke, a DJ area and tavern food.",
+      "website": "https://to-barngrill.com/",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Still only confirmed by its map listing (operating, 397 reviews) and the website that listing gives; the website itself was not opened."
+    },
+    {
+      "name": "Zizou",
+      "address": "2425 Daly St",
+      "neighborhood": "Lincoln Heights",
+      "type": "wine",
+      "note": "Modern French restaurant and wine bar.",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Also a restaurant pick on the dashboard. Map category is 'Modern French restaurant'; no website on the listing."
+    },
+    {
+      "name": "The 1917 at San Antonio Winery",
+      "address": "737 Lamar St",
+      "neighborhood": "Lincoln Heights",
+      "type": "wine",
+      "note": "Wine bar and bistro inside the city's oldest working winery.",
+      "booking": "https://www.exploretock.com/sanantoniowinerylosangeles",
+      "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only. Lincoln Heights is from general knowledge of where the winery sits, not from a source read today. The listed website is a booking page, so it may need a reservation. The restaurant sweep in issue #34 found it closes by 4 or 5 PM, so it is a daytime stop; the owner chose to include it."
+    }
+  ]
+}
