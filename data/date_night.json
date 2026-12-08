@@ -1,22 +1,72 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-08T07:24:11+00:00",
- "last_attempt_at": "2026-12-08T07:24:11+00:00",
+ "fetched_at": "2026-12-08T07:32:54+00:00",
+ "last_attempt_at": "2026-12-08T07:32:54+00:00",
  "error": null,
  "data": {
   "week": "2026-12-07",
   "neighborhoods": [
-   "Silver Lake",
-   "Echo Park",
-   "Highland Park",
-   "Eagle Rock",
-   "Glassell Park",
-   "Cypress Park",
-   "Atwater Village",
-   "Downtown LA",
-   "Historic Filipinotown",
-   "Frogtown",
-   "Lincoln Heights"
+   {
+    "label": "Silver Lake",
+    "hoods": [
+     "Silver Lake"
+    ]
+   },
+   {
+    "label": "Echo Park",
+    "hoods": [
+     "Echo Park"
+    ]
+   },
+   {
+    "label": "Highland Park",
+    "hoods": [
+     "Highland Park"
+    ]
+   },
+   {
+    "label": "Eagle Rock",
+    "hoods": [
+     "Eagle Rock"
+    ]
+   },
+   {
+    "label": "Cypress & Glassell Park",
+    "hoods": [
+     "Glassell Park",
+     "Cypress Park"
+    ]
+   },
+   {
+    "label": "Atwater Village",
+    "hoods": [
+     "Atwater Village"
+    ]
+   },
+   {
+    "label": "Downtown LA",
+    "hoods": [
+     "Downtown LA"
+    ]
+   },
+   {
+    "label": "Historic Filipinotown",
+    "hoods": [
+     "Historic Filipinotown"
+    ]
+   },
+   {
+    "label": "Frogtown",
+    "hoods": [
+     "Frogtown"
+    ]
+   },
+   {
+    "label": "Lincoln Heights",
+    "hoods": [
+     "Lincoln Heights"
+    ]
+   }
   ],
   "picks": [
    {

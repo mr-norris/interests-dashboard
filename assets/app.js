@@ -307,38 +307,42 @@ function showRows(list, withYear, timeOnly, noStar) {
 const hoodFilter = new Set();
 const venueHoods = new Map(); // venue or club name → its Eastside neighborhood
 const hoodRedraws = {};       // section → the function that redraws it for the current choice
-let hoodOrder = [];
+let hoodButtons = []; // { label, hoods: [neighborhood names] }; a button can cover more than one neighborhood
 const inHoods = (hood) => !hoodFilter.size || (!!hood && hoodFilter.has(hood));
 function noteVenueHoods(venues) {
   for (const v of venues || []) if (v.hood) venueHoods.set(v.name, v.hood);
 }
-// "Highland Park", "Highland Park or Eagle Rock", then "these neighborhoods".
+// The pressed buttons' labels: "Highland Park", "Highland Park or Eagle Rock", then "these neighborhoods".
+const hoodPressed = (btn) => btn.hoods.every((h) => hoodFilter.has(h));
 function hoodPhrase() {
-  const names = hoodOrder.filter((n) => hoodFilter.has(n));
+  const names = hoodButtons.filter(hoodPressed).map((btn) => btn.label);
   return names.length <= 2 ? names.join(" or ") : "these neighborhoods";
 }
-function drawHoodFilters(names) {
+// `list` is the buttons from data/date_night.json: a label and the neighborhoods it covers (config/eastside.json
+// can give two neighborhoods one button, as with Cypress & Glassell Park). A plain name is its own button.
+function drawHoodFilters(list) {
   const bar = document.getElementById("hood-filters");
-  if (!bar || !Array.isArray(names) || !names.length || bar.childNodes.length) return;
+  if (!bar || !Array.isArray(list) || !list.length || bar.childNodes.length) return;
   // Alphabetical (owner, December 7, 2026), whatever order the config lists them in.
-  names = names.slice().sort((a, b) => a.localeCompare(b));
-  hoodOrder = names;
+  hoodButtons = list.map((x) => (typeof x === "string" ? { label: x, hoods: [x] } : x))
+    .filter((x) => x && x.label && Array.isArray(x.hoods) && x.hoods.length)
+    .sort((a, b) => a.label.localeCompare(b.label));
   const clear = el("button", "hood-clear", "Clear");
   clear.type = "button";
   const changed = () => {
-    for (const b of bar.querySelectorAll("button[data-hood]")) b.setAttribute("aria-pressed", hoodFilter.has(b.dataset.hood) ? "true" : "false");
+    bar.querySelectorAll("button.hood-filter").forEach((b, i) => b.setAttribute("aria-pressed", hoodPressed(hoodButtons[i]) ? "true" : "false"));
     clear.hidden = !hoodFilter.size;
     for (const redraw of Object.values(hoodRedraws)) {
       try { redraw(); } catch (e) { console.error(e); }
     }
   };
-  const buttons = names.map((name) => {
-    const b = el("button", "hood-filter", name);
+  const buttons = hoodButtons.map((btn) => {
+    const b = el("button", "hood-filter", btn.label);
     b.type = "button";
-    b.dataset.hood = name;
     b.setAttribute("aria-pressed", "false");
     b.addEventListener("click", () => {
-      if (hoodFilter.has(name)) hoodFilter.delete(name); else hoodFilter.add(name);
+      const on = hoodPressed(btn);
+      for (const h of btn.hoods) { if (on) hoodFilter.delete(h); else hoodFilter.add(h); }
       changed();
     });
     return b;

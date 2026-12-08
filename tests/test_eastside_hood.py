@@ -47,5 +47,28 @@ class EastsideHood(unittest.TestCase):
         self.assertIsNone(self.hood("East Silver Lake Heights"))
 
 
+class FilterButtons(unittest.TestCase):
+    def buttons(self, hoods):
+        with mock.patch.object(common, "load_config", return_value={"neighborhoods": hoods}):
+            return common.eastside_buttons()
+
+    def test_one_button_per_neighborhood_by_default(self):
+        got = self.buttons([{"name": "Silver Lake", "names": []}, {"name": "Echo Park", "names": []}])
+        self.assertEqual(got, [{"label": "Silver Lake", "hoods": ["Silver Lake"]}, {"label": "Echo Park", "hoods": ["Echo Park"]}])
+
+    def test_a_shared_label_makes_one_button(self):
+        got = self.buttons([
+            {"name": "Glassell Park", "filter_button": "Cypress & Glassell Park", "names": []},
+            {"name": "Silver Lake", "names": []},
+            {"name": "Cypress Park", "filter_button": "Cypress & Glassell Park", "names": []},
+        ])
+        self.assertEqual(got, [{"label": "Cypress & Glassell Park", "hoods": ["Glassell Park", "Cypress Park"]},
+                               {"label": "Silver Lake", "hoods": ["Silver Lake"]}])
+
+    def test_an_empty_label_fails(self):
+        with self.assertRaises(SystemExit):
+            self.buttons([{"name": "Silver Lake", "filter_button": " ", "names": []}])
+
+
 if __name__ == "__main__":
     unittest.main()

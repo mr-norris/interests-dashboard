@@ -73,6 +73,19 @@ def eastside_names() -> dict:
             for n in [hood["name"], *hood.get("names", [])]}
 
 
+def eastside_buttons() -> list[dict]:
+    """The page's neighborhood filter buttons, from config/eastside.json: one per neighborhood, labeled with its
+    name, except that neighborhoods sharing a 'filter_button' label share one button. Each is
+    {"label": ..., "hoods": [neighborhood names]}; the order is the config's (the page sorts by label)."""
+    buttons: dict[str, list[str]] = {}
+    for hood in load_config("eastside.json").get("neighborhoods", []):
+        label = hood.get("filter_button", hood["name"])
+        if not isinstance(label, str) or not label.strip():
+            raise SystemExit(f"config/eastside.json: {hood['name']} filter_button must be a label, like \"Cypress & Glassell Park\"")
+        buttons.setdefault(label.strip(), []).append(hood["name"])
+    return [{"label": label, "hoods": hoods} for label, hoods in buttons.items()]
+
+
 def eastside_hood(raw, names: dict) -> str | None:
     """The Eastside neighborhood a place's 'neighborhood' text names, for the page's neighborhood filter (issue #27);
     None when the place is elsewhere. A sub-area counts as its neighborhood, and so does either half of a name

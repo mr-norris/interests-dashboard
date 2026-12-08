@@ -25,7 +25,7 @@ import urllib.parse
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, load_config, run
+from common import DATA_DIR, eastside_buttons, load_config, run
 
 LA = ZoneInfo("America/Los_Angeles")
 PRICES = {"$$", "$$$", "$$$$"}
@@ -191,8 +191,8 @@ def fetch() -> dict:
 
     return {
         "week": week.isoformat(),
-        # The Eastside neighborhoods, in the config's order: the page's neighborhood filter buttons (issue #27).
-        "neighborhoods": [h["name"] for h in load_config("eastside.json")["neighborhoods"]],
+        # The page's neighborhood filter buttons (issue #27): a label and the neighborhoods it covers.
+        "neighborhoods": eastside_buttons(),
         "picks": picks,
         "pool_size": len(cands),
         "left_this_cycle": len([c for c in cands if c["name"] not in cycle_used]),
