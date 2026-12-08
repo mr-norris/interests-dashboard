@@ -1326,6 +1326,42 @@
       "booking": "https://www.opentable.com/r/rasarumah-los-angeles",
       "note": "38-seat retro tiki-tinged room from chef Johnny Lee (ex-Pearl River Deli) with bold sambals, curries, shareable plates and rum drinks; Michelin-listed.",
       "checked": "2026-11-29: Roadbook LA restaurant guide updated Nov 27, 2026 (lists it in Historic Filipinotown); Michelin Guide listing ($$$, hours Tue-Sat 5-10, Sun-Mon 5-9); own site live with OpenTable booking; opened Dec 2024 (LA Times, Dec 27, 2024). Edge case: 3107 Beverly is likely just west of Hoover St, the neighborhood's official west edge (one ZIP listed as 90057); Michelin, Roadbook and LA Times all call it Historic Filipinotown. Michelin links Resy, own site links OpenTable; used the own-site one. Added in the November 29, 2026 neighborhood sweep (issue #5)."
+    },
+    {
+      "name": "Loreto",
+      "address": "1991 Blake Ave",
+      "neighborhood": "Frogtown",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Mexican seafood (Sinaloa and Baja)",
+      "website": "https://loreto.la/",
+      "booking": "https://www.sevenrooms.com/reservations/loreto",
+      "note": "Big, buzzy room and a garden courtyard for aguachiles, ceviches, tostadas and whole butterflied fish, with strong cocktails. Dinner every night.",
+      "checked": "2026-12-07: own site (\"Frogtown, Los Angeles\", 1991 Blake Ave, dinner every day, weekdays 5 to about 9 PM, weekends 5 to about 10 PM, Reserve link to SevenRooms); Eater LA dining report Mar 9, 2026; Yelp 'Updated December 2026'; opened Mar 2023 (Eater LA, Mar 23, 2023), so tagged proven. Price is a judgment: OpenTable lists it in its top band (\"$50 and over\") and The Infatuation calls it splurge-y and upscale, but the $$$$ places on this list are tasting menus and omakase counters, so it is $$$ here. Added at the owner's request (issue #30)."
+    },
+    {
+      "name": "Lingua Franca",
+      "address": "2990 Allesandro St",
+      "neighborhood": "Frogtown",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "Californian",
+      "website": "https://www.linguafrancaco.com/",
+      "booking": "https://www.opentable.com/r/lingua-franca-los-angeles",
+      "note": "Seasonal Californian plates and natural wine on a patio beside the LA River path, from the Wax Paper team. Closed Tuesdays.",
+      "checked": "2026-12-07: own site (2990 Allesandro St; open Wednesday to Monday, dinner 5-9, Fri and Sat until 10, weekend brunch 10-3, closed Tuesdays; takes reservations through OpenTable); OpenTable listing live (\"$31 to $50\", so $$$); Yelp 'Updated December 2026'; The Infatuation files it under Frogtown and calls it pricey; opened early 2023 (LA Times, Mar 2, 2023), so tagged proven. The Infatuation gives the address as 2984 Allesandro; the restaurant's own site is used. Added at the owner's request (issue #30)."
+    },
+    {
+      "name": "Justine's Wine Bar",
+      "address": "2029 Blake Ave #102",
+      "neighborhood": "Frogtown",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Wine bar with vegan Italian food",
+      "website": "https://www.justines.shop/",
+      "reservations": "walk-in",
+      "note": "Candlelit natural-wine bar behind the Just What I Kneaded bakery, with a patio and a vegan Italian menu (spaghetti and meatballs, mushroom calamari, lasagna). Open late every night.",
+      "checked": "2026-12-07: own site (\"Located in Frogtown\", 2029 Blake Ave 102; Mon-Thu 4-11 PM, Fri 4 PM-midnight, Sat 3 PM-midnight, Sun 3-11 PM; only a private-party form, no table booking); its public profile says no reservations and The Infatuation's review (8.1, Frogtown) calls it good for walk-ins, so walk-in; Yelp 'Updated December 2026'; opened Aug 2023 (LA Times, Aug 25, 2023), so tagged proven. Price $$ from a wine-guide listing and reviews calling it reasonable; no menu prices were read. Also a pop-in venue in config/music-venues.json, so it can show under Before/After Dinner too (the owner is fine with both). Added at the owner's request (issue #30)."
     }
   ]
 }
