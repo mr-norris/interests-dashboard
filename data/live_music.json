@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-08T05:33:01+00:00",
- "last_attempt_at": "2026-12-08T05:33:01+00:00",
+ "fetched_at": "2026-12-08T05:43:05+00:00",
+ "last_attempt_at": "2026-12-08T05:43:05+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2389,6 +2389,13 @@
     "name": "Footsie's",
     "neighborhood": "Cypress Park",
     "calendar_url": "https://www.songkick.com/venues/1272536-footsies",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "The Airliner",
+    "neighborhood": "Lincoln Heights",
+    "calendar_url": "https://www.barairliner.com/upcoming-events",
     "pop_in": true,
     "tag": null
    },
