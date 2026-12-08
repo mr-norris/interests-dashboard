@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -571,6 +571,15 @@
    "jambase_name": "DJ Harvey",
    "status": "resolved by exact name",
    "checked": "2026-12-03"
+  },
+  "Andrew Callaghan||": {
+   "name": "Andrew Callaghan",
+   "mbid": "456459c5-2cfb-4e45-adfd-7655585628ad",
+   "mb_name": "Andrew Callaghan",
+   "jambase": null,
+   "status": "not on JamBase",
+   "candidates": [],
+   "checked": "2026-12-08"
   }
  },
  "venues": {
@@ -687,7 +696,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -770,7 +779,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -789,7 +798,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -839,6 +848,13 @@
    "city": "South Pasadena",
    "status": "resolved",
    "checked": "2026-12-03"
+  },
+  "The Airliner": {
+   "jambase": "jambase:367085",
+   "jambase_name": "The Airliner",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-08"
   }
  }
 }

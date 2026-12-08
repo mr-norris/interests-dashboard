@@ -1,98 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-07T08:23:19+00:00",
- "last_attempt_at": "2026-12-07T08:23:19+00:00",
+ "fetched_at": "2026-12-08T08:23:22+00:00",
+ "last_attempt_at": "2026-12-08T08:23:22+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "Nosferatu: A Symphony of Horror",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-07T14:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/nosferatu-a-symphony-of-horror-01a19dc1-d528-1837-f1ff-e4c681799116",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "\"Listen\"",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-07T17:45:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/listen-12-07-2026/",
-    "note": "Q&A with filmmaker Taliesin Black-Brown and subject Hank Lentfer. Moderated by Matt Carey.",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": []
-   },
-   {
-    "title": "Cinematic Void Presents SANTO Y LA VENGANZA DE LA MOMIA",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-07T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-y-la-venganza-de-la-momia-12-07-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-07T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-7-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ]
-   },
-   {
-    "title": "Fatherland / Last Resort",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-07T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/fatherland-last-resort-12-07-2026/",
-    "note": "Q&A with filmmaker Paweł Pawlikowski. Moderated by Sacha Gervasi.",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": []
-   },
-   {
-    "title": "Highlights from Alfred Hitchcock’s Home Movies",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-07T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/highlights-from-alfred-hitchcocks-home-movies-01a19e0d-09f8-0788-603b-b2ca0fe7a073",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
-   {
-    "title": "Graduation",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-07T21:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/graduation-12-07-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": []
-   },
    {
     "title": "Symbiopsychotaxiplasm: Take One",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -137,7 +50,7 @@
     "venue": "Aero Theatre (Cinematheque)",
     "start": "2026-12-08T19:30:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/bunker-the-father-12-08-2026/",
-    "note": "Q&A with filmmaker Florian Zeller",
+    "note": "Q&A with filmmaker Florian Zeller. Moderated by Jenelle Riley.",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -508,11 +421,11 @@
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-12T13:00:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/film-girlz-brunch-presents-film-girlz-fest-12-12-2026/",
-    "note": null,
+    "note": "Q&A with the filmmakers",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
-    "guest": false,
+    "guest": true,
     "directors": []
    },
    {
@@ -535,6 +448,18 @@
     "note": null,
     "sold_out": false,
     "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": []
+   },
+   {
+    "title": "Eight Crazy Nights",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-12T14:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/eight-crazy-nights-12-12-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
     "print": null,
     "guest": false,
     "directors": []
@@ -955,36 +880,79 @@
     "print": null,
     "guest": false,
     "directors": []
+   },
+   {
+    "title": "Sundance Short Film Tour",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-15T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/sundance-short-film-tour-12-15-2026/",
+    "note": "Q&A with filmmakers",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": []
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-15T19:30:00-08:00",
+    "link": "https://thenewbev.com/program/december-15-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ]
+   },
+   {
+    "title": "World War Z",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-15T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/world-war-z-12-15-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": []
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-07T08:23:20+00:00",
+    "last_ok": "2026-12-08T08:23:22+00:00",
     "screenings": 14,
     "error": null,
-    "link": "https://thenewbev.com/schedule/"
+    "link": "https://thenewbev.com/schedule/",
+    "hood": null
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-07T08:23:21+00:00",
-    "screenings": 29,
+    "last_ok": "2026-12-08T08:23:23+00:00",
+    "screenings": 28,
     "error": null,
-    "link": "https://www.americancinematheque.com/now-showing/"
+    "link": "https://www.americancinematheque.com/now-showing/",
+    "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-07T08:23:22+00:00",
+    "last_ok": "2026-12-08T08:23:24+00:00",
     "screenings": 22,
     "error": null,
-    "link": "https://vidiotsfoundation.org/"
+    "link": "https://vidiotsfoundation.org/",
+    "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-07T08:23:23+00:00",
-    "screenings": 12,
+    "last_ok": "2026-12-08T08:23:25+00:00",
+    "screenings": 10,
     "error": null,
-    "link": "https://www.academymuseum.org/calendar"
+    "link": "https://www.academymuseum.org/calendar",
+    "hood": null
    }
   }
  }

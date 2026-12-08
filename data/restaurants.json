@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-07T08:23:23+00:00",
- "last_attempt_at": "2026-12-07T08:23:23+00:00",
+ "fetched_at": "2026-12-08T08:23:25+00:00",
+ "last_attempt_at": "2026-12-08T08:23:25+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "The Best Dishes Eater Editors Ate This Week: December 7",
+    "link": "https://la.eater.com/where-to-eat/309018/the-best-dishes-eater-editors-ate-this-week-december-7",
+    "published": "2026-12-07T20:50:37+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "Your Los Angeles Restaurant Weekend Guide: December 4",
     "link": "https://la.eater.com/where-to-eat/308916/your-los-angeles-restaurant-weekend-guide-december-4",
@@ -116,7 +124,9 @@
    "Cypress Park",
    "Atwater Village",
    "Downtown LA",
-   "Historic Filipinotown"
+   "Historic Filipinotown",
+   "Frogtown",
+   "Lincoln Heights"
   ]
  }
 }

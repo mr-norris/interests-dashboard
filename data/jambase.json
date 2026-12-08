@@ -1,224 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-07T08:23:23+00:00",
- "last_attempt_at": "2026-12-07T08:23:23+00:00",
+ "fetched_at": "2026-12-08T08:23:25+00:00",
+ "last_attempt_at": "2026-12-08T08:23:25+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17335377",
-    "type": "Concert",
-    "title": "Tommy Stinson",
-    "start": "2026-12-07T18:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Tommy Stinson"
-    ],
-    "performer_ids": [
-     "jambase:48849"
-    ],
-    "headliner_ids": [
-     "jambase:48849"
-    ],
-    "link": "https://www.jambase.com/show/tommy-stinson-permanent-records-roadhouse-20261207",
-    "ticket_link": "https://app.opendate.io/e/tommy-stinson-december-07-2026-795250?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17184661",
-    "type": "Concert",
-    "title": "Sasha Alex Sloan",
-    "start": "2026-12-07T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Troubadour",
-    "venue_id": "jambase:62865",
-    "city": "West Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Sasha Alex Sloan",
-     "Macy Todd"
-    ],
-    "performer_ids": [
-     "jambase:7820365",
-     "jambase:4246598"
-    ],
-    "headliner_ids": [
-     "jambase:7820365"
-    ],
-    "link": "https://www.jambase.com/show/sasha-alex-sloan-the-troubadour-20261207",
-    "ticket_link": "https://www.axs.com/events/1644174/sasha-alex-sloan-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17100827",
-    "type": "Concert",
-    "title": "Gabriela Bee",
-    "start": "2026-12-07T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Gabriela Bee",
-     "Luna Day"
-    ],
-    "performer_ids": [
-     "jambase:5398244",
-     "jambase:12823690"
-    ],
-    "headliner_ids": [
-     "jambase:5398244"
-    ],
-    "link": "https://www.jambase.com/show/gabriela-bee-the-echo-20261207",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgabriela-bee-with-luna-day-los-angeles-california-12-07-2026%2Fevent%2F09006533159380EA&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:15898301",
-    "type": "Concert",
-    "title": "Ben Barnes",
-    "start": "2026-12-07T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Ben Barnes"
-    ],
-    "performer_ids": [
-     "jambase:9801786"
-    ],
-    "headliner_ids": [
-     "jambase:9801786"
-    ],
-    "link": "https://www.jambase.com/show/ben-barnes-el-rey-theatre-20261207",
-    "ticket_link": "http://www.theelrey.com?utm_source=jambase",
-    "seller": "Venue Website",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17227631",
-    "type": "Concert",
-    "title": "Nirosta Steel",
-    "start": "2026-12-07T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Nirosta Steel"
-    ],
-    "performer_ids": [
-     "jambase:16808837"
-    ],
-    "headliner_ids": [
-     "jambase:16808837"
-    ],
-    "link": "https://www.jambase.com/show/nirosta-steel-zebulon-20261207",
-    "ticket_link": "https://link.dice.fm/O010556b45f1?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17204653",
-    "type": "Concert",
-    "title": "Telemakus",
-    "start": "2026-12-07T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "2220 Arts + Archives",
-    "venue_id": "jambase:8256968",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Telemakus"
-    ],
-    "performer_ids": [
-     "jambase:10031246"
-    ],
-    "headliner_ids": [
-     "jambase:10031246"
-    ],
-    "link": "https://www.jambase.com/show/telemakus-2220-arts-archives-20261207",
-    "ticket_link": "https://link.dice.fm/t0b937bc76ca?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17511279",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-07T23:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261207",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-archives-new-blue-note-los-angeles-tickets%2F15073823&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:16798669",
     "type": "Concert",
@@ -276,7 +62,7 @@
      "jambase:5185365"
     ],
     "link": "https://www.jambase.com/show/genevieve-artadi-the-echo-20261208",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgenevieve-artadi-ft-louis-cole-chiquita-los-angeles-california-12-08-2026%2Fevent%2F09006507D8D7E477%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgenevieve-artadi-ft-louis-cole-chiquita-los-angeles-california-12-08-2026%2Fevent%2F09006507D8D7E477&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -309,6 +95,36 @@
     ],
     "link": "https://www.jambase.com/show/renee-christine-gold-diggers-20261208",
     "ticket_link": "https://link.dice.fm/S2c666dbb2de?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17340721",
+    "type": "Concert",
+    "title": "Mez",
+    "start": "2026-12-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Airliner",
+    "venue_id": "jambase:367085",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "MEZ"
+    ],
+    "performer_ids": [
+     "jambase:5301686"
+    ],
+    "headliner_ids": [
+     "jambase:5301686"
+    ],
+    "link": "https://www.jambase.com/show/mez-the-airliner-20261208",
+    "ticket_link": "https://link.dice.fm/f4a09e63d145?utm_source=jambase",
     "seller": "DICE",
     "why": "venue",
     "tracked": [],
@@ -858,7 +674,7 @@
      "jambase:9128264"
     ],
     "link": "https://www.jambase.com/show/june-mcdoom-the-echo-20261210",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjune-mcdoom-with-eliana-glass-los-angeles-california-12-10-2026%2Fevent%2F090064F8C68BA8BB%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjune-mcdoom-with-eliana-glass-los-angeles-california-12-10-2026%2Fevent%2F090064F8C68BA8BB&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -2553,6 +2369,40 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17340609",
+    "type": "Concert",
+    "title": "Billy Azurdia",
+    "start": "2026-12-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Airliner",
+    "venue_id": "jambase:367085",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Billy Azurdia",
+     "Girl Hazel",
+     "Agustín Donati"
+    ],
+    "performer_ids": [
+     "jambase:17337662",
+     "jambase:17337660",
+     "jambase:14823155"
+    ],
+    "headliner_ids": [
+     "jambase:17337662"
+    ],
+    "link": "https://www.jambase.com/show/billy-azurdia-the-airliner-20261213",
+    "ticket_link": "https://link.dice.fm/i39466cae3c3?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17324305",
     "type": "Concert",
     "title": "Allah-Las",
@@ -2829,6 +2679,222 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17439044",
+    "type": "Concert",
+    "title": "Tim Kasher",
+    "start": "2026-12-15T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tim Kasher"
+    ],
+    "performer_ids": [
+     "jambase:48463"
+    ],
+    "headliner_ids": [
+     "jambase:48463"
+    ],
+    "link": "https://www.jambase.com/show/tim-kasher-sid-the-cat-auditorium-20261215",
+    "ticket_link": "https://link.dice.fm/n699ab513873?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16941841",
+    "type": "Concert",
+    "title": "Yung Gravy",
+    "start": "2026-12-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yung Gravy",
+     "Terror Reid"
+    ],
+    "performer_ids": [
+     "jambase:3758269",
+     "jambase:8509214"
+    ],
+    "headliner_ids": [
+     "jambase:3758269"
+    ],
+    "link": "https://www.jambase.com/show/yung-gravy-belasco-theater-20261215",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fyung-gravy-the-joyrider-tour-los-angeles-california-12-15-2026%2Fevent%2F090065149FD56F87&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17206627",
+    "type": "Concert",
+    "title": "Midwxst",
+    "start": "2026-12-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "rescheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Midwxst"
+    ],
+    "performer_ids": [
+     "jambase:7674382"
+    ],
+    "headliner_ids": [
+     "jambase:7674382"
+    ],
+    "link": "https://www.jambase.com/show/midwxst-echoplex-20261215",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-presents-midwxst-confetti-khel-slyy-los-angeles-california-12-15-2026%2Fevent%2F09006547A3209FD3%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17352376",
+    "type": "Concert",
+    "title": "Teary",
+    "start": "2026-12-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Airliner",
+    "venue_id": "jambase:367085",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Teary"
+    ],
+    "performer_ids": [
+     "jambase:16071951"
+    ],
+    "headliner_ids": [
+     "jambase:16071951"
+    ],
+    "link": "https://www.jambase.com/show/teary-the-airliner-20261215",
+    "ticket_link": "https://link.dice.fm/Ed0d411e8bf4?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16523861",
+    "type": "Concert",
+    "title": "Yaelokre",
+    "start": "2026-12-15T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yaelokre",
+     "Ben Caplan"
+    ],
+    "performer_ids": [
+     "jambase:14373996",
+     "jambase:50802"
+    ],
+    "headliner_ids": [
+     "jambase:14373996"
+    ],
+    "link": "https://www.jambase.com/show/yaelokre-the-fonda-theatre-20261215",
+    "ticket_link": "https://www.axs.com/events/1489880/yaelokre-tickets?cid=usaffjambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324313",
+    "type": "Concert",
+    "title": "Shintaro Sakamoto",
+    "start": "2026-12-15T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Shintaro Sakamoto",
+     "Pearl & The Oysters"
+    ],
+    "performer_ids": [
+     "jambase:4788735",
+     "jambase:3862923"
+    ],
+    "headliner_ids": [
+     "jambase:4788735"
+    ],
+    "link": "https://www.jambase.com/show/shintaro-sakamoto-lodge-room-20261215",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/shintaro-sakamoto-2/",
+    "seller": "Ticketing Site",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17446467",
+    "type": "Concert",
+    "title": "Shana Sarett",
+    "start": "2026-12-15T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Shana Sarett"
+    ],
+    "performer_ids": [
+     "jambase:9632311"
+    ],
+    "headliner_ids": [
+     "jambase:9632311"
+    ],
+    "link": "https://www.jambase.com/show/shana-sarett-zebulon-20261215",
+    "ticket_link": "https://link.dice.fm/of67fc826ca2?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17482375",
     "type": "Concert",
     "title": "Dwight Yoakam",
@@ -2958,12 +3024,13 @@
    }
   ],
   "quota": {
-   "used_before_run": 301,
-   "calls_this_run": 8,
+   "used_before_run": 309,
+   "calls_this_run": 12,
    "calls_by_purpose": {
+    "one-time ID lookups": 3,
     "tracked artists": 3,
     "artists anywhere": 1,
-    "title searches": 2,
+    "title searches": 3,
     "venues this week": 2
    },
    "stop_at": 600,
@@ -2971,9 +3038,10 @@
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-07T08:23:33+00:00"
+   "checked_at": "2026-12-08T08:23:40+00:00"
   },
   "unresolved_artists": [
+   "Andrew Callaghan",
    "Johnny Blue Skies"
   ],
   "unresolved_venues": [

@@ -1,32 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-07T08:23:33+00:00",
- "last_attempt_at": "2026-12-07T08:23:33+00:00",
+ "fetched_at": "2026-12-08T08:23:40+00:00",
+ "last_attempt_at": "2026-12-08T08:23:40+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Tommy Stinson",
-    "start": "2026-12-07T18:00:00-08:00",
-    "doors": null,
-    "cover": "$25",
-    "performers": [],
-    "link": "https://app.opendate.io/e/tommy-stinson-december-07-2026-795250",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Music Mondays: Ronan Delisle Trio",
-    "start": "2026-12-07T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/music-mondays-ronan-delisle-trio/",
-    "kind": null,
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Karaoke w/ Cousin Vinny!",
     "start": "2026-12-08T20:00:00-08:00",
@@ -77,7 +55,7 @@
     "source": "venue page"
    },
    {
-    "title": "Tiger Le Flor",
+    "title": "Tiger La Flor",
     "start": "2026-12-10T18:00:00-08:00",
     "doors": null,
     "cover": null,
@@ -513,6 +491,17 @@
     "source": "venue page"
    },
    {
+    "title": "Sparrow Smith & the Resonant Rogues",
+    "start": "2027-02-24T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://app.opendate.io/e/sparrow-smith-the-resonant-rogues-february-24-2027-805962",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "Baby Fischgrund",
     "start": "2027-02-26T18:00:00-08:00",
     "doors": null,
@@ -573,14 +562,14 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-07T08:23:33+00:00",
+    "last_ok": "2026-12-08T08:23:40+00:00",
     "shows": 26,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-07T08:23:34+00:00",
-    "shows": 22,
+    "last_ok": "2026-12-08T08:23:41+00:00",
+    "shows": 21,
     "error": null
    }
   },

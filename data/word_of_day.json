@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-07T08:23:16+00:00",
- "last_attempt_at": "2026-12-07T08:23:16+00:00",
+ "fetched_at": "2026-12-08T08:23:17+00:00",
+ "last_attempt_at": "2026-12-08T08:23:17+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-28",
-    "word": "birl",
-    "pos": "verb",
-    "definition": "(transitive) To cause (something) to rotate quickly; to spin.",
-    "senses": [
-     "(transitive) To cause (something) to rotate quickly; to spin.",
-     "(intransitive) To rotate quickly, especially with a whirring sound; to spin, to whirl.",
-     "(originally Scotland, music) In bagpipe playing: a grace note played by quickly alternating between a low-A and low-G several times, producing a low rippling sound; also, in fiddle playing: three repeated notes played quickly to produce a rippling sound. [...]"
-    ],
-    "link": "https://en.wiktionary.org/wiki/birl#English"
-   },
    {
     "date": "2026-11-29",
     "word": "exodist",
@@ -111,21 +99,21 @@
      "(Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles during services."
     ],
     "link": "https://en.wiktionary.org/wiki/archisynagogue#English"
+   },
+   {
+    "date": "2026-12-08",
+    "word": "Maccabee",
+    "pos": "noun",
+    "definition": "(Judaism, biblical, historical, chiefly in the plural, also attributive) A member or follower of the family of Judas Maccabeus, who led a revolt against the Seleucid Empire during the second century B.C.E., which eventually resulted in the establishment of Jewish independence in the Land of Israel.",
+    "senses": [
+     "(Judaism, biblical, historical, chiefly in the plural, also attributive) A member or follower of the family of Judas Maccabeus, who led a revolt against the Seleucid Empire during the second century B.C.E., which eventually resulted in the establishment of Jewish independence in the Land of Israel.",
+     "(figurative) A rebel, a revolutionary."
+    ],
+    "link": "https://en.wiktionary.org/wiki/Maccabee#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-06",
-    "word": "tiradero",
-    "pos": "sustantivo",
-    "meaning_es": "Desorden de cosas tiradas.",
-    "gloss_en": "mess",
-    "example": "Recoge el tiradero de tu cuarto.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/tiradero",
-    "rae_link": "https://dle.rae.es/tiradero"
-   },
    {
     "date": "2026-12-07",
     "word": "agarrar la onda",
@@ -213,6 +201,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/marcar",
     "rae_link": "https://dle.rae.es/marcar"
+   },
+   {
+    "date": "2026-12-15",
+    "word": "apapachar",
+    "pos": "verbo",
+    "meaning_es": "Abrazar o consentir con cariño.",
+    "gloss_en": "to cuddle, to pamper",
+    "example": "Mi abuela siempre nos apapacha cuando la visitamos.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/apapachar",
+    "rae_link": "https://dle.rae.es/apapachar"
    }
   ],
   "spanish_list_size": 269,
