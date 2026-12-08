@@ -1362,6 +1362,18 @@
       "reservations": "walk-in",
       "note": "Candlelit natural-wine bar behind the Just What I Kneaded bakery, with a patio and a vegan Italian menu (spaghetti and meatballs, mushroom calamari, lasagna). Open late every night.",
       "checked": "2026-12-07: own site (\"Located in Frogtown\", 2029 Blake Ave 102; Mon-Thu 4-11 PM, Fri 4 PM-midnight, Sat 3 PM-midnight, Sun 3-11 PM; only a private-party form, no table booking); its public profile says no reservations and The Infatuation's review (8.1, Frogtown) calls it good for walk-ins, so walk-in; Yelp 'Updated December 2026'; opened Aug 2023 (LA Times, Aug 25, 2023), so tagged proven. Price $$ from a wine-guide listing and reviews calling it reasonable; no menu prices were read. Also a pop-in venue in config/music-venues.json, so it can show under Before/After Dinner too (the owner is fine with both). Added at the owner's request (issue #30)."
+    },
+    {
+      "name": "Salazar",
+      "address": "2490 Fletcher Dr",
+      "neighborhood": "Frogtown",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Sonoran-style Mexican grill",
+      "website": "https://www.salazarla.com/",
+      "booking": "https://resy.com/cities/los-angeles-ca/venues/salazar",
+      "note": "Almost all outdoors: a big heated patio with desert plants. Char-grilled meats, tacos on housemade flour tortillas, and mezcal cocktails. Walk-ins are fine too.",
+      "checked": "2026-12-07: own address (salazarla.com) opens its link page (\"2490 Fletcher Dr, Los Angeles\", \"this Frogtown outpost\", Reservations link to Resy, \"Check Google for current hours\"); Resy lists it in Frogtown at its $$ level with tables bookable for Dec 11, 2026, 11 AM to about 9 PM; Yelp 'Updated December 2026'. Opened 2016, so tagged proven. Hours were not confirmed: Yelp shows it closed Mondays with a lunch and dinner split Tue-Thu, another listing shows Monday open. The Infatuation's review (2022, 7.2) says the food has slipped from excellent to average while the patio is still great. Added at the owner's request (issue #30)."
     }
   ]
 }
