@@ -320,6 +320,8 @@ function hoodPhrase() {
 function drawHoodFilters(names) {
   const bar = document.getElementById("hood-filters");
   if (!bar || !Array.isArray(names) || !names.length || bar.childNodes.length) return;
+  // Alphabetical (owner, December 7, 2026), whatever order the config lists them in.
+  names = names.slice().sort((a, b) => a.localeCompare(b));
   hoodOrder = names;
   const clear = el("button", "hood-clear", "Clear");
   clear.type = "button";
