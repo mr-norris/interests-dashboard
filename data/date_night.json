@@ -1,7 +1,7 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-08T05:05:01+00:00",
- "last_attempt_at": "2026-12-08T05:05:01+00:00",
+ "fetched_at": "2026-12-08T05:09:36+00:00",
+ "last_attempt_at": "2026-12-08T05:09:36+00:00",
  "error": null,
  "data": {
   "week": "2026-12-07",
@@ -49,8 +49,8 @@
     "map": "https://www.google.com/maps/search/?api=1&query=Kiez%20K%C3%BCche%20%26%20Beer%20Garden%2C%204939%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
-  "pool_size": 110,
-  "left_this_cycle": 101,
+  "pool_size": 111,
+  "left_this_cycle": 102,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
