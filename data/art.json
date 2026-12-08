@@ -1,368 +1,368 @@
 {
  "source": "art",
- "fetched_at": "2026-12-07T22:50:04+00:00",
- "last_attempt_at": "2026-12-07T22:50:04+00:00",
+ "fetched_at": "2026-12-08T04:51:49+00:00",
+ "last_attempt_at": "2026-12-08T04:51:49+00:00",
  "error": null,
  "data": {
   "galleries": [
    {
-    "name": "The Box LA",
-    "neighborhood": "Arts District",
-    "address": null,
-    "link": "https://www.theboxla.com/about",
-    "note": "Closed in 2026 per the gallery site; no openings.",
-    "favorite": false
-   },
-   {
     "name": "The Middle Room",
-    "neighborhood": "Atwater Village",
     "address": "3229 Glendale Blvd, Los Angeles, CA 90039",
     "link": "https://www.themiddleroomgallery.com/",
     "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Charlie James Gallery",
-    "neighborhood": "Chinatown",
-    "address": "969 Chung King Rd, Los Angeles",
-    "link": "https://www.cjamesgallery.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "MutMuz Gallery",
-    "neighborhood": "Chinatown",
-    "address": null,
-    "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "John Doe Gallery",
-    "neighborhood": "Downtown LA",
-    "address": "107 E 11th St, Los Angeles",
-    "link": "https://www.johndoegallery.com/",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Reef",
-    "neighborhood": "Downtown LA",
-    "address": "1933 S. Broadway, Los Angeles",
-    "link": null,
-    "note": "Event venue, not a gallery; hosts the Show LA art fair. show-la.com styles its name as \"7eef\".",
-    "favorite": false
-   },
-   {
-    "name": "THESE DAYS",
-    "neighborhood": "Downtown LA",
-    "address": "118 Winston St, 2nd Fl, Los Angeles",
-    "link": null,
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Hauser & Wirth Los Angeles",
-    "neighborhood": "Downtown LA and West Hollywood",
-    "address": null,
-    "link": "https://www.hauserwirth.com/locations/los-angeles-downtown/",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "BEYOND THE STREETS",
-    "neighborhood": "Fairfax District",
-    "address": "434 N La Brea Ave, Los Angeles",
-    "link": "https://beyondthestreets.com/pages/la-gallery",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Michael Kohn Gallery",
-    "neighborhood": "Hollywood",
-    "address": "1227 N Highland Ave, Los Angeles",
-    "link": "https://www.kohngallery.com",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Authorized Dealer Gallery",
-    "neighborhood": "Silver Lake",
-    "address": "1741 Silver Lake Blvd, Los Angeles, CA 90026",
-    "link": null,
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "ALLGORITHIM",
-    "neighborhood": null,
-    "address": null,
-    "link": null,
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "BLUM",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.blum-gallery.com",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Danziger Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": null,
-    "note": "New York and Los Angeles; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "David Kordansky Gallery",
-    "neighborhood": null,
-    "address": "5130 W Edgewood Pl, Los Angeles",
-    "link": "https://www.davidkordanskygallery.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "David Zwirner – Art Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.davidzwirner.com/galleries/los-angeles",
-    "note": "Global account with a Los Angeles location; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "Fahey/Klein Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.faheykleingallery.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Fellowship Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": null,
-    "note": "LA space on Sunset Blvd; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "FERNBERGER",
-    "neighborhood": null,
-    "address": "747 N Western Avenue, Los Angeles, CA 90029",
-    "link": null,
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "François Ghebaly",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://ghebaly.com/exhibitions",
-    "note": "Los Angeles, New York and Beverly Hills; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "Gagosian",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://gagosian.com/exhibitions",
-    "note": "Global account; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "Gallery SADE Los Angeles",
-    "neighborhood": null,
-    "address": "204 S Ave 19, Los Angeles, CA 90031",
-    "link": "https://sade-la.com/",
-    "note": "Verify the official site before adding events.",
+    "neighborhood": "Atwater Village",
     "favorite": false
    },
    {
     "name": "Gemini G.E.L.",
-    "neighborhood": null,
-    "address": null,
+    "address": "8365 Melrose Ave, Los Angeles, CA 90069",
     "link": "https://www.geminigel.com/60th/",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Beverly Grove",
     "favorite": false
    },
    {
-    "name": "GGLA (Guerrero Gallery)",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.guerrerogallery.com",
+    "name": "Gagosian",
+    "address": "456 N Camden Dr, Beverly Hills, CA 90210",
+    "link": "https://gagosian.com/exhibitions",
+    "note": "Global account; LA openings only.",
+    "neighborhood": "Beverly Hills",
+    "favorite": false
+   },
+   {
+    "name": "BLUM",
+    "address": "2727 S La Cienega Blvd, Los Angeles, CA 90034",
+    "link": "https://www.blum-gallery.com",
     "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Good Mother Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://goodmothergallery.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "House of Seiko",
-    "neighborhood": null,
-    "address": "4850 Santa Monica Blvd, Los Angeles",
-    "link": "https://houseofseiko.info/exhibitions/",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "HVW8 Gallery",
-    "neighborhood": null,
-    "address": "661 N. Spaulding Ave, Los Angeles, CA 90036",
-    "link": "https://hvw8.com/tag/hvw8-los-angeles/",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Jeffrey Deitch",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://deitch.com/los-angeles/",
-    "note": "New York and Los Angeles; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "Keystone Art Space",
-    "neighborhood": null,
-    "address": "338 South Avenue 16, Los Angeles, CA 90031",
-    "link": "https://www.keystoneartspace.com/",
-    "note": "Verify the official site before adding events.",
+    "neighborhood": "Culver City",
     "favorite": false
    },
    {
     "name": "la BEAST gallery",
-    "neighborhood": null,
     "address": "831 Cypress Ave, Los Angeles, CA",
     "link": "https://labeastgallery.com/exhibitions",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Cypress Park",
     "favorite": false
    },
    {
-    "name": "La Loma",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.lalomaprojects.com",
+    "name": "Charlie James Gallery",
+    "address": "969 Chung King Rd, Los Angeles",
+    "link": "https://www.cjamesgallery.com/exhibitions",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "François Ghebaly",
+    "address": "2245 E Washington Blvd, Los Angeles, CA 90021",
+    "link": "https://ghebaly.com/exhibitions",
+    "note": "Two Los Angeles spaces: 2245 E Washington Blvd (Downtown LA, the address here) and 417 N Camden Dr, Beverly Hills. Give each event its own 'neighborhood'. Also New York; LA openings only.",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "Hauser & Wirth Los Angeles",
+    "address": "901 E 3rd St, Los Angeles, CA 90013",
+    "link": "https://www.hauserwirth.com/locations/los-angeles-downtown/",
+    "note": "Two Los Angeles spaces: 901 E 3rd St (Downtown LA, the address here) and 8980 Santa Monica Blvd, West Hollywood. Give each event its own 'neighborhood'. Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "John Doe Gallery",
+    "address": "107 E 11th St, Los Angeles",
+    "link": "https://www.johndoegallery.com/",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
     "favorite": false
    },
    {
     "name": "La Sena Gallery",
-    "neighborhood": null,
-    "address": null,
+    "address": "1933 S Broadway, Floor 12, Los Angeles, CA 90007",
     "link": "https://www.la-sena.com/about",
     "note": "Photography gallery at The Reef LA; viewing by appointment.",
+    "neighborhood": "Downtown LA",
     "favorite": false
    },
    {
-    "name": "Matthew Brown Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.matthewbrowngallery.com/exhibitions",
+    "name": "MutMuz Gallery",
+    "address": "971 Chung King Rd, Los Angeles, CA 90012",
+    "link": "https://www.mutmuzgallery.com/events",
     "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Moskowitz Bayse",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.moskowitzbayse.com",
-    "note": "Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
     "favorite": false
    },
    {
     "name": "NIGHT GALLERY",
-    "neighborhood": null,
-    "address": null,
+    "address": "2050 Imperial St, Los Angeles, CA 90021",
     "link": "https://www.nightgallery.ca/exhibitions",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
     "favorite": false
    },
    {
-    "name": "OCHI",
-    "neighborhood": null,
+    "name": "Reef",
+    "address": "1933 S. Broadway, Los Angeles",
+    "link": null,
+    "note": "Event venue, not a gallery; hosts the Show LA art fair. show-la.com styles its name as \"7eef\".",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "The Box LA",
     "address": null,
-    "link": "https://ochigallery.com/exhibitions",
+    "link": "https://www.theboxla.com/about",
+    "note": "Closed in 2026 per the gallery site; no openings. Was in the Arts District.",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "THESE DAYS",
+    "address": "118 Winston St, 2nd Fl, Los Angeles",
+    "link": null,
     "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "One Trick Pony Gallery",
-    "neighborhood": null,
-    "address": "1187 N Western Ave, Los Angeles",
-    "link": "https://www.onetrickponygallery.com/",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Parker Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://parkergallery.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Philip Martin Gallery",
-    "neighborhood": null,
-    "address": "3342 Verdugo Road, Los Angeles",
-    "link": "https://philipmartingallery.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Regen Projects",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.regenprojects.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Roberts Projects",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://www.robertsprojectsla.com/exhibitions",
-    "note": "Verify the official site before adding events.",
-    "favorite": false
-   },
-   {
-    "name": "Sebastian Gladstone Gallery",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://sebastiangladstone.com/exhibitions",
-    "note": "Los Angeles and New York; LA openings only.",
-    "favorite": false
-   },
-   {
-    "name": "Various Small Fires",
-    "neighborhood": null,
-    "address": null,
-    "link": "https://vsf.la/exhibitions/archive",
-    "note": "Los Angeles and Orange County; LA openings only.",
+    "neighborhood": "Downtown LA",
     "favorite": false
    },
    {
     "name": "WEBBER",
-    "neighborhood": null,
     "address": null,
     "link": "https://www.webberrepresents.com/exhibitions",
+    "note": "Its site places the Los Angeles space (Webber 939) in the Arts District and gives no street address. Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "House of Seiko",
+    "address": "4850 Santa Monica Blvd, Los Angeles",
+    "link": "https://houseofseiko.info/exhibitions/",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "East Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "BEYOND THE STREETS",
+    "address": "434 N La Brea Ave, Los Angeles",
+    "link": "https://beyondthestreets.com/pages/la-gallery",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Fairfax",
+    "favorite": false
+   },
+   {
+    "name": "Fahey/Klein Gallery",
+    "address": "148 N La Brea Ave, Los Angeles, CA 90036",
+    "link": "https://www.faheykleingallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Fairfax",
+    "favorite": false
+   },
+   {
+    "name": "HVW8 Gallery",
+    "address": "661 N. Spaulding Ave, Los Angeles, CA 90036",
+    "link": "https://hvw8.com/tag/hvw8-los-angeles/",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Fairfax",
+    "favorite": false
+   },
+   {
+    "name": "GGLA (Guerrero Gallery)",
+    "address": "3407 Verdugo Rd, Los Angeles, CA 90065",
+    "link": "https://www.guerrerogallery.com",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Glassell Park",
+    "favorite": false
+   },
+   {
+    "name": "Philip Martin Gallery",
+    "address": "3342 Verdugo Road, Los Angeles",
+    "link": "https://philipmartingallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Glassell Park",
+    "favorite": false
+   },
+   {
+    "name": "La Loma",
+    "address": "6516 N Figueroa St, Los Angeles, CA 90042",
+    "link": "https://www.lalomaprojects.com",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Highland Park",
+    "favorite": false
+   },
+   {
+    "name": "Jeffrey Deitch",
+    "address": "925 N Orange Dr and 7000 Santa Monica Blvd, Los Angeles",
+    "link": "https://deitch.com/los-angeles/",
+    "note": "New York and Los Angeles; LA openings only.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Matthew Brown Gallery",
+    "address": "1145 Seward St, Los Angeles",
+    "link": "https://www.matthewbrowngallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Michael Kohn Gallery",
+    "address": "1227 N Highland Ave, Los Angeles",
+    "link": "https://www.kohngallery.com",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Moskowitz Bayse",
+    "address": "743 N La Brea Ave, Los Angeles, CA 90038",
+    "link": "https://www.moskowitzbayse.com",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "One Trick Pony Gallery",
+    "address": "1187 N Western Ave, Los Angeles",
+    "link": "https://www.onetrickponygallery.com/",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Parker Gallery",
+    "address": "6700 Melrose Ave, Los Angeles, CA 90038",
+    "link": "https://parkergallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Regen Projects",
+    "address": "6750 Santa Monica Blvd, Los Angeles, CA 90038",
+    "link": "https://www.regenprojects.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Sebastian Gladstone Gallery",
+    "address": "6916 Santa Monica Blvd, Los Angeles, CA 90038",
+    "link": "https://sebastiangladstone.com/exhibitions",
+    "note": "Los Angeles and New York; LA openings only.",
+    "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Gallery SADE Los Angeles",
+    "address": "204 S Ave 19, Los Angeles, CA 90031",
+    "link": "https://sade-la.com/",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Lincoln Heights",
+    "favorite": false
+   },
+   {
+    "name": "Keystone Art Space",
+    "address": "338 South Avenue 16, Los Angeles, CA 90031",
+    "link": "https://www.keystoneartspace.com/",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Lincoln Heights",
+    "favorite": false
+   },
+   {
+    "name": "David Zwirner – Art Gallery",
+    "address": "606 and 616 N Western Ave, Los Angeles, CA 90004",
+    "link": "https://www.davidzwirner.com/galleries/los-angeles",
+    "note": "Global account with a Los Angeles location; LA openings only.",
+    "neighborhood": "Melrose Hill",
+    "favorite": false
+   },
+   {
+    "name": "FERNBERGER",
+    "address": "747 N Western Avenue, Los Angeles, CA 90029",
+    "link": null,
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Melrose Hill",
+    "favorite": false
+   },
+   {
+    "name": "OCHI",
+    "address": "605 N Western Ave, Los Angeles, CA 90004",
+    "link": "https://ochigallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Melrose Hill",
     "favorite": false
    },
    {
     "name": "WILDING CRAN GALLERY",
-    "neighborhood": null,
-    "address": null,
+    "address": "607 N Western Ave, Los Angeles, CA 90004",
     "link": "https://wildingcran.com/exhibitions",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Melrose Hill",
+    "favorite": false
+   },
+   {
+    "name": "David Kordansky Gallery",
+    "address": "5130 W Edgewood Pl, Los Angeles",
+    "link": "https://www.davidkordanskygallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Mid-City",
+    "favorite": false
+   },
+   {
+    "name": "Roberts Projects",
+    "address": "442 S La Brea Ave, Los Angeles, CA 90036",
+    "link": "https://www.robertsprojectsla.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Mid-Wilshire",
+    "favorite": false
+   },
+   {
+    "name": "Authorized Dealer Gallery",
+    "address": "1741 Silver Lake Blvd, Los Angeles, CA 90026",
+    "link": null,
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Silver Lake",
+    "favorite": false
+   },
+   {
+    "name": "Good Mother Gallery",
+    "address": "5103 W Adams Blvd, Los Angeles, CA 90016",
+    "link": "https://goodmothergallery.com/exhibitions",
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "West Adams",
+    "favorite": false
+   },
+   {
+    "name": "ALLGORITHIM",
+    "address": null,
+    "link": null,
+    "note": "Its own site gives no street address (ALLGORITHIM House, Los Angeles, by appointment) and other listings disagree, so no neighborhood is set here: give each event its own 'neighborhood' from the official listing for that show. Verify the official site before adding events.",
+    "neighborhood": null,
+    "favorite": false
+   },
+   {
+    "name": "Danziger Gallery",
+    "address": null,
+    "link": null,
+    "note": "New York and Los Angeles; LA openings only. Its site lists Los Angeles as by appointment with no street address, so no neighborhood is set here: give each event its own 'neighborhood'.",
+    "neighborhood": null,
+    "favorite": false
+   },
+   {
+    "name": "Fellowship Gallery",
+    "address": null,
+    "link": null,
+    "note": "As of 2026-12-07 its site says it has no fixed gallery and lists no Los Angeles space (London and Marrakech only), so no neighborhood is set here. Add an event only with its venue's own 'neighborhood'.",
+    "neighborhood": null,
+    "favorite": false
+   },
+   {
+    "name": "Various Small Fires",
+    "address": null,
+    "link": "https://vsf.la/exhibitions/archive",
+    "note": "Los Angeles and Orange County; LA openings only. As of 2026-12-07 its site shows only a mailing address, so no neighborhood is set here: give each event its own 'neighborhood'.",
+    "neighborhood": null,
     "favorite": false
    }
   ],
@@ -370,7 +370,7 @@
    {
     "title": "(Almost) Every Year: Sixty Years of Printmaking at Gemini G.E.L.",
     "gallery": "Gemini G.E.L.",
-    "neighborhood": null,
+    "neighborhood": "Beverly Grove",
     "date": "2026-09-10",
     "time": null,
     "ends": "2027-01-08",
@@ -382,7 +382,7 @@
    {
     "title": "Night Window: David Smith Spray Paintings, 1958–1964",
     "gallery": "Hauser & Wirth Los Angeles",
-    "neighborhood": "Downtown LA and West Hollywood",
+    "neighborhood": "West Hollywood",
     "date": "2026-09-17",
     "time": null,
     "ends": "2027-01-16",
@@ -430,7 +430,7 @@
    {
     "title": "Barry McGee: Another Round",
     "gallery": "Jeffrey Deitch",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-10-30",
     "time": null,
     "ends": "2027-01-30",
@@ -442,7 +442,7 @@
    {
     "title": "Kiki Smith: Untethered Journey",
     "gallery": "Jeffrey Deitch",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-10-30",
     "time": null,
     "ends": "2027-01-23",
@@ -454,7 +454,7 @@
    {
     "title": "Farah Al Qasimi: Rubberneck",
     "gallery": "François Ghebaly",
-    "neighborhood": null,
+    "neighborhood": "Beverly Hills",
     "date": "2026-11-04",
     "time": null,
     "ends": "2026-12-12",
@@ -466,7 +466,7 @@
    {
     "title": "Richard Avedon: Hollywood",
     "gallery": "Gagosian",
-    "neighborhood": null,
+    "neighborhood": "Beverly Hills",
     "date": "2026-11-04",
     "time": null,
     "ends": "2026-12-19",
@@ -478,7 +478,7 @@
    {
     "title": "Rigoberto Torres: Vecinos",
     "gallery": "Charlie James Gallery",
-    "neighborhood": "Chinatown",
+    "neighborhood": "Downtown LA",
     "date": "2026-11-06",
     "time": null,
     "ends": "2026-12-19",
@@ -490,7 +490,7 @@
    {
     "title": "Sable Elyse Smith: SKY FENCE GROUND",
     "gallery": "Regen Projects",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-11-06",
     "time": null,
     "ends": "2026-12-19",
@@ -502,7 +502,7 @@
    {
     "title": "Emma Soucek: Sky Blue Life",
     "gallery": "Sebastian Gladstone Gallery",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-11-06",
     "time": null,
     "ends": "2026-12-15",
@@ -514,7 +514,7 @@
    {
     "title": "Collins Obijiaku: Wherever You Are, Remember Me",
     "gallery": "Roberts Projects",
-    "neighborhood": null,
+    "neighborhood": "Mid-Wilshire",
     "date": "2026-11-07",
     "time": null,
     "ends": "2026-12-19",
@@ -526,7 +526,7 @@
    {
     "title": "Wendy Red Star: False Stars",
     "gallery": "Roberts Projects",
-    "neighborhood": null,
+    "neighborhood": "Mid-Wilshire",
     "date": "2026-11-07",
     "time": null,
     "ends": "2026-12-19",
@@ -538,7 +538,7 @@
    {
     "title": "New Paintings and Drawings",
     "gallery": "Moskowitz Bayse",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-11-07",
     "time": "18:00",
     "ends": "2026-12-19",
@@ -550,7 +550,7 @@
    {
     "title": "Liquid In The Light-Form’s Carburetor",
     "gallery": "la BEAST gallery",
-    "neighborhood": null,
+    "neighborhood": "Cypress Park",
     "date": "2026-11-07",
     "time": "18:00",
     "ends": "2027-01-16",
@@ -562,7 +562,7 @@
    {
     "title": "Francesca Gabbiani: Nom de Guerre",
     "gallery": "WILDING CRAN GALLERY",
-    "neighborhood": null,
+    "neighborhood": "Melrose Hill",
     "date": "2026-11-08",
     "time": null,
     "ends": "2026-12-19",
@@ -574,7 +574,7 @@
    {
     "title": "Abraham Lincoln Walker: After World, 1980–1991",
     "gallery": "David Kordansky Gallery",
-    "neighborhood": null,
+    "neighborhood": "Mid-City",
     "date": "2026-11-13",
     "time": null,
     "ends": "2026-12-16",
@@ -586,7 +586,7 @@
    {
     "title": "Chris Martin: In Memory of My Feelings",
     "gallery": "David Kordansky Gallery",
-    "neighborhood": null,
+    "neighborhood": "Mid-City",
     "date": "2026-11-13",
     "time": null,
     "ends": "2026-12-16",
@@ -598,7 +598,7 @@
    {
     "title": "Ivan Morley: Trees",
     "gallery": "David Kordansky Gallery",
-    "neighborhood": null,
+    "neighborhood": "Mid-City",
     "date": "2026-11-13",
     "time": null,
     "ends": "2026-12-16",
@@ -610,7 +610,7 @@
    {
     "title": "Frank Walter: The World Through",
     "gallery": "David Zwirner – Art Gallery",
-    "neighborhood": null,
+    "neighborhood": "Melrose Hill",
     "date": "2026-11-13",
     "time": null,
     "ends": "2027-02-06",
@@ -622,7 +622,7 @@
    {
     "title": "Thomas Ruff: In Series, 1979–2024",
     "gallery": "David Zwirner – Art Gallery",
-    "neighborhood": null,
+    "neighborhood": "Melrose Hill",
     "date": "2026-11-13",
     "time": null,
     "ends": "2027-02-06",
@@ -634,7 +634,7 @@
    {
     "title": "6 Boxes and 6 Sculptures",
     "gallery": "Parker Gallery",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-11-13",
     "time": null,
     "ends": "2027-01-16",
@@ -646,7 +646,7 @@
    {
     "title": "Picture of Health",
     "gallery": "Parker Gallery",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-11-13",
     "time": null,
     "ends": "2027-01-16",
@@ -670,7 +670,7 @@
    {
     "title": "Beginnings",
     "gallery": "Philip Martin Gallery",
-    "neighborhood": null,
+    "neighborhood": "Glassell Park",
     "date": "2026-11-14",
     "time": null,
     "ends": "2026-12-12",
@@ -682,7 +682,7 @@
    {
     "title": "the correlation between truth and time",
     "gallery": "Matthew Brown Gallery",
-    "neighborhood": null,
+    "neighborhood": "Hollywood",
     "date": "2026-11-14",
     "time": "18:00",
     "ends": "2026-12-19",
@@ -694,7 +694,7 @@
    {
     "title": "Community Impact Media: Documentaries from Film Students of Cal State LA",
     "gallery": "Hauser & Wirth Los Angeles",
-    "neighborhood": "Downtown LA and West Hollywood",
+    "neighborhood": "Downtown LA",
     "date": "2026-11-17",
     "time": null,
     "ends": "2027-03-28",
@@ -706,7 +706,7 @@
    {
     "title": "James McClung: At That Moment",
     "gallery": "Charlie James Gallery",
-    "neighborhood": "Chinatown",
+    "neighborhood": "Downtown LA",
     "date": "2026-11-20",
     "time": null,
     "ends": "2027-01-02",
@@ -718,7 +718,7 @@
    {
     "title": "Jay Bell: Reason to Believe",
     "gallery": "Charlie James Gallery",
-    "neighborhood": "Chinatown",
+    "neighborhood": "Downtown LA",
     "date": "2026-11-20",
     "time": null,
     "ends": "2027-01-02",
@@ -730,7 +730,7 @@
    {
     "title": "CH3–CH2–O–CH2–CH3",
     "gallery": "François Ghebaly",
-    "neighborhood": null,
+    "neighborhood": "Downtown LA",
     "date": "2026-11-21",
     "time": null,
     "ends": "2027-01-02",
@@ -742,7 +742,7 @@
    {
     "title": "Something Familiar",
     "gallery": "NIGHT GALLERY",
-    "neighborhood": null,
+    "neighborhood": "Downtown LA",
     "date": "2026-11-21",
     "time": null,
     "ends": "2027-01-30",
@@ -754,7 +754,7 @@
    {
     "title": "Wrung Out Put Up Wet",
     "gallery": "NIGHT GALLERY",
-    "neighborhood": null,
+    "neighborhood": "Downtown LA",
     "date": "2026-11-21",
     "time": null,
     "ends": "2026-12-18",
@@ -766,7 +766,7 @@
    {
     "title": "Every Mountain Is an Ocean",
     "gallery": "OCHI",
-    "neighborhood": null,
+    "neighborhood": "Melrose Hill",
     "date": "2026-11-21",
     "time": "18:00",
     "ends": "2027-01-02",
@@ -778,7 +778,7 @@
    {
     "title": "Kiln Gods",
     "gallery": "OCHI",
-    "neighborhood": null,
+    "neighborhood": "Melrose Hill",
     "date": "2026-11-21",
     "time": "18:00",
     "ends": "2027-01-16",
@@ -790,7 +790,7 @@
    {
     "title": "Ruven Afanador: GRAND ILLUSION PHOTOGRAPHS",
     "gallery": "Fahey/Klein Gallery",
-    "neighborhood": null,
+    "neighborhood": "Fairfax",
     "date": "2026-12-03",
     "time": "19:00",
     "ends": "2027-01-23",
@@ -814,7 +814,7 @@
    {
     "title": "Noah Malone: Outlet",
     "gallery": "Good Mother Gallery",
-    "neighborhood": null,
+    "neighborhood": "West Adams",
     "date": "2026-12-12",
     "time": "17:00",
     "ends": "2027-01-02",
