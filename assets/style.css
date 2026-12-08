@@ -214,6 +214,14 @@ details.schedule li.next { font-weight: 600; }
 .split .restaurants { max-width: none; }
 .split .dn-cards { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 @media (max-width: 699px) { .split { grid-template-columns: minmax(0, 1fr); } }
+/* Drinks, Restaurants and Before/After Dinner in one row of three (owner, December 7, 2026). Under 1000px the list
+   drops below the two card columns; under 700px all three stack. */
+.split-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
+@media (max-width: 999px) {
+  .split-3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .split-3 > #tonight { grid-column: 1 / -1; }
+}
+@media (max-width: 699px) { .split-3 { grid-template-columns: minmax(0, 1fr); } }
 
 /* Date night: three picks a week, as cards. */
 .dn-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }

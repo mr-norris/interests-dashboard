@@ -551,7 +551,8 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   hoodRedraws.tonight();
 }
 
-// The list is only as long as the three Date night cards beside it (owner, November 29, 2026); the rest of
+// The list is only as long as the card columns beside it, Restaurants and Drinks, whichever is taller (owner,
+// November 29, 2026, for the Date night cards; Drinks joined the row on December 7, 2026); the rest of
 // the week sits behind an expander. It refits when the Date night cards load or change size.
 let tonightState = null;
 const TONIGHT_MIN = 3;
@@ -675,8 +676,14 @@ function fitTonight() {
   drawTonight(items.length);
   const hasView = !!root.querySelector("details.on-view");
   // The filter buttons sit above the list, so they come out of the height the cards allow.
-  const limit = dn && dn.querySelector(".dn-cards") ? dn.getBoundingClientRect().height - (bar ? bar.getBoundingClientRect().height + 8 : 0) : 0;
-  if (!limit || root.getBoundingClientRect().height <= limit) return; // Date night not loaded yet, or all fits
+  // The taller of the two card columns beside it sets the height: Restaurants, or Drinks with its own buttons.
+  const height = (node) => (node ? node.getBoundingClientRect().height : 0);
+  const drinks = document.getElementById("drinks-body");
+  const drinksBar = document.getElementById("drinks-filters");
+  const cards = Math.max(dn && dn.querySelector(".dn-cards") ? height(dn) : 0,
+    drinks && drinks.querySelector(".dn-cards") ? height(drinks) + (drinksBar ? height(drinksBar) + 14 : 0) : 0);
+  const limit = cards ? cards - (bar ? height(bar) + 8 : 0) : 0;
+  if (!limit || root.getBoundingClientRect().height <= limit) return; // the cards haven't loaded yet, or all fits
   const top = root.getBoundingClientRect().top;
   const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
   const rows = [...root.querySelectorAll(":scope > ul > li")];
@@ -692,8 +699,10 @@ if (window.ResizeObserver) {
     requestAnimationFrame(() => { queued = false; fitTonight(); });
   };
   const watch = () => {
-    const dn = document.getElementById("datenight-body");
-    if (dn) new ResizeObserver(refit).observe(dn);
+    for (const id of ["datenight-body", "drinks-body"]) {
+      const node = document.getElementById(id);
+      if (node) new ResizeObserver(refit).observe(node);
+    }
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", watch);
   else watch();

@@ -30,9 +30,19 @@
        to those neighborhoods; Live music and Sports are left alone. Nothing is remembered between visits. -->
   <div class="hood-filters" id="hood-filters" role="group" aria-label="Show only these neighborhoods" hidden></div>
 
-  <!-- Date night (left; shown as "Restaurants" since November 30, 2026, at the owner's request) and Before/After Dinner (right) share a row; they stack on narrow screens.
+  <!-- One row of three columns (owner, December 7, 2026): Drinks, Restaurants (the code calls it date night) and
+       Before/After Dinner. Below 1000 px wide Before/After Dinner drops under the other two; below 700 px all three
+       stack in that order.
+       Drinks (issue #28): three Eastside bar picks a week, with Wine bars, Cocktails, Beer and Bars filter buttons.
        Before/After Dinner: the next seven nights of shows at the pop-in venues and art openings, in one list. -->
-  <div class="split">
+  <div class="split split-3">
+    <section class="section" id="drinks" aria-labelledby="drinks-h">
+      <div class="section-head">
+        <h2 id="drinks-h">Drinks</h2>
+        <span class="meta" id="drinks-meta"></span>
+      </div>
+      <div id="drinks-body"><p class="note">Loading this week's picks…</p></div>
+    </section>
     <section class="section" id="datenight" aria-labelledby="datenight-h">
       <div class="section-head">
         <h2 id="datenight-h">Restaurants</h2>
@@ -48,16 +58,6 @@
       <div class="music" id="tonight-body"><p class="note">Loading…</p></div>
     </section>
   </div>
-
-  <!-- Drinks (owner, December 7, 2026; issue #28): three Eastside bar picks a week, in a full-width row of its own
-       under Restaurants and Before/After Dinner, with Wine bars, Cocktails, Beer and Bars filter buttons. -->
-  <section class="section" id="drinks" aria-labelledby="drinks-h">
-    <div class="section-head">
-      <h2 id="drinks-h">Drinks</h2>
-      <span class="meta" id="drinks-meta"></span>
-    </div>
-    <div id="drinks-body"><p class="note">Loading this week's picks…</p></div>
-  </section>
 
   <!-- Movies (left; New restaurants until November 30, 2026) and Comedy (right) share the second row, under Date night and Before/After
        Dinner (owner, November 29, 2026); they stack on narrow screens. -->

@@ -25,15 +25,15 @@ A personal dashboard for its owner's interests: one page he reopens to see curre
 
 ## The page
 
-Top to bottom (the owner set this layout; below 700 px wide each pair stacks, left one first):
+Top to bottom (the owner set this layout; below 700 px wide each row stacks, left one first; row 1 also puts Before/After Dinner under the other two between 700 and 1000 px):
 
 | Position | Heading on the page | What it is |
 |---|---|---|
 | Top row, two compact tiles | Downtown LA weather; Word of the day | Glanceable; each expands for detail |
 | Under the tiles | Neighborhood buttons (no heading) | One button per Eastside neighborhood; narrows the four sections below it (see "Neighborhood filter") |
-| Row 1, left | **Restaurants** | Three Eastside date-night picks a week (code and data call it `date_night`) |
+| Row 1, left | **Drinks** | Three Eastside bar picks a week, with four type buttons (code and data call it `drinks`) |
+| Row 1, middle | **Restaurants** | Three Eastside date-night picks a week (code and data call it `date_night`) |
 | Row 1, right | **Before/After Dinner** | Evening drop-in options for the next seven nights (code calls it `tonight`) |
-| Full-width row | **Drinks** | Three Eastside bar picks a week, with four type buttons (code and data call it `drinks`) |
 | Row 2, left | **Movies** | The next week at four repertory cinemas (code calls it `repertory`) |
 | Row 2, right | **Comedy** | The next week of comedy |
 | Then | **Live music** | "My Picks" (left) and "Who else is playing this week" (right) |
@@ -41,7 +41,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 | Footer | Credits | Required source credits, plus a courtesy credit to 19hz.info |
 
 - A line under the page title ("Data check: …") appears only when the daily health check finds a problem.
-- Lists show three rows with the rest behind an expander ("N more this week"), except Before/After Dinner, which is fitted to the height of the restaurant cards beside it.
+- Lists show three rows with the rest behind an expander ("N more this week"), except Before/After Dinner, which is fitted to the height of the taller card column beside it (Drinks or Restaurants).
 - Each reading or list shows its age; a failed source shows its last good data.
 - **An open page keeps itself current** (it's a homepage, so it can sit open for hours): every five minutes while the tab is visible, and when the tab is shown again, it re-reads its own `data/weather.json` and `data/sports.json` and redraws a section whose file changed, keeping open schedules open and scrolled where they were. A tab shown again on a later day reloads. It still never calls an outside site.
 - **Neighborhood filter** (issue #27): ten buttons in alphabetical order, plus "Clear" while any is pressed: one per neighborhood in `config/eastside.json`, except that **Cypress Park and Glassell Park share one, "Cypress & Glassell Park"** (the owner's choice; neighborhoods with the same `filter_button` label in that file share a button). The combined button changes the filter only: cards, the weekly picks and all matching still use each neighborhood's own name. Pressing one or more narrows **Restaurants, Before/After Dinner, Drinks, Movies and Comedy** to those neighborhoods; several pressed means any of them. **Live music and Sports are left alone.** The choice is never stored: every visit starts with everything showing (the owner's choice). A section with nothing there keeps its heading and says so ("No screenings in Highland Park this week"); it is never hidden.
@@ -124,7 +124,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 
 ### Drinks (`drinks.py`, `config/drinks.json`, daily; picks on Mondays)
 
-- **Three bar picks a week**, Monday to Sunday in Los Angeles time, in a full-width row under Restaurants and Before/After Dinner (the owner's choices, issue #28). Stored with the week in `data/drinks.json`; later runs that week keep them. No repeats until every active bar has been picked once. Each week aims for three neighborhoods and three types, and avoids last week's picks. No outside request, no distance weighting, no home location.
+- **Three bar picks a week**, Monday to Sunday in Los Angeles time, in the left column of row 1, beside Restaurants and Before/After Dinner, with its three cards stacked (issue #28; first built as a full-width row, moved the same day at the owner's request). Stored with the week in `data/drinks.json`; later runs that week keep them. No repeats until every active bar has been picked once. Each week aims for three neighborhoods and three types, and avoids last week's picks. No outside request, no distance weighting, no home location.
 - **The list:** 76 bars, all in the Eastside (`config/eastside.json`): Downtown LA 17, Silver Lake 9, Echo Park 9, Highland Park 9, Lincoln Heights 7, Glassell Park 5, Atwater Village 5, Historic Filipinotown 5, Eagle Rock 4, Cypress Park 3, Frogtown 3. Each has a `type`, one of `wine`, `cocktails`, `beer`, `bars`, or a list with the best fit first: 24 are wine bars, 29 cocktails, 18 beer, 21 bars (a bar with two types counts in both). `paused: true` skips one. A bar is added only with the owner's OK; Muse is not asked to add to this file.
 - **The list was researched by an agent and approved whole by the owner; it has not been re-checked entry by entry.** Every bar was confirmed open at its address from a map listing on December 7, 2026; 44 also by a guide or their own site, 30 by the map listing alone, 2 unresolved. Each entry's `checked` note says which, with its caveats. Known weak spots are listed in HISTORY.md.
 - **Overlap is intended:** 14 of the bars are also pop-in venues and 14 are also restaurant candidates (Justine's Wine Bar is all three).
@@ -141,7 +141,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 - **Museum music nights** (issue #17; music only, at the owner's request): LACMA, the Natural History Museum, the Getty Center, the Hammer, the Skirball and The Broad are venues with `tag: "Museum"`, which labels their rows. In this list a tagged venue's shows appear only from 4 PM; daytime concerts stay in Live music. None of the six has a calendar feed and their series are seasonal (Jazz at LACMA: free Fridays, May to October; Latin Sounds: free Saturdays in summer; NHM First Fridays: ticketed, roughly February to May; Getty Off the 405 and Skirball Sunset Concerts: summer; The Broad's "A venue in the ether": free first Thursdays, 6 to 8 PM, January to April 2027, three music nights entered), so nights come from JamBase when it lists them and otherwise from season dates entered in `config/music-shows.json` once the museum announces them. No museum page is read by a job.
 - **Filters:** four buttons above the list, **Art, Comedy, Music, Misc.**, each with this week's count. None pressed shows everything; pressing one or more shows only those. Misc. is karaoke, trivia, bingo, other events, and venue-calendar rows not confirmed as music. The choice is remembered in the browser (`tonight-filters`).
 - **On view now:** an expander shown only while Art is pressed, listing exhibitions and past openings that opened before today and haven't reached their `ends` date, closing soonest first. Entries with no `ends` are left out.
-- **Length:** only as many rows as fit beside the restaurant cards (at least three; refit on resize), the rest behind "N more this week".
+- **Length:** only as many rows as fit beside the taller of the Drinks and Restaurants columns (at least three; refit on resize), the rest behind "N more this week".
 - Not built: grouping a night's non-favorite openings by neighborhood into one row.
 
 ### Movies (`repertory.py`, `config/repertory.json`, `config/film-directors.json`, daily)
