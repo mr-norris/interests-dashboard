@@ -1374,6 +1374,42 @@
       "booking": "https://resy.com/cities/los-angeles-ca/venues/salazar",
       "note": "Almost all outdoors: a big heated patio with desert plants. Char-grilled meats, tacos on housemade flour tortillas, and mezcal cocktails. Walk-ins are fine too.",
       "checked": "2026-12-07: own address (salazarla.com) opens its link page (\"2490 Fletcher Dr, Los Angeles\", \"this Frogtown outpost\", Reservations link to Resy, \"Check Google for current hours\"); Resy lists it in Frogtown at its $$ level with tables bookable for Dec 11, 2026, 11 AM to about 9 PM; Yelp 'Updated December 2026'. Opened 2016, so tagged proven. Hours were not confirmed: Yelp shows it closed Mondays with a lunch and dinner split Tue-Thu, another listing shows Monday open. The Infatuation's review (2022, 7.2) says the food has slipped from excellent to average while the patio is still great. Added at the owner's request (issue #30)."
+    },
+    {
+      "name": "Zizou",
+      "address": "2425 Daly St",
+      "neighborhood": "Lincoln Heights",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "French-Moroccan restaurant and wine bar",
+      "booking": "https://www.opentable.com/r/zizou-los-angeles",
+      "note": "A plain storefront that opens onto a lush garden patio. Tagines, mussels and steak frites with a long wine list. Dinner Wednesday to Sunday.",
+      "checked": "2026-12-07: OpenTable page takes bookings (2425 Daly St, Moroccan and French, $31 to $50 band, open Wed-Sun); Yelp 'Updated December 2026' (opens 5 PM Wed-Sun, closed Mon-Tue); Eater LA's Lincoln Heights guide (May 2, 2025) picks it for dinner; opened June 12, 2024 (Kevin Eats, Mar 2026), so tagged proven. Price is a judgment from OpenTable's middle band and mains of about $26 to $28. The Infatuation (7.2, Aug 5, 2025) rates the wine and patio above the food. No site of its own was found, only Instagram, so there is no website link. Added in the Lincoln Heights sweep at the owner's request (issue #34)."
+    },
+    {
+      "name": "Mazal",
+      "address": "110 N San Fernando Rd",
+      "neighborhood": "Lincoln Heights",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Israeli vegetarian small plates",
+      "website": "https://mazal.la/",
+      "reservations": "phone",
+      "phone": "(323) 576-2138",
+      "note": "A tucked-away spot with an open kitchen, serving shareable vegetarian and vegan plates with beer and wine, and some outdoor seating. Dinner Wednesday to Sunday.",
+      "checked": "2026-12-07: own site (110 N. San Fernando Rd, 90031; Wed-Thu 5-9 PM, Fri-Sat 5-10 PM, Sun 5-8 PM; \"Make a reservation\" by phone); OpenTable lists it at \"$30 and under\" but does not take its bookings; opened Nov 2020 (Eater LA, Nov 9, 2020, \"in Lincoln Heights\"), so tagged proven. Booking is by phone because the Resy link on its own site is dead (404 on Dec 7, 2026); a DoorDash reservations page also exists and was not tried. Edge case: it sits on the neighborhood's western edge by the river, next to Cypress Park; Eater LA, The Eastsider and its ZIP all put it in Lincoln Heights. Added in the Lincoln Heights sweep at the owner's request (issue #34)."
+    },
+    {
+      "name": "Trattoria Daly",
+      "address": "2423 Daly St",
+      "neighborhood": "Lincoln Heights",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Italian",
+      "reservations": "phone",
+      "phone": "(323) 352-8029",
+      "note": "A small, cozy neighborhood Italian place next door to Zizou: pastas, lasagna and chicken with mushrooms. Open through lunch to 9 PM; closed Mondays.",
+      "checked": "2026-12-07: thinly sourced. Yelp 'Updated December 2026' (2423 Daly St; Tue-Sun 11 AM-9 PM, closed Mon; 374 reviews); a map listing shows it operating (4.9 from about 375 reviews); a Food Talk Central post (Apr 13, 2025) describes a small, locally owned room with mains in the low $20s; delivery menus show pastas at $19.50 to $24.50 and mains at $22 to $26. No press review, opening date, booking link or site of its own was found (the address map listings give is a bare auto-made page), so there is no website link and booking is by phone. Tagged proven because it was open by April 2025; if it opened in 2025 it should be new. Added in the Lincoln Heights sweep at the owner's request (issue #34)."
     }
   ]
 }

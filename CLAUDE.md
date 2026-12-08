@@ -106,7 +106,7 @@ Top to bottom (the owner set this layout; below 700 px wide each pair stacks, le
 ### Restaurants (`date_night.py`, `config/date-night-candidates.json`, daily; picks on Mondays)
 
 - **Three picks a week**, Monday to Sunday in Los Angeles time, stored with the week in `data/date_night.json`; later runs that week keep them. No repeats until every active candidate has been picked once. Each week aims for a new and a proven place and three different neighborhoods, and avoids last week's picks.
-- **Candidates:** 112 entries, 111 active (`paused: true` skips one without deleting it). All are in the Eastside (below), priced `$$` or more (never `$`), tagged `new` or `proven`, and each has a `checked` note with its source and date. Downtown LA 44, Silver Lake 20, Echo Park 11, Highland Park 9, Eagle Rock 9, Atwater Village 7, Glassell Park 3, Historic Filipinotown 3, Frogtown 4, Cypress Park 1, Lincoln Heights 0. A place can be a restaurant candidate and a pop-in venue at once (Justine's Wine Bar is both).
+- **Candidates:** 115 entries, 114 active (`paused: true` skips one without deleting it). All are in the Eastside (below), priced `$$` or more (never `$`), tagged `new` or `proven`, and each has a `checked` note with its source and date. Downtown LA 44, Silver Lake 21, Echo Park 11, Highland Park 9, Eagle Rock 9, Atwater Village 7, Frogtown 4, Glassell Park 3, Historic Filipinotown 3, Lincoln Heights 3, Cypress Park 1. A place can be a restaurant candidate and a pop-in venue at once (Justine's Wine Bar is both).
 - **No distance weighting and no home location**, anywhere.
 - **Card:** name, "New" badge, neighborhood, cuisine, price, note, then how to book first: a `booking` link, or "Walk-ins only" (`reservations: "walk-in"`), or a Call link (`reservations: "phone"`, `phone`); then Map (a plain Google Maps search link, no key) and Website. Resy and OpenTable have no API: link out only. A dead booking link is a sign to re-check that entry.
 - **Refresh button** under the cards swaps in three other active candidates, chosen in the browser with the same aims, without repeating one already shown that week. "Back to this week's picks" returns. It reads `data/date_night_pool.json` (every active candidate's card fields) on first press and remembers what's shown in that browser (`restaurants-others`). The weekly pick and its history are untouched.
@@ -232,7 +232,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 Eleven neighborhoods, used by Restaurants, the Eater LA matching and the art neighborhood names: Silver Lake, Echo Park, Highland Park, Eagle Rock, Glassell Park, Cypress Park, Atwater Village, Historic Filipinotown, Frogtown, Lincoln Heights, and Downtown LA.
 
 - Downtown includes the Arts District, Little Tokyo, Chinatown, Victor Heights, the Historic Core, the Fashion District, South Park, Bunker Hill and the Financial District.
-- Frogtown is also matched as Elysian Valley. No restaurant candidate is in Lincoln Heights yet.
+- Frogtown is also matched as Elysian Valley.
 - Matching uses names and common variants ("DTLA", "Silverlake", "HiFi", "Elysian Valley").
 
 ## Muse
