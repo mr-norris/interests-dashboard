@@ -10,6 +10,11 @@ How to read it:
 
 ## Changes since the split
 
+- **December 8, 2026, Lil B, Lil Ugly Mane, Juicy J and Three 6 Mafia added to the tracked artists (owner's request):** entries 71 to 74 in `config/live-artists.json`.
+  - **Lil B:** MusicBrainz has six artists by that name. Asked which, the owner chose The BasedGod (the Berkeley rapper); the entry carries his `mbid`.
+  - **Juicy J:** MusicBrainz has a second entry by that name, an alias on one compilation. The entry carries the rapper's `mbid` (Claude's reading, since he was asked for together with his group; reported to the owner).
+  - **Three 6 Mafia:** asked for as "Three Six Mafia"; entered under the name they are billed by, with the other spelling under `also`.
+  - No shows were entered by hand; JamBase is asked for their dates at the next daily run (one or two calls each, once).
 - **December 8, 2026, E-40 added to the tracked artists (owner's request):** entry 70 in `config/live-artists.json`. MusicBrainz has one artist by this name, so no hint was needed. Names are matched as whole words with punctuation dropped, so "E-40" and "E 40" match but "E40" would not: that spelling is listed under `also`. No show was entered by hand; JamBase is asked for his dates at the next daily run.
 - **December 8, 2026, Danzig added to the tracked artists (owner's request):** entry 69 in `config/live-artists.json`. MusicBrainz has one artist by exactly this name (a US group), so no hint was needed. No show was entered by hand: JamBase is asked for the band's dates at the next daily run.
 - **December 8, 2026, the chosen neighborhood buttons float while scrolling (owner asked whether selected filters could float, to turn them off and on quickly):** the button row sits near the top of a long page, so changing the filter from Comedy or Live Music meant scrolling back up. Once the row has scrolled away, a one-line bar fixed to the top of the window now holds the neighborhoods chosen this visit, plus "Clear".
