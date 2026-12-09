@@ -344,6 +344,7 @@
       "neighborhood": "Downtown LA",
       "address": "446 S Main St",
       "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
+      "pop_in": true,
       "ticketing": "Added 2026-12-09 at the owner's request (issue #51). The bar beside The Regent Theater; listings give its number on S Main St as 446, 448 or 450. Its nights come from 19hz.info's listing, whose Recurring table has 'Scenario' on Wednesdays, 9 PM (free with RSVP); other listings show that night running since 2023, none dated later than early 2025. No site of its own was checked. Not re-checked as open beyond those listings."
     },
     {
@@ -351,6 +352,7 @@
       "neighborhood": "Echo Park",
       "address": "1455 W Sunset Blvd",
       "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
+      "pop_in": true,
       "ticketing": "Added 2026-12-09 at the owner's request (issue #51). Long-running Echo Park bar near Dodger Stadium; 19hz.info writes it 'Short Stop'. Open at this address on a map listing with a review dated January 2026. Its nights come from 19hz.info's listing, whose Recurring table has 'Funky Records' on first Thursdays, 10 PM (free). No site of its own was found."
     },
     {
@@ -358,6 +360,7 @@
       "neighborhood": "Downtown LA",
       "address": "416 S Spring St",
       "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
+      "pop_in": true,
       "ticketing": "Added 2026-12-09 at the owner's request (issue #51). Cocktail lounge and piano bar in the basement of the El Dorado Lofts, Historic Core. Review-site pages updated through August 2026 list it open Thursday to Saturday, 8 PM to 2 AM; one undated list marks it permanently closed, so its status is not settled. Its nights come from 19hz.info's listing, whose Recurring table has 'First Saturdays w/Moonflower' on first Saturdays, 10 PM (free with RSVP). JamBase has a venue by this name. Its own site (stowawaydtla.com, as a listing gives it) was not checked."
     }
   ]

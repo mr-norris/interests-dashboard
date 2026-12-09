@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T23:19:05+00:00",
- "last_attempt_at": "2026-12-09T23:19:05+00:00",
+ "fetched_at": "2026-12-09T23:21:54+00:00",
+ "last_attempt_at": "2026-12-09T23:21:54+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2733,7 +2733,7 @@
     "neighborhood": "Downtown LA",
     "hood": "Downtown LA",
     "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
-    "pop_in": false,
+    "pop_in": true,
     "tag": null
    },
    {
@@ -2741,7 +2741,7 @@
     "neighborhood": "Echo Park",
     "hood": "Echo Park",
     "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
-    "pop_in": false,
+    "pop_in": true,
     "tag": null
    },
    {
@@ -2749,7 +2749,7 @@
     "neighborhood": "Downtown LA",
     "hood": "Downtown LA",
     "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
-    "pop_in": false,
+    "pop_in": true,
     "tag": null
    }
   ]
