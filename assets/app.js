@@ -1035,7 +1035,8 @@ function renderDateNight(file) {
 // data/quick_bites_pool.json, read on first use), and Refresh swaps in three others. Drinks' type choice and what
 // each section has on screen this week are remembered in this browser; a search is not. Both follow the
 // neighborhood buttons (issue #27): with any pressed, the three places come from those neighborhoods.
-const DRINK_TYPES = [["wine", "Wine", "Wine bar"], ["cocktails", "Cocktails", "Cocktails"], ["beer", "Beer", "Beer"], ["bars", "Bars", "Bar"]];
+// In the buttons' order on the page: alphabetical (owner, December 9, 2026).
+const DRINK_TYPES = [["bars", "Bars", "Bar"], ["beer", "Beer", "Beer"], ["cocktails", "Cocktails", "Cocktails"], ["wine", "Wine", "Wine bar"]];
 const DRINKS_FILTER_KEY = "drinks-filters";
 const QB_KINDS = [["tacos", "Tacos"], ["burgers", "Burgers"], ["pizza", "Pizza"], ["sandwiches", "Sandwiches"], ["noodles", "Noodles"]];
 const picksPools = {};
