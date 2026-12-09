@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T19:25:36+00:00",
- "last_attempt_at": "2026-12-09T19:25:36+00:00",
+ "fetched_at": "2026-12-09T20:14:32+00:00",
+ "last_attempt_at": "2026-12-09T20:14:32+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -56,6 +56,22 @@
     "source": "venue page"
    },
    {
+    "title": "Tim Carr",
+    "venue": "Solarc Brewing",
+    "start": "2026-12-09T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Tim Carr"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "David Bisbal",
     "venue": "The Wiltern",
     "start": "2026-12-09T19:00:00-08:00",
@@ -105,6 +121,22 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Domenico DLP",
+    "venue": "The Airliner",
+    "start": "2026-12-09T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Domenico DLP"
+    ],
+    "link": "https://www.instagram.com/airlinerbar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Frost Children",
@@ -175,6 +207,22 @@
     "tag": null,
     "source": "venue page",
     "unconfirmed": true
+   },
+   {
+    "title": "The Hi Fi Honeydrops",
+    "venue": "1642",
+    "start": "2026-12-09T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Hi Fi Honeydrops"
+    ],
+    "link": "https://www.instagram.com/1642_bar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Music Trivia",
@@ -323,6 +371,23 @@
     "recurring": true,
     "tracked": [],
     "kind": "bingo",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Rock N Roll Holiday Party",
+    "venue": "Bigfoot Lodge",
+    "start": "2026-12-10T20:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [
+     "Harry Katz and the Pistachios",
+     "Andy & Ben"
+    ],
+    "link": "https://www.bigfootlodge.com/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
     "tag": null,
     "source": "manual"
    },
@@ -731,6 +796,40 @@
     "source": "19hz"
    },
    {
+    "title": "Southern Nights",
+    "venue": "Bigfoot Lodge",
+    "start": "2026-12-11T21:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [
+     "Ben Reddell Band"
+    ],
+    "link": "https://www.bigfootlodge.com/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "LA Dead Night: Mystery Train",
+    "venue": "Old Towne Pub",
+    "start": "2026-12-11T21:00:00-08:00",
+    "doors": "2026-12-11T20:00:00-08:00",
+    "cover": "$15",
+    "performers": [
+     "Mystery Train"
+    ],
+    "link": "https://www.instagram.com/oldtownepub",
+    "recurring": false,
+    "tracked": [
+     "LA Dead Night"
+    ],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "noise dept.",
     "venue": "Permanent Records Roadhouse",
     "start": "2026-12-11T21:00:00-08:00",
@@ -1109,6 +1208,22 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "Jamie Drake",
+    "venue": "1642",
+    "start": "2026-12-12T21:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [
+     "Jamie Drake"
+    ],
+    "link": "https://www.instagram.com/1642_bar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Tracey Nelson",
@@ -1889,6 +2004,21 @@
     "kind": "music",
     "tag": null,
     "source": "manual"
+   },
+   {
+    "title": "Hiroshi Yoshimura: Quiet Forest Listening Party",
+    "venue": "JACCC",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://jaccc.org/events/hiroshi-yoshimura-quiet-forest-a-listening-party/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual",
+    "hood": "Downtown LA"
    },
    {
     "title": "blackbear",
