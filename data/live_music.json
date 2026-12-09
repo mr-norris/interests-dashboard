@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T01:34:38+00:00",
- "last_attempt_at": "2026-12-09T01:34:38+00:00",
+ "fetched_at": "2026-12-09T01:37:52+00:00",
+ "last_attempt_at": "2026-12-09T01:37:52+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2205,6 +2205,22 @@
     "source": "jambase"
    },
    {
+    "title": "Gatta Morta with special guests, Long Beach",
+    "venue": "Alex's Bar",
+    "start": "2027-02-12T20:00:00-08:00",
+    "doors": null,
+    "cover": "$25",
+    "performers": [],
+    "link": null,
+    "recurring": false,
+    "tracked": [
+     "Gatta Morta"
+    ],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Nu Genea",
     "venue": "The Belasco",
     "start": "2027-02-17T19:00:00-08:00",
@@ -2222,6 +2238,22 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Gatta Morta",
+    "venue": "The Moroccan Lounge",
+    "start": "2027-02-20T21:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.livenation.com/event/vv1ke8vP-aGA5xIS-/gatta-morta",
+    "recurring": false,
+    "tracked": [
+     "Gatta Morta"
+    ],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Love, Gibby; The Singer & Songs of The Butthole Surfers",
