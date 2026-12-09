@@ -211,7 +211,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 **The owner's lists:**
 
 - `config/music-venues.json`: 40 venues (34 rooms and bars, 6 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id` (one ID, or a list when JamBase has two entries for the same room, as for Bigfoot Lodge), `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
-- `config/live-artists.json`: 74 entries (the job stops if an artist is on the list twice). Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
+- `config/live-artists.json`: 75 entries (the job stops if an artist is on the list twice). Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
 - `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates, `kind` (`comedy` for a comedy night) and `neighborhood` (only for a show at a venue off the venue list, so the neighborhood buttons can find it). A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file; the weekly cleanup removes one-off shows two weeks after their date.
 
 **Rules for what counts:**
