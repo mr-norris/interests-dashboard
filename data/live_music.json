@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T03:05:40+00:00",
- "last_attempt_at": "2026-12-09T03:05:40+00:00",
+ "fetched_at": "2026-12-09T03:11:50+00:00",
+ "last_attempt_at": "2026-12-09T03:11:50+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2408,8 +2408,8 @@
    },
    {
     "name": "The Bellwether",
-    "neighborhood": "Studio City",
-    "hood": null,
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
     "calendar_url": "https://thebellwetherla.com/",
     "pop_in": false,
     "tag": null
