@@ -1,13 +1,13 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T23:11:31+00:00",
- "last_attempt_at": "2026-12-09T23:11:31+00:00",
+ "fetched_at": "2026-12-09T23:18:27+00:00",
+ "last_attempt_at": "2026-12-09T23:18:27+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "nineteen_hz": {
-   "shows": 7,
-   "fetched_at": "2026-12-09T23:11:30+00:00",
+   "shows": 9,
+   "fetched_at": "2026-12-09T23:18:27+00:00",
    "error": null
   },
   "jambase": {
@@ -207,6 +207,20 @@
     "tag": null,
     "source": "venue page",
     "unconfirmed": true
+   },
+   {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "start": "2026-12-09T21:00:00-08:00",
+    "doors": null,
+    "cover": "Free w/RSVP",
+    "performers": [],
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "The Hi Fi Honeydrops",
@@ -2192,6 +2206,20 @@
     "source": "manual"
    },
    {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "start": "2026-12-16T21:00:00-08:00",
+    "doors": null,
+    "cover": "Free w/RSVP",
+    "performers": [],
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "Black Nile",
     "venue": "Blue Note Los Angeles",
     "start": "2026-12-16T21:30:00-08:00",
@@ -2697,6 +2725,30 @@
     "neighborhood": "South Pasadena",
     "hood": "South Pasadena",
     "calendar_url": "https://www.sidthecatauditorium.com/",
+    "pop_in": false,
+    "tag": null
+   },
+   {
+    "name": "The Love Song Bar",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
+    "pop_in": false,
+    "tag": null
+   },
+   {
+    "name": "The Short Stop",
+    "neighborhood": "Echo Park",
+    "hood": "Echo Park",
+    "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
+    "pop_in": false,
+    "tag": null
+   },
+   {
+    "name": "The Stowaway",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
     "pop_in": false,
     "tag": null
    }

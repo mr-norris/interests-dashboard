@@ -10,6 +10,13 @@ How to read it:
 
 ## Changes since the split
 
+- **December 9, 2026, The Love Song Bar, The Short Stop and The Stowaway added to the venue list (owner's request, from issue #51):** venues 41 to 43 in `config/music-venues.json`, so the nights 19hz.info's Recurring table lists there are kept.
+  - **What was checked, by web search only** (the research tool's free daily credits had run out): The Short Stop, 1455 W Sunset Blvd, Echo Park, open on a map listing with a review dated January 2026. The Love Song Bar, beside The Regent Theater, Downtown LA; listings give its number on S Main St as 446, 448 or 450, and show its Wednesday night running since 2023 but nothing dated after early 2025. The Stowaway, 416 S Spring St, Downtown LA; review-site pages updated through August 2026 list it open Thursday to Saturday, but one undated list marks it permanently closed. **None was confirmed on its own site**, and each entry's note says so.
+  - **Names:** entered as "The Short Stop" and "The Stowaway"; 19hz writes "Short Stop", which matches because a leading "The" is ignored.
+  - **`calendar_url`** is required on every venue and kept only for reference; for these three it is the 19hz listing, the one source of their nights. No site of theirs is read by a job.
+  - **Not marked `pop_in`** (the owner asked only for the venue list), so their nights are in Live Music and not in Before/After Dinner; asked the owner whether to mark them.
+  - **On the page:** Scenario at The Love Song Bar tonight and next Wednesday, 9 PM, marked weekly. The Short Stop's and The Stowaway's monthly nights fall on January 7 and January 2, outside the window. The data was rebuilt from the copy of the listing read earlier the same day, so 19hz wasn't asked a third time.
+  - **JamBase** is asked for each new venue's ID at the next daily run (one or two calls each, once); the venues still fit in two batches.
 - **December 9, 2026, the 19hz.info reader now reads the page's Recurring table (issue #51; owner: "Yes, build it", for his venues only):**
   - **What changed:** `nineteen_hz.py` reads the second table in the same daily request, turns each row's day label into its nights inside the Live music window (`window_days`, 7), and keeps them by the two rules it already had (a tracked artist billed, or a venue on the owner's list, inside the area). `live_music.py` merges them as it does dated 19hz rows.
   - **First run:** 24 recurring rows, all 24 labels read, 23 nights falling in the next seven days, 1 kept: Vibration Centre at Old Towne Pub, Sunday December 13 at 6 PM, free. Machine Club at Club Tee Gee is the other one the rules keep; its next night, January 7, 2027, is outside the window. Seen in the preview in the Live Music list.
