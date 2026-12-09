@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 8, 2026, Danzig added to the tracked artists (owner's request):** entry 69 in `config/live-artists.json`. MusicBrainz has one artist by exactly this name (a US group), so no hint was needed. No show was entered by hand: JamBase is asked for the band's dates at the next daily run.
 - **December 8, 2026, the chosen neighborhood buttons float while scrolling (owner asked whether selected filters could float, to turn them off and on quickly):** the button row sits near the top of a long page, so changing the filter from Comedy or Live Music meant scrolling back up. Once the row has scrolled away, a one-line bar fixed to the top of the window now holds the neighborhoods chosen this visit, plus "Clear".
   - **Only the chosen buttons float, not all eleven:** Claude's choice at first (eleven wrap to several lines on a phone and would cover the page); asked, the owner confirmed it the same day ("Keep chosen only"). **Claude's other choices, reported to the owner:** a button turned off in the bar stays there so it can be turned back on; nothing floats until a neighborhood has been chosen; the sections' own buttons don't float.
   - **Keeping the place:** a press in the bar changes the height of sections above the reader, so the page holds the section at the top of the window where it was (`changed` in `drawHoodFilters`), including through Before/After Dinner's refit a frame later. When the filtered page is too short to keep that place, the browser scrolls up to the page's new end.
