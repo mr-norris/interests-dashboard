@@ -310,6 +310,11 @@ const hoodFilter = new Set();
 const venueHoods = new Map(); // venue or club name → its Eastside neighborhood
 const hoodRedraws = {};       // section → the function that redraws it for the current choice
 let hoodButtons = []; // { label, hoods: [neighborhood names] }; a button can cover more than one neighborhood
+// The buttons chosen this visit, by label, in the order chosen: these float at the top of the window once the
+// button row has scrolled away, so a choice can be turned off and back on from anywhere on the page (owner,
+// December 8, 2026). One turned off in the floating bar stays there, unpressed; one turned off in the row itself,
+// or by Clear, leaves it. Like the choice, it is never stored.
+let hoodFloat = [];
 const inHoods = (hood) => !hoodFilter.size || (!!hood && hoodFilter.has(hood));
 function noteVenueHoods(venues) {
   for (const v of venues || []) if (v.hood) venueHoods.set(v.name, v.hood);
@@ -334,28 +339,69 @@ function drawHoodFilters(list) {
     .sort((a, b) => a.label.localeCompare(b.label));
   const clear = el("button", "hood-clear", "Clear");
   clear.type = "button";
-  const changed = () => {
+  const float = document.getElementById("hood-float");
+  let rowGone = false; // the button row has scrolled off the top of the window
+  const hoodButton = (btn, fromFloat) => {
+    const b = el("button", "hood-filter", btn.label);
+    b.type = "button";
+    b.setAttribute("aria-pressed", hoodPressed(btn) ? "true" : "false");
+    b.addEventListener("click", () => {
+      const on = hoodPressed(btn);
+      for (const h of btn.hoods) { if (on) hoodFilter.delete(h); else hoodFilter.add(h); }
+      if (!on) { if (!hoodFloat.includes(btn.label)) hoodFloat.push(btn.label); }
+      else if (!fromFloat) hoodFloat = hoodFloat.filter((l) => l !== btn.label);
+      changed(fromFloat);
+    });
+    return b;
+  };
+  const clearAll = (fromFloat) => { hoodFilter.clear(); hoodFloat = []; changed(fromFloat); };
+  const drawFloat = () => {
+    if (!float) return;
+    const chosen = hoodFloat.map((label) => hoodButtons.find((x) => x.label === label)).filter(Boolean);
+    if (!rowGone || !chosen.length) { float.hidden = true; float.replaceChildren(); return; }
+    // Redrawn whole, so keep the keyboard's place on the button just pressed.
+    const focused = float.contains(document.activeElement) ? document.activeElement.textContent : null;
+    const off = el("button", "hood-clear", "Clear");
+    off.type = "button";
+    off.addEventListener("click", () => clearAll(true));
+    const row = el("div", "hood-float-in");
+    row.append(...chosen.map((btn) => hoodButton(btn, true)), off);
+    float.replaceChildren(row);
+    float.hidden = false;
+    if (focused) { const again = [...row.children].find((b) => b.textContent === focused); if (again) again.focus(); }
+  };
+  // A press in the floating bar happens partway down the page, and the sections above change height with it:
+  // hold the section at the top of the window where it was, so the page doesn't jump under the reader.
+  const changed = (keepPlace) => {
+    const edge = float && !float.hidden ? float.offsetHeight + 8 : 0;
+    const anchor = keepPlace ? [...document.querySelectorAll("main .section")].find((s) => s.getBoundingClientRect().bottom > edge) : null;
+    const before = anchor ? anchor.getBoundingClientRect().top : 0;
     bar.querySelectorAll("button.hood-filter").forEach((b, i) => b.setAttribute("aria-pressed", hoodPressed(hoodButtons[i]) ? "true" : "false"));
     clear.hidden = !hoodFilter.size;
     for (const redraw of Object.values(hoodRedraws)) {
       try { redraw(); } catch (e) { console.error(e); }
     }
+    drawFloat();
+    if (anchor) {
+      const hold = () => {
+        const moved = anchor.getBoundingClientRect().top - before;
+        if (Math.abs(moved) > 1) window.scrollBy({ top: moved, behavior: "instant" });
+      };
+      hold();
+      // Before/After Dinner refits itself to the Restaurants cards a frame later: hold the place through that too.
+      requestAnimationFrame(() => requestAnimationFrame(hold));
+    }
   };
-  const buttons = hoodButtons.map((btn) => {
-    const b = el("button", "hood-filter", btn.label);
-    b.type = "button";
-    b.setAttribute("aria-pressed", "false");
-    b.addEventListener("click", () => {
-      const on = hoodPressed(btn);
-      for (const h of btn.hoods) { if (on) hoodFilter.delete(h); else hoodFilter.add(h); }
-      changed();
-    });
-    return b;
-  });
   clear.hidden = true;
-  clear.addEventListener("click", () => { hoodFilter.clear(); changed(); });
-  bar.replaceChildren(...buttons, clear);
+  clear.addEventListener("click", () => clearAll(false));
+  bar.replaceChildren(...hoodButtons.map((btn) => hoodButton(btn, false)), clear);
   bar.hidden = false;
+  if (float && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => {
+      rowGone = !e.isIntersecting && e.boundingClientRect.bottom <= 0;
+      drawFloat();
+    }).observe(bar);
+  }
 }
 
 const MUSIC_FIRST = 3;

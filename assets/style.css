@@ -317,6 +317,21 @@ details.schedule li.next { font-weight: 600; }
 .hood-clear { font: inherit; font-size: 0.8125rem; color: var(--muted); background: none; border: 0; padding: 6px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .hood-clear:hover { color: var(--fg); }
 .hood-clear[hidden] { display: none; }
+/* The neighborhoods chosen this visit, floating at the top of the window once the button row has scrolled away
+   (owner, December 8, 2026). One line; it scrolls sideways if many are chosen on a narrow screen. */
+.hood-float {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 20;
+  background: var(--bg); border-bottom: 1px solid var(--line);
+  padding-top: calc(5px + env(safe-area-inset-top, 0px)); padding-bottom: 5px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.hood-float[hidden] { display: none; }
+.hood-float-in {
+  max-width: 1200px; margin: 0 auto; padding: 3px; display: flex; align-items: center; gap: 8px;
+  overflow-x: auto; scrollbar-width: none;
+}
+.hood-float-in::-webkit-scrollbar { display: none; }
+.hood-float-in > * { flex: none; }
 #tonight-body .sub-h { margin: 8px 0 0; }
 #tonight-body > details.schedule { margin-top: 10px; }
 /* On view now: a long list, so it scrolls inside its own box like the sports schedules. */
