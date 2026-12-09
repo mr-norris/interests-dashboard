@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -580,6 +580,87 @@
    "status": "not on JamBase",
    "candidates": [],
    "checked": "2026-12-08"
+  },
+  "Gatta Morta||": {
+   "name": "Gatta Morta",
+   "mbid": "fcf44846-9a93-4021-8c56-73d93d081c64",
+   "mb_name": "Gatta Morta",
+   "jambase": "jambase:17536122",
+   "jambase_name": "Gatta Morta",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-09"
+  },
+  "Danzig||": {
+   "name": "Danzig",
+   "mbid": "8925a01a-8608-411d-a90b-f3a52d061208",
+   "mb_name": "Danzig",
+   "jambase": "jambase:41827",
+   "jambase_name": "Danzig",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-09"
+  },
+  "E-40||": {
+   "name": "E-40",
+   "mbid": "a449973b-074b-4cf0-a4d6-f11fa2d1073f",
+   "mb_name": "E‐40",
+   "jambase": "jambase:45806",
+   "jambase_name": "E-40",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-09"
+  },
+  "Lil B||1550f952-c91b-40d7-9b4d-d26a259ee932": {
+   "name": "Lil B",
+   "mbid": "1550f952-c91b-40d7-9b4d-d26a259ee932",
+   "mb_name": "Lil B",
+   "jambase": "jambase:297069",
+   "jambase_name": "Lil B",
+   "status": "resolved by exact name",
+   "checked": "2026-12-09"
+  },
+  "Lil Ugly Mane||": {
+   "name": "Lil Ugly Mane",
+   "mbid": "5f1adfe1-4d07-4141-b181-79e5d379d539",
+   "mb_name": "Lil Ugly Mane",
+   "jambase": "jambase:4128330",
+   "jambase_name": "Lil Ugly Mane",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-09"
+  },
+  "Moistboyz||": {
+   "name": "Moistboyz",
+   "mbid": "3867cba4-766a-4646-befd-010d053551ad",
+   "mb_name": "Moistboyz",
+   "jambase": "jambase:235633",
+   "jambase_name": "Moistboyz",
+   "status": "resolved by exact name",
+   "checked": "2026-12-09"
+  },
+  "Foos Gone Wild||": {
+   "name": "Foos Gone Wild",
+   "mbid": "810df28a-0e4f-47bd-b597-1adc5f5b89fe",
+   "mb_name": "Foos Gone Wild",
+   "jambase": "jambase:5916221",
+   "jambase_name": "Foos Gone Wild",
+   "status": "resolved by exact name",
+   "checked": "2026-12-09"
+  },
+  "Terrace Martin||": {
+   "name": "Terrace Martin",
+   "mbid": "47d06156-05af-420e-8835-be50353a5d52",
+   "mb_name": "Terrace Martin",
+   "jambase": "jambase:3930196",
+   "jambase_name": "Terrace Martin",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-09"
+  },
+  "Denzel Curry||": {
+   "name": "Denzel Curry",
+   "mbid": "5f95440d-7737-4a36-9bcf-c05337f7129b",
+   "mb_name": "Denzel Curry",
+   "jambase": "jambase:51933",
+   "jambase_name": "Denzel Curry",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-09"
   }
  },
  "venues": {
@@ -696,7 +777,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -779,7 +860,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -798,7 +879,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",

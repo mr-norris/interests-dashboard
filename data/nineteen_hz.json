@@ -1,34 +1,12 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-08T08:23:41+00:00",
- "last_attempt_at": "2026-12-08T08:23:41+00:00",
+ "fetched_at": "2026-12-09T08:24:07+00:00",
+ "last_attempt_at": "2026-12-09T08:24:07+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 530,
+  "events": 523,
   "shows": [
-   {
-    "title": "Demola",
-    "venue": "The Teragram Ballroom",
-    "city": "Los Angeles",
-    "start": "2026-12-08T19:00:00-08:00",
-    "cover": "$49-73",
-    "link": "https://www.ticketmaster.com/demola-los-angeles-california-12-08-2026/event/09006545B5F99CFC",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Teragram Ballroom"
-   },
-   {
-    "title": "Mark Guiliana - Beat Music",
-    "venue": "Lodge Room",
-    "city": "Los Angeles",
-    "start": "2026-12-08T19:00:00-08:00",
-    "cover": "$32",
-    "link": "https://www.lodgeroomhlp.com/shows/mark-guiliana-beat-music/",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Lodge Room"
-   },
    {
     "title": "Frost Children",
     "venue": "Fonda Theatre",

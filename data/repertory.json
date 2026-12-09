@@ -1,92 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-08T08:23:22+00:00",
- "last_attempt_at": "2026-12-08T08:23:22+00:00",
+ "fetched_at": "2026-12-09T08:23:23+00:00",
+ "last_attempt_at": "2026-12-09T08:23:23+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "Symbiopsychotaxiplasm: Take One",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-08T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/symbiopsychotaxiplasm-take-one-12-08-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "You Can See Everything",
-    "venue": "Vidiots",
-    "start": "2026-12-08T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5007801/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-08T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-8-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "Bunker / the Father",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-08T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/bunker-the-father-12-08-2026/",
-    "note": "Q&A with filmmaker Florian Zeller. Moderated by Jenelle Riley.",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "Brother Verses Brother",
-    "venue": "Vidiots",
-    "start": "2026-12-08T19:30:00-08:00",
-    "link": "https://events.humanitix.com/kcrw-partner-screening-brother-verses-brother",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "Angst",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-08T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/angst-12-08-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
    {
     "title": "Hard to Be a God",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -99,6 +18,19 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "Digger",
+    "venue": "Vidiots",
+    "start": "2026-12-09T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5033481/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
    },
    {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -993,12 +925,119 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "The Mummy in 4K",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-16T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-mummy-01a19dc4-d23c-d97c-7ad6-0505fbda6548",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Josephine",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-16T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/josephine-12-16-2026/",
+    "note": "Q&A with director, writer and producer Beth de Araújo",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "MR. Irrelevant",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-16T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/mr-irrelevant-12-16-2026/",
+    "note": "Q&A with actors David Corenswet and Isabel May and filmmaker Jonathan Levine",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-16T19:30:00-08:00",
+    "link": "https://thenewbev.com/program/december-16-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": null
+   },
+   {
+    "title": "Vidiots Hornyfest - Portrait of a Lady on Fire",
+    "venue": "Vidiots",
+    "start": "2026-12-16T19:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4933208/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Love Actually in 4K",
+    "venue": "Academy Museum · David Geffen",
+    "start": "2026-12-16T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/love-actually-01a19daa-99c7-0676-c2cc-d487107de921",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Dead Mountaineers Hotel (Hukkunud Alpinisti hotell)",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-16T20:00:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/dead-mountaineers-hotel-hukkunud-alpinisti-hotell-01a19e35-b7fc-f43c-6729-eaac9c6a4962",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Rex: A Dinosaur’s Story",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-16T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/rex-a-dinosaurs-story-12-16-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-08T08:23:22+00:00",
+    "last_ok": "2026-12-09T08:23:24+00:00",
     "screenings": 14,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
@@ -1006,7 +1045,7 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-08T08:23:23+00:00",
+    "last_ok": "2026-12-09T08:23:25+00:00",
     "screenings": 28,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
@@ -1014,7 +1053,7 @@
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-08T08:23:24+00:00",
+    "last_ok": "2026-12-09T08:23:25+00:00",
     "screenings": 22,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
@@ -1022,8 +1061,8 @@
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-08T08:23:25+00:00",
-    "screenings": 10,
+    "last_ok": "2026-12-09T08:23:28+00:00",
+    "screenings": 13,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null

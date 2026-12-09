@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-08T08:23:40+00:00",
- "last_attempt_at": "2026-12-08T08:23:40+00:00",
+ "fetched_at": "2026-12-09T08:24:05+00:00",
+ "last_attempt_at": "2026-12-09T08:24:05+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Karaoke w/ Cousin Vinny!",
-    "start": "2026-12-08T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2026-12-08/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Basic",
     "start": "2026-12-09T18:00:00-08:00",
@@ -413,6 +402,17 @@
     "source": "venue page"
    },
    {
+    "title": "Friday Night Karaoke w/ GG",
+    "start": "2027-01-08T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-08/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Talk Time",
     "start": "2027-01-15T21:00:00-08:00",
     "doors": null,
@@ -562,13 +562,13 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-08T08:23:40+00:00",
+    "last_ok": "2026-12-09T08:24:06+00:00",
     "shows": 26,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-08T08:23:41+00:00",
+    "last_ok": "2026-12-09T08:24:07+00:00",
     "shows": 21,
     "error": null
    }

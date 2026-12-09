@@ -1,318 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-08T08:23:25+00:00",
- "last_attempt_at": "2026-12-08T08:23:25+00:00",
+ "fetched_at": "2026-12-09T08:23:29+00:00",
+ "last_attempt_at": "2026-12-09T08:23:29+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:16798669",
-    "type": "Concert",
-    "title": "seeTrees",
-    "start": "2026-12-08T18:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Troubadour",
-    "venue_id": "jambase:62865",
-    "city": "West Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "seeTrees"
-    ],
-    "performer_ids": [
-     "jambase:14761393"
-    ],
-    "headliner_ids": [
-     "jambase:14761393"
-    ],
-    "link": "https://www.jambase.com/show/seetrees-the-troubadour-20261208",
-    "ticket_link": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNjk5NDU1OjE4/clickthru?utm_source=jambase",
-    "seller": "See Tickets",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16865460",
-    "type": "Concert",
-    "title": "Genevieve Artadi",
-    "start": "2026-12-08T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Genevieve Artadi",
-     "Louis Cole",
-     "Chiquita Magic"
-    ],
-    "performer_ids": [
-     "jambase:5185365",
-     "jambase:4057159",
-     "jambase:8485338"
-    ],
-    "headliner_ids": [
-     "jambase:5185365"
-    ],
-    "link": "https://www.jambase.com/show/genevieve-artadi-the-echo-20261208",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgenevieve-artadi-ft-louis-cole-chiquita-los-angeles-california-12-08-2026%2Fevent%2F09006507D8D7E477&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17058414",
-    "type": "Concert",
-    "title": "Renee Christine",
-    "start": "2026-12-08T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Renee Christine",
-     "The Suitcase Junket"
-    ],
-    "performer_ids": [
-     "jambase:1490256",
-     "jambase:52975"
-    ],
-    "headliner_ids": [
-     "jambase:1490256"
-    ],
-    "link": "https://www.jambase.com/show/renee-christine-gold-diggers-20261208",
-    "ticket_link": "https://link.dice.fm/S2c666dbb2de?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17340721",
-    "type": "Concert",
-    "title": "Mez",
-    "start": "2026-12-08T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Airliner",
-    "venue_id": "jambase:367085",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "MEZ"
-    ],
-    "performer_ids": [
-     "jambase:5301686"
-    ],
-    "headliner_ids": [
-     "jambase:5301686"
-    ],
-    "link": "https://www.jambase.com/show/mez-the-airliner-20261208",
-    "ticket_link": "https://link.dice.fm/f4a09e63d145?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16074265",
-    "type": "Concert",
-    "title": "The Pineapple Thief",
-    "start": "2026-12-08T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Bellwether",
-    "venue_id": "jambase:10001134",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Pineapple Thief"
-    ],
-    "performer_ids": [
-     "jambase:290644"
-    ],
-    "headliner_ids": [
-     "jambase:290644"
-    ],
-    "link": "https://www.jambase.com/show/the-pineapple-thief-the-bellwether-20261208",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-pineapple-thief-far-and-wide-los-angeles-california-12-08-2026%2Fevent%2F09006487D9D7F842%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324293",
-    "type": "Concert",
-    "title": "Mark Guiliana's Beat Music",
-    "start": "2026-12-08T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Mark Guiliana’s Beat Music"
-    ],
-    "performer_ids": [
-     "jambase:1481283"
-    ],
-    "headliner_ids": [
-     "jambase:1481283"
-    ],
-    "link": "https://www.jambase.com/show/mark-guilianas-beat-music-lodge-room-20261208",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/mark-guiliana-beat-music/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17340603",
-    "type": "Concert",
-    "title": "Phi-Psonics",
-    "start": "2026-12-08T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Phi-Psonics"
-    ],
-    "performer_ids": [
-     "jambase:11553398"
-    ],
-    "headliner_ids": [
-     "jambase:11553398"
-    ],
-    "link": "https://www.jambase.com/show/phi-psonics-zebulon-20261208",
-    "ticket_link": "https://link.dice.fm/x1df81213499?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16697995",
-    "type": "Concert",
-    "title": "L'Rain",
-    "start": "2026-12-08T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "2220 Arts + Archives",
-    "venue_id": "jambase:8256968",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "L’Rain",
-     "ZAYALLCAPS"
-    ],
-    "performer_ids": [
-     "jambase:3956887",
-     "jambase:11792035"
-    ],
-    "headliner_ids": [
-     "jambase:3956887"
-    ],
-    "link": "https://www.jambase.com/show/lrain-2220-arts-archives-20261208",
-    "ticket_link": "https://link.dice.fm/i4a04b3d73f4?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16937636",
-    "type": "Concert",
-    "title": "Mack Geiger",
-    "start": "2026-12-08T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Mack Geiger"
-    ],
-    "performer_ids": [
-     "jambase:13888246"
-    ],
-    "headliner_ids": [
-     "jambase:13888246"
-    ],
-    "link": "https://www.jambase.com/show/mack-geiger-el-rey-theatre-20261208",
-    "ticket_link": "https://www.axs.com/events/1582174/mack-geiger-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17511282",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-08T23:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261208",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-archives-new-blue-note-los-angeles-tickets%2F15073833&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17447783",
     "type": "Concert",
@@ -1574,7 +1266,7 @@
      "jambase:2072701"
     ],
     "link": "https://www.jambase.com/show/johnnie-guilbert-echoplex-20261212",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjohnnie-guilbert-los-angeles-california-12-12-2026%2Fevent%2F0900655D311FB23C%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjohnnie-guilbert-with-slackr-mid-june-los-angeles-california-12-12-2026%2Fevent%2F0900655D311FB23C%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -2895,6 +2587,316 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17414783",
+    "type": "Concert",
+    "title": "blackbear",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "blackbear"
+    ],
+    "performer_ids": [
+     "jambase:2002176"
+    ],
+    "headliner_ids": [
+     "jambase:2002176"
+    ],
+    "link": "https://www.jambase.com/show/blackbear-the-troubadour-20261216",
+    "ticket_link": "https://www.axs.com/events/1700613/blackbear-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17051487",
+    "type": "Concert",
+    "title": "Syd",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Syd",
+     "Jaymin"
+    ],
+    "performer_ids": [
+     "jambase:232195",
+     "jambase:17345163"
+    ],
+    "headliner_ids": [
+     "jambase:232195"
+    ],
+    "link": "https://www.jambase.com/show/syd-the-wiltern-20261216",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsyd-beard-tour-los-angeles-california-12-16-2026%2Fevent%2F0900652E9BE25BF8%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17023856",
+    "type": "Concert",
+    "title": "Josie Edwards",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Josie Edwards"
+    ],
+    "performer_ids": [
+     "jambase:14659505"
+    ],
+    "headliner_ids": [
+     "jambase:14659505"
+    ],
+    "link": "https://www.jambase.com/show/josie-edwards-the-echo-20261216",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjosie-edwards-los-angeles-california-12-16-2026%2Fevent%2F09006528215607BE&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286977",
+    "type": "Concert",
+    "title": "Black Nile",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Black Nile"
+    ],
+    "performer_ids": [
+     "jambase:6064278"
+    ],
+    "headliner_ids": [
+     "jambase:6064278"
+    ],
+    "link": "https://www.jambase.com/show/black-nile-blue-note-los-angeles-20261216",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fblacknile-blue-note-los-angeles-tickets%2F14348504&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17383539",
+    "type": "Concert",
+    "title": "The Pan-Afrikan Peoples Arkestra",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Pan-Afrikan Peoples Arkestra"
+    ],
+    "performer_ids": [
+     "jambase:12994474"
+    ],
+    "headliner_ids": [
+     "jambase:12994474"
+    ],
+    "link": "https://www.jambase.com/show/the-pan-afrikan-peoples-arkestra-2220-arts-archives-20261216",
+    "ticket_link": "https://link.dice.fm/B691d6519206?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16829660",
+    "type": "Concert",
+    "title": "David Archuleta",
+    "start": "2026-12-16T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "David Archuleta"
+    ],
+    "performer_ids": [
+     "jambase:254680"
+    ],
+    "headliner_ids": [
+     "jambase:254680"
+    ],
+    "link": "https://www.jambase.com/show/david-archuleta-el-rey-theatre-20261216",
+    "ticket_link": "https://www.axs.com/events/1541590/david-archuleta-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324317",
+    "type": "Concert",
+    "title": "Ruby Haunt",
+    "start": "2026-12-16T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ruby Haunt",
+     "vhs ghost",
+     "Dream Crease"
+    ],
+    "performer_ids": [
+     "jambase:4638452",
+     "jambase:10992786",
+     "jambase:11911089"
+    ],
+    "headliner_ids": [
+     "jambase:4638452"
+    ],
+    "link": "https://www.jambase.com/show/ruby-haunt-lodge-room-20261216",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/ruby-haunt-3/",
+    "seller": "Ticketing Site",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17185063",
+    "type": "Concert",
+    "title": "Shane Butler",
+    "start": "2026-12-16T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Shane Butler",
+     "Mary Lattimore"
+    ],
+    "performer_ids": [
+     "jambase:14675405",
+     "jambase:2594662"
+    ],
+    "headliner_ids": [
+     "jambase:14675405"
+    ],
+    "link": "https://www.jambase.com/show/shane-butler-zebulon-20261216",
+    "ticket_link": "https://link.dice.fm/T9c0a4d9c5ef?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286980",
+    "type": "Concert",
+    "title": "Black Nile",
+    "start": "2026-12-16T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Black Nile"
+    ],
+    "performer_ids": [
+     "jambase:6064278"
+    ],
+    "headliner_ids": [
+     "jambase:6064278"
+    ],
+    "link": "https://www.jambase.com/show/black-nile-blue-note-los-angeles-20261216-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fblacknile-blue-note-los-angeles-tickets%2F14348514&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16911187",
+    "type": "Concert",
+    "title": "E-40",
+    "start": "2027-01-23T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Canyon Agoura Hills",
+    "venue_id": "jambase:2301327",
+    "city": "Agoura Hills",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "E-40"
+    ],
+    "performer_ids": [
+     "jambase:45806"
+    ],
+    "headliner_ids": [
+     "jambase:45806"
+    ],
+    "link": "https://www.jambase.com/show/e-40-the-canyon-agoura-hills-20270123",
+    "ticket_link": "https://www.axs.com/events/1567533/e-40-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "artist",
+    "tracked": [
+     "E-40"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17482375",
     "type": "Concert",
     "title": "Dwight Yoakam",
@@ -2956,6 +2958,38 @@
      "Nu Genea"
     ],
     "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17575361",
+    "type": "Concert",
+    "title": "Gatta Morta",
+    "start": "2027-02-20T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Moroccan Lounge",
+    "venue_id": "jambase:3432905",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Gatta Morta"
+    ],
+    "performer_ids": [
+     "jambase:17536122"
+    ],
+    "headliner_ids": [
+     "jambase:17536122"
+    ],
+    "link": "https://www.jambase.com/show/gatta-morta-the-moroccan-lounge-20270220",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgatta-morta-los-angeles-california-02-20-2027%2Fevent%2F090065849B8A8CE1&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "artist",
+    "tracked": [
+     "Gatta Morta"
+    ],
+    "at_followed_venue": false,
     "anywhere": false
    },
    {
@@ -3024,10 +3058,10 @@
    }
   ],
   "quota": {
-   "used_before_run": 309,
-   "calls_this_run": 12,
+   "used_before_run": 320,
+   "calls_this_run": 21,
    "calls_by_purpose": {
-    "one-time ID lookups": 3,
+    "one-time ID lookups": 12,
     "tracked artists": 3,
     "artists anywhere": 1,
     "title searches": 3,
@@ -3038,7 +3072,7 @@
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-08T08:23:40+00:00"
+   "checked_at": "2026-12-09T08:24:05+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -3051,13 +3085,22 @@
    "Verdugo Bar"
   ],
   "dropped_cities": {
-   "San Francisco": 10,
+   "San Francisco": 11,
+   "Stockton": 1,
+   "Fresno": 1,
+   "Bakersfield": 1,
    "Valley Center": 1,
    "Pomona": 1,
    "Felton": 1,
    "Del Mar": 1,
    "Solana Beach": 1,
-   "Napa": 1
+   "Napa": 1,
+   "Pioneertown": 1,
+   "Sacramento": 1,
+   "Oakland": 1,
+   "Oxnard": 1,
+   "Roseville": 1,
+   "San Diego": 1
   },
   "last_venue_sweep": "2026-12-06"
  }
