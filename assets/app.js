@@ -774,7 +774,7 @@ function renderRepertory(file) {
   const end = Date.now() + (d.window_days || 7) * 864e5;
   const list = (d.screenings || [])
     .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
-    .filter((s) => inHoods(((d.cinemas || {})[s.cinema] || {}).hood))
+    .filter((s) => inHoods(s.hood !== undefined ? s.hood : ((d.cinemas || {})[s.cinema] || {}).hood))
     .map((s) => ({
       ...s,
       status: s.sold_out ? "Sold out" : null,

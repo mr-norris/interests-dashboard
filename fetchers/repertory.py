@@ -305,13 +305,23 @@ def fetch() -> dict:
     if not any(v["ok"] for v in cinemas.values()) and not screenings:
         raise RuntimeError("no cinema's schedule could be read")
     screenings.sort(key=lambda s: s["start"])
-    # Each cinema's Eastside neighborhood, or None, for the page's neighborhood filter (issue #27). The American
-    # Cinematheque has none: its theaters are in Santa Monica, Hollywood and Los Feliz.
-    hoods = eastside_names()
-    for c in cfg.get("cinemas", []):
-        if c["name"] in cinemas:
-            cinemas[c["name"]]["hood"] = eastside_hood(c.get("neighborhood"), hoods)
-    return {"window_days": window, "screenings": screenings, "cinemas": cinemas}
+    return add_hoods({"window_days": window, "screenings": screenings, "cinemas": cinemas}, cfg, eastside_names())
+
+
+def add_hoods(data: dict, cfg: dict, hoods: dict) -> dict:
+    """Write each cinema's and each screening's Eastside neighborhood as 'hood' (or None), for the page's
+    neighborhood filter (issue #27). A cinema has its 'neighborhood'; one with several theaters (the American
+    Cinematheque: Santa Monica, Hollywood, Los Feliz) has none of its own and gives each screening the
+    neighborhood of its theater, from 'theater_neighborhoods'."""
+    by_name = {c["name"]: c for c in cfg.get("cinemas", [])}
+    for name, cinema in data["cinemas"].items():
+        cinema["hood"] = eastside_hood(by_name.get(name, {}).get("neighborhood"), hoods)
+    for s in data["screenings"]:
+        c = by_name.get(s.get("cinema"), {})
+        theaters = c.get("theater_neighborhoods") or {}
+        theater = next((t for t in theaters if str(s.get("venue", "")).startswith(t)), None)
+        s["hood"] = eastside_hood(theaters[theater] if theater else c.get("neighborhood"), hoods)
+    return data
 
 
 if __name__ == "__main__":

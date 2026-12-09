@@ -1,5 +1,5 @@
 {
-  "_help": "The owner's Eastside: eleven neighborhoods (Historic Filipinotown added by the owner on November 28, 2026; Frogtown, also called Elysian Valley, and Lincoln Heights on December 7, 2026), shared by the new-restaurants and date-night sections, and used by the art job to name neighborhoods. 'names' are matched as whole words in a story's headline and web address (ignoring case and punctuation). Bare \"Downtown\" is left out on purpose so \"Downtown Santa Monica\" doesn't count. 'zips' are a starting list from general knowledge, not verified, for later use with address data. Victor Heights (next to Chinatown) was added to Downtown LA by the owner on November 28, 2026. 'filter_button' (optional) is the label of the page's neighborhood filter button for this neighborhood; neighborhoods that share a label share one button (Cypress Park and Glassell Park, combined by the owner on December 7, 2026). Without it the button carries the neighborhood's name. It changes the filter only: cards, picks and matching still use each neighborhood's own name.",
+  "_help": "The owner's Eastside: twelve neighborhoods (Historic Filipinotown added by the owner on November 28, 2026; Frogtown, also called Elysian Valley, and Lincoln Heights on December 7, 2026; Los Feliz on December 8, 2026, when the owner asked for it as a filter button), shared by the new-restaurants and date-night sections, and used by the art job to name neighborhoods. 'names' are matched as whole words in a story's headline and web address (ignoring case and punctuation). Bare \"Downtown\" is left out on purpose so \"Downtown Santa Monica\" doesn't count. 'zips' are a starting list from general knowledge, not verified, for later use with address data. Victor Heights (next to Chinatown) was added to Downtown LA by the owner on November 28, 2026. 'filter_button' (optional) is the label of the page's neighborhood filter button for this neighborhood; neighborhoods that share a label share one button (Cypress Park and Glassell Park, combined by the owner on December 7, 2026). Without it the button carries the neighborhood's name. It changes the filter only: cards, picks and matching still use each neighborhood's own name.",
   "neighborhoods": [
     {
       "name": "Silver Lake",
@@ -126,6 +126,15 @@
       ],
       "zips": [
         "90031"
+      ]
+    },
+    {
+      "name": "Los Feliz",
+      "names": [
+        "Los Feliz"
+      ],
+      "zips": [
+        "90027"
       ]
     }
   ]
