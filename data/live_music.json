@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T20:14:32+00:00",
- "last_attempt_at": "2026-12-09T20:14:32+00:00",
+ "fetched_at": "2026-12-09T20:20:53+00:00",
+ "last_attempt_at": "2026-12-09T20:20:53+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2681,7 +2681,7 @@
    {
     "name": "Sid The Cat Auditorium",
     "neighborhood": "South Pasadena",
-    "hood": null,
+    "hood": "South Pasadena",
     "calendar_url": "https://www.sidthecatauditorium.com/",
     "pop_in": false,
     "tag": null
