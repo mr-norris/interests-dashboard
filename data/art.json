@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-09T17:58:52+00:00",
- "last_attempt_at": "2026-12-09T17:58:52+00:00",
+ "fetched_at": "2026-12-09T19:25:35+00:00",
+ "last_attempt_at": "2026-12-09T19:25:35+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -122,6 +122,14 @@
     "address": "118 Winston St, 2nd Fl, Los Angeles",
     "link": null,
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Downtown LA",
+    "favorite": false
+   },
+   {
+    "name": "Track 16 Gallery",
+    "address": "1206 Maple Ave, Suite 100, Los Angeles, CA 90015",
+    "link": "https://www.track16.com/",
+    "note": "Two Los Angeles spaces: 1206 Maple Ave, Suite 100 (Downtown LA, the address here) and 706 Heliotrope Dr (East Hollywood). Give each event its own 'neighborhood'.",
     "neighborhood": "Downtown LA",
     "favorite": false
    },
@@ -251,6 +259,14 @@
     "link": "https://sebastiangladstone.com/exhibitions",
     "note": "Los Angeles and New York; LA openings only.",
     "neighborhood": "Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Shatto Gallery",
+    "address": "3130 Wilshire Blvd, Suite 104, Los Angeles, CA 90010",
+    "link": "https://www.shattogallery.com/exhibitions",
+    "note": null,
+    "neighborhood": "Koreatown",
     "favorite": false
    },
    {
@@ -836,6 +852,19 @@
     "note": "Verified 2026-12-01 on Fahey/Klein Gallery exhibition page: December 3, 2026 through January 23, 2027; Artist Reception Thursday, December 3, 7pm to 9pm."
    },
    {
+    "title": "Beautiful Mutants",
+    "gallery": "MutMuz Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-12-04",
+    "time": "18:00",
+    "ends": "2027-01-09",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.mutmuzgallery.com/events",
+    "note": "Verified 2026-12-01: date on MutMuz official events page; 6-10pm reception on the gallery flyer. Closing reception January 9, 2027, 6-9pm, verified on the events page 2026-12-09."
+   },
+   {
     "title": "Show LA art fair",
     "gallery": "Reef",
     "neighborhood": "Downtown LA",
@@ -849,17 +878,43 @@
     "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at Reef (styled \"7eef\" on the site), 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening."
    },
    {
+    "title": "Two Landscapes, Two Worlds",
+    "gallery": "Shatto Gallery",
+    "neighborhood": "Koreatown",
+    "hood": null,
+    "date": "2026-12-11",
+    "time": "16:00",
+    "ends": "2027-01-16",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.shattogallery.com/exhibitions/two-landscapes-two-worlds",
+    "note": "Verified 2026-12-09: dates on Shatto Gallery's site; opening reception Friday, December 11, 4-7pm per the gallery's press announcement."
+   },
+   {
+    "title": "XX",
+    "gallery": "Track 16 Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-12-12",
+    "time": "17:00",
+    "ends": "2027-01-30",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.track16.com/xx---group-exhibition",
+    "note": "Verified 2026-12-09 on Track 16's site: opening reception Saturday, December 12, 5-8pm, performance by Amanda Flowers at 6:30pm; on view December 12, 2026-January 30, 2027."
+   },
+   {
     "title": "Noah Malone: Outlet",
     "gallery": "Good Mother Gallery",
     "neighborhood": "West Adams",
     "hood": null,
     "date": "2026-12-12",
-    "time": "17:00",
+    "time": "18:00",
     "ends": "2027-01-02",
     "kind": "opening",
     "favorite": false,
     "link": "https://goodmothergallery.com/exhibitions/77-noah-malone-outlet-los-angeles/overview/",
-    "note": "Verified 2026-12-01 on Good Mother Gallery exhibition page: opening reception Saturday, December 12, 5-7pm; on view December 12, 2026-January 2, 2027."
+    "note": "Verified 2026-12-09 on Good Mother Gallery blog post: opening reception Saturday, December 12, 6-8pm with a performance at 7pm; on view December 12, 2026-January 2, 2027."
    },
    {
     "title": "THE MIDDLE BECOMES ECLECTIC III / Beautiful Purpose: works on paper",
@@ -873,6 +928,45 @@
     "favorite": false,
     "link": "https://www.themiddleroomgallery.com/exhibitions",
     "note": "Verified 2026-12-01 on The Middle Room official exhibitions page: December 12, 2026-January 3, 2027; opening reception December 12, 2026, 6-9pm."
+   },
+   {
+    "title": "Celestial Bodies, a video mixtape presented by Navid Sinaki",
+    "gallery": "MutMuz Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-12-12",
+    "time": "19:00",
+    "ends": null,
+    "kind": "event",
+    "favorite": false,
+    "link": "https://www.mutmuzgallery.com/events",
+    "note": "Verified 2026-12-09 on MutMuz official events page: December 12 at 7pm (doors 6pm), DJ set and films."
+   },
+   {
+    "title": "Half Japanese: The Band That Would Be King screening and Q&A",
+    "gallery": "MutMuz Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "ends": null,
+    "kind": "event",
+    "favorite": false,
+    "link": "https://www.mutmuzgallery.com/events",
+    "note": "Verified 2026-12-09 on MutMuz official events page: screening December 19, doors 6pm, film 7pm."
+   },
+   {
+    "title": "Beautiful Mutants Closing Reception",
+    "gallery": "MutMuz Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2027-01-09",
+    "time": "18:00",
+    "ends": null,
+    "kind": "event",
+    "favorite": false,
+    "link": "https://www.mutmuzgallery.com/events",
+    "note": "Verified 2026-12-09 on MutMuz official events page: closing reception January 9, 6-9pm."
    }
   ]
  }
