@@ -1,6 +1,7 @@
 name: Hourly fetch
 
-# Los Angeles weather and sports schedules.
+# Los Angeles weather. Sports schedules came off the page on December 9, 2026 (issue #53); fetchers/sports.py is
+# kept, and assets/sports.js says how to put the section and its step back.
 # cron-job.org starts this at :17 every hour (workflow_dispatch through GitHub's API), because GitHub delays
 # and skips its own scheduled runs. The schedule below is a backup at :47; it skips when the data is under
 # 45 minutes old (the gate job).
@@ -51,10 +52,6 @@ jobs:
         continue-on-error: true
         working-directory: fetchers
         run: python weather.py
-      - name: Sports schedules
-        continue-on-error: true
-        working-directory: fetchers
-        run: python sports.py
 
       - name: Commit data
         run: |

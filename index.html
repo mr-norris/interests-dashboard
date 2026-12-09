@@ -27,7 +27,7 @@
 
   <!-- Neighborhood filter (owner, December 7, 2026; issue #27): one button per Eastside neighborhood, filled in by the
        page from data/date_night.json. Pressing one or more narrows every section that lists places or events (owner,
-       December 8, 2026); only the tiles and Sports are outside it. Nothing is remembered between visits. -->
+       December 8, 2026); only the tiles are outside it. Nothing is remembered between visits. -->
   <div class="hood-filters" id="hood-filters" role="group" aria-label="Show only these neighborhoods" hidden></div>
   <!-- The neighborhoods chosen this visit, floating at the top once the row above has scrolled away. -->
   <div class="hood-float" id="hood-float" role="group" aria-label="Neighborhoods chosen" hidden></div>
@@ -111,18 +111,13 @@
     <p class="note" id="music-credit" hidden></p>
   </div>
 
-  <section class="section" id="sports" aria-labelledby="sports-h">
-    <div class="section-head">
-      <h2 id="sports-h">Sports</h2>
-    </div>
-    <div class="teams" id="teams"><p class="note">Loading schedules…</p></div>
-  </section>
+  <!-- Sports is off the page (owner, December 9, 2026; issue #53). Its code is kept in assets/sports.js and
+       assets/sports.css, which no page loads; sports.js says how to put it back. -->
 
   <footer class="credits">
     <span>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</span>
     <span>Alerts from the <a href="https://www.weather.gov/">National Weather Service</a></span>
     <span>English word of the day from <a href="https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day">Wiktionary</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>)</span>
-    <span>Schedules from <a href="https://www.espn.com/">ESPN</a></span>
     <span>Restaurant headlines from <a href="https://la.eater.com/">Eater LA</a></span>
     <span>Club nights from <a href="https://19hz.info/">19hz.info</a></span>
     <span>This page collects no visitor data and isn't affiliated with the services it links to.</span>

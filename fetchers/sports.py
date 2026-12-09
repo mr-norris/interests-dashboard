@@ -3,7 +3,10 @@
 Source: ESPN's public site API (site.api.espn.com). It is undocumented and has no
 published terms, so it may change without notice. No key needed.
 
-Run hourly. Writes data/sports.json. One team failing doesn't drop the others:
+Not scheduled: Sports came off the page on December 9, 2026 (issue #53), and this job was taken out of
+hourly.yml with it. It still works when run by hand; assets/sports.js says how to put the section back.
+
+It ran hourly. Writes data/sports.json. One team failing doesn't drop the others:
 that team keeps its previous data and is marked with an error.
 """
 

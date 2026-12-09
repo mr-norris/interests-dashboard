@@ -4,7 +4,7 @@ Runs at the end of the daily workflow and looks at what the other jobs wrote; it
 except this dashboard's own published Eventbrite file (built at deploy time, never committed).
 
 For each check it records ok, warn or fail:
-  - fail: the last attempt errored, or the data is older than its limit (weather and sports 6 hours, daily
+  - fail: the last attempt errored, or the data is older than its limit (weather 6 hours, daily
     sources 36 hours, Eventbrite 6 hours).
   - warn: a page reader or feed found far fewer items than usual: under a third of its median over the last
     seven runs, when that median is at least 6. That's the sign of a redesign that still loads but no longer
@@ -32,7 +32,7 @@ HISTORY = 7
 
 # (data file, label, max age in hours)
 FRESHNESS = [
-    ("weather", "Weather", 6), ("sports", "Sports", 6), ("word_of_day", "Word of the day", 36),
+    ("weather", "Weather", 6), ("word_of_day", "Word of the day", 36),
     ("restaurants", "New restaurants (Eater LA)", 36), ("date_night", "Date night", 36), ("drinks", "Drinks", 36), ("quick_bites", "Quick Bites", 36), ("art", "Art", 36),
     ("comedy", "Comedy venue list", 36), ("comedy_shows", "Comedy calendars", 36), ("venue_pages", "Venue calendars", 36),
     ("jambase", "JamBase", 36), ("live_music", "Live music", 36), ("repertory", "Repertory film", 36),

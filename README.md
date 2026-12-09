@@ -14,7 +14,6 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Piece (name on the page) | Fetcher | Config | Schedule |
 |---|---|---|---|
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
-| Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
 | **Neighborhood filter**: twelve Eastside buttons (Cypress Park and Glassell Park share one) above the sections that narrow every section listing places or events (Restaurants, Before/After Dinner, Quick Bites, Drinks, Movies, Comedy and Live music; not the tiles or Sports); never remembered between visits | None of its own: `live_music.py`, `comedy.py`, `repertory.py` and `art.py` write each venue's neighborhood as `hood`, and `date_night.py` writes the button list | `config/eastside.json` | With the daily run |
 | **Restaurants**: three Eastside picks a week, with a Refresh button for three others | `date_night.py` (no outside calls; also writes the full candidate pool the button reads) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
@@ -54,7 +53,7 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night drinks quick_bites jambase venue_pages nineteen_hz live_music repertory eventbrite_shows health; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather word_of_day comedy comedy_shows art restaurants date_night drinks quick_bites jambase venue_pages nineteen_hz live_music repertory eventbrite_shows health; do python3 $f.py; done && cd ..
 ```
 
 ```bash
@@ -73,7 +72,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 
 ## Workflows
 
-- `hourly.yml`: weather and sports.
+- `hourly.yml`: weather. (Sports is off the page; `fetchers/sports.py`, `assets/sports.js` and `assets/sports.css` are kept, and `sports.js` says how to put it back.)
 - `daily.yml`: everything else, then the health check.
 - `tests.yml`: runs the checks in `tests/` when the fetchers change. A failure doesn't block updates; GitHub emails you.
 - `config.yml`: when a file in `config/` changes on `main`, re-runs the steps that need no outside request (comedy links, art, date night, live music) and publishes, so a merged pull request or a hand edit shows on the page within minutes. A config file that fails its check keeps the last good data and turns the run red.
@@ -93,4 +92,4 @@ GitHub turns off scheduled workflows in a public repo after 60 days with no acti
 
 ## Credits
 
-Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Schedules from ESPN. Restaurant headlines from Eater LA. Screening times from each cinema's own schedule, and comedy listings from each club's own calendar. Concert data by [JamBase](https://www.jambase.com). Small-venue and wrestling listings from each organizer's Eventbrite page.
+Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Alerts from the National Weather Service. English word of the day from Wiktionary (CC BY-SA 4.0). Restaurant headlines from Eater LA. Screening times from each cinema's own schedule, and comedy listings from each club's own calendar. Concert data by [JamBase](https://www.jambase.com). Small-venue and wrestling listings from each organizer's Eventbrite page.
