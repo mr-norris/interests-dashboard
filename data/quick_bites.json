@@ -1,22 +1,75 @@
 {
  "source": "quick_bites",
- "fetched_at": "2026-12-09T00:45:50+00:00",
- "last_attempt_at": "2026-12-09T00:45:50+00:00",
+ "fetched_at": "2026-12-09T01:33:11+00:00",
+ "last_attempt_at": "2026-12-09T01:33:11+00:00",
  "error": null,
  "data": {
   "week": "2026-12-07",
-  "picks": [],
-  "pool_size": 0,
+  "picks": [
+   {
+    "name": "Tacos Delta",
+    "neighborhood": "Silver Lake",
+    "area": null,
+    "types": [
+     "tacos"
+    ],
+    "cuisine": "Tacos",
+    "price": "$",
+    "note": "Family-run taco stand with a patio; opens 7 AM, closes 4 PM on Sundays.",
+    "website": "https://www.tacosdelta.net/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Tacos%20Delta%2C%203806%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Viet on Fletcher",
+    "neighborhood": "Glassell Park",
+    "area": null,
+    "types": [
+     "noodles"
+    ],
+    "cuisine": "Vietnamese",
+    "price": "$$",
+    "note": "Pho, banh mi and spring rolls.",
+    "website": "https://vietonfletcher.com/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Viet%20on%20Fletcher%2C%203263%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Ghost Sando Shop",
+    "neighborhood": "Downtown LA",
+    "area": "Historic Core",
+    "types": [
+     "sandwiches"
+    ],
+    "cuisine": "Sandwiches",
+    "price": "$$",
+    "note": "Grand Central Market stall for big cold-cut subs; 8 AM-7 PM.",
+    "website": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Ghost%20Sando%20Shop%2C%20317%20S%20Broadway%2C%20Los%20Angeles%2C%20CA"
+   }
+  ],
+  "pool_size": 67,
   "counts": {
-   "tacos": 0,
-   "burgers": 0,
-   "pizza": 0,
-   "sandwiches": 0,
-   "noodles": 0,
-   "other": 0
+   "tacos": 18,
+   "burgers": 11,
+   "pizza": 8,
+   "sandwiches": 11,
+   "noodles": 10,
+   "other": 16
   },
-  "left_this_cycle": 0,
-  "cycle_used": [],
-  "history": []
+  "left_this_cycle": 64,
+  "cycle_used": [
+   "Tacos Delta",
+   "Viet on Fletcher",
+   "Ghost Sando Shop"
+  ],
+  "history": [
+   {
+    "week": "2026-12-07",
+    "picks": [
+     "Tacos Delta",
+     "Viet on Fletcher",
+     "Ghost Sando Shop"
+    ]
+   }
+  ]
  }
 }
