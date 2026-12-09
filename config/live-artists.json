@@ -84,6 +84,7 @@
     { "name": "Primus", "mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2", "note": "The US rock band. Added by the owner on 2026-12-09. MusicBrainz has four artists by this name; the ID is the band's (Claude's reading, since it was asked for together with Les Claypool; reported to the owner)." },
     { "name": "The Necks", "note": "The Australian improvising trio. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz." },
     { "name": "Santana", "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632", "note": "Carlos Santana's band. Added by the owner on 2026-12-09. MusicBrainz has eight artists by this name; the ID is the band's (Claude's reading; reported to the owner). The name is one common word, so another act with Santana in its billed name at one of the owner's venues would match too." },
-    { "name": "The Claypool Lennon Delirium", "also": ["Claypool Lennon Delirium"], "note": "Les Claypool and Sean Lennon's band. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz. The name without 'The' is matched too." }
+    { "name": "The Claypool Lennon Delirium", "also": ["Claypool Lennon Delirium"], "note": "Les Claypool and Sean Lennon's band. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz. The name without 'The' is matched too." },
+    { "name": "Kamasi Washington", "note": "The Los Angeles jazz saxophonist. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz (a US jazz saxophonist)." }
   ]
 }
