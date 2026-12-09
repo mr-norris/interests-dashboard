@@ -1,7 +1,7 @@
 {
  "source": "drinks",
- "fetched_at": "2026-12-09T20:20:53+00:00",
- "last_attempt_at": "2026-12-09T20:20:53+00:00",
+ "fetched_at": "2026-12-09T21:49:06+00:00",
+ "last_attempt_at": "2026-12-09T21:49:06+00:00",
  "error": null,
  "data": {
   "week": "2026-12-07",
@@ -47,14 +47,14 @@
     "map": "https://www.google.com/maps/search/?api=1&query=Tony%27s%20Saloon%2C%202017%20E%207th%20St%2C%20Los%20Angeles%2C%20CA"
    }
   ],
-  "pool_size": 76,
+  "pool_size": 77,
   "counts": {
    "wine": 24,
    "cocktails": 29,
-   "beer": 18,
+   "beer": 19,
    "bars": 21
   },
-  "left_this_cycle": 73,
+  "left_this_cycle": 74,
   "cycle_used": [
    "Walt's Bar",
    "Bar Stella",
