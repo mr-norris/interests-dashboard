@@ -72,6 +72,7 @@
     { "name": "Danzig", "note": "Glenn Danzig's band. Added by the owner on 2026-12-08. Only one artist by exactly this name in MusicBrainz (a US group). The name is matched as a whole word, so a show billed as Glenn Danzig counts too; a Misfits show does not." },
     { "name": "E-40", "also": ["E40"], "note": "The Vallejo rapper (Earl Stevens). Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz. Billed both as E-40 and E40, so the second spelling is listed under 'also'." },
     { "name": "Lil B", "also": ["Lil B The BasedGod"], "mbid": "1550f952-c91b-40d7-9b4d-d26a259ee932", "note": "The Berkeley rapper Brandon McCartney, a.k.a. The BasedGod, formerly of The Pack. Added by the owner on 2026-12-08. MusicBrainz has six artists called Lil B; the owner picked this one, and the ID pins it." },
-    { "name": "Lil Ugly Mane", "note": "The Richmond, Virginia rapper and producer Travis Miller. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." }
+    { "name": "Lil Ugly Mane", "note": "The Richmond, Virginia rapper and producer Travis Miller. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." },
+    { "name": "Moistboyz", "note": "Dean Ween (Mickey Melchiondo) and Guy Heller's band. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." }
   ]
 }

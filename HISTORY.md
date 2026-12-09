@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 8, 2026, Moistboyz added to the tracked artists (owner's request):** entry 73 in `config/live-artists.json`; one artist by this name in MusicBrainz. The owner asked for Ween and Madlib in the same message; both were already tracked, so nothing was added for them.
 - **December 8, 2026, two duplicate artists removed, and the list is now checked for them:** Juicy J and Three 6 Mafia were already tracked (since November 29) when the owner asked for them again, and Claude added second entries without looking, so the list was reported as 74 when it held 72 artists. The page was not affected (both entries matched the same shows), but the count was wrong. The second entries are gone; "Three Six Mafia" was added as an `also` spelling on the original. `check_artists` in `live_music.py` now stops the job when a name is on the list twice (`tests/test_live_artists.py`). The four artists really added that day were Danzig, E-40, Lil B and Lil Ugly Mane.
 - **December 8, 2026, Lil B, Lil Ugly Mane, Juicy J and Three 6 Mafia added to the tracked artists (owner's request):** entries 71 to 74 in `config/live-artists.json`.
   - **Lil B:** MusicBrainz has six artists by that name. Asked which, the owner chose The BasedGod (the Berkeley rapper); the entry carries his `mbid`.
