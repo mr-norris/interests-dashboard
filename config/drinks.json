@@ -515,6 +515,16 @@
       "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing, and confirmed by a 2025 or 2026 guide or its own site. Name is easy to misfile: this is the Chinatown brewery, not in Highland Park. Its Highland Park outlet is The Hermosillo, listed separately."
     },
     {
+      "name": "Homage Brewing",
+      "address": "1219 N Main St",
+      "neighborhood": "Downtown LA",
+      "area": "Chinatown",
+      "type": "beer",
+      "note": "Chinatown taproom for the brewery's saisons, lagers and hoppy beers, with natural wine too.",
+      "website": "https://www.homagebrewing.com/",
+      "checked": "Added by the owner on 2026-12-09. Checked 2026-12-09 on the brewery's own locations page: Homage Brewing Chinatown, 1219 N. Main St., Los Angeles 90012, with tasting-room hours every day. Its other taproom, Bar Homage in Pomona, is outside the area and not listed."
+    },
+    {
       "name": "Boomtown Brewery",
       "address": "700 Jackson St",
       "neighborhood": "Downtown LA",
