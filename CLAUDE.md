@@ -37,7 +37,8 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
 | Row 2, right (under Before/After Dinner) | **Drinks** | Three Eastside bar picks a week, with four type buttons (code and data call it `drinks`) |
 | Row 3, left | **Movies** | The next week at four repertory cinemas (code calls it `repertory`) |
 | Row 3, right | **Comedy** | The next week of comedy |
-| Then | **Live music** | "My Picks" (left) and "Who else is playing this week" (right) |
+| Row 4, left | **My Picks** | Every upcoming show by a tracked artist (the "Live music" section below covers this and the next) |
+| Row 4, right | **Live Music** | Other concerts at the owner's venues this week (headed "Who else is playing this week" until December 8, 2026) |
 | Last | **Sports** | Three teams side by side |
 | Footer | Credits | Required source credits, plus a courtesy credit to 19hz.info |
 
@@ -51,7 +52,7 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
   - **Drinks:** three bars from the pressed neighborhoods, drawn in the browser; its type buttons narrow further.
   - **Quick Bites:** three places from the pressed neighborhoods, drawn in the browser; its search narrows further.
   - **Movies and Comedy:** only venues in the pressed neighborhoods. With these buttons that is Vidiots (Eagle Rock) and the Cinematheque's Los Feliz 3 (Los Feliz) for Movies, and for Comedy The Elysian (Frogtown), The Upstairs (Downtown LA), Lyric Hyperion (Silver Lake), Nico's and Club Tee Gee (Atwater Village), plus comedy nights at music venues there. The owner chose not to add buttons for Hollywood, Fairfax or Pasadena, so those sections are often empty under the filter. **Los Feliz** got a button later, at the owner's request: today it shows only Los Feliz 3's screenings, because no restaurant, quick bite, bar, comedy club, venue or gallery on the lists is there yet.
-  - **Live music:** both lists, My Picks and "Who else is playing this week", show only shows at venues in the pressed neighborhoods. **A show at a venue that isn't in `config/music-venues.json` has no neighborhood, so it drops out under any button**, unless it was entered by hand with a `neighborhood` of its own (the Moroccan Lounge show has one). That covers JamBase and 19hz shows by tracked artists at rooms off the venue list, and everything abroad.
+  - **Live music:** both lists, My Picks and Live Music, show only shows at venues in the pressed neighborhoods. **A show at a venue that isn't in `config/music-venues.json` has no neighborhood, so it drops out under any button**, unless it was entered by hand with a `neighborhood` of its own (the Moroccan Lounge show has one). That covers JamBase and 19hz shows by tracked artists at rooms off the venue list, and everything abroad.
   - **How it works:** the page only compares names. `eastside_hood` in `fetchers/common.py` (covered by `tests/test_eastside_hood.py`) turns a venue's `neighborhood` into the button's name, counting a sub-area or a bracketed name as its neighborhood ("Downtown LA (Fashion District)", "Elysian Valley (Frogtown)"), and the jobs write it as `hood`: on each venue in `data/live_music.json` and `data/comedy.json`, each cinema and each screening in `data/repertory.json` (`add_hoods` in `repertory.py`, covered by `tests/test_repertory_hoods.py`: a screening takes its cinema's `neighborhood`, or, at a cinema with several theaters, its theater's from `theater_neighborhoods` in `config/repertory.json`), and each art row in `data/art.json`. The page looks a show's venue up by name, after the show's own `hood` when it has one (`showHood` in `assets/app.js`). The button list is `neighborhoods` in `data/date_night.json`: each button's label and the neighborhoods it covers, built by `eastside_buttons` in `fetchers/common.py`. A venue elsewhere has no `hood`.
 - Keep it fast and short: one small page, no framework, detail behind expanders, and it must work at desktop and phone widths.
 
@@ -189,7 +190,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 | Don't Tell Comedy | **Link only.** The owner approved reading its LA page, but its firewall answers the job with 403, and that isn't worked around. Listing its shows needs written permission from Don't Tell; if that comes, keep only Eastside shows |
 
 - One request per club per day; only name, date, time, room, lineup and link are kept.
-- **Comedy appears only in the comedy sections:** here, and under Before/After Dinner's Comedy filter. Never in "Who else is playing this week".
+- **Comedy appears only in the comedy sections:** here, and under Before/After Dinner's Comedy filter. Never in the Live Music list.
 - No tracked comedians and no general "other LA comedy" list.
 
 ### Sports (`sports.py`, `config/teams.json`, hourly)
@@ -201,10 +202,10 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 
 ### Live music (`jambase.py`, `venue_pages.py`, `nineteen_hz.py`, `live_music.py`, `eventbrite_shows.py`)
 
-**Two lists, three rows each with the rest behind an expander:**
+**Two lists, shown as two sections side by side with their own headings** (there is no "Live music" heading on the page; this guide still uses the name for both together). Three rows each with the rest behind an expander, and the JamBase credit under both:
 
 - **My Picks:** every upcoming show by a tracked artist, however far ahead, each shown once.
-- **Who else is playing this week:** other concerts at the owner's venues in the next seven days (`window_days` 7 in `config/music-venues.json`). Concerts only: no comedy, karaoke or trivia. (Bingo still shows; the owner didn't ask for it to go.)
+- **Live Music** (the right-hand list): other concerts at the owner's venues in the next seven days (`window_days` 7 in `config/music-venues.json`). Concerts only: no comedy, karaoke or trivia. (Bingo still shows; the owner didn't ask for it to go.)
 
 **The owner's lists:**
 
@@ -235,7 +236,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 
 - One request a day reads its Southern California listing page (`eventlisting_LosAngeles.php`), a hand-kept table of a few hundred electronic music events. It has no API or feed, no robots.txt, and no stated terms on automated access.
 - **Two kinds of show are kept** (title, date, time, venue, city, price, ticket link): those billing a tracked artist, and any night at a venue in `config/music-venues.json`. Everything else on the page is counted for the health check and dropped.
-- **Nights at the owner's venues** go in "Who else is playing this week" (and Before/After Dinner, at a pop-in venue) inside the seven-day window. A venue counts only when its name on the listing equals the config name, ignoring case, punctuation and a leading "The", and the city is in the area; a longer name that only contains one is listed in the job output and under `unsure_venues`, not guessed. No festivals or multi-day events. A tribute night is still a night at the venue.
+- **Nights at the owner's venues** go in the Live Music list (and Before/After Dinner, at a pop-in venue) inside the seven-day window. A venue counts only when its name on the listing equals the config name, ignoring case, punctuation and a leading "The", and the city is in the area; a longer name that only contains one is listed in the job output and under `unsure_venues`, not guessed. No festivals or multi-day events. A tribute night is still a night at the venue.
 - **A name counts only as its own billed act:** at the start or end of the title or next to a separator (comma, colon, "b2b", "w/", "with", "and"), with only filler such as "all night long" or "(DJ set)" in between. "Boris Brejcha" is not Boris. Titles that contain a tracked name but fail this are listed in the job output and under `near_misses` in `data/nineteen_hz.json`. The rule is `billed` in `nineteen_hz.py`, covered by `tests/test_nineteen_hz.py`. The other sources still match names as plain whole words.
 - The usual rules apply: the area in `config/la-county.json` (its San Diego and Orange County rows are dropped), `any_location` artists anywhere on the page, no multi-day events or titles saying "festival" unless the artist has `allow_festivals`, and a tribute night never counts as a tracked artist's show.
 - In `live_music.py`, a tracked artist's 19hz show is skipped when one of its artists already has a row that day from another source. A night at one of the owner's venues is skipped when a row already at that venue that night shares a billed name with it (19hz's "Hostile: Space Wizard, Hydraulix" is JamBase's "Space Wizard"), or when the venue's shows come from its own calendar page; a different bill the same night is kept, so a venue can show two rows for one night (the owner wants both listed; The Echo often has two shows a night). Either kind is skipped when a hand-entered show is at that venue that night. The same-bill check is `billed_alike`, covered by `tests/test_live_music_19hz.py`. A venue in `config/music-venues.json` gets its name from there; any other shows as "Venue, City".

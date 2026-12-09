@@ -94,13 +94,28 @@
     </section>
   </div>
 
-  <section class="section" id="music" aria-labelledby="music-h">
-    <div class="section-head">
-      <h2 id="music-h">Live music</h2>
-      <span class="meta" id="music-meta"></span>
+  <!-- Live music, as two sections side by side (owner, December 8, 2026; one section headed "Live music" with two
+       smaller headings until then): My Picks, every upcoming show by a tracked artist, and Live Music, the other
+       concerts at the owner's venues this week. The JamBase credit its terms require sits under both. -->
+  <div class="music-row">
+    <div class="split">
+      <section class="section" id="picks" aria-labelledby="picks-h">
+        <div class="section-head">
+          <h2 id="picks-h">My Picks</h2>
+          <span class="meta" id="picks-meta"></span>
+        </div>
+        <div class="music" id="picks-body"><p class="note">Loading…</p></div>
+      </section>
+      <section class="section" id="music" aria-labelledby="music-h">
+        <div class="section-head">
+          <h2 id="music-h">Live Music</h2>
+          <span class="meta">Next 7 days</span>
+        </div>
+        <div class="music" id="music-body"><p class="note">Loading…</p></div>
+      </section>
     </div>
-    <div class="music" id="music-body"><p class="note">Loading…</p></div>
-  </section>
+    <p class="note" id="music-credit" hidden></p>
+  </div>
 
   <section class="section" id="sports" aria-labelledby="sports-h">
     <div class="section-head">

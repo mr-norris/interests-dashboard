@@ -403,15 +403,17 @@ function isComedy(s) {
 }
 
 function renderMusic(file, ebFile) {
-  const root = document.getElementById("music-body");
-  const meta = document.getElementById("music-meta");
+  const mine = document.getElementById("picks-body");
+  const whatsOn = document.getElementById("music-body");
+  const meta = document.getElementById("picks-meta");
+  const credit = document.getElementById("music-credit");
   const d = file.data;
   if (!d) {
-    root.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
+    for (const box of [mine, whatsOn]) box.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
     return;
   }
   // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
-  // (each shown once, here; headed "My Picks"; it was "Your favorites in town" until December 7, 2026), and Who else is playing this week (all venues, next 7 days) on the right. They stack on
+  // (each shown once, here; headed "My Picks"; it was "Your favorites in town" until December 7, 2026), and Live Music, headed "Who else is playing this week" until December 8, 2026 (all venues, next 7 days) on the right. They stack on
   // a phone.
   // Both lists follow the neighborhood buttons (owner, December 8, 2026): a show counts when its venue is in a
   // pressed neighborhood. A show at a venue that isn't on the owner's venue list has no neighborhood unless it was
@@ -426,32 +428,25 @@ function renderMusic(file, ebFile) {
   // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
 
-  const parts = [];
-  const cols = el("div", "split music-split");
-
-  const mine = el("div");
-  mine.append(el("h3", null, "My Picks"));
+  // A failed update says so at the top of each list, above its last good data.
+  for (const box of [mine, whatsOn]) box.replaceChildren(...[failureNote(file)].filter(Boolean));
   if (yours.length) {
     appendShort(mine, yours, true, (n) => `${n} more picks`, true);
   } else {
     mine.append(el("p", "note", hoodFilter.size ? `No shows by your picks in ${hoodPhrase()}.` : "No dates announced yet."));
   }
 
-  const whatsOn = el("div");
-  whatsOn.append(el("h3", null, "Who else is playing this week"));
   if (soon.length) {
     appendShort(whatsOn, soon, false, (n) => `${n} more this week`);
   } else {
     whatsOn.append(el("p", "note", hoodFilter.size ? `Nothing listed in ${hoodPhrase()} this week.` : "Nothing listed for the next week yet."));
   }
-  cols.append(mine, whatsOn);
-  parts.push(cols);
-
   // No venue-calendar list: the owner asked to drop it once the search covered the venues (November 29, 2026).
 
   if (d.jambase) {
-    // Required by JamBase's display terms: a visible credit linked to jambase.com, nofollow.
-    const credit = el("p", "note", "Concert data by ");
+    // Required by JamBase's display terms: a visible credit linked to jambase.com, nofollow. It sits under both lists.
+    credit.replaceChildren("Concert data by ");
+    credit.hidden = false;
     const a = safeLink("https://www.jambase.com", "JamBase");
     a.rel = "noopener nofollow";
     credit.append(a);
@@ -466,12 +461,9 @@ function renderMusic(file, ebFile) {
       const since = d.jambase.fetched_at ? `last updated ${fmtStamp.format(new Date(d.jambase.fetched_at))}` : "no data yet";
       credit.append(` · JamBase update failed (${since})`);
     }
-    parts.push(credit);
+  } else {
+    credit.hidden = true;
   }
-
-  root.replaceChildren(...parts);
-  const fail = failureNote(file);
-  if (fail) root.prepend(fail);
   if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
@@ -1487,6 +1479,7 @@ async function recheckHourly() {
 
 function showLoadError(where, err) {
   console.error(err);
+  if (!where) return; // a cached copy of the page from before a layout change may lack the section
   where.replaceChildren(el("p", "err", "Couldn't read this section's data file."));
 }
 
@@ -1513,11 +1506,11 @@ loadData("drinks").then((f) => renderPicks(f, DRINKS)).catch((e) => showLoadErro
 // it may not exist, and both sections work without it. The same data fills Live music and Out tonight.
 Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null), loadData("art").catch(() => null)])
   .then(([music, eb, art]) => {
-    try { renderMusic(music, eb); } catch (e) { showLoadError(document.getElementById("music-body"), e); }
+    try { renderMusic(music, eb); } catch (e) { for (const id of ["picks-body", "music-body"]) showLoadError(document.getElementById(id), e); }
     try { renderOutTonight(music, eb, art); } catch (e) { showLoadError(document.getElementById("tonight-body"), e); }
   })
   .catch((e) => {
-    showLoadError(document.getElementById("music-body"), e);
+    for (const id of ["picks-body", "music-body"]) showLoadError(document.getElementById(id), e);
     showLoadError(document.getElementById("tonight-body"), e);
   });
 loadData("sports").then((f) => drawHourly("sports", f)).catch((e) => showLoadError(document.getElementById("teams"), e));

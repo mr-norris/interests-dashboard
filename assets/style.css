@@ -250,6 +250,10 @@ details.schedule li.next { font-weight: 600; }
 /* Live music: your artists, the next two weeks, then venue calendar cards. */
 .music { display: flex; flex-direction: column; gap: 16px; }
 .music-split > div { min-width: 0; }
+/* My Picks and Live Music side by side, with the JamBase credit under both. */
+.music-row { display: flex; flex-direction: column; gap: 14px; }
+.music-row > .note { margin: 0; }
+.music-row > .note[hidden] { display: none; }
 .music h3 {
   margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
 }

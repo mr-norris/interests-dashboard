@@ -1,5 +1,5 @@
 {
-  "_help": "The owner's venues for Live music. Their concerts fill 'Who else is playing this week'; 'window_days' is how far ahead that list looks (7: one week, at the owner's request, November 29, 2026; it was 14). Venue link cards are off the page, so 'calendar_url' is kept for reference. Shows come from JamBase, the venue calendars read by fetchers/venue_pages.py, Eventbrite, and config/music-shows.json (entered by hand, or by the owner's Muse agent). 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's), and can be a list when JamBase has two entries for the same room (Bigfoot Lodge); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true also puts a venue's shows in Before/After Dinner (places to drop in on the night of); they still appear in Live music.",
+  "_help": "The owner's venues for Live music. Their concerts fill the page's Live Music list; 'window_days' is how far ahead that list looks (7: one week, at the owner's request, November 29, 2026; it was 14). Venue link cards are off the page, so 'calendar_url' is kept for reference. Shows come from JamBase, the venue calendars read by fetchers/venue_pages.py, Eventbrite, and config/music-shows.json (entered by hand, or by the owner's Muse agent). 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's), and can be a list when JamBase has two entries for the same room (Bigfoot Lodge); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true also puts a venue's shows in Before/After Dinner (places to drop in on the night of); they still appear in Live music.",
   "window_days": 7,
   "venues": [
     {
@@ -250,7 +250,7 @@
     },
     {
       "name": "2220 Arts + Archives",
-      "neighborhood": "Westlake",
+      "neighborhood": "Historic Filipinotown",
       "address": "2220 Beverly Blvd",
       "calendar_url": "https://www.2220arts.org/",
       "jambase_search": "2220 Arts",
