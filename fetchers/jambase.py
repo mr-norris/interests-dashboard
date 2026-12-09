@@ -10,7 +10,7 @@ fails closed:
   - One retry at most, only for a short rate limit; any other error ends the run.
   - Requests go one at a time, about one a second (the Developer plan's steady rate).
 
-Calls per run, once IDs are known: about eight (artist batches of 25, Despacio worldwide, title searches,
+Calls per run, once IDs are known: about ten (artist batches of 25, Despacio worldwide, title searches,
 venue batches of 25, each one page of 100 unless there are more), and a few more on the weekly venue sweep.
 The first runs also look up each artist's and venue's JamBase ID once (about 70 calls, spread over runs by
 `reserve_for_searches`), and so does the first run after an artist or venue is added (one or two calls each);
