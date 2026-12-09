@@ -1,5 +1,5 @@
 {
-  "_help": "Live-music nights entered by hand, or pasted from what the owner's Muse agent finds on Instagram. A weekly night has 'weekly' (a day name) and 'time' (24-hour, Los Angeles time); a one-off show has 'date' (YYYY-MM-DD) and 'time'. Optional: 'doors', 'cover' (e.g. \"$10\", \"Free\", \"$45-$85\"), 'link' (https only), 'performers' (list of names), 'starts'/'ends' (YYYY-MM-DD, to limit a weekly night), 'skip' (dates with no show), 'kind' (\"comedy\" for a comedy night, which then shows in the Comedy section; leave it out for music), 'note'. Shows by artists in config/live-artists.json are listed under 'Your artists' however far ahead; everything else shows only in the next two weeks. Example weekly night: { \"title\": \"Jazz night\", \"venue\": \"Nico's\", \"weekly\": \"Thursday\", \"time\": \"20:00\", \"cover\": \"Free\" }",
+  "_help": "Live-music nights entered by hand, or pasted from what the owner's Muse agent finds on Instagram. A weekly night has 'weekly' (a day name) and 'time' (24-hour, Los Angeles time); a one-off show has 'date' (YYYY-MM-DD) and 'time'. Optional: 'doors', 'cover' (e.g. \"$10\", \"Free\", \"$45-$85\"), 'link' (https only), 'performers' (list of names), 'starts'/'ends' (YYYY-MM-DD, to limit a weekly night), 'skip' (dates with no show), 'kind' (\"comedy\" for a comedy night, which then shows in the Comedy section; leave it out for music), 'neighborhood' (only for a show at a venue that isn't in config/music-venues.json: its neighborhood, by the names in config/eastside.json, so the page's neighborhood buttons can find it), 'note'. Shows by artists in config/live-artists.json are listed under 'Your artists' however far ahead; everything else shows only in the next two weeks. Example weekly night: { \"title\": \"Jazz night\", \"venue\": \"Nico's\", \"weekly\": \"Thursday\", \"time\": \"20:00\", \"cover\": \"Free\" }",
   "shows": [
     {
       "title": "A New Year's Eve Celebration with LA Dead Night Allstars",
@@ -393,6 +393,7 @@
     {
       "title": "Gatta Morta",
       "venue": "The Moroccan Lounge",
+      "neighborhood": "Downtown LA",
       "date": "2027-02-20",
       "time": "21:30",
       "link": "https://www.livenation.com/event/vv1ke8vP-aGA5xIS-/gatta-morta",

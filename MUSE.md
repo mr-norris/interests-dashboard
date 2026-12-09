@@ -96,7 +96,7 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The
    ```
 
    - Times are 24-hour, Los Angeles time.
-   - `venue` should match a name in `config/music-venues.json` when it's one of those venues. Any other venue is shown with the name as given.
+   - `venue` should match a name in `config/music-venues.json` when it's one of those venues. Any other venue is shown with the name as given; for one of those, add `"neighborhood"` when the venue is in one of the dashboard's neighborhoods (the names in `config/eastside.json`, such as "Downtown LA" or "Echo Park"), so the page's neighborhood buttons can find the show. Leave it out anywhere else.
    - `link` must start with `https://`. Prefer the ticket or venue page over an Instagram post.
 3. **Open one pull request per batch**, titled like "Shows: Solarc and Footsie's, week of Dec 7". Muse merges it itself (the owner's choice, 2026-12-03), but only when all of these hold:
    - **The automatic `summary` check on the pull request has finished and passed.** Wait for it; it takes under a minute. Never merge while it is still running, and never when it is red.

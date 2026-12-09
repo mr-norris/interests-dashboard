@@ -300,10 +300,12 @@ function showRows(list, withYear, timeOnly, noStar) {
 // ---------- Neighborhood filter ----------
 
 // One button per Eastside neighborhood above the sections (owner, December 7, 2026; issue #27). Pressing one or
-// more narrows Restaurants, Before/After Dinner, Movies and Comedy to those neighborhoods; Live music and Sports
-// are left alone. The choice is never stored, so every visit starts with everything showing. The page only
-// compares names: the daily jobs give each venue, cinema and art row its neighborhood as `hood` (the button's
-// name, or nothing when the place is elsewhere).
+// more narrows every section that lists places or events (owner, December 8, 2026): Restaurants, Before/After
+// Dinner, Quick Bites, Drinks, Movies, Comedy and Live music. A section added later must follow the buttons too.
+// Only the weather and word tiles and Sports are outside it: they have no neighborhood. The choice is never
+// stored, so every visit starts with everything showing. The page only compares names: the daily jobs give each
+// venue, cinema, screening and art row its neighborhood as `hood` (the button's name, or nothing when the place
+// is elsewhere).
 const hoodFilter = new Set();
 const venueHoods = new Map(); // venue or club name → its Eastside neighborhood
 const hoodRedraws = {};       // section → the function that redraws it for the current choice
@@ -312,6 +314,9 @@ const inHoods = (hood) => !hoodFilter.size || (!!hood && hoodFilter.has(hood));
 function noteVenueHoods(venues) {
   for (const v of venues || []) if (v.hood) venueHoods.set(v.name, v.hood);
 }
+// A show's neighborhood: its own when the data gives one (a hand-entered show at a venue off the venue list),
+// otherwise its venue's.
+const showHood = (s) => s.hood || venueHoods.get(s.venue);
 // The pressed buttons' labels: "Highland Park", "Highland Park or Eagle Rock", then "these neighborhoods".
 const hoodPressed = (btn) => btn.hoods.every((h) => hoodFilter.has(h));
 function hoodPhrase() {
@@ -408,10 +413,15 @@ function renderMusic(file, ebFile) {
   // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
   // (each shown once, here; headed "My Picks"; it was "Your favorites in town" until December 7, 2026), and Who else is playing this week (all venues, next 7 days) on the right. They stack on
   // a phone.
+  // Both lists follow the neighborhood buttons (owner, December 8, 2026): a show counts when its venue is in a
+  // pressed neighborhood. A show at a venue that isn't on the owner's venue list has no neighborhood unless it was
+  // entered by hand with one, so under the buttons it doesn't show.
+  noteVenueHoods(d.venues);
+  hoodRedraws.music = () => renderMusic(file, ebFile);
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
   const starred = (s) => s.tracked && s.tracked.length;
-  const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now);
+  const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now && inHoods(showHood(s)));
   const yours = future.filter(starred);
   // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
@@ -424,7 +434,7 @@ function renderMusic(file, ebFile) {
   if (yours.length) {
     appendShort(mine, yours, true, (n) => `${n} more picks`, true);
   } else {
-    mine.append(el("p", "note", "No dates announced yet."));
+    mine.append(el("p", "note", hoodFilter.size ? `No shows by your picks in ${hoodPhrase()}.` : "No dates announced yet."));
   }
 
   const whatsOn = el("div");
@@ -432,7 +442,7 @@ function renderMusic(file, ebFile) {
   if (soon.length) {
     appendShort(whatsOn, soon, false, (n) => `${n} more this week`);
   } else {
-    whatsOn.append(el("p", "note", "Nothing listed for the next week yet."));
+    whatsOn.append(el("p", "note", hoodFilter.size ? `Nothing listed in ${hoodPhrase()} this week.` : "Nothing listed for the next week yet."));
   }
   cols.append(mine, whatsOn);
   parts.push(cols);
@@ -542,7 +552,7 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   // in Live music only.
   const laHour = (iso) => Number(new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", hourCycle: "h23" }).format(new Date(iso)));
   const shows = (d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && !(s.tag && laHour(s.start) < 16)) : [])
-    .map((s) => ({ ...s, hood: venueHoods.get(s.venue) }));
+    .map((s) => ({ ...s, hood: showHood(s) }));
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
     .sort((x, y) => new Date(x.start) - new Date(y.start));
@@ -725,7 +735,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
   const fromMusic = ((musicFile && musicFile.data && musicFile.data.shows) || []).filter((s) => isComedy(s) && !have.has(key(s)));
   const all = (read.shows || []).concat(fromEb, fromMusic)
     .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
-    .filter((s) => inHoods(venueHoods.get(s.venue)))
+    .filter((s) => inHoods(showHood(s)))
     .sort((x, y) => new Date(x.start) - new Date(y.start))
     // The section is all comedy, so no "Comedy" label; the room goes after the club's name.
     .map((s) => ({ ...s, kind: null, venue: [s.venue, s.room].filter(Boolean).join(" · ") }));

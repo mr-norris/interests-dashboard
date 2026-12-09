@@ -92,6 +92,8 @@ def load_shows() -> list[dict]:
             raise SystemExit(f"config/music-shows.json: {label} 'weekly' should be a day name like Thursday")
         if s.get("link") and not str(s["link"]).startswith("https://"):
             raise SystemExit(f"config/music-shows.json: {label} link must start with https://")
+        if "neighborhood" in s and (not isinstance(s["neighborhood"], str) or not s["neighborhood"].strip()):
+            raise SystemExit(f"config/music-shows.json: {label} 'neighborhood' should be a name like Downtown LA (or leave it out)")
         for k in ("date", "starts", "ends", *s.get("skip", [])):
             v = s.get(k) if k in ("date", "starts", "ends") else k
             if v:
@@ -199,6 +201,7 @@ def fetch() -> dict:
     tags = {v["name"]: v["tag"] for v in venues if v.get("tag")}  # a venue's label on its rows ("Museum")
 
     out = []
+    hood_names = eastside_names()
     for s in shows:
         # Tribute acts ("Peenus (Ween tribute)") aren't the artist, so they don't count as a match.
         performers = [p for p in s.get("performers", []) if " tribute " not in words(p)]
@@ -221,6 +224,9 @@ def fetch() -> dict:
                 "kind": classify_show(rules, s["title"], s["venue"], s.get("kind") or kind_for(hits, kinds)),
                 "tag": tags.get(s["venue"]),
                 "source": "manual",
+                # A show's own neighborhood, for the page's neighborhood filter: only needed at a venue that isn't
+                # in config/music-venues.json, since a listed venue's neighborhood is used otherwise.
+                **({"hood": eastside_hood(s["neighborhood"], hood_names)} if s.get("neighborhood") else {}),
             })
 
     # Venue pages (venue_pages.py): shows read from a venue's own calendar, which lists more than JamBase
