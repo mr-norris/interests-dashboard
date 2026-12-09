@@ -124,11 +124,12 @@ function renderWeather(file) {
   const today = w.daily[0];
   if (today) body.append(el("span", "wx-hl", `H ${round(today.high_f)}°  L ${round(today.low_f)}°`));
 
-  const asOf = el("span", "meta", `as of ${fmtTime.format(new Date(c.time))}`);
+  // The reading's time shows only when it is old (owner, December 8, 2026: less text on the page).
   if (hoursSince(c.time) > (w.stale_after_hours || 3)) {
+    const asOf = el("span", "meta", `as of ${fmtTime.format(new Date(c.time))}`);
     asOf.append(" ", el("span", "chip", ageText(c.time)));
+    body.append(asOf);
   }
-  body.append(asOf);
 
   // Active alerts always show on the collapsed tile.
   if (w.alerts && w.alerts.length) {
@@ -451,7 +452,6 @@ function isComedy(s) {
 function renderMusic(file, ebFile) {
   const mine = document.getElementById("picks-body");
   const whatsOn = document.getElementById("music-body");
-  const meta = document.getElementById("picks-meta");
   const credit = document.getElementById("music-credit");
   const d = file.data;
   if (!d) {
@@ -496,12 +496,8 @@ function renderMusic(file, ebFile) {
     const a = safeLink("https://www.jambase.com", "JamBase");
     a.rel = "noopener nofollow";
     credit.append(a);
-    const u = d.jambase.usage;
-    if (u && u.stop_at) {
-      // The owner's no-cost rule: the job stops at stop_at calls a period, well under JamBase's free 1,000.
-      const resets = u.period_end ? ` (resets ${fmtDay.format(new Date(u.period_end))})` : "";
-      credit.append(` · ${u.used} of ${u.stop_at} calls used${resets}`);
-    }
+    // The call count is no longer shown here (owner, December 8, 2026: less text on the page). It is still in
+    // data/jambase.json and the job output, and the health check warns when it nears the stop.
     if (d.jambase.error) {
       // e.g. the trial ended or the monthly stop was reached: say so rather than let the list go quietly stale.
       const since = d.jambase.fetched_at ? `last updated ${fmtStamp.format(new Date(d.jambase.fetched_at))}` : "no data yet";
@@ -510,7 +506,6 @@ function renderMusic(file, ebFile) {
   } else {
     credit.hidden = true;
   }
-  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
 // ---------- Before/After Dinner (supports date night) ----------
@@ -795,17 +790,9 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
     }
   }
 
-  // Clubs with no list of their own here: link to their calendars.
-  const covered = new Set(Object.keys(read.clubs || {}).concat(fromEb.map((s) => s.venue), ["Club Tee Gee"]));
-  const others = venues.filter((v) => !covered.has(v.name));
-  if (others.length) {
-    const p = el("p", "note comedy-links", "Calendars: ");
-    others.forEach((v, i) => {
-      if (i) p.append(" · ");
-      p.append(safeLink(v.calendar_url, v.name));
-    });
-    parts.push(p);
-  }
+  // No "Calendars:" line of links to the clubs with no list here (owner, December 8, 2026: less text on the
+  // page). Largo, Sid The Cat Auditorium and Don't Tell Comedy were on it; their comedy nights still show when
+  // entered by hand.
   root.replaceChildren(...parts);
 }
 
@@ -843,14 +830,7 @@ function renderRepertory(file) {
       parts.push(el("p", "note", `Couldn't read ${name}'s schedule (${since}).`));
     }
   }
-  if (cinemas.length) {
-    const p = el("p", "note comedy-links", "Schedules: ");
-    cinemas.forEach(([name, c], i) => {
-      if (i) p.append(" · ");
-      p.append(safeLink(c.link, name));
-    });
-    parts.push(p);
-  }
+  // No "Schedules:" line of links to the cinemas' own sites (owner, December 8, 2026: less text on the page).
   root.replaceChildren(...parts);
 }
 
@@ -917,7 +897,6 @@ function dnChoose(list) {
 
 function renderDateNight(file) {
   const root = document.getElementById("datenight-body");
-  const meta = document.getElementById("datenight-meta");
   const d = file.data;
   if (!d) {
     root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
@@ -963,9 +942,7 @@ function renderDateNight(file) {
       controls.append(back);
     }
     foot.append(controls);
-    foot.append(el("span", null, cards === d.picks
-      ? `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} places left before any repeat.`
-      : `Other places from your list of ${d.pool_size}, shown in this browser only. This week's picks are unchanged.`));
+    // No line explaining the picks or the Refresh (owner, December 8, 2026: less text on the page).
     if (d.suggestions && d.suggestions.length) {
       const s = el("span");
       s.append("New on the Eastside, not on your list yet: ");
@@ -1007,12 +984,11 @@ function renderDateNight(file) {
       controls.append(more);
       foot.append(controls);
     }
-    let line;
+    // Only two things are said under the cards: that there is nothing, and that Refresh has come round again.
+    let line = null;
     if (!list.length) line = `No places on your list in ${where}.`;
-    else if (list.length <= cards.length) line = list.length === 1 ? `The only place on your list in ${where}.` : `All ${list.length} places on your list in ${where}.`;
-    else if (repeats) line = `You've now seen all ${list.length} places on your list in ${where}. Refresh starts the round again.`;
-    else line = `${cards.length} of the ${list.length} places on your list in ${where}, drawn at random. This week's picks are unchanged.`;
-    foot.append(el("span", null, line));
+    else if (list.length > cards.length && repeats) line = `That's all ${list.length} in ${where}. Refresh starts again.`;
+    if (line) foot.append(el("span", null, line));
     root.replaceChildren(...[failureNote(file), ul, foot].filter(Boolean));
   };
   const pickHoods = async () => {
@@ -1048,7 +1024,6 @@ function renderDateNight(file) {
   drawHoodFilters(d.neighborhoods);
   hoodRedraws.datenight = () => { if (hoodFilter.size) pickHoods(); else { hoodSel = ""; usual(); } };
   hoodRedraws.datenight();
-  if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
 
 // ---------- Drinks and Quick Bites ----------
@@ -1125,7 +1100,7 @@ function drinksFilter(d, root, changed) {
     b.type = "button";
     b.dataset.filter = key;
     b.setAttribute("aria-pressed", filters.has(key) ? "true" : "false");
-    b.append(label, el("span", "count", String((d.counts && d.counts[key]) || 0)));
+    b.append(label); // no count of the list beside it (owner, December 8, 2026: less text on the page)
     b.addEventListener("click", () => {
       if (filters.has(key)) filters.delete(key); else filters.add(key);
       picksSave(DRINKS_FILTER_KEY, [...filters]);
@@ -1197,7 +1172,6 @@ const QUICK_BITES = {
 
 function renderPicks(file, o) {
   const root = document.getElementById(`${o.id}-body`);
-  const meta = document.getElementById(`${o.id}-meta`);
   const d = file.data;
   if (!d) {
     root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
@@ -1238,17 +1212,15 @@ function renderPicks(file, o) {
       controls.append(back);
     }
     if (controls.childNodes.length) foot.append(controls);
-    let line;
+    // Only what can't be seen from the cards is said under them (owner, December 8, 2026: less text on the page):
+    // a problem, or that nothing matches.
+    let line = null;
     if (problem) line = problem;
-    else if (!list) line = `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} ${o.many} left before any repeat.`;
-    else if (!narrowed()) line = `Other ${o.many} from your list of ${d.pool_size}, shown in this browser only. This week's picks are unchanged.`;
-    else {
+    else if (list && narrowed() && !list.length) {
       const what = `${f.on() ? f.what() : ""}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""}`;
-      if (!list.length) line = `No ${o.many}${what} on your list yet.`;
-      else if (list.length <= cards.length) line = list.length === 1 ? `The only ${o.one}${what} on your list.` : `All ${list.length} ${o.many}${what} on your list.`;
-      else line = `${cards.length} of the ${list.length} ${o.many}${what} on your list. Refresh shows others.`;
+      line = `No ${o.many}${what} on your list yet.`;
     }
-    foot.append(el("span", null, line));
+    if (line) foot.append(el("span", null, line));
     const fail = failureNote(file);
     root.replaceChildren(...[fail, ul, foot].filter(Boolean));
   };
@@ -1293,7 +1265,6 @@ function renderPicks(file, o) {
   draw(d.picks || [], null);
   hoodRedraws[o.id] = () => update(false);
   if (narrowed() || (state && state.sel === "" && state.shown.length)) update(false);
-  if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
 
 // ---------- New restaurants ----------
@@ -1446,7 +1417,6 @@ function renderTeam(t) {
 
 function renderSports(file) {
   const root = document.getElementById("teams");
-  const meta = document.getElementById("sports-meta");
   const teams = (file.data && file.data.teams) || [];
   // This runs again when the open page re-reads the file (see "Keeping an open page current"), so remember
   // which full schedules are open and how far each is scrolled, and put them back after the redraw.
@@ -1474,7 +1444,6 @@ function renderSports(file) {
       root.before(fail);
     }
   }
-  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
 }
 
 // ---------- Data health ----------
