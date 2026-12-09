@@ -54,9 +54,20 @@ def load_venues() -> tuple[list[dict], int]:
     return venues, int(cfg.get("window_days", 14))
 
 
+def check_artists(artists: list) -> None:
+    """An artist entered twice is a mistake in the list (it happened on December 8, 2026): say which, and stop."""
+    seen = {}
+    for a in artists:
+        key = words(a["name"])
+        if key in seen:
+            raise SystemExit(f"config/live-artists.json: {a['name']!r} is on the list twice; keep one entry")
+        seen[key] = True
+
+
 def tracked_names() -> dict[str, str]:
     """Every name to look for (each artist's name and its 'also' names) → the artist's name to show."""
     cfg = load_config("live-artists.json")
+    check_artists(cfg.get("artists", []))
     names = {}
     for a in cfg.get("artists", []):
         for n in [a["name"], *a.get("also", [])]:

@@ -34,7 +34,7 @@
     { "name": "Tommy Wright III" },
     { "name": "Danny Brown", "hint": "rapper", "note": "The rapper." },
     { "name": "Juicy J", "hint": "rapper", "note": "The rapper." },
-    { "name": "Three 6 Mafia" },
+    { "name": "Three 6 Mafia", "also": ["Three Six Mafia"] },
     { "name": "Project Pat" },
     { "name": "El-P", "jambase_id": "jambase:224994", "note": "Usually performs as Run the Jewels." },
     { "name": "Run the Jewels" },
@@ -72,8 +72,6 @@
     { "name": "Danzig", "note": "Glenn Danzig's band. Added by the owner on 2026-12-08. Only one artist by exactly this name in MusicBrainz (a US group). The name is matched as a whole word, so a show billed as Glenn Danzig counts too; a Misfits show does not." },
     { "name": "E-40", "also": ["E40"], "note": "The Vallejo rapper (Earl Stevens). Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz. Billed both as E-40 and E40, so the second spelling is listed under 'also'." },
     { "name": "Lil B", "also": ["Lil B The BasedGod"], "mbid": "1550f952-c91b-40d7-9b4d-d26a259ee932", "note": "The Berkeley rapper Brandon McCartney, a.k.a. The BasedGod, formerly of The Pack. Added by the owner on 2026-12-08. MusicBrainz has six artists called Lil B; the owner picked this one, and the ID pins it." },
-    { "name": "Lil Ugly Mane", "note": "The Richmond, Virginia rapper and producer Travis Miller. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." },
-    { "name": "Juicy J", "mbid": "c45d161f-83ce-4464-ba41-44202e6916d9", "note": "The Memphis rapper and producer, a founder of Three 6 Mafia. Added by the owner on 2026-12-08, together with the group. MusicBrainz has a second entry by this name (an alias on one compilation), so the ID pins the rapper." },
-    { "name": "Three 6 Mafia", "also": ["Three Six Mafia"], "note": "The Memphis group. Added by the owner on 2026-12-08 (asked for as Three Six Mafia; this is the spelling they are billed under, and the other is listed under 'also'). Only one artist by this name in MusicBrainz." }
+    { "name": "Lil Ugly Mane", "note": "The Richmond, Virginia rapper and producer Travis Miller. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." }
   ]
 }

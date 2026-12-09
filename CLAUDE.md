@@ -211,7 +211,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 **The owner's lists:**
 
 - `config/music-venues.json`: 40 venues (34 rooms and bars, 6 museums). Not Eastside-only. Fields include `pop_in`, `tag`, `jambase_id` (one ID, or a list when JamBase has two entries for the same room, as for Bigfoot Lodge), `jambase_search`, `eventbrite`, `calendar_url` (kept for reference; venue link cards are off the page).
-- `config/live-artists.json`: 74 entries. Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
+- `config/live-artists.json`: 72 entries (the job stops if an artist is on the list twice). Fields: `also` (other billed names), `hint`, `mbid`, `jambase_id`, `match_title`, `title_only`, `any_location`, `allow_festivals`, `kind`, `eventbrite_organizers`, `eventbrite_title_words`, `note`.
 - `config/music-shows.json`: hand-entered shows, one-off (`date`) or weekly (`weekly`, entered once), with optional cover, doors, performers, link, skip dates, `kind` (`comedy` for a comedy night) and `neighborhood` (only for a show at a venue off the venue list, so the neighborhood buttons can find it). A hand-entered show wins over any other source on the same night at the same venue. Muse adds to this file; the weekly cleanup removes one-off shows two weeks after their date.
 
 **Rules for what counts:**
@@ -318,7 +318,7 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 - **Planned once, never built** (plans in HISTORY.md): wrestling news headlines (section 4), the City of LA "newly registered" restaurants list (section 3), tracked comedians (section 4).
 - **Museum music (issue #17):** the venues and label are built. The Broad's three 2027 music nights are entered (the first, January 7, shows a week ahead); the others show nothing until JamBase lists a night or a season's dates are entered. The Broad's February 4 night (a sound meditation) was left out as not clearly a concert. Enter Jazz at LACMA, Latin Sounds, First Fridays and the summer series when each 2027 season is announced (Muse is asked to watch for them).
 - **Other open issues:** #18 calendar and Partiful (needs private hosting), #14 Lectures on Tap, #13 Philosophical Society, #12 Adventure club, #11 films, #10 hike of the week, #3 videos.
-- **Code:** `assets/app.js` is one file of about 1,520 lines, past the point where it should be split (roughly 1,500, or when the site gets a second page); the split is not done yet. Tests cover only the show-kind rule, the 19hz reader and its merge check, the weekly cleanup, the pull-request summary, the art neighborhood rule, the neighborhood filter's naming rule, the Drinks list check and weekly pick, the Quick Bites list check, and the venue JamBase ID check.
+- **Code:** `assets/app.js` is one file of about 1,520 lines, past the point where it should be split (roughly 1,500, or when the site gets a second page); the split is not done yet. Tests cover only the show-kind rule, the 19hz reader and its merge check, the weekly cleanup, the pull-request summary, the art neighborhood rule, the neighborhood filter's naming rule, the Drinks list check and weekly pick, the Quick Bites list check, the venue JamBase ID check, and the check for an artist listed twice.
 
 ## Working agreements
 
