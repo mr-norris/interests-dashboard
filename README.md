@@ -16,8 +16,9 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Los Angeles weather tile | `weather.py` (Open-Meteo, NWS alerts) | `config/weather.json` | Hourly |
 | Sports (Jayhawks, Chiefs, Dodgers) | `sports.py` (ESPN) | `config/teams.json` | Hourly |
 | Word of the day (English and Mexican Spanish) | `word_of_day.py` (Wiktionary; Spanish list in the repo) | `config/word-of-day.json`, `config/palabras-mx.json` | Daily |
-| **Neighborhood filter**: ten Eastside buttons (Cypress Park and Glassell Park share one) above the sections that narrow Restaurants, Before/After Dinner, Drinks, Movies and Comedy; never remembered between visits | None of its own: `live_music.py`, `comedy.py`, `repertory.py` and `art.py` write each venue's neighborhood as `hood`, and `date_night.py` writes the button list | `config/eastside.json` | With the daily run |
+| **Neighborhood filter**: ten Eastside buttons (Cypress Park and Glassell Park share one) above the sections that narrow Restaurants, Before/After Dinner, Quick Bites, Drinks, Movies and Comedy; never remembered between visits | None of its own: `live_music.py`, `comedy.py`, `repertory.py` and `art.py` write each venue's neighborhood as `hood`, and `date_night.py` writes the button list | `config/eastside.json` | With the daily run |
 | **Restaurants**: three Eastside picks a week, with a Refresh button for three others | `date_night.py` (no outside calls; also writes the full candidate pool the button reads) | `config/date-night-candidates.json`, `config/eastside.json` | Daily run, picks on Mondays |
+| **Quick Bites**: three casual Eastside counter spots a week (`$` to `$$`), with a food search box and Refresh | `quick_bites.py` (no outside calls; also writes the full list the search reads) | `config/quick-bites.json`, `config/eastside.json` | Daily run, picks on Mondays |
 | **Drinks**: three Eastside bar picks a week, with Wine bars, Cocktails, Beer and Bars buttons and Refresh | `drinks.py` (no outside calls; also writes the full list the buttons read) | `config/drinks.json`, `config/eastside.json` | Daily run, picks on Mondays |
 | **Before/After Dinner**: evening drop-in options for the next seven nights (pop-in bars' shows, comedy, art openings, museum music nights), with Art, Comedy, Music and Misc. filter buttons and an "On view now" list of open exhibitions | No fetch of its own: the page filters the live-music and Eventbrite data to venues marked `pop_in`; `art.py` (no outside calls) builds the art list | `config/music-venues.json` (`pop_in`), `config/galleries.json` (Muse adds to it) | Daily |
 | **Movies**: the next week at New Beverly, the American Cinematheque, Vidiots and the Academy Museum | `repertory.py` (each cinema's own schedule; film prints, guests and sold-out shows marked) | `config/repertory.json`, `config/film-directors.json` | Daily |
@@ -53,7 +54,7 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night drinks jambase venue_pages nineteen_hz live_music repertory eventbrite_shows health; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather sports word_of_day comedy comedy_shows art restaurants date_night drinks quick_bites jambase venue_pages nineteen_hz live_music repertory eventbrite_shows health; do python3 $f.py; done && cd ..
 ```
 
 ```bash

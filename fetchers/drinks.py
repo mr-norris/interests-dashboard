@@ -35,41 +35,50 @@ def types_of(bar: dict) -> list[str]:
     return [t] if isinstance(t, str) else list(t) if isinstance(t, list) else []
 
 
-def check(cfg, hoods: set[str]) -> tuple[list[dict], int]:
-    """The active bars and the number of picks a week; stops with a clear message when the file is wrong."""
-    bars = cfg.get("bars") if isinstance(cfg, dict) else None
-    if not isinstance(bars, list) or not bars:
-        raise SystemExit("config/drinks.json needs a non-empty 'bars' list")
+def check_list(cfg, hoods: set[str], *, file: str, key: str, noun: str, types: tuple, prices: set,
+               required: tuple, allow_empty: bool = False) -> tuple[list[dict], int]:
+    """The active entries of a hand-kept list of places and the number of picks a week; stops with a clear
+    message when the file is wrong. Drinks and Quick Bites both use it."""
+    places = cfg.get(key) if isinstance(cfg, dict) else None
+    if not isinstance(places, list) or (not places and not allow_empty):
+        raise SystemExit(f"config/{file} needs a {'' if allow_empty else 'non-empty '}'{key}' list")
     problems, seen = [], set()
-    for i, b in enumerate(bars, 1):
+    for i, b in enumerate(places, 1):
         if not isinstance(b, dict):
             problems.append(f"entry {i} isn't an object")
             continue
         label = b.get("name") or f"entry {i}"
-        for k in ("name", "address", "neighborhood", "type"):
+        for k in required:
             if not b.get(k):
                 problems.append(f"{label} is missing '{k}'")
         if b.get("neighborhood") and b["neighborhood"] not in hoods:
             problems.append(f"{label}: neighborhood '{b['neighborhood']}' isn't one of the Eastside neighborhoods in config/eastside.json")
         kinds = types_of(b)
-        if b.get("type") and (not kinds or any(k not in TYPES for k in kinds) or len(set(kinds)) != len(kinds)):
-            problems.append(f"{label}: type must be one or more of {', '.join(TYPES)}")
-        if b.get("price") and b["price"] not in PRICES:
-            problems.append(f"{label}: price must be $, $$, $$$ or $$$$ (or leave it out)")
+        if b.get("type") and (not kinds or any(k not in types for k in kinds) or len(set(kinds)) != len(kinds)):
+            problems.append(f"{label}: type must be one or more of {', '.join(types)}")
+        if b.get("price") and b["price"] not in prices:
+            problems.append(f"{label}: price must be {' or '.join([', '.join(sorted(prices)[:-1]), sorted(prices)[-1]])}"
+                            + ("" if "price" in required else " (or leave it out)"))
         for k in ("website", "booking"):
             if b.get(k) and not str(b[k]).startswith("https://"):
                 problems.append(f"{label}: {k} must start with https://")
-        key = norm(str(b.get("name", "")))
-        if key and key in seen:
+        name_key = norm(str(b.get("name", "")))
+        if name_key and name_key in seen:
             problems.append(f"{label} is listed twice")
-        seen.add(key)
+        seen.add(name_key)
     if problems:
-        raise SystemExit("config/drinks.json: " + "; ".join(problems[:6]))
+        raise SystemExit(f"config/{file}: " + "; ".join(problems[:6]))
     per_week = int(cfg.get("picks_per_week", 3))
-    active = [b for b in bars if not b.get("paused")]
-    if len(active) < per_week:
-        raise SystemExit(f"config/drinks.json has {len(active)} active bars; it needs at least {per_week}")
+    active = [b for b in places if not b.get("paused")]
+    if len(active) < per_week and not allow_empty:
+        raise SystemExit(f"config/{file} has {len(active)} active {noun}; it needs at least {per_week}")
     return active, per_week
+
+
+def check(cfg, hoods: set[str]) -> tuple[list[dict], int]:
+    """The active bars and the number of picks a week; stops with a clear message when the file is wrong."""
+    return check_list(cfg, hoods, file="drinks.json", key="bars", noun="bars", types=TYPES, prices=PRICES,
+                      required=("name", "address", "neighborhood", "type"))
 
 
 def load_bars() -> tuple[list[dict], int]:
@@ -119,57 +128,72 @@ def card(b: dict) -> dict:
     }
 
 
-def fetch() -> dict:
-    bars, per_week = load_bars()
-    by_name = {b["name"]: b for b in bars}
+def week_of_picks(source: str, places: list[dict], per_week: int) -> dict:
+    """This week's picks from `places` for the section whose data file is data/<source>.json: kept when the week
+    already has them, otherwise chosen (seeded by the week) from the places not yet picked this cycle. A list
+    shorter than `per_week` gives what there is. Returns the week, the picked names, and the record to store."""
+    by_name = {b["name"]: b for b in places}
+    want = min(per_week, len(places))
     today = datetime.now(LA).date()
     week = today - timedelta(days=today.weekday())  # Monday
 
     try:
-        prev = json.loads((DATA_DIR / "drinks.json").read_text()).get("data") or {}
+        prev = json.loads((DATA_DIR / f"{source}.json").read_text()).get("data") or {}
     except (FileNotFoundError, json.JSONDecodeError):
         prev = {}
     history = prev.get("history", [])
     cycle_used = [n for n in prev.get("cycle_used", []) if n in by_name]
 
     current = next((h for h in history if h["week"] == week.isoformat()), None)
-    if current and all(n in by_name for n in current["picks"]) and len(current["picks"]) == per_week:
+    if current and all(n in by_name for n in current["picks"]) and len(current["picks"]) == want:
         names = current["picks"]
-        repicked = False
     else:
         history = [h for h in history if h["week"] != week.isoformat()]
         last_week = set(history[-1]["picks"]) if history else set()
-        available = [b for b in bars if b["name"] not in cycle_used]
-        rng = random.Random(f"drinks-{week.isoformat()}")
-        if len(available) < per_week:
+        available = [b for b in places if b["name"] not in cycle_used]
+        rng = random.Random(f"{source}-{week.isoformat()}")
+        if len(available) < want:
             # Everyone has had a turn: finish the old cycle with its leftovers, and start the new cycle
             # with the rest of this week's picks (only those count as used in the new cycle).
             leftovers = available
-            fill = choose([b for b in bars if b not in leftovers], per_week - len(leftovers), rng, last_week)
+            fill = choose([b for b in places if b not in leftovers], want - len(leftovers), rng, last_week)
             chosen = leftovers + fill
             cycle_used = [b["name"] for b in fill]
         else:
-            chosen = choose(available, per_week, rng, last_week)
+            chosen = choose(available, want, rng, last_week)
             cycle_used = cycle_used + [b["name"] for b in chosen]
         names = [b["name"] for b in chosen]
-        history.append({"week": week.isoformat(), "picks": names})
-        repicked = True
+        if names:
+            history.append({"week": week.isoformat(), "picks": names})
+            print(f"[{source}] picks for the week of {week.isoformat()}: {', '.join(names)}", file=sys.stderr)
+
+    return {
+        "week": week.isoformat(),
+        "names": names,
+        "left_this_cycle": len([b for b in places if b["name"] not in cycle_used]),
+        "cycle_used": cycle_used,
+        "history": history[-52:],
+    }
+
+
+def fetch() -> dict:
+    bars, per_week = load_bars()
+    by_name = {b["name"]: b for b in bars}
+    picked = week_of_picks("drinks", bars, per_week)
 
     # Every active bar, card fields only: the page reads it when a filter or Refresh is pressed. The bars are
     # already public in config/drinks.json; nothing here reveals a location.
     (DATA_DIR / "drinks_pool.json").write_text(json.dumps(
-        {"week": week.isoformat(), "bars": [card(b) for b in bars]}, ensure_ascii=False, separators=(",", ":")) + "\n")
-    if repicked:
-        print(f"[drinks] picks for the week of {week.isoformat()}: {', '.join(names)}", file=sys.stderr)
+        {"week": picked["week"], "bars": [card(b) for b in bars]}, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     return {
-        "week": week.isoformat(),
-        "picks": [card(by_name[n]) for n in names],
+        "week": picked["week"],
+        "picks": [card(by_name[n]) for n in picked["names"]],
         "pool_size": len(bars),
         "counts": {t: sum(1 for b in bars if t in types_of(b)) for t in TYPES},
-        "left_this_cycle": len([b for b in bars if b["name"] not in cycle_used]),
-        "cycle_used": cycle_used,
-        "history": history[-52:],
+        "left_this_cycle": picked["left_this_cycle"],
+        "cycle_used": picked["cycle_used"],
+        "history": picked["history"],
     }
 
 

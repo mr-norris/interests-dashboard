@@ -214,14 +214,6 @@ details.schedule li.next { font-weight: 600; }
 .split .restaurants { max-width: none; }
 .split .dn-cards { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 @media (max-width: 699px) { .split { grid-template-columns: minmax(0, 1fr); } }
-/* Drinks, Restaurants and Before/After Dinner in one row of three (owner, December 7, 2026). Under 1000px the list
-   drops below the two card columns; under 700px all three stack. */
-.split-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
-@media (max-width: 999px) {
-  .split-3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .split-3 > #tonight { grid-column: 1 / -1; }
-}
-@media (max-width: 699px) { .split-3 { grid-template-columns: minmax(0, 1fr); } }
 
 /* Date night: three picks a week, as cards. */
 .dn-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
@@ -305,6 +297,16 @@ details.schedule li.next { font-weight: 600; }
 .tonight-filter[aria-pressed="true"], .drinks-filter[aria-pressed="true"], .hood-filter[aria-pressed="true"] { color: var(--surface); background: var(--accent); border-color: var(--accent); }
 .tonight-filter:focus-visible, .drinks-filter:focus-visible, .hood-filter:focus-visible, .hood-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #tonight-body { gap: 0; }
+/* Quick Bites: a search box for kinds of food, in the place Drinks has its buttons. */
+.qb-search { margin-bottom: 8px; }
+.qb-search input {
+  font: inherit; font-size: 0.875rem; line-height: 1.3; color: var(--fg); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; width: 100%; max-width: 22rem; box-sizing: border-box;
+}
+.qb-search input::placeholder { color: var(--muted); }
+/* 16px on phones, so iOS doesn't zoom the page when the box is tapped. */
+@media (max-width: 699px) { .qb-search input { font-size: 1rem; max-width: none; } }
+.qb-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
 /* Neighborhood filter: one row of buttons that wraps, with a plain "Clear" after them while any is pressed. */
 .hood-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 20px 0 -4px; }
 .hood-filters[hidden] { display: none; }

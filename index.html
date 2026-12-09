@@ -30,19 +30,11 @@
        to those neighborhoods; Live music and Sports are left alone. Nothing is remembered between visits. -->
   <div class="hood-filters" id="hood-filters" role="group" aria-label="Show only these neighborhoods" hidden></div>
 
-  <!-- One row of three columns (owner, December 7, 2026): Drinks, Restaurants (the code calls it date night) and
-       Before/After Dinner. Below 1000 px wide Before/After Dinner drops under the other two; below 700 px all three
-       stack in that order.
-       Drinks (issue #28): three Eastside bar picks a week, with Wine bars, Cocktails, Beer and Bars filter buttons.
+  <!-- Two rows of two (owner, December 8, 2026): Restaurants (the code calls it date night) beside Before/After
+       Dinner, then Quick Bites under Restaurants and Drinks under Before/After Dinner. Below 700 px wide each row
+       stacks, left one first.
        Before/After Dinner: the next seven nights of shows at the pop-in venues and art openings, in one list. -->
-  <div class="split split-3">
-    <section class="section" id="drinks" aria-labelledby="drinks-h">
-      <div class="section-head">
-        <h2 id="drinks-h">Drinks</h2>
-        <span class="meta" id="drinks-meta"></span>
-      </div>
-      <div id="drinks-body"><p class="note">Loading this week's picks…</p></div>
-    </section>
+  <div class="split">
     <section class="section" id="datenight" aria-labelledby="datenight-h">
       <div class="section-head">
         <h2 id="datenight-h">Restaurants</h2>
@@ -59,8 +51,28 @@
     </section>
   </div>
 
-  <!-- Movies (left; New restaurants until November 30, 2026) and Comedy (right) share the second row, under Date night and Before/After
-       Dinner (owner, November 29, 2026); they stack on narrow screens. -->
+  <!-- Quick Bites (owner, December 8, 2026): three casual Eastside counter spots a week, with a search box for
+       kinds of food. Drinks (issue #28): three Eastside bar picks a week, with Wine bars, Cocktails, Beer and Bars
+       filter buttons. -->
+  <div class="split">
+    <section class="section" id="quickbites" aria-labelledby="quickbites-h">
+      <div class="section-head">
+        <h2 id="quickbites-h">Quick Bites</h2>
+        <span class="meta" id="quickbites-meta"></span>
+      </div>
+      <div id="quickbites-body"><p class="note">Loading this week's picks…</p></div>
+    </section>
+    <section class="section" id="drinks" aria-labelledby="drinks-h">
+      <div class="section-head">
+        <h2 id="drinks-h">Drinks</h2>
+        <span class="meta" id="drinks-meta"></span>
+      </div>
+      <div id="drinks-body"><p class="note">Loading this week's picks…</p></div>
+    </section>
+  </div>
+
+  <!-- Movies (left; New restaurants until November 30, 2026) and Comedy (right) share the third row, under Quick Bites and Drinks
+       (owner, November 29, 2026; third row since December 8); they stack on narrow screens. -->
   <div class="split">
     <!-- Movies (renamed from Repertory film, owner, November 30, 2026; issue #15): the next week at New Beverly,
          the American Cinematheque (Aero, Egyptian, Los Feliz 3), Vidiots and the Academy Museum, with film prints and

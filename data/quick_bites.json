@@ -1,0 +1,22 @@
+{
+ "source": "quick_bites",
+ "fetched_at": "2026-12-09T00:42:16+00:00",
+ "last_attempt_at": "2026-12-09T00:42:16+00:00",
+ "error": null,
+ "data": {
+  "week": "2026-12-07",
+  "picks": [],
+  "pool_size": 0,
+  "counts": {
+   "tacos": 0,
+   "burgers": 0,
+   "pizza": 0,
+   "sandwiches": 0,
+   "noodles": 0,
+   "other": 0
+  },
+  "left_this_cycle": 0,
+  "cycle_used": [],
+  "history": []
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "_help": "The owner's casual counter spots for the Quick Bites section: three are picked each week by fetchers/quick_bites.py, and the page's food search and Refresh draw from the whole list. Each place needs 'name', 'address', 'neighborhood' (one of the names in config/eastside.json), 'price' ($ or $$) and 'type': one of tacos, burgers, pizza, sandwiches, noodles, other, or a list of them with the best fit first. Optional: 'cuisine' (a short label shown on the card and matched by the search, such as Dumplings or Fried chicken), 'note' (one line shown on the card), 'website' (an https link), 'area' (a sub-area shown before the neighborhood), 'checked' (how and when it was verified; not shown), and 'paused': true to skip a place without deleting it. A place is added only with the owner's OK. The list may be empty.",
+  "picks_per_week": 3,
+  "places": []
+}

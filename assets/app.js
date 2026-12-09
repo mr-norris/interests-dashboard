@@ -675,14 +675,9 @@ function fitTonight() {
   const bar = document.getElementById("tonight-filters");
   drawTonight(items.length);
   const hasView = !!root.querySelector("details.on-view");
-  // The filter buttons sit above the list, so they come out of the height the cards allow.
-  // The taller of the two card columns beside it sets the height: Restaurants, or Drinks with its own buttons.
+  // The filter buttons sit above the list, so they come out of the height the restaurant cards allow.
   const height = (node) => (node ? node.getBoundingClientRect().height : 0);
-  const drinks = document.getElementById("drinks-body");
-  const drinksBar = document.getElementById("drinks-filters");
-  const cards = Math.max(dn && dn.querySelector(".dn-cards") ? height(dn) : 0,
-    drinks && drinks.querySelector(".dn-cards") ? height(drinks) + (drinksBar ? height(drinksBar) + 14 : 0) : 0);
-  const limit = cards ? cards - (bar ? height(bar) + 8 : 0) : 0;
+  const limit = dn && dn.querySelector(".dn-cards") ? height(dn) - (bar ? height(bar) + 8 : 0) : 0;
   if (!limit || root.getBoundingClientRect().height <= limit) return; // the cards haven't loaded yet, or all fits
   const top = root.getBoundingClientRect().top;
   const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
@@ -699,10 +694,8 @@ if (window.ResizeObserver) {
     requestAnimationFrame(() => { queued = false; fitTonight(); });
   };
   const watch = () => {
-    for (const id of ["datenight-body", "drinks-body"]) {
-      const node = document.getElementById(id);
-      if (node) new ResizeObserver(refit).observe(node);
-    }
+    const dn = document.getElementById("datenight-body");
+    if (dn) new ResizeObserver(refit).observe(dn);
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", watch);
   else watch();
@@ -1010,29 +1003,31 @@ function renderDateNight(file) {
   if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
 
-// ---------- Drinks ----------
+// ---------- Drinks and Quick Bites ----------
 
-// Three Eastside bar picks a week (owner, December 7, 2026; issue #28), with four filter buttons. None pressed
-// shows the week's picks; pressing one or more shows three bars of those types from the whole list, and Refresh
-// swaps in three others. The list is data/drinks_pool.json, read on the first press. The filter choice, and what
-// is on screen this week, are remembered in this browser. The section also follows the neighborhood buttons
-// (issue #27): with any pressed, the three bars come from those neighborhoods, and the type buttons narrow further.
+// Two sections built the same way (renderPicks): three picks a week from one of the owner's lists, as cards, with
+// Refresh and a way to narrow the list. Drinks (owner, December 7, 2026; issue #28) has four type buttons; Quick
+// Bites (owner, December 8, 2026) has a search box for kinds of food. With nothing narrowing it a section shows the
+// week's picks; otherwise three matching places drawn from the whole list (data/drinks_pool.json,
+// data/quick_bites_pool.json, read on first use), and Refresh swaps in three others. Drinks' type choice and what
+// each section has on screen this week are remembered in this browser; a search is not. Both follow the
+// neighborhood buttons (issue #27): with any pressed, the three places come from those neighborhoods.
 const DRINK_TYPES = [["wine", "Wine bars", "Wine bar"], ["cocktails", "Cocktails", "Cocktails"], ["beer", "Beer", "Beer"], ["bars", "Bars", "Bar"]];
 const DRINKS_FILTER_KEY = "drinks-filters";
-const DRINKS_KEY = "drinks-others";
-let drinksPool = null;
-function drinksPoolLoad() {
-  if (!drinksPool) drinksPool = loadData("drinks_pool").then((f) => (f && f.bars) || []);
-  return drinksPool;
+const QB_KINDS = [["tacos", "Tacos"], ["burgers", "Burgers"], ["pizza", "Pizza"], ["sandwiches", "Sandwiches"], ["noodles", "Noodles"]];
+const picksPools = {};
+function picksPool(file, key) {
+  if (!picksPools[file]) picksPools[file] = loadData(file).then((f) => (f && f[key]) || []);
+  return picksPools[file];
 }
-function drinksLoad(key, fallback) {
+function picksLoad(key, fallback) {
   try { const v = JSON.parse(localStorage.getItem(key) || "null"); return v === null ? fallback : v; } catch (e) { return fallback; }
 }
-function drinksSave(key, value) {
+function picksSave(key, value) {
   try { if (value) localStorage.setItem(key, JSON.stringify(value)); else localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
 }
-// Up to three bars from the list: three neighborhoods, and three types too when no filter narrows them.
-function drinksChoose(list, mixTypes) {
+// Up to three places from the list: three neighborhoods, and three types too when nothing narrows them.
+function picksChoose(list, mixTypes) {
   if (list.length <= 3) return list.slice();
   let best = null;
   for (let i = 0; i < 300; i++) {
@@ -1044,14 +1039,14 @@ function drinksChoose(list, mixTypes) {
   }
   return best[1];
 }
-function drinksCard(b) {
+function picksCard(b, kinds) {
   const li = el("li", "dn-card");
   const name = el("span", "dn-name");
   name.append(safeLink(b.website || b.map, b.name));
   const metaLine = el("span", "dn-meta");
   metaLine.append(el("span", "hood", b.area ? `${b.area}, ${b.neighborhood}` : b.neighborhood));
-  const kinds = (b.types || []).map((t) => (DRINK_TYPES.find(([key]) => key === t) || [])[2]).filter(Boolean);
-  metaLine.append(` · ${[...kinds, b.price].filter(Boolean).join(" · ")}`);
+  const facts = [...kinds, b.price].filter(Boolean);
+  if (facts.length) metaLine.append(` · ${facts.join(" · ")}`);
   li.append(name, metaLine);
   if (b.note) li.append(el("p", "dn-note", b.note));
   const links = el("span", "dn-links");
@@ -1061,99 +1056,14 @@ function drinksCard(b) {
   li.append(links);
   return li;
 }
+const typeLabels = (b, types, at) => (b.types || []).map((t) => (types.find(([key]) => key === t) || [])[at]).filter(Boolean);
 
-function renderDrinks(file) {
-  const root = document.getElementById("drinks-body");
-  const meta = document.getElementById("drinks-meta");
-  const d = file.data;
-  if (!d) {
-    root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
-    return;
-  }
-  const weekNames = (d.picks || []).map((b) => b.name);
-  const saved = drinksLoad(DRINKS_FILTER_KEY, []);
+// Each section's own way to narrow its list. Both build their control above the cards (so a redraw never moves
+// focus off it), call `changed` when it's used, and return: sel (what's chosen, as text), on (is anything chosen),
+// matches (does a place fit) and what (the words for it in the line under the cards).
+function drinksFilter(d, root, changed) {
+  const saved = picksLoad(DRINKS_FILTER_KEY, []);
   const filters = new Set((Array.isArray(saved) ? saved : []).filter((k) => DRINK_TYPES.some(([key]) => key === k)));
-  let state = drinksLoad(DRINKS_KEY, null); // { week, sel: pressed filters, shown: [names on screen], seen: [names shown this week] }
-  if (!state || state.week !== d.week) state = null;
-  // What's pressed, types and neighborhoods together: a change in either starts a fresh draw.
-  const selection = () => [[...filters].sort().join(","), [...hoodFilter].sort().join(",")].filter(Boolean).join(" in ");
-  const narrowed = () => filters.size > 0 || hoodFilter.size > 0;
-  const matches = (b) => (!filters.size || (b.types || []).some((t) => filters.has(t))) && inHoods(b.neighborhood);
-  let onScreen = [];
-
-  // cards: what to show; list: every bar matching the pressed filters (null while the week's picks are up).
-  const draw = (cards, list, problem) => {
-    onScreen = cards.map((b) => b.name);
-    const ul = el("ul", "dn-cards");
-    for (const b of cards) ul.append(drinksCard(b));
-    const foot = el("p", "dn-foot");
-    const controls = el("span", "dn-controls");
-    if (!list || list.length > cards.length) {
-      const more = el("button", "dn-refresh", "Refresh");
-      more.type = "button";
-      more.addEventListener("click", () => { more.disabled = true; update(true); });
-      controls.append(more);
-    }
-    if (list && !narrowed()) {
-      const back = el("button", "dn-back", "Back to this week's picks");
-      back.type = "button";
-      back.addEventListener("click", () => { state = null; drinksSave(DRINKS_KEY, null); draw(d.picks || [], null); });
-      controls.append(back);
-    }
-    if (controls.childNodes.length) foot.append(controls);
-    let line;
-    if (problem) line = problem;
-    else if (!list) line = `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} bars left before any repeat.`;
-    else if (!narrowed()) line = `Other bars from your list of ${d.pool_size}, shown in this browser only. This week's picks are unchanged.`;
-    else {
-      const what = `${filters.size ? " of that kind" : ""}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""}`;
-      if (!list.length) line = `No bars${what} on your list yet.`;
-      else if (list.length <= cards.length) line = list.length === 1 ? `The only bar${what} on your list.` : `All ${list.length} bars${what} on your list.`;
-      else line = `${cards.length} of the ${list.length} bars${what} on your list. Refresh shows others.`;
-    }
-    foot.append(el("span", null, line));
-    const fail = failureNote(file);
-    root.replaceChildren(...[fail, ul, foot].filter(Boolean));
-  };
-
-  // Decide what the current filters show. `refresh` asks for three bars not yet shown this week.
-  const update = async (refresh) => {
-    const sel = selection();
-    const mine = state && state.sel === sel ? state : null;
-    if (!narrowed() && !refresh && !(mine && mine.shown.length)) { draw(d.picks || [], null); return; }
-    let pool;
-    try { pool = await drinksPoolLoad(); } catch (e) {
-      drinksPool = null; // try the file again on the next press
-      draw(d.picks || [], null, "Couldn't load the full list; showing this week's picks.");
-      return;
-    }
-    if (sel !== selection()) return; // a filter was pressed while the list loaded; that press draws
-    const list = pool.filter(matches);
-    if (!refresh && mine && mine.shown.length) {
-      const cards = mine.shown.map((n) => list.find((b) => b.name === n)).filter(Boolean);
-      if (cards.length) { draw(cards, list); return; }
-    }
-    // With nothing pressed the week's picks never come up under Refresh, as with Restaurants.
-    const skip = new Set(narrowed() ? [] : weekNames);
-    const avail = list.filter((b) => !skip.has(b.name));
-    const want = Math.min(3, avail.length);
-    let seen = mine ? mine.seen.slice() : [];
-    const left = avail.filter((b) => !seen.includes(b.name));
-    let pick;
-    if (left.length >= want) pick = drinksChoose(left, !filters.size);
-    else { // everyone's been shown: finish with the leftovers, fill up from the rest (not what's on screen, where possible), start over
-      const rest = avail.filter((b) => !left.includes(b));
-      const fresh = rest.filter((b) => !onScreen.includes(b.name));
-      const from = fresh.length >= want - left.length ? fresh : rest;
-      pick = [...left, ...from.slice().sort(() => Math.random() - 0.5).slice(0, want - left.length)];
-      seen = [];
-    }
-    state = { week: d.week, sel, shown: pick.map((b) => b.name), seen: [...seen, ...pick.map((b) => b.name)] };
-    drinksSave(DRINKS_KEY, state);
-    draw(pick, list);
-  };
-
-  // The buttons sit in their own bar above the cards, so a redraw never moves focus off them.
   let bar = document.getElementById("drinks-filters");
   if (!bar) {
     bar = el("div", "drinks-filters");
@@ -1170,15 +1080,170 @@ function renderDrinks(file) {
     b.append(label, el("span", "count", String((d.counts && d.counts[key]) || 0)));
     b.addEventListener("click", () => {
       if (filters.has(key)) filters.delete(key); else filters.add(key);
-      drinksSave(DRINKS_FILTER_KEY, [...filters]);
+      picksSave(DRINKS_FILTER_KEY, [...filters]);
       b.setAttribute("aria-pressed", filters.has(key) ? "true" : "false");
-      update(false);
+      changed();
     });
     return b;
   }));
+  return {
+    sel: () => [...filters].sort().join(","),
+    on: () => filters.size > 0,
+    matches: (b) => !filters.size || (b.types || []).some((t) => filters.has(t)),
+    what: () => " of that kind",
+  };
+}
+
+// Quick Bites' search: every word typed must appear in a place's kinds of food, its card label, name, note or
+// neighborhood. Plurals are evened out ("burger" finds Burgers; "sandwiches" finds a sandwich shop), and the five
+// kinds the owner named are offered as suggestions.
+const plain = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function quickBitesFilter(d, root, changed) {
+  let query = "";
+  let bar = document.getElementById("quickbites-filters");
+  if (!bar) {
+    bar = el("div", "qb-search");
+    bar.id = "quickbites-filters";
+    root.before(bar);
+  }
+  const input = document.createElement("input");
+  input.type = "search";
+  input.placeholder = "Search by food: tacos, pizza…";
+  input.setAttribute("aria-label", "Search Quick Bites by kind of food");
+  input.setAttribute("list", "quickbites-kinds");
+  input.autocomplete = "off";
+  const kinds = el("datalist");
+  kinds.id = "quickbites-kinds";
+  kinds.append(...QB_KINDS.map(([, label]) => { const o = el("option"); o.value = label; return o; }));
+  let timer = 0;
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const next = plain(input.value).replace(/[^a-z0-9]+/g, " ").trim();
+      if (next !== query) { query = next; changed(); }
+    }, 200);
+  });
+  bar.replaceChildren(input, kinds);
+  const words = () => query.split(" ").map((w) => (w.length > 4 ? w.replace(/(es|s)$/, "") : w));
+  const text = new Map();
+  const about = (b) => {
+    if (!text.has(b.name)) text.set(b.name, plain([b.name, b.cuisine, b.note, b.area, b.neighborhood, ...(b.types || []).filter((t) => t !== "other")].join(" ")));
+    return text.get(b.name);
+  };
+  return {
+    sel: () => query,
+    on: () => !!query,
+    matches: (b) => !query || words().every((w) => about(b).includes(w)),
+    what: () => ` matching “${input.value.trim()}”`,
+  };
+}
+
+const DRINKS = {
+  id: "drinks", poolFile: "drinks_pool", poolKey: "bars", storeKey: "drinks-others", one: "bar", many: "bars",
+  filter: drinksFilter, kinds: (b) => typeLabels(b, DRINK_TYPES, 2),
+};
+const QUICK_BITES = {
+  id: "quickbites", poolFile: "quick_bites_pool", poolKey: "places", storeKey: "quick-bites-others", one: "place", many: "places",
+  filter: quickBitesFilter, kinds: (b) => (b.cuisine ? [b.cuisine] : typeLabels(b, QB_KINDS, 1)),
+};
+
+function renderPicks(file, o) {
+  const root = document.getElementById(`${o.id}-body`);
+  const meta = document.getElementById(`${o.id}-meta`);
+  const d = file.data;
+  if (!d) {
+    root.replaceChildren(failureNote(file) || el("p", "note", "No picks yet."));
+    return;
+  }
+  if (!d.pool_size) { // an empty list: the heading stays and says so
+    root.replaceChildren(...[failureNote(file), el("p", "note", `No ${o.many} on the list yet.`)].filter(Boolean));
+    return;
+  }
+  const weekNames = (d.picks || []).map((b) => b.name);
+  let state = picksLoad(o.storeKey, null); // { week, sel: what's chosen, shown: [names on screen], seen: [names shown this week] }
+  if (!state || state.week !== d.week) state = null;
+  let update = () => {};
+  const f = o.filter(d, root, () => update(false));
+  // What's chosen, the section's own control and the neighborhoods together: a change in either starts a fresh draw.
+  const selection = () => [f.sel(), [...hoodFilter].sort().join(",")].filter(Boolean).join(" in ");
+  const narrowed = () => f.on() || hoodFilter.size > 0;
+  const matches = (b) => f.matches(b) && inHoods(b.neighborhood);
+  let onScreen = [];
+
+  // cards: what to show; list: every place matching what's chosen (null while the week's picks are up).
+  const draw = (cards, list, problem) => {
+    onScreen = cards.map((b) => b.name);
+    const ul = el("ul", "dn-cards");
+    for (const b of cards) ul.append(picksCard(b, o.kinds(b)));
+    const foot = el("p", "dn-foot");
+    const controls = el("span", "dn-controls");
+    if (!list ? d.pool_size > cards.length : list.length > cards.length) {
+      const more = el("button", "dn-refresh", "Refresh");
+      more.type = "button";
+      more.addEventListener("click", () => { more.disabled = true; update(true); });
+      controls.append(more);
+    }
+    if (list && !narrowed()) {
+      const back = el("button", "dn-back", "Back to this week's picks");
+      back.type = "button";
+      back.addEventListener("click", () => { state = null; picksSave(o.storeKey, null); draw(d.picks || [], null); });
+      controls.append(back);
+    }
+    if (controls.childNodes.length) foot.append(controls);
+    let line;
+    if (problem) line = problem;
+    else if (!list) line = `New picks every Monday. ${d.left_this_cycle} of ${d.pool_size} ${o.many} left before any repeat.`;
+    else if (!narrowed()) line = `Other ${o.many} from your list of ${d.pool_size}, shown in this browser only. This week's picks are unchanged.`;
+    else {
+      const what = `${f.on() ? f.what() : ""}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""}`;
+      if (!list.length) line = `No ${o.many}${what} on your list yet.`;
+      else if (list.length <= cards.length) line = list.length === 1 ? `The only ${o.one}${what} on your list.` : `All ${list.length} ${o.many}${what} on your list.`;
+      else line = `${cards.length} of the ${list.length} ${o.many}${what} on your list. Refresh shows others.`;
+    }
+    foot.append(el("span", null, line));
+    const fail = failureNote(file);
+    root.replaceChildren(...[fail, ul, foot].filter(Boolean));
+  };
+
+  // Decide what the current choice shows. `refresh` asks for three places not yet shown this week.
+  update = async (refresh) => {
+    const sel = selection();
+    const mine = state && state.sel === sel ? state : null;
+    if (!narrowed() && !refresh && !(mine && mine.shown.length)) { draw(d.picks || [], null); return; }
+    let pool;
+    try { pool = await picksPool(o.poolFile, o.poolKey); } catch (e) {
+      delete picksPools[o.poolFile]; // try the file again on the next press
+      draw(d.picks || [], null, "Couldn't load the full list; showing this week's picks.");
+      return;
+    }
+    if (sel !== selection()) return; // the choice changed while the list loaded; that change draws
+    const list = pool.filter(matches);
+    if (!refresh && mine && mine.shown.length) {
+      const cards = mine.shown.map((n) => list.find((b) => b.name === n)).filter(Boolean);
+      if (cards.length) { draw(cards, list); return; }
+    }
+    // With nothing chosen the week's picks never come up under Refresh, as with Restaurants.
+    const skip = new Set(narrowed() ? [] : weekNames);
+    const avail = list.filter((b) => !skip.has(b.name));
+    const want = Math.min(3, avail.length);
+    let seen = mine ? mine.seen.slice() : [];
+    const left = avail.filter((b) => !seen.includes(b.name));
+    let pick;
+    if (left.length >= want) pick = picksChoose(left, !f.on());
+    else { // everyone's been shown: finish with the leftovers, fill up from the rest (not what's on screen, where possible), start over
+      const rest = avail.filter((b) => !left.includes(b));
+      const fresh = rest.filter((b) => !onScreen.includes(b.name));
+      const from = fresh.length >= want - left.length ? fresh : rest;
+      pick = [...left, ...from.slice().sort(() => Math.random() - 0.5).slice(0, want - left.length)];
+      seen = [];
+    }
+    state = { week: d.week, sel, shown: pick.map((b) => b.name), seen: [...seen, ...pick.map((b) => b.name)] };
+    picksSave(o.storeKey, state);
+    draw(pick, list);
+  };
 
   draw(d.picks || [], null);
-  hoodRedraws.drinks = () => update(false);
+  hoodRedraws[o.id] = () => update(false);
   if (narrowed() || (state && state.sel === "" && state.shown.length)) update(false);
   if (d.week) meta.textContent = `Week of ${fmtLongDay.format(new Date(d.week + "T12:00:00Z")).replace(/^\w+, /, "")}`;
 }
@@ -1430,7 +1495,8 @@ Promise.all([loadData("comedy"), loadData("comedy_shows").catch(() => null), loa
   .catch((e) => showLoadError(document.getElementById("comedy-body"), e));
 loadData("repertory").then(renderRepertory).catch((e) => showLoadError(document.getElementById("repertory-body"), e));
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
-loadData("drinks").then(renderDrinks).catch((e) => showLoadError(document.getElementById("drinks-body"), e));
+loadData("quick_bites").then((f) => renderPicks(f, QUICK_BITES)).catch((e) => showLoadError(document.getElementById("quickbites-body"), e));
+loadData("drinks").then((f) => renderPicks(f, DRINKS)).catch((e) => showLoadError(document.getElementById("drinks-body"), e));
 // New restaurants is off the page (owner, November 30, 2026); renderRestaurants is kept for reuse.
 // loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;
