@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 8, 2026, Foos Gone Wild marked as comedy (owner: "Also in Comedy"):** its `kind` went from "event" to "comedy" the same day, so its nights show in My Picks with a Comedy label and, inside the seven-day window, in the Comedy section as well.
 - **December 8, 2026, Foos Gone Wild marked as an event act (owner: "primarily a variety and comedy act though they have made music"):** its entry now has `kind: "event"`, the same as Andrew Callaghan's, so its nights are not treated as concerts. Claude chose "event" over "comedy" to follow that precedent; "comedy" would also list its nights in the Comedy section, which the owner can ask for.
 - **December 8, 2026, Foos Gone Wild added to the tracked artists (owner's request):** entry 74 in `config/live-artists.json`. It is a humor brand's touring live show, not a band; ticket listings bill it under this name at theaters, so it was entered as a plain artist with no title search (no extra JamBase call a day). MusicBrainz has one entry by the name, with no description. **Not checked:** what kind of night it is; it shows as a concert unless a `kind` is set. No show was entered by hand: the only listings a search found were on resale sites (rule 7), for dates already past.
 - **December 8, 2026, Moistboyz added to the tracked artists (owner's request):** entry 73 in `config/live-artists.json`; one artist by this name in MusicBrainz. The owner asked for Ween and Madlib in the same message; both were already tracked, so nothing was added for them.
