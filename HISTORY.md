@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 9, 2026, the Drinks button "Wine bars" renamed "Wine" (owner's request):** the button only; a card still labels the type "Wine bar". The owner also asked whether Bars means everything. It doesn't: each button shows the bars whose `type` includes it, and Bars is the 21 typed `bars` (neighborhood bars, dives and pubs). The guide now says so.
 - **December 9, 2026, The Claypool Lennon Delirium added to the tracked artists (owner's request):** entry 84 in `config/live-artists.json`, after Claude reported that tracking Les Claypool does not catch a band billed without his name. One artist by this name in MusicBrainz; the name without "The" is matched too. Still four batches of tracked artists a day, so no extra daily JamBase call.
 - **December 9, 2026, seven artists added to the tracked artists (owner's request):** Gillian Welch, David Rawlings, Endless Boogie, Les Claypool, Primus, The Necks and Santana, entries 77 to 83 in `config/live-artists.json`. Death Grips, asked for in the same message, was already tracked.
   - **Gillian Welch and David Rawlings** were asked for as a duo ("Gillian Welch & Dave Rawlings") and entered as two artists, so a show by either is found; a duo show matches both and is listed once. JamBase's own show pages file the duo's dates under her name. MusicBrainz knows him as David Rawlings ("Dave Rawlings" there is two other people), so that spelling is matched only in titles and lineups, which also catches Dave Rawlings Machine.
