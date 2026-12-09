@@ -1,13 +1,13 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-09T21:49:06+00:00",
- "last_attempt_at": "2026-12-09T21:49:06+00:00",
+ "fetched_at": "2026-12-09T23:11:31+00:00",
+ "last_attempt_at": "2026-12-09T23:11:31+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "nineteen_hz": {
-   "shows": 6,
-   "fetched_at": "2026-12-09T08:24:07+00:00",
+   "shows": 7,
+   "fetched_at": "2026-12-09T23:11:30+00:00",
    "error": null
   },
   "jambase": {
@@ -1405,6 +1405,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Vibration Centre",
+    "venue": "Old Towne Pub",
+    "start": "2026-12-13T18:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.facebook.com/jaesdj",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "DragonForce",

@@ -24,6 +24,13 @@ artists marked 'any_location'. Multi-day events and titles that say "festival" a
 is marked 'allow_festivals'. A tribute night doesn't count as a tracked artist's show; at one of the owner's
 venues it is still a night there.
 
+Under the dated table the page has a second one, "Recurring": weekly and monthly club nights with a day label
+("Wednesdays", "1st Thursdays") where a dated row has its date, and none of them repeated as dated rows. Since
+December 9, 2026 (issue #51, the owner's OK) the job reads it in the same request and turns each row into its
+nights inside the Live music window ('window_days' in config/music-venues.json), then keeps them by the same
+two rules. A label it can't read is reported, not guessed. A recurring row has no end date: a night that has
+stopped keeps showing until 19hz takes the row down.
+
 Run daily, before live_music.py. Writes data/nineteen_hz.json.
 """
 
@@ -34,7 +41,7 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from common import USER_AGENT, load_config, run
@@ -171,6 +178,107 @@ def parse(page: str) -> list[dict]:
     return out
 
 
+WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+ORDINALS = {"1st": 1, "first": 1, "2nd": 2, "second": 2, "3rd": 3, "third": 3, "4th": 4, "fourth": 4,
+            "5th": 5, "fifth": 5, "last": -1}
+
+
+def day_rule(label: str) -> tuple[int | None, int] | None:
+    """A Recurring row's day label -> (which one in the month, weekday): "Wednesdays" is (None, 2), every week;
+    "1st Thursdays" is (1, 3); "Last Fridays" is (-1, 4). None for anything else ("Mon-Fri", "Every other
+    Tuesday"), which the job reports and leaves out."""
+    w = re.findall(r"[a-z0-9]+", fold(label.split("(")[0]))
+    if w[:1] == ["every"]:
+        w = w[1:]
+    nth = None
+    if len(w) == 2 and w[0] in ORDINALS:
+        nth, w = ORDINALS[w[0]], w[1:]
+    if len(w) != 1:
+        return None
+    day = w[0][:-1] if w[0].endswith("s") else w[0]
+    return (nth, WEEKDAYS.index(day)) if day in WEEKDAYS else None
+
+
+def rule_dates(rule: tuple[int | None, int], first: date, last: date) -> list[date]:
+    """The days from `first` to `last` that a day rule falls on."""
+    nth, weekday = rule
+    out = []
+    d = first
+    while d <= last:
+        if d.weekday() == weekday and (
+                nth is None
+                or (nth > 0 and (d.day - 1) // 7 + 1 == nth)
+                or (nth == -1 and (d + timedelta(days=7)).month != d.month)):
+            out.append(d)
+        d += timedelta(days=1)
+    return out
+
+
+def parse_recurring(page: str) -> list[dict]:
+    """Every row of the page's "Recurring" table: the same cells as a dated row, with a day label first and no
+    sort date at the end."""
+    head = re.search(r"(?i)<h\d[^>]*id=['\"]recurring['\"]", page)
+    tb = page.find("<tbody", head.start()) if head else -1
+    te = page.find("</tbody>", tb)
+    if tb < 0 or te < 0:
+        return []
+    out = []
+    for row in re.findall(r"(?s)<tr[^>]*>(.*?)</tr>", page[tb:te]):  # these rows carry a class, unlike the dated ones
+        cells = re.split(r"(?i)<td[^>]*>", row)[1:]
+        if len(cells) < 4:
+            continue
+        what = clean(cells[1])
+        if " @ " not in what:
+            continue
+        title, _, where = what.rpartition(" @ ")
+        city = re.search(r"\(([^()]*)\)\s*$", where)
+        when = clean(cells[0])
+        link = re.search(r"<a href='(https?://[^']+)'", cells[1])
+        price = clean(cells[3]).split("|")[0].strip()
+        if re.fullmatch(r"(?i)\d{1,2}\+|all ages", price):
+            price = ""  # a row with no price has only the age limit in this cell
+        out.append({
+            "title": title.strip(),
+            "venue": where[:city.start()].strip() if city else where.strip(),
+            "city": city.group(1).strip() if city else "",
+            "when": when,
+            "cover": price[:60] or None,
+            "link": link.group(1) if link else None,
+        })
+    return out
+
+
+def alike(a: str, b: str) -> bool:
+    """Two titles for the same night: one's words run inside the other's ("Machine Club" and "Machine Club: NYE")."""
+    x, y = " ".join(name_words(a)), " ".join(name_words(b))
+    short, long_ = (x, y) if len(x) <= len(y) else (y, x)
+    return bool(short) and f" {short} " in f" {long_} "
+
+
+def recurring_nights(rows: list[dict], first: date, last: date, dated: list[dict]) -> tuple[list[dict], list[str]]:
+    """The Recurring rows as dated events from `first` to `last`, in the shape parse() gives, each marked
+    'recurring' ("weekly" or "monthly"), and the day labels that couldn't be read. A night the dated table
+    already lists (same day, same venue, a like title) is left to the dated row."""
+    listed: dict[tuple[str, str], list[str]] = {}
+    for e in dated:
+        listed.setdefault((e["start"][:10], venue_key(e["venue"])), []).append(e["title"])
+    out, unread = [], []
+    for r in rows:
+        rule = day_rule(r["when"])
+        if not rule:
+            unread.append(f"{r['when']}: {r['title'][:60]} @ {r['venue']}")
+            continue
+        h, mi = start_time(r["when"])
+        for d in rule_dates(rule, first, last):
+            if any(alike(r["title"], t) for t in listed.get((d.isoformat(), venue_key(r["venue"])), [])):
+                continue
+            out.append({"title": r["title"], "venue": r["venue"], "city": r["city"],
+                        "start": datetime(d.year, d.month, d.day, h, mi, tzinfo=LA).isoformat(),
+                        "multi_day": False, "cover": r["cover"], "link": r["link"],
+                        "recurring": "weekly" if rule[0] is None else "monthly"})
+    return out, unread
+
+
 def area_names() -> set[str]:
     la = load_config("la-county.json")
     return {" ".join(name_words(n)) for n in la.get("cities", []) + la.get("communities", [])}
@@ -219,32 +327,50 @@ def select(events: list[dict], artists: list[dict], area: set[str], venues: dict
         if hits or at_venue:
             shows.append({"title": e["title"], "venue": e["venue"], "city": e["city"], "start": e["start"],
                           "cover": e["cover"], "link": e["link"], "tracked": sorted(set(hits)), "anywhere": anywhere,
-                          "at_venue": at_venue})
+                          "at_venue": at_venue,
+                          **({"recurring": e["recurring"]} if e.get("recurring") else {})})
     shows.sort(key=lambda s: s["start"])
     return shows, near, outside, sorted(unsure)
 
 
 def fetch() -> dict:
     artists = load_config("live-artists.json").get("artists", [])
-    venues = {venue_key(v["name"]): v["name"] for v in load_config("music-venues.json").get("venues", []) if v.get("name")}
+    venue_cfg = load_config("music-venues.json")
+    venues = {venue_key(v["name"]): v["name"] for v in venue_cfg.get("venues", []) if v.get("name")}
     area = area_names()
-    today = datetime.now(LA).date().isoformat()
-    events = [e for e in parse(get(URL)) if e["start"][:10] >= today]
+    now = datetime.now(LA)
+    today = now.date().isoformat()
+    page = get(URL)
+    events = [e for e in parse(page) if e["start"][:10] >= today]
     if len(events) < MIN_EVENTS:
         raise ValueError(f"only {len(events)} events found on the page; its layout may have changed")
 
-    shows, near, outside, unsure = select(events, artists, area, venues)
+    # The Recurring table (issue #51): its rows become nights inside the Live music window, like a hand-entered
+    # weekly night. They are counted apart from 'events', which the health check watches for the dated table.
+    rows = parse_recurring(page)
+    last = now.date() + timedelta(days=int(venue_cfg.get("window_days", 14)))
+    nights, unread = recurring_nights(rows, now.date(), last, events)
+    nights = [n for n in nights if datetime.fromisoformat(n["start"]) > now]  # not one that started earlier today
+
+    shows, near, outside, unsure = select(events + nights, artists, area, venues)
     print(f"[nineteen_hz] {len(events)} events on the page, {sum(in_area(e['city'], area) for e in events)} in the area, "
           f"{sum(1 for s in shows if s['tracked'])} by tracked artists, "
           f"{sum(1 for s in shows if s['at_venue'])} at the owner's venues", file=sys.stderr)
+    kept = [f"{s['title']} @ {s['venue']} ({s['start'][:10]})" for s in shows if s.get("recurring")]
+    print(f"[nineteen_hz] {len(rows)} recurring nights on the page, {len(nights)} falling in the next "
+          f"{(last - now.date()).days} days, {len(kept)} kept" + (": " + "; ".join(kept) if kept else ""), file=sys.stderr)
+    if not rows:
+        print("[nineteen_hz] no Recurring table found on the page (it may have moved or been renamed)", file=sys.stderr)
+    if unread:
+        print("[nineteen_hz] recurring nights whose day couldn't be read (not counted): " + "; ".join(unread), file=sys.stderr)
     if near:
         print("[nineteen_hz] a tracked name appears but not as its own billed act (not counted): " + "; ".join(near), file=sys.stderr)
     if outside:
         print("[nineteen_hz] tracked artists' shows outside greater LA and Long Beach (not shown): " + "; ".join(outside), file=sys.stderr)
     if unsure:
         print("[nineteen_hz] venue names that only contain one of the owner's venue names (not counted): " + "; ".join(unsure), file=sys.stderr)
-    return {"url": URL, "events": len(events), "shows": shows, "near_misses": near, "outside_area": outside,
-            "unsure_venues": unsure}
+    return {"url": URL, "events": len(events), "recurring_rows": len(rows), "recurring_unread": unread,
+            "shows": shows, "near_misses": near, "outside_area": outside, "unsure_venues": unsure}
 
 
 if __name__ == "__main__":

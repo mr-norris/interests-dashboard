@@ -325,6 +325,8 @@ def fetch() -> dict:
     #     is JamBase's "Space Wizard"), or when the venue's shows come from its own calendar page. A different
     #     bill the same night is kept: it may be a late club night after a concert.
     #   - Either kind is skipped when a hand-entered show is at that venue that night.
+    #   - Nights from the listing's Recurring table (issue #51) arrive already dated, inside the window, and
+    #     go through the same checks.
     hz_shows, hz_file = load_19hz()
     current = set(names.values())
     config_name = {venue_key(v["name"]): v["name"] for v in venues}
@@ -358,7 +360,9 @@ def fetch() -> dict:
             "cover": s.get("cover"),
             "performers": [],  # 19hz gives the lineup in the title
             "link": s.get("link"),
-            "recurring": False,
+            # From the listing's Recurring table (issue #51): a weekly night is marked as a hand-entered weekly
+            # night is; a monthly one carries no mark, because the page's only label for this says "weekly".
+            "recurring": s.get("recurring") == "weekly",
             "tracked": tracked,
             "kind": classify_show(rules, s["title"], venue, kind_for(tracked, kinds)),
             "tag": tags.get(known_name),
