@@ -74,6 +74,6 @@
     { "name": "Lil B", "also": ["Lil B The BasedGod"], "mbid": "1550f952-c91b-40d7-9b4d-d26a259ee932", "note": "The Berkeley rapper Brandon McCartney, a.k.a. The BasedGod, formerly of The Pack. Added by the owner on 2026-12-08. MusicBrainz has six artists called Lil B; the owner picked this one, and the ID pins it." },
     { "name": "Lil Ugly Mane", "note": "The Richmond, Virginia rapper and producer Travis Miller. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." },
     { "name": "Moistboyz", "note": "Dean Ween (Mickey Melchiondo) and Guy Heller's band. Added by the owner on 2026-12-08. Only one artist by this name in MusicBrainz." },
-    { "name": "Foos Gone Wild", "note": "The Los Angeles humor brand's touring live show, billed under this name at theaters and clubs. Added by the owner on 2026-12-08. One artist by this name in MusicBrainz, with no description. Not checked: what kind of night it is (concert, comedy or a mix); it shows as a concert unless a 'kind' is set here." }
+    { "name": "Foos Gone Wild", "kind": "event", "note": "The Los Angeles humor brand's touring live show, billed under this name at theaters and clubs. Added by the owner on 2026-12-08. Primarily a variety and comedy act, though they have made music (the owner), so its nights are marked as events, not concerts, as Andrew Callaghan's are. One artist by this name in MusicBrainz, with no description." }
   ]
 }

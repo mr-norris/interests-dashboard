@@ -221,6 +221,7 @@ One list of the next week (`window_days` 7), three shown and the rest behind an 
 - **Despacio is the one exception to both:** shown anywhere in the world and inside festivals ("Despacio at [festival]"), through `any_location` and `allow_festivals`. Shows abroad are given in local time.
 - **Matching:** an artist's name and `also` names as whole words in a show's title or lineup. **Tribute acts and tribute nights don't count.** A tracked artist counts wherever they appear on a bill.
 - Andrew Callaghan (with Channel 5 as an `also` name) is a tracked act with `kind: "event"`: his live shows are variety nights, not concerts, so `match_title` also searches JamBase by his name. "Channel 5" is matched only in titles and lineups, never looked up on its own (MusicBrainz has two unrelated acts by that name). Muse also watches his and Channel 5's Instagram for LA dates JamBase misses (MUSE.md, job 2); both handles are still to be verified.
+- Foos Gone Wild is a tracked act with `kind: "event"` too: primarily a variety and comedy act, though they have made music (the owner's description). Its nights show in My Picks and, at a pop-in venue, under Misc.; never in the Live Music list or the Comedy section.
 - Game Changer Wrestling and Lucha VaVOOM are tracked acts with `kind: "wrestling"`, greater LA only, labeled "Wrestling". GCW comes from its own Eventbrite organizer (titles naming GCW only).
 
 **JamBase** (`jambase.py`, `config/jambase.json`, daily, before `live_music.py`):
