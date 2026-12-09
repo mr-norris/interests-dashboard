@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 8, 2026, issue #37 opened (owner's request): tracking Largo, Sid The Cat Auditorium and Don't Tell Comedy.** It records where each stands now that the "Calendars:" links are off the page, and the choices still to make: whether hand entry is keeping up for Largo, whether Sid The Cat's site may be read by a job, whether to ask Don't Tell Comedy for permission, and whether to link the three again in a quieter place.
 - **December 8, 2026, the page's supporting text cut back (owner: clean up "all the source calendars, last runs, 'New picks' etc", information that doesn't help in "understanding what's going on this week and in the near future"):** the rule is now in `CLAUDE.md` under "The page". Removed:
   - **Times and labels beside headings:** "Week of December 7" (Restaurants, Quick Bites, Drinks), "Next 7 nights" and "Next 7 days" (Before/After Dinner, Movies, Comedy, Live Music), "Updated …" (My Picks, Sports), and the weather tile's "as of …", which now shows only when the reading is over three hours old.
   - **Lines under the cards:** "New picks every Monday. N of M places left before any repeat.", "Other places from your list…, shown in this browser only. This week's picks are unchanged.", and the "3 of the 12 places in … on your list" lines under a filter. What stays: "No places on your list in …" and, for Restaurants, the notice that Refresh has come round again.

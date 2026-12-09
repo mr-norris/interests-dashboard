@@ -310,7 +310,7 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 ## Open questions and backlog
 
 - **JamBase plan:** the owner is moving to the Developer plan and adds the card himself, before the trial ends on December 13, 2026. If JamBase issues a new key, he pastes it into the `JAMBASE_API_KEY` secret. After the switch, check that the next daily run reads the quota under the new plan (the job makes no calls when it can't), then rewrite the plan line under Live music.
-- **Don't Tell Comedy:** listing its shows needs its written permission.
+- **Largo, Sid The Cat Auditorium and Don't Tell Comedy (issue #37):** none has an automatic source and the page no longer links to them. Largo's and Sid The Cat's comedy nights come only from hand entry; listing Don't Tell Comedy's shows needs its written permission. The issue holds the choices still to make for each.
 - **Films (issue #11):** new releases by tracked directors and studios through TMDB. Not built; needs a free TMDB key and the studio list. TMDB requires its logo and a credit notice. The plan is in HISTORY.md, section 6.
 - **Healing Force of the Universe** plans to move from Pasadena to Atwater Village; update its address then, and clear its entry in `data/jambase_ids.json` if JamBase lists the new room separately.
 - **Word of the day:** the Spanish list is still unchecked.
