@@ -1,37 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-09T23:18:27+00:00",
- "last_attempt_at": "2026-12-09T23:18:27+00:00",
+ "fetched_at": "2026-12-10T08:24:07+00:00",
+ "last_attempt_at": "2026-12-10T08:24:07+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 523,
+  "events": 550,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Frost Children",
-    "venue": "Fonda Theatre",
-    "city": "Los Angeles",
-    "start": "2026-12-09T20:00:00-08:00",
-    "cover": "$101-239",
-    "link": "https://www.axs.com/events/1559243/frost-children-3rd-show-added-tickets?cid=afffboea",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Fonda Theatre"
-   },
-   {
-    "title": "Scenario",
-    "venue": "The Love Song Bar",
-    "city": "Los Angeles",
-    "start": "2026-12-09T21:00:00-08:00",
-    "cover": "Free w/RSVP",
-    "link": "https://www.eventbrite.com/o/scenario-33789237499",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Love Song Bar",
-    "recurring": "weekly"
-   },
    {
     "title": "Full Crate",
     "venue": "The Regent Theater",
@@ -108,6 +85,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "Zebulon"
+   },
+   {
+    "title": "Sam Quealy",
+    "venue": "The Echo",
+    "city": "Los Angeles",
+    "start": "2026-12-12T19:00:00-08:00",
+    "cover": "$56+",
+    "link": "https://www.ticketmaster.com/sam-quealy-north-america-tour-los-angeles-california-12-12-2026/event/090064EAA4167E9D",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Echo"
    },
    {
     "title": "Anemone: Linda Lo, R Levantate, Kaleb Marshall, DJ Economy, Rachana, agraybe, tim hg",
@@ -514,6 +502,17 @@
     "start": "2027-04-22T19:00:00-07:00",
     "cover": "$48.6",
     "link": "https://www.ticketmaster.com/klangphonics-the-zest-tour-los-angeles-california-04-22-2027/event/09006564EE132984",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Bellwether"
+   },
+   {
+    "title": "Hippie Sabotage: High Off Revolution Tour 2027",
+    "venue": "The Bellwether",
+    "city": "Los Angeles",
+    "start": "2027-06-12T20:00:00-07:00",
+    "cover": null,
+    "link": "https://www.ticketmaster.com/event/09006582F9CD132A",
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Bellwether"

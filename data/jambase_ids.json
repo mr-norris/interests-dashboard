@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -661,6 +661,87 @@
    "jambase_name": "Denzel Curry",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-09"
+  },
+  "Gillian Welch||": {
+   "name": "Gillian Welch",
+   "mbid": "2ff49515-1701-4bac-a53a-04345893f3f3",
+   "mb_name": "Gillian Welch",
+   "jambase": "jambase:225233",
+   "jambase_name": "Gillian Welch",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "David Rawlings||": {
+   "name": "David Rawlings",
+   "mbid": "3019ab78-2968-4141-9eab-521e16b877dd",
+   "mb_name": "David Rawlings",
+   "jambase": "jambase:261576",
+   "jambase_name": "David Rawlings",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "Endless Boogie||": {
+   "name": "Endless Boogie",
+   "mbid": "bded3a41-acd7-42ff-9402-cb59e35be8f4",
+   "mb_name": "Endless Boogie",
+   "jambase": "jambase:45544",
+   "jambase_name": "Endless Boogie",
+   "status": "resolved by exact name",
+   "checked": "2026-12-10"
+  },
+  "Les Claypool||": {
+   "name": "Les Claypool",
+   "mbid": "0b9deb50-f518-4205-99e3-80ac3f35e7a3",
+   "mb_name": "Les Claypool",
+   "jambase": "jambase:234606",
+   "jambase_name": "Les Claypool",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "Primus||84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2": {
+   "name": "Primus",
+   "mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
+   "mb_name": "Primus",
+   "jambase": "jambase:41298",
+   "jambase_name": "Primus",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "The Necks||": {
+   "name": "The Necks",
+   "mbid": "51f8d454-f4a8-41e6-8bd7-a35921eeedd0",
+   "mb_name": "The Necks",
+   "jambase": "jambase:260434",
+   "jambase_name": "The Necks",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "Santana||9a3bf45c-347d-4630-894d-7cf3e8e0b632": {
+   "name": "Santana",
+   "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632",
+   "mb_name": "Santana",
+   "jambase": "jambase:41139",
+   "jambase_name": "Santana",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "The Claypool Lennon Delirium||": {
+   "name": "The Claypool Lennon Delirium",
+   "mbid": "c8d60780-4293-43e2-8e9e-3532a430d748",
+   "mb_name": "The Claypool Lennon Delirium",
+   "jambase": "jambase:2125620",
+   "jambase_name": "The Claypool Lennon Delirium",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
+  },
+  "Kamasi Washington||": {
+   "name": "Kamasi Washington",
+   "mbid": "c7a3e868-c6d8-4512-a5ef-f6cbe42899b0",
+   "mb_name": "Kamasi Washington",
+   "jambase": "jambase:195156",
+   "jambase_name": "Kamasi Washington",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-10"
   }
  },
  "venues": {
@@ -777,7 +858,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -860,7 +941,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -879,7 +960,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -936,6 +1017,27 @@
    "city": "Los Angeles",
    "status": "resolved",
    "checked": "2026-12-08"
+  },
+  "The Love Song Bar": {
+   "jambase": "jambase:395731",
+   "jambase_name": "The Love Song Bar",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-10"
+  },
+  "The Short Stop": {
+   "jambase": "jambase:10456597",
+   "jambase_name": "Short Stop",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-10"
+  },
+  "The Stowaway": {
+   "jambase": "jambase:8886674",
+   "jambase_name": "The Stowaway",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-10"
   }
  }
 }

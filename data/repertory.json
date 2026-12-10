@@ -1,92 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-09T08:23:23+00:00",
- "last_attempt_at": "2026-12-09T08:23:23+00:00",
+ "fetched_at": "2026-12-10T08:23:23+00:00",
+ "last_attempt_at": "2026-12-10T08:23:23+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "Hard to Be a God",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-09T18:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/hard-to-be-a-god-12-09-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Digger",
-    "venue": "Vidiots",
-    "start": "2026-12-09T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5033481/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-09T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-9-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "PROJECT HAIL MARY in 70mm / THE CABIN IN THE WOODS",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-09T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/project-hail-mary-in-70mm-the-cabin-in-the-woods-12-09-2026/",
-    "note": "Q&A with screenwriter Drew Goddard",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "70mm",
-    "guest": true,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "The Jungle Book",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-09T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/the-jungle-book-01a19da6-dae4-65cb-9d90-dd68292d6b2f",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "Army of Darkness",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-09T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/army-of-darkness-12-09-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
    {
     "title": "Nosferatu: A Symphony of Horror",
     "venue": "Academy Museum · Ted Mann",
@@ -361,7 +280,7 @@
     "start": "2026-12-12T10:00:00-08:00",
     "link": "https://thenewbev.com/program/december-12-cartoon-club/",
     "note": null,
-    "sold_out": false,
+    "sold_out": true,
     "cinema": "New Beverly Cinema",
     "print": null,
     "guest": false,
@@ -545,7 +464,7 @@
     "venue": "Aero Theatre (Cinematheque)",
     "start": "2026-12-12T19:30:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/behemoth-michael-clayton-12-12-2026/",
-    "note": "Q&A with filmmaker Tony Gilroy",
+    "note": "Q&A with filmmaker Tony Gilroy. Moderated by Patton Oswalt.",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -1032,12 +951,93 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "The Mummy in 4K",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-17T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-mummy-01a19dc5-7b45-5234-751e-f82cad01aac2",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Student Confidential",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-17T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/student-confidential-12-17-2026/",
+    "note": "Q&A with filmmaker Nicholas McCarthy",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-17T19:30:00-08:00",
+    "link": "https://thenewbev.com/program/december-17-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": null
+   },
+   {
+    "title": "A Very Cher-y Holiday - Presented by Museum of Home Video",
+    "venue": "Vidiots",
+    "start": "2026-12-17T19:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4942951/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Screamplay in 4K with Rufus Butler Seder",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-17T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/screamplay-01a19e36-6cd2-3b94-6502-41226986e8de",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Vidiots Holiday Shindig!",
+    "venue": "Vidiots",
+    "start": "2026-12-17T20:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4999999/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-09T08:23:24+00:00",
+    "last_ok": "2026-12-10T08:23:23+00:00",
     "screenings": 14,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
@@ -1045,24 +1045,24 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-09T08:23:25+00:00",
-    "screenings": 28,
+    "last_ok": "2026-12-10T08:23:24+00:00",
+    "screenings": 26,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
     "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-09T08:23:25+00:00",
-    "screenings": 22,
+    "last_ok": "2026-12-10T08:23:25+00:00",
+    "screenings": 23,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-09T08:23:28+00:00",
-    "screenings": 13,
+    "last_ok": "2026-12-10T08:23:30+00:00",
+    "screenings": 14,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null

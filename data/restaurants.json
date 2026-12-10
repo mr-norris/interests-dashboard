@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-09T08:23:28+00:00",
- "last_attempt_at": "2026-12-09T08:23:28+00:00",
+ "fetched_at": "2026-12-10T08:23:30+00:00",
+ "last_attempt_at": "2026-12-10T08:23:30+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "Restaurants Open for Christmas in Los Angeles",
+    "link": "https://la.eater.com/maps/best-la-los-angeles-restaurants-open-christmas-eve-christmas-day",
+    "published": "2026-12-09T18:40:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "The Best Korean Barbecue Restaurants in Los Angeles",
     "link": "https://la.eater.com/maps/best-korean-barbecue-restaurants-los-angeles",
@@ -135,7 +143,8 @@
    "Historic Filipinotown",
    "Frogtown",
    "Lincoln Heights",
-   "Los Feliz"
+   "Los Feliz",
+   "South Pasadena"
   ]
  }
 }

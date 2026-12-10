@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-09T08:23:18+00:00",
- "last_attempt_at": "2026-12-09T08:23:18+00:00",
+ "fetched_at": "2026-12-10T08:23:18+00:00",
+ "last_attempt_at": "2026-12-10T08:23:18+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-11-30",
-    "word": "clachan",
-    "pos": "noun",
-    "definition": "(Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
-    "senses": [
-     "(Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village."
-    ],
-    "link": "https://en.wiktionary.org/wiki/clachan#English"
-   },
    {
     "date": "2026-12-01",
     "word": "big eye",
@@ -109,21 +99,21 @@
      "(originally UK, especially thieves' cant and Polari, now slang, uncountable) Money; (countable, rare) an amount of money."
     ],
     "link": "https://en.wiktionary.org/wiki/gelt#English"
+   },
+   {
+    "date": "2026-12-10",
+    "word": "mamash",
+    "pos": "adverb",
+    "definition": "Exactly, precisely, specifically.",
+    "senses": [
+     "Exactly, precisely, specifically.",
+     "Really, truly, very."
+    ],
+    "link": "https://en.wiktionary.org/wiki/mamash#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-08",
-    "word": "agarrar",
-    "pos": "verbo",
-    "meaning_es": "Tomar; también tomar una dirección.",
-    "gloss_en": "to grab; to take (a street)",
-    "example": "Agarra la segunda calle a la derecha.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/agarrar",
-    "rae_link": "https://dle.rae.es/agarrar"
-   },
    {
     "date": "2026-12-09",
     "word": "popote",
@@ -211,6 +201,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/mordida",
     "rae_link": "https://dle.rae.es/mordida"
+   },
+   {
+    "date": "2026-12-17",
+    "word": "mofle",
+    "pos": "sustantivo",
+    "meaning_es": "Silenciador del escape de un coche.",
+    "gloss_en": "muffler",
+    "example": "Se le cayó el mofle al carro.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/mofle",
+    "rae_link": "https://dle.rae.es/mofle"
    }
   ],
   "spanish_list_size": 269,

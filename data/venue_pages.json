@@ -1,37 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-09T08:24:05+00:00",
- "last_attempt_at": "2026-12-09T08:24:05+00:00",
+ "fetched_at": "2026-12-10T08:24:05+00:00",
+ "last_attempt_at": "2026-12-10T08:24:05+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Basic",
-    "start": "2026-12-09T18:00:00-08:00",
-    "doors": null,
-    "cover": "$20",
-    "performers": [
-     "Coffin Prick"
-    ],
-    "link": "https://app.opendate.io/e/basic-december-09-2026-730423",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Ashwin Prasanna",
-    "start": "2026-12-09T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [
-     "Alley Girl",
-     "Noah Nash (Uni Boys)"
-    ],
-    "link": "https://dice-media.imgix.net/attachments/2026-11-17/34528a4a-d887-4011-bc15-864dbef5d10e.jpg?rect=0%2C80%2C4500%2C4500&auto=format%2Ccompress&q=40&w=328&h=328&fit=crop&crop=faces%2Ccenter&dpr=2",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
    {
     "title": "Music Trivia",
     "start": "2026-12-10T18:00:00-08:00",
@@ -413,6 +386,17 @@
     "source": "venue page"
    },
    {
+    "title": "Karaoke Night w/ KJ Yonny",
+    "start": "2027-01-09T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2027-01-09/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Talk Time",
     "start": "2027-01-15T21:00:00-08:00",
     "doors": null,
@@ -562,14 +546,14 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-09T08:24:06+00:00",
-    "shows": 26,
+    "last_ok": "2026-12-10T08:24:06+00:00",
+    "shows": 24,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-09T08:24:07+00:00",
-    "shows": 21,
+    "last_ok": "2026-12-10T08:24:07+00:00",
+    "shows": 22,
     "error": null
    }
   },

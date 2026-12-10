@@ -1,224 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-09T08:23:29+00:00",
- "last_attempt_at": "2026-12-09T08:23:29+00:00",
+ "fetched_at": "2026-12-10T08:23:31+00:00",
+ "last_attempt_at": "2026-12-10T08:23:31+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17447783",
-    "type": "Concert",
-    "title": "Julia Cumming",
-    "start": "2026-12-09T17:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Sid The Cat Auditorium",
-    "venue_id": "jambase:14900619",
-    "city": "South Pasadena",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Julia Cumming"
-    ],
-    "performer_ids": [
-     "jambase:9113929"
-    ],
-    "headliner_ids": [
-     "jambase:9113929"
-    ],
-    "link": "https://www.jambase.com/show/julia-cumming-sid-the-cat-auditorium-20261209",
-    "ticket_link": "https://link.dice.fm/pae65de3844f?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17393283",
-    "type": "Concert",
-    "title": "Coffin Prick",
-    "start": "2026-12-09T18:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Coffin Prick"
-    ],
-    "performer_ids": [
-     "jambase:8224622"
-    ],
-    "headliner_ids": [
-     "jambase:8224622"
-    ],
-    "link": "https://www.jambase.com/show/coffin-prick-permanent-records-roadhouse-20261209",
-    "ticket_link": "https://app.opendate.io/e/basic-chris-forsyth-solar-motel-band-douglas-mccombs-tortoise-and-mikel-patrick-avery-natural-information-society-coffin-prick-december-09-2026-730423?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16428995",
-    "type": "Concert",
-    "title": "David Bisbal",
-    "start": "2026-12-09T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Wiltern",
-    "venue_id": "jambase:62766",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "David Bisbal"
-    ],
-    "performer_ids": [
-     "jambase:271857"
-    ],
-    "headliner_ids": [
-     "jambase:271857"
-    ],
-    "link": "https://www.jambase.com/show/david-bisbal-the-wiltern-20261209",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdavid-bisbal-tour-eternos-2026-los-angeles-california-12-09-2026%2Fevent%2F090064BC06AB8170%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17354885",
-    "type": "Concert",
-    "title": "Carter Vail",
-    "start": "2026-12-09T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Carter Vail"
-    ],
-    "performer_ids": [
-     "jambase:8277918"
-    ],
-    "headliner_ids": [
-     "jambase:8277918"
-    ],
-    "link": "https://www.jambase.com/show/carter-vail-gold-diggers-20261209",
-    "ticket_link": "https://link.dice.fm/d2c1fa441fe5?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17060454",
-    "type": "Concert",
-    "title": "Adanna Duru",
-    "start": "2026-12-09T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Adanna Duru"
-    ],
-    "performer_ids": [
-     "jambase:5300763"
-    ],
-    "headliner_ids": [
-     "jambase:5300763"
-    ],
-    "link": "https://www.jambase.com/show/adanna-duru-the-echo-20261209",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fadanna-duru-with-ant-clemons-kennedi-los-angeles-california-12-09-2026%2Fevent%2F0900652B4C66133C&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16887283",
-    "type": "Concert",
-    "title": "Frost Children",
-    "start": "2026-12-09T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Fonda Theatre",
-    "venue_id": "jambase:62535",
-    "city": "Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Frost Children",
-     "kuru"
-    ],
-    "performer_ids": [
-     "jambase:8680344",
-     "jambase:8905768"
-    ],
-    "headliner_ids": [
-     "jambase:8680344"
-    ],
-    "link": "https://www.jambase.com/show/frost-children-the-fonda-theatre-20261209",
-    "ticket_link": "https://www.axs.com/events/1559243/frost-children-3rd-show-added-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16917664",
-    "type": "Concert",
-    "title": "Graham Hunt",
-    "start": "2026-12-09T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Graham Hunt",
-     "9Million"
-    ],
-    "performer_ids": [
-     "jambase:4052386",
-     "jambase:10483790"
-    ],
-    "headliner_ids": [
-     "jambase:4052386"
-    ],
-    "link": "https://www.jambase.com/show/graham-hunt-zebulon-20261209",
-    "ticket_link": "https://link.dice.fm/Cb572bf70d06?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:16867801",
     "type": "Concert",
@@ -2865,6 +2651,390 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17175186",
+    "type": "Concert",
+    "title": "Death Angel",
+    "start": "2026-12-17T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Death Angel"
+    ],
+    "performer_ids": [
+     "jambase:45563"
+    ],
+    "headliner_ids": [
+     "jambase:45563"
+    ],
+    "link": "https://www.jambase.com/show/death-angel-1720-20261217",
+    "ticket_link": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/72025344/death-angel-los-angeles-1720?utm_source=jambase",
+    "seller": "eTix",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17446576",
+    "type": "Concert",
+    "title": "Jake Faulkner",
+    "start": "2026-12-17T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jake Faulkner"
+    ],
+    "performer_ids": [
+     "jambase:17284089"
+    ],
+    "headliner_ids": [
+     "jambase:17284089"
+    ],
+    "link": "https://www.jambase.com/show/jake-faulkner-sid-the-cat-auditorium-20261217",
+    "ticket_link": "https://link.dice.fm/x3662eb68ead?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17565419",
+    "type": "Concert",
+    "title": "Brian Aubert",
+    "start": "2026-12-17T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brian Aubert",
+     "SadGirl",
+     "Tropa Magica",
+     "The Henry Clay People",
+     "Very Be Careful"
+    ],
+    "performer_ids": [
+     "jambase:14363771",
+     "jambase:3609416",
+     "jambase:4142470",
+     "jambase:257733",
+     "jambase:221712"
+    ],
+    "headliner_ids": [
+     "jambase:14363771"
+    ],
+    "link": "https://www.jambase.com/show/brian-aubert-echoplex-20261217",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-17-2026%2Fevent%2F090065821AA4BB18%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17351821",
+    "type": "Concert",
+    "title": "Foot Ox",
+    "start": "2026-12-17T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Foot Ox",
+     "iji"
+    ],
+    "performer_ids": [
+     "jambase:10473024",
+     "jambase:1473198"
+    ],
+    "headliner_ids": [
+     "jambase:10473024"
+    ],
+    "link": "https://www.jambase.com/show/foot-ox-permanent-records-roadhouse-20261217",
+    "ticket_link": "https://app.opendate.io/e/tommy-peltier-foot-ox-iji-december-17-2026-797063?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16809455",
+    "type": "Concert",
+    "title": "Set Your Goals",
+    "start": "2026-12-17T18:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Set Your Goals",
+     "I Am the Avalanche",
+     "Doomsday",
+     "Giveaway"
+    ],
+    "performer_ids": [
+     "jambase:246300",
+     "jambase:243531",
+     "jambase:9824993",
+     "jambase:9819428"
+    ],
+    "headliner_ids": [
+     "jambase:246300"
+    ],
+    "link": "https://www.jambase.com/show/set-your-goals-regent-theatre-20261217",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsos-presents-set-your-goals-los-angeles-california-12-17-2026%2Fevent%2F090064FBECBCCC9B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17092964",
+    "type": "Concert",
+    "title": "Hunxho",
+    "start": "2026-12-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Hunxho"
+    ],
+    "performer_ids": [
+     "jambase:8734305"
+    ],
+    "headliner_ids": [
+     "jambase:8734305"
+    ],
+    "link": "https://www.jambase.com/show/hunxho-belasco-theater-20261217",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-2night-only-tour-los-angeles-california-12-17-2026%2Fevent%2F09006536B17C945A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17097955",
+    "type": "Concert",
+    "title": "Billy F Gibbons",
+    "start": "2026-12-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Billy F Gibbons"
+    ],
+    "performer_ids": [
+     "jambase:287321"
+    ],
+    "headliner_ids": [
+     "jambase:287321"
+    ],
+    "link": "https://www.jambase.com/show/billy-f-gibbons-the-troubadour-20261217",
+    "ticket_link": "https://www.axs.com/events/1625645/billy-gibbons-tickets?cid=usaffjambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17285342",
+    "type": "Concert",
+    "title": "Jane Lynch",
+    "start": "2026-12-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jane Lynch"
+    ],
+    "performer_ids": [
+     "jambase:7891726"
+    ],
+    "headliner_ids": [
+     "jambase:7891726"
+    ],
+    "link": "https://www.jambase.com/show/jane-lynch-blue-note-los-angeles-20261217",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-lynchs-a-swingin-little-blue-note-los-angeles-tickets%2F14790653&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16744825",
+    "type": "Concert",
+    "title": "Willi Carlisle",
+    "start": "2026-12-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Willi Carlisle",
+     "Amelia Day"
+    ],
+    "performer_ids": [
+     "jambase:4302763",
+     "jambase:12522642"
+    ],
+    "headliner_ids": [
+     "jambase:4302763"
+    ],
+    "link": "https://www.jambase.com/show/willi-carlisle-sid-the-cat-auditorium-20261217",
+    "ticket_link": "https://link.dice.fm/Pce5525667db?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17015293",
+    "type": "Concert",
+    "title": "Baby Jane",
+    "start": "2026-12-17T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Baby Jane"
+    ],
+    "performer_ids": [
+     "jambase:10967898"
+    ],
+    "headliner_ids": [
+     "jambase:10967898"
+    ],
+    "link": "https://www.jambase.com/show/baby-jane-el-rey-theatre-20261217",
+    "ticket_link": "https://www.axs.com/events/1599952/baby-jane-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17117325",
+    "type": "Concert",
+    "title": "Whitney Johnson",
+    "start": "2026-12-17T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Whitney Johnson",
+     "Lia Kohl",
+     "Jeremiah Chiu",
+     "Gregory Uhlmann"
+    ],
+    "performer_ids": [
+     "jambase:11220721",
+     "jambase:8370571",
+     "jambase:9641751",
+     "jambase:4737346"
+    ],
+    "headliner_ids": [
+     "jambase:11220721"
+    ],
+    "link": "https://www.jambase.com/show/whitney-johnson-zebulon-20261217",
+    "ticket_link": "https://link.dice.fm/aaad91807b43?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17285345",
+    "type": "Concert",
+    "title": "Jane Lynch",
+    "start": "2026-12-17T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jane Lynch"
+    ],
+    "performer_ids": [
+     "jambase:7891726"
+    ],
+    "headliner_ids": [
+     "jambase:7891726"
+    ],
+    "link": "https://www.jambase.com/show/jane-lynch-blue-note-los-angeles-20261217-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-lynchs-a-swingin-little-blue-note-los-angeles-tickets%2F14790663&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:16911187",
     "type": "Concert",
     "title": "E-40",
@@ -3058,11 +3228,11 @@
    }
   ],
   "quota": {
-   "used_before_run": 320,
-   "calls_this_run": 21,
+   "used_before_run": 338,
+   "calls_this_run": 23,
    "calls_by_purpose": {
-    "one-time ID lookups": 12,
-    "tracked artists": 3,
+    "one-time ID lookups": 13,
+    "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
     "venues this week": 2
@@ -3072,7 +3242,7 @@
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-09T08:24:05+00:00"
+   "checked_at": "2026-12-10T08:24:05+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -3085,7 +3255,7 @@
    "Verdugo Bar"
   ],
   "dropped_cities": {
-   "San Francisco": 11,
+   "San Francisco": 14,
    "Stockton": 1,
    "Fresno": 1,
    "Bakersfield": 1,
@@ -3097,10 +3267,11 @@
    "Napa": 1,
    "Pioneertown": 1,
    "Sacramento": 1,
-   "Oakland": 1,
+   "Oakland": 3,
    "Oxnard": 1,
    "Roseville": 1,
-   "San Diego": 1
+   "San Diego": 1,
+   "Highland": 1
   },
   "last_venue_sweep": "2026-12-06"
  }
