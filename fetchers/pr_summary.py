@@ -42,6 +42,7 @@ VALIDATORS = {
     "live_music.py": ("Live music", {"config/music-shows.json", "config/music-venues.json",
                                      "config/live-artists.json", "config/show-kinds.json",
                                      "config/la-county.json"}),
+    "easter_egg.py": ("Easter egg", {"config/easter-egg.json"}),
 }
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")

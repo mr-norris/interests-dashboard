@@ -28,6 +28,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Live music and Comedy: small venues on Eventbrite, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
 | Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet") | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
 | Data check line under the page title | `health.py` (no outside calls) | — | Daily, last |
+| Nothing shown on the page: an easter egg. Entering the Konami code opens a YouTube video in a new window | `easter_egg.py` (no outside calls; checks the link) | `config/easter-egg.json` | When the config file changes |
 | Nothing on the page: removes one-off shows and art events that ended over two weeks ago from the two hand-kept lists | `cleanup.py` (no outside calls; `--dry-run` shows what would go) | `config/cleanup.json` | Mondays, after the daily data commit |
 
 ## Data accounts and keys
@@ -75,7 +76,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 - `hourly.yml`: weather. (Sports is off the page; `fetchers/sports.py`, `assets/sports.js` and `assets/sports.css` are kept, and `sports.js` says how to put it back.)
 - `daily.yml`: everything else, then the health check.
 - `tests.yml`: runs the checks in `tests/` when the fetchers change. A failure doesn't block updates; GitHub emails you.
-- `config.yml`: when a file in `config/` changes on `main`, re-runs the steps that need no outside request (comedy links, art, date night, live music) and publishes, so a merged pull request or a hand edit shows on the page within minutes. A config file that fails its check keeps the last good data and turns the run red.
+- `config.yml`: when a file in `config/` changes on `main`, re-runs the steps that need no outside request (comedy links, art, date night, drinks, quick bites, live music, the easter egg's link) and publishes, so a merged pull request or a hand edit shows on the page within minutes. A config file that fails its check keeps the last good data and turns the run red.
 - `config-check.yml`: on a pull request that changes `config/`, posts a comment listing the entries it adds, removes and changes and whether the files pass their checks, with removed entries and anything that looks like a personal detail called out.
 - `deploy.yml`: publishes the site. If a deploy fails on a temporary GitHub error, start a new run from the Actions tab (Run workflow) rather than re-running the failed one. It runs on pushes to `main`, by hand, and at the end of each fetch run.
 

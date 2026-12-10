@@ -1,0 +1,4 @@
+{
+  "_help": "The page's easter egg (fetchers/easter_egg.py): entering the Konami code on the page (up, up, down, down, left, right, left, right, B, A) opens 'video' in a new window. 'video' must be an https link to YouTube (youtube.com or youtu.be). This file is public.",
+  "video": "https://www.youtube.com/"
+}

@@ -1382,9 +1382,39 @@ function showLoadError(where, err) {
   where.replaceChildren(el("p", "err", "Couldn't read this section's data file."));
 }
 
+// ---------- Easter egg ----------
+// Entering the Konami code opens the owner's video (config/easter-egg.json, checked by fetchers/easter_egg.py)
+// in a new window. The link is read from the page's own data file at load, so the window opens straight from the
+// last key press (a browser blocks a window opened after waiting on a file). Nothing is requested from YouTube
+// until then, and the page shows nothing about it.
+const KONAMI = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"];
+const EGG_HOSTS = new Set(["youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"]);
+
+function eggLink(href) {
+  try {
+    const u = new URL(href);
+    return u.protocol === "https:" && EGG_HOSTS.has(u.hostname) && !u.port && !u.username ? u.href : null;
+  } catch { return null; }
+}
+
+function watchForEgg(video) {
+  const keys = [];
+  document.addEventListener("keydown", (e) => {
+    const t = e.target;
+    // Keys typed into the food search (or any field) and shortcuts never count.
+    if (e.ctrlKey || e.metaKey || e.altKey || (t && t.closest && t.closest("input, textarea, select, [contenteditable]"))) { keys.length = 0; return; }
+    keys.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
+    if (keys.length > KONAMI.length) keys.shift();
+    if (keys.length < KONAMI.length || keys.some((k, i) => k !== KONAMI[i])) return;
+    keys.length = 0;
+    window.open(video, "_blank", "popup,noopener,noreferrer,width=1024,height=640");
+  });
+}
+
 document.getElementById("today").textContent = fmtLongDay.format(new Date());
 
 loadData("health").then(renderHealth).catch(() => {});
+loadData("easter_egg").then((f) => { const v = eggLink(f && f.data && f.data.video); if (v) watchForEgg(v); }).catch(() => {});
 loadData("weather").then((f) => drawHourly("weather", f)).catch((e) => {
   const body = document.querySelector("#weather-tile .tile-body");
   showLoadError(body, e);

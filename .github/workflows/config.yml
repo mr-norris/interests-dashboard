@@ -77,6 +77,13 @@ jobs:
         working-directory: fetchers
         run: python live_music.py
 
+      # The video the page's easter egg opens (config/easter-egg.json). Only this workflow runs it.
+      - name: Easter egg
+        id: easter_egg
+        continue-on-error: true
+        working-directory: fetchers
+        run: python easter_egg.py
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
@@ -103,6 +110,7 @@ jobs:
           [ "${{ steps.drinks.outcome }}" = "failure" ] && failed="$failed config/drinks.json"
           [ "${{ steps.quick_bites.outcome }}" = "failure" ] && failed="$failed config/quick-bites.json"
           [ "${{ steps.live_music.outcome }}" = "failure" ] && failed="$failed config/music-shows.json,music-venues.json,live-artists.json"
+          [ "${{ steps.easter_egg.outcome }}" = "failure" ] && failed="$failed config/easter-egg.json"
           echo "failed=$failed" >> "$GITHUB_OUTPUT"
 
   deploy:

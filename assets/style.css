@@ -275,7 +275,8 @@ details.schedule[open] summary::after { content: "–"; }
 @media (max-width: 699px) { .qb-search input { font-size: 1rem; max-width: none; } }
 .qb-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
 /* Neighborhood filter: one row of buttons that wraps, with a plain "Clear" after them while any is pressed. */
-.hood-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 20px 0 -4px; }
+/* main's 28px gap is pulled in above and below: 16px under the tiles, 24px over the sections it narrows. */
+.hood-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -12px 0 -4px; }
 .hood-filters[hidden] { display: none; }
 .hood-clear { font: inherit; font-size: 0.8125rem; color: var(--muted); background: none; border: 0; padding: 6px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .hood-clear:hover { color: var(--fg); }
