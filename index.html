@@ -10,10 +10,10 @@
 </head>
 <body>
 <main>
-  <header class="page-head">
-    <h1 id="today">Interests Dashboard</h1>
-    <p class="health-note" id="health-note" hidden></p>
-  </header>
+  <!-- No title or date shows at the top (owner, December 11, 2026): the heading is for screen readers only, and
+       the line under it appears only when the daily health check finds a problem. -->
+  <h1 class="visually-hidden">Interests Dashboard</h1>
+  <p class="health-note" id="health-note" hidden></p>
 
   <!-- Top tiles: weather, word of the day. -->
   <section class="tiles" aria-label="Conditions">

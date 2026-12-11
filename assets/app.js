@@ -4,7 +4,6 @@
 
 const TZ = "America/Los_Angeles";
 const fmt = (opts) => new Intl.DateTimeFormat("en-US", { timeZone: TZ, ...opts });
-const fmtLongDay = fmt({ weekday: "long", month: "long", day: "numeric" });
 const fmtDay = fmt({ weekday: "short", month: "short", day: "numeric" });
 const fmtWeekday = fmt({ weekday: "short" });
 const fmtYear = fmt({ year: "numeric" });
@@ -1410,8 +1409,6 @@ function watchForEgg(video) {
     window.open(video, "_blank", "popup,noopener,noreferrer,width=1024,height=640");
   });
 }
-
-document.getElementById("today").textContent = fmtLongDay.format(new Date());
 
 loadData("health").then(renderHealth).catch(() => {});
 loadData("easter_egg").then((f) => { const v = eggLink(f && f.data && f.data.video); if (v) watchForEgg(v); }).catch(() => {});

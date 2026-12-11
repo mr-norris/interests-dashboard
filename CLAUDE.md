@@ -41,7 +41,7 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
 | Row 4, right | **Live Music** | Other concerts at the owner's venues this week (headed "Who else is playing this week" until December 8, 2026) |
 | Footer | Credits | Required source credits, plus a courtesy credit to 19hz.info |
 
-- A line under the page title ("Data check: …") appears only when the daily health check finds a problem.
+- **Nothing heads the page:** no title and no date (the owner's choice: every laptop shows the date). The page's heading, "Interests Dashboard", is in the markup for screen readers only. A line at the very top ("Data check: …") appears only when the daily health check finds a problem.
 - Lists show three rows with the rest behind an expander ("N more this week"), except Before/After Dinner, which is fitted to the height of the Restaurants cards beside it.
 - **As little supporting text as possible** (the owner's rule): the page is for seeing what's on this week and soon, so it carries no "Updated" times, no "Week of" or "Next 7 days" labels, no lines explaining how picks or Refresh work, no counts of the lists, and no lines of links to sources' own calendars. Text under a list appears only when it says something the rows can't: a failed update (with its last good data and when that was read), a weather reading over three hours old, nothing matching a filter, or Refresh coming round again. The credits that sources' terms require stay. **Don't add a stamp, label or explanatory line to a section without the owner asking.**
 - **An open page keeps itself current** (it's a homepage, so it can sit open for hours): every five minutes while the tab is visible, and when the tab is shown again, it re-reads its own `data/weather.json` and redraws the weather tile when the file has changed. A tab shown again on a later day reloads. It still never calls an outside site.
@@ -93,7 +93,7 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
 
 - **fail:** a source's last update errored, or its data is too old (weather 6 hours; daily sources 36; Eventbrite 6, checked on the published file).
 - **warn:** a page reader or feed finds under a third of its usual count (median of its last seven runs, when that's at least 6), which is how a site redesign shows up; also when JamBase nears its 600-call stop.
-- Any problem puts one line under the page title. A problem lasting two daily runs opens a GitHub issue labeled `data-health` (it @mentions the owner so GitHub emails him); the workflow updates it daily and closes it on recovery.
+- Any problem puts one line at the top of the page. A problem lasting two daily runs opens a GitHub issue labeled `data-health` (it @mentions the owner so GitHub emails him); the workflow updates it daily and closes it on recovery.
 
 **Secrets:** `JAMBASE_API_KEY`, `EVENTBRITE_TOKEN` (the account's Private Token, not its API Key), `UA_CONTACT` (optional). `.env.example` lists them for local runs.
 

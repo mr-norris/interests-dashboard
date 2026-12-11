@@ -27,7 +27,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Live music: Permanent Records Roadhouse's and The High Low's own calendars (trivia, karaoke, comedy, free nights) | `venue_pages.py` (used instead of JamBase for those two; also reads a show's DICE page once to learn whether it's comedy or music) | — | Daily |
 | Live music and Comedy: small venues on Eventbrite, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
 | Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet") | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
-| Data check line under the page title | `health.py` (no outside calls) | — | Daily, last |
+| Data check line at the top of the page | `health.py` (no outside calls) | — | Daily, last |
 | Nothing shown on the page: an easter egg. Entering the Konami code opens a YouTube video in a new window | `easter_egg.py` (no outside calls; checks the link) | `config/easter-egg.json` | When the config file changes |
 | Nothing on the page: removes one-off shows and art events that ended over two weeks ago from the two hand-kept lists | `cleanup.py` (no outside calls; `--dry-run` shows what would go) | `config/cleanup.json` | Mondays, after the daily data commit |
 
@@ -87,7 +87,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 - **GitHub's own schedule is the backup**: 47 minutes past each hour, and 11:23 UTC for the daily run. Each workflow starts with a `gate` job that runs `fetchers/fresh.py` and skips a scheduled run when the data is already fresh (weather under 75 minutes old; the health check under 25 hours old), so the two never double up.
 - Runs started from outside or by hand (Actions tab → Run workflow) always go ahead.
 
-**Health check:** after the daily run, `health.py` checks every source for errors, stale data and sudden drops (a sign a venue's page was redesigned). Problems show as one line under the page title; anything lasting two daily runs opens a `data-health` issue that GitHub emails you about, and the workflow closes it when things recover.
+**Health check:** after the daily run, `health.py` checks every source for errors, stale data and sudden drops (a sign a venue's page was redesigned). Problems show as one line at the top of the page; anything lasting two daily runs opens a `data-health` issue that GitHub emails you about, and the workflow closes it when things recover.
 
 GitHub turns off scheduled workflows in a public repo after 60 days with no activity. That only affects the backup; if the data stops updating, check cron-job.org's job history first, then the Actions tab.
 
