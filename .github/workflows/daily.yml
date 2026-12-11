@@ -3,7 +3,7 @@ name: Daily fetch
 # Word of the day, comedy, art, new restaurants, date night, JamBase and live music (and later wrestling and films).
 # cron-job.org starts this at 12:23 AM Los Angeles time (workflow_dispatch through GitHub's API), because GitHub
 # delays and skips its own scheduled runs. The schedule below is a backup about three hours later (11:23 UTC); it
-# skips when the daily data is under 20 hours old (the gate job).
+# skips when the daily data is under 25 hours old (the gate job).
 on:
   schedule:
     - cron: "23 11 * * *"
@@ -32,7 +32,7 @@ jobs:
       - id: check
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          python3 fetchers/fresh.py data/health.json 1200 >> "$GITHUB_OUTPUT"
+          python3 fetchers/fresh.py data/health.json 1500 >> "$GITHUB_OUTPUT"
 
   fetch:
     needs: gate
