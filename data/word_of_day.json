@@ -1,7 +1,7 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-11T04:30:35+00:00",
- "last_attempt_at": "2026-12-11T04:30:35+00:00",
+ "fetched_at": "2026-12-11T08:23:25+00:00",
+ "last_attempt_at": "2026-12-11T08:23:25+00:00",
  "error": null,
  "data": {
   "english": [
@@ -114,17 +114,6 @@
   "english_error": null,
   "spanish": [
    {
-    "date": "2026-12-09",
-    "word": "popote",
-    "pos": "sustantivo",
-    "meaning_es": "Tubo delgado para sorber líquidos.",
-    "gloss_en": "drinking straw",
-    "example": "¿Me das un popote para el agua de horchata?",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/popote",
-    "rae_link": "https://dle.rae.es/popote"
-   },
-   {
     "date": "2026-12-10",
     "word": "chocar",
     "pos": "verbo",
@@ -211,6 +200,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/mofle",
     "rae_link": "https://dle.rae.es/mofle"
+   },
+   {
+    "date": "2026-12-18",
+    "word": "ponerse las pilas",
+    "pos": "locución verbal",
+    "meaning_es": "Ponerse atento o activo.",
+    "gloss_en": "to get on the ball",
+    "example": "Ponte las pilas, ya casi es el examen.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/pila",
+    "rae_link": "https://dle.rae.es/pila"
    }
   ],
   "spanish_list_size": 269,

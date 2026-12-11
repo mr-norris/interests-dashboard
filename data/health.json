@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-11T04:31:01+00:00",
- "last_attempt_at": "2026-12-11T04:31:01+00:00",
+ "fetched_at": "2026-12-11T08:23:46+00:00",
+ "last_attempt_at": "2026-12-11T08:23:46+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -9,7 +9,7 @@
     "key": "file:weather",
     "label": "Weather",
     "status": "ok",
-    "detail": "updated 0.5 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    },
@@ -118,25 +118,33 @@
     "since": null
    },
    {
+    "key": "reader:The High Low",
+    "label": "The High Low's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: ValueError: not the events feed: HTTP 202, text/html, 270 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='; showing the last good shows",
+    "streak": 1,
+    "since": "2026-12-11T08:23:46+00:00"
+   },
+   {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
-    "detail": "updated 0.5 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    }
   ],
-  "problems": 0,
+  "problems": 1,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    14,
     13,
     15,
     19,
     18,
     20,
-    18
+    18,
+    19
    ],
    "comedy:The Upstairs Comedy Club": [
     0,
@@ -148,76 +156,76 @@
     0
    ],
    "comedy:Dynasty Typewriter": [
-    13,
     14,
     13,
     13,
     13,
     12,
-    12
+    12,
+    13
    ],
    "comedy:The Elysian": [
-    36,
     38,
     34,
     33,
     35,
     36,
-    35
+    35,
+    38
    ],
    "venue:Permanent Records Roadhouse": [
-    30,
     28,
     26,
     26,
     26,
     24,
-    24
+    24,
+    21
    ],
    "jambase:events": [
-    100,
     97,
     95,
     97,
     98,
     103,
-    105
+    105,
+    101
    ],
    "eventbrite:Lyric Hyperion": [
-    23,
     26,
     26,
     25,
     25,
     25,
-    24
+    24,
+    23
    ],
    "eventbrite:Laugh Factory": [
     16,
     16,
-    16,
     14,
+    15,
     15,
     15,
     15
    ],
    "eventbrite:Nico's": [
-    15,
     17,
     15,
     14,
     12,
     11,
-    11
+    11,
+    10
    ],
    "eventbrite:Club Tee Gee": [
     1,
     1,
     1,
     1,
-    1,
     2,
-    2
+    2,
+    1
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
     1,
@@ -229,76 +237,76 @@
     1
    ],
    "comedy:The Comedy Store": [
-    42,
     38,
     44,
     43,
     43,
     42,
-    40
+    40,
+    43
    ],
    "comedy:The Ice House": [
-    19,
     18,
     13,
     14,
     13,
     13,
-    13
+    13,
+    15
    ],
    "venue:The High Low": [
     22,
     22,
+    21,
+    21,
     22,
-    21,
-    21,
     22,
     22
    ],
    "cinema:New Beverly Cinema": [
-    11,
     15,
     14,
     14,
     14,
     14,
-    14
+    14,
+    16
    ],
    "cinema:American Cinematheque": [
-    36,
     34,
     29,
     28,
     28,
     26,
-    27
+    27,
+    30
    ],
    "cinema:Vidiots": [
-    27,
     25,
     22,
     22,
     22,
     23,
-    23
+    23,
+    29
    ],
    "cinema:Academy Museum": [
-    16,
     15,
     12,
     10,
     13,
     14,
-    13
+    13,
+    14
    ],
    "19hz:events": [
-    465,
     521,
     519,
     530,
     523,
     550,
-    571
+    571,
+    557
    ]
   }
  }

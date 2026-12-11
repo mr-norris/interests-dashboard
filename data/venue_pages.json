@@ -1,44 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-11T04:30:59+00:00",
- "last_attempt_at": "2026-12-11T04:30:59+00:00",
+ "fetched_at": "2026-12-11T08:23:44+00:00",
+ "last_attempt_at": "2026-12-11T08:23:44+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Music Trivia",
-    "start": "2026-12-10T18:00:00-08:00",
-    "doors": null,
-    "cover": "$5 per player",
-    "performers": [],
-    "link": "https://www.permanentrecordsroadhouse.com/",
-    "kind": "trivia",
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Tiger La Flor",
-    "start": "2026-12-10T18:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://link.dice.fm/N5120577da9e",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page",
-    "dice_kind": "music"
-   },
-   {
-    "title": "The Technicolors",
-    "start": "2026-12-10T21:00:00-08:00",
-    "doors": null,
-    "cover": "$20",
-    "performers": [],
-    "link": "https://app.opendate.io/e/the-technicolors-december-10-2026-799725",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
    {
     "title": "Lia Juno",
     "start": "2026-12-11T18:00:00-08:00",
@@ -546,20 +512,20 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-11T04:30:59+00:00",
-    "shows": 24,
+    "last_ok": "2026-12-11T08:23:44+00:00",
+    "shows": 21,
     "error": null
    },
    "The High Low": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-11T04:31:00+00:00",
     "shows": 22,
-    "error": null
+    "error": "ValueError: not the events feed: HTTP 202, text/html, 270 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
    }
   },
   "dice": {
    "asked": 0,
-   "found": 2,
+   "found": 1,
    "failed": 0
   }
  }
