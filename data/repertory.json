@@ -1,24 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-10T08:23:23+00:00",
- "last_attempt_at": "2026-12-10T08:23:23+00:00",
+ "fetched_at": "2026-12-11T04:30:40+00:00",
+ "last_attempt_at": "2026-12-11T04:30:40+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "Nosferatu: A Symphony of Horror",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-10T14:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/nosferatu-a-symphony-of-horror-01a19dc3-9d31-01c6-c3fa-e371c41f6e22",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
    {
     "title": "Queen at Sea",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -1032,12 +1019,25 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Carol",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-17T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/carol-12-17-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-10T08:23:23+00:00",
+    "last_ok": "2026-12-11T04:30:40+00:00",
     "screenings": 14,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
@@ -1045,15 +1045,15 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-10T08:23:24+00:00",
-    "screenings": 26,
+    "last_ok": "2026-12-11T04:30:42+00:00",
+    "screenings": 27,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
     "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-10T08:23:25+00:00",
+    "last_ok": "2026-12-11T04:30:43+00:00",
     "screenings": 23,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
@@ -1061,8 +1061,8 @@
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-10T08:23:30+00:00",
-    "screenings": 14,
+    "last_ok": "2026-12-11T04:30:46+00:00",
+    "screenings": 13,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null

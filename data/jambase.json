@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-10T08:23:31+00:00",
- "last_attempt_at": "2026-12-10T08:23:31+00:00",
+ "fetched_at": "2026-12-11T04:30:47+00:00",
+ "last_attempt_at": "2026-12-11T04:30:47+00:00",
  "error": null,
  "data": {
   "events": [
@@ -460,6 +460,36 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20261210",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341654&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17601883",
+    "type": "Concert",
+    "title": "Leon Thomas",
+    "start": "2026-12-10T22:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Leon Thomas"
+    ],
+    "performer_ids": [
+     "jambase:5158601"
+    ],
+    "headliner_ids": [
+     "jambase:5158601"
+    ],
+    "link": "https://www.jambase.com/show/leon-thomas-the-troubadour-20261210",
+    "ticket_link": "https://www.axs.com/events/1737407/leon-thomas-the-pholks-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -1503,7 +1533,7 @@
     "id": "jambase:17364071",
     "type": "Concert",
     "title": "Dying Fetus",
-    "start": "2026-12-13T12:00:00-08:00",
+    "start": "2026-12-13T13:00:00-08:00",
     "doors": null,
     "tz": "America/Los_Angeles",
     "status": "scheduled",
@@ -1526,7 +1556,7 @@
      "jambase:243409"
     ],
     "link": "https://www.jambase.com/show/dying-fetus-belasco-theater-20261213",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-13-2026%2Fevent%2F09006564C1D9BFCA%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-13-2026%2Fevent%2F09006564C1D9BFCA&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -3225,13 +3255,44 @@
     ],
     "at_followed_venue": true,
     "anywhere": false
+   },
+   {
+    "id": "jambase:17597074",
+    "type": "Concert",
+    "title": "Mike Watt",
+    "start": "2027-04-02T18:30:00-07:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mike Watt"
+    ],
+    "performer_ids": [
+     "jambase:49578"
+    ],
+    "headliner_ids": [
+     "jambase:49578"
+    ],
+    "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
+    "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
+    "seller": "DICE",
+    "why": "artist",
+    "tracked": [
+     "Mike Watt"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
    }
   ],
   "quota": {
-   "used_before_run": 338,
-   "calls_this_run": 23,
+   "used_before_run": 360,
+   "calls_this_run": 10,
    "calls_by_purpose": {
-    "one-time ID lookups": 13,
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
@@ -3242,7 +3303,7 @@
    "period_start": "2026-11-29T08:30:20.310Z",
    "period_end": "2026-12-13T23:59:59.999Z",
    "plan": "trial",
-   "checked_at": "2026-12-10T08:24:05+00:00"
+   "checked_at": "2026-12-11T04:30:59+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -3265,7 +3326,7 @@
    "Del Mar": 1,
    "Solana Beach": 1,
    "Napa": 1,
-   "Pioneertown": 1,
+   "Pioneertown": 2,
    "Sacramento": 1,
    "Oakland": 3,
    "Oxnard": 1,

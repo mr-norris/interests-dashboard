@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-10T08:24:08+00:00",
- "last_attempt_at": "2026-12-10T08:24:08+00:00",
+ "fetched_at": "2026-12-11T04:31:01+00:00",
+ "last_attempt_at": "2026-12-11T04:31:01+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -9,7 +9,7 @@
     "key": "file:weather",
     "label": "Weather",
     "status": "ok",
-    "detail": "updated 0.4 hours ago",
+    "detail": "updated 0.5 hours ago",
     "streak": 0,
     "since": null
    },
@@ -121,7 +121,7 @@
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
-    "detail": "updated 0.4 hours ago",
+    "detail": "updated 0.5 hours ago",
     "streak": 0,
     "since": null
    }
@@ -130,16 +130,16 @@
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    16,
     14,
     13,
     15,
     19,
     18,
-    20
+    20,
+    18
    ],
    "comedy:The Upstairs Comedy Club": [
-    1,
+    0,
     0,
     0,
     0,
@@ -148,66 +148,66 @@
     0
    ],
    "comedy:Dynasty Typewriter": [
-    12,
     13,
     14,
     13,
     13,
     13,
+    12,
     12
    ],
    "comedy:The Elysian": [
-    36,
     36,
     38,
     34,
     33,
     35,
-    36
+    36,
+    35
    ],
    "venue:Permanent Records Roadhouse": [
-    30,
     30,
     28,
     26,
     26,
     26,
+    24,
     24
    ],
    "jambase:events": [
-    97,
     100,
     97,
     95,
     97,
     98,
-    103
+    103,
+    105
    ],
    "eventbrite:Lyric Hyperion": [
-    22,
     23,
     26,
     26,
     25,
     25,
-    25
+    25,
+    24
    ],
    "eventbrite:Laugh Factory": [
     16,
     16,
     16,
-    16,
     14,
+    15,
     15,
     15
    ],
    "eventbrite:Nico's": [
-    16,
     15,
     17,
     15,
     14,
     12,
+    11,
     11
    ],
    "eventbrite:Club Tee Gee": [
@@ -216,7 +216,7 @@
     1,
     1,
     1,
-    1,
+    2,
     2
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
@@ -229,76 +229,76 @@
     1
    ],
    "comedy:The Comedy Store": [
-    40,
     42,
     38,
     44,
     43,
     43,
-    42
+    42,
+    40
    ],
    "comedy:The Ice House": [
-    19,
     19,
     18,
     13,
     14,
     13,
+    13,
     13
    ],
    "venue:The High Low": [
-    23,
     22,
     22,
     22,
     21,
     21,
+    22,
     22
    ],
    "cinema:New Beverly Cinema": [
-    14,
     11,
     15,
+    14,
     14,
     14,
     14,
     14
    ],
    "cinema:American Cinematheque": [
-    34,
     36,
     34,
     29,
     28,
     28,
-    26
+    26,
+    27
    ],
    "cinema:Vidiots": [
-    22,
     27,
     25,
     22,
     22,
     22,
+    23,
     23
    ],
    "cinema:Academy Museum": [
-    14,
     16,
     15,
     12,
     10,
     13,
-    14
+    14,
+    13
    ],
    "19hz:events": [
-    503,
     465,
     521,
     519,
     530,
     523,
-    550
+    550,
+    571
    ]
   }
  }

@@ -1,21 +1,21 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-10T08:24:08+00:00",
- "last_attempt_at": "2026-12-10T08:24:08+00:00",
+ "fetched_at": "2026-12-11T04:31:01+00:00",
+ "last_attempt_at": "2026-12-11T04:31:01+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "nineteen_hz": {
    "shows": 8,
-   "fetched_at": "2026-12-10T08:24:07+00:00",
+   "fetched_at": "2026-12-11T04:31:00+00:00",
    "error": null
   },
   "jambase": {
-   "shows": 95,
-   "fetched_at": "2026-12-10T08:23:31+00:00",
+   "shows": 97,
+   "fetched_at": "2026-12-11T04:30:47+00:00",
    "error": null,
    "usage": {
-    "used": 361,
+    "used": 370,
     "stop_at": 600,
     "period_end": "2026-12-13T23:59:59.999Z",
     "plan": "trial"
@@ -321,6 +321,23 @@
     "performers": [],
     "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341654&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Leon Thomas",
+    "venue": "Troubadour",
+    "start": "2026-12-10T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.axs.com/events/1737407/leon-thomas-the-pholks-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
     "recurring": false,
     "tracked": [],
     "kind": "music",
@@ -1135,7 +1152,7 @@
    {
     "title": "Dying Fetus",
     "venue": "The Belasco",
-    "start": "2026-12-13T12:00:00-08:00",
+    "start": "2026-12-13T13:00:00-08:00",
     "doors": null,
     "cover": null,
     "tz": null,
@@ -1143,7 +1160,7 @@
      "Cro-Mags",
      "Fury"
     ],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-13-2026%2Fevent%2F09006564C1D9BFCA%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-13-2026%2Fevent%2F09006564C1D9BFCA&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
@@ -2444,6 +2461,25 @@
     "recurring": false,
     "tracked": [
      "Wheeler Walker Jr."
+    ],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
+    "title": "Mike Watt",
+    "venue": "Zebulon",
+    "start": "2027-04-02T18:30:00-07:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
+    "seller": "DICE",
+    "recurring": false,
+    "tracked": [
+     "Mike Watt"
     ],
     "kind": "music",
     "tag": null,

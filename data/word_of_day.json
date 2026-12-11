@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-10T08:23:18+00:00",
- "last_attempt_at": "2026-12-10T08:23:18+00:00",
+ "fetched_at": "2026-12-11T04:30:35+00:00",
+ "last_attempt_at": "2026-12-11T04:30:35+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-01",
-    "word": "big eye",
-    "pos": "noun",
-    "definition": "(African-American Vernacular, Caribbean) In to have a (or the) big eye: the characteristic of covetousness or greed.",
-    "senses": [
-     "(African-American Vernacular, Caribbean) In to have a (or the) big eye: the characteristic of covetousness or greed.",
-     "(Antarctica) Insomnia due to the lengths of the days and nights in the polar regions."
-    ],
-    "link": "https://en.wiktionary.org/wiki/big_eye#English"
-   },
    {
     "date": "2026-12-02",
     "word": "degomble",
@@ -110,6 +99,16 @@
      "Really, truly, very."
     ],
     "link": "https://en.wiktionary.org/wiki/mamash#English"
+   },
+   {
+    "date": "2026-12-11",
+    "word": "latke",
+    "pos": "noun",
+    "definition": "(chiefly in Jewish contexts) A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah.",
+    "senses": [
+     "(chiefly in Jewish contexts) A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah."
+    ],
+    "link": "https://en.wiktionary.org/wiki/latke#English"
    }
   ],
   "english_error": null,
