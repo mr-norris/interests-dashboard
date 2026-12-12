@@ -214,6 +214,24 @@ jobs:
             echo "No problems lasting two runs."
           fi
 
+  # One issue (label "place-check") for each sign that a place on the Restaurants, Drinks or Quick Bites lists
+  # may have closed: so far, an Eater LA closing story that names one. Opened once and never reopened; the
+  # owner closes it when he has looked. No job pauses or removes a place.
+  place-check:
+    needs: fetch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Open an issue for each new sign that a listed place has closed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 fetchers/place_flags.py
+
   deploy:
     needs: fetch
     uses: ./.github/workflows/deploy.yml

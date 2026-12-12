@@ -26,7 +26,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 | Live music: club nights and DJ sets that JamBase misses, by your favorites and at your venues | `nineteen_hz.py` (19hz.info's Southern California listing, one request; keeps shows billing an artist on your list and nights at a venue on your list, including the weekly and monthly nights in its Recurring table) | `config/live-artists.json`, `config/music-venues.json`, `config/la-county.json` | Daily |
 | Live music: Permanent Records Roadhouse's and The High Low's own calendars (trivia, karaoke, comedy, free nights) | `venue_pages.py` (used instead of JamBase for those two; also reads a show's DICE page once to learn whether it's comedy or music) | — | Daily |
 | Live music and Comedy: small venues on Eventbrite, and Game Changer Wrestling's LA shows | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`) | Every deploy (never committed; see below) |
-| Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet") | `restaurants.py` (Eater LA feed) | `config/restaurants.json`, `config/eastside.json` | Daily |
+| Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet"). A closing story that names a place on the Restaurants, Drinks or Quick Bites lists opens a `place-check` issue asking for a re-check | `restaurants.py` (Eater LA feed), `place_flags.py` (opens the issues; no outside calls) | `config/restaurants.json`, `config/eastside.json`, the three lists | Daily |
 | Data check line at the top of the page | `health.py` (no outside calls) | — | Daily, last |
 | Nothing shown on the page: an easter egg. Entering the Konami code opens a YouTube video in a new window | `easter_egg.py` (no outside calls; checks the link) | `config/easter-egg.json` | When the config file changes |
 | Nothing on the page: removes one-off shows and art events that ended over two weeks ago from the two hand-kept lists | `cleanup.py` (no outside calls; `--dry-run` shows what would go) | `config/cleanup.json` | Mondays, after the daily data commit |
@@ -74,7 +74,7 @@ Then open http://localhost:8765. Opening `index.html` directly from disk won't w
 ## Workflows
 
 - `hourly.yml`: weather. (Sports is off the page; `fetchers/sports.py`, `assets/sports.js` and `assets/sports.css` are kept, and `sports.js` says how to put it back.)
-- `daily.yml`: everything else, then the health check.
+- `daily.yml`: everything else, then the health check. Two small jobs follow: one keeps the `data-health` issue, the other opens a `place-check` issue when a closing story names a listed place.
 - `tests.yml`: runs the checks in `tests/` when the fetchers change. A failure doesn't block updates; GitHub emails you.
 - `config.yml`: when a file in `config/` changes on `main`, re-runs the steps that need no outside request (comedy links, art, date night, drinks, quick bites, live music, the easter egg's link) and publishes, so a merged pull request or a hand edit shows on the page within minutes. A config file that fails its check keeps the last good data and turns the run red.
 - `config-check.yml`: on a pull request that changes `config/`, posts a comment listing the entries it adds, removes and changes and whether the files pass their checks, with removed entries and anything that looks like a personal detail called out.

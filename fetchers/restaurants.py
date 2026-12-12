@@ -9,6 +9,11 @@ Source: Eater LA's Atom feed (https://la.eater.com/rss/index.xml), no key.
     neighborhood. The article text often mentions other places in passing, so it isn't used.
   - The feed holds only the 10 newest stories (about four days), so this runs daily and keeps its own
     running list for `keep_days`. Only headline, date, category and link are stored; no article text.
+  - Closing stories that name a place on the owner's Restaurants, Drinks or Quick Bites lists are kept as
+    `closings`, for a re-check (fetchers/place_flags.py opens a GitHub issue for each). A closing story is
+    one in a `closing_categories` category or with a closing word in its headline. Nothing here pauses or
+    removes a place: a match is a name in a headline or web address, so it may be another place or a
+    temporary closure.
 
 Run daily. Writes data/restaurants.json.
 """
@@ -50,6 +55,77 @@ def eastside_matches(text: str, hoods: list[dict]) -> list[str]:
     return [h["name"] for h in hoods if any(words(n) in hay for n in h["names"])]
 
 
+# ---------- closing stories that name a place on the owner's lists ----------
+
+# Whole words or phrases in a headline, after words() has evened it out. Bare "close" is left out ("close to").
+CLOSING_WORDS = ("closing", "closes", "closed", "closure", "closures", "to close", "will close", "shutter", "shutters",
+                 "shuttered", "shuttering", "last day", "final day", "final service", "says goodbye", "calls it quits")
+# The owner's lists of places: file, the key its entries sit under, and the list's name on the page.
+PLACE_LISTS = (("date-night-candidates.json", "candidates", "Restaurants"), ("drinks.json", "bars", "Drinks"),
+               ("quick-bites.json", "places", "Quick Bites"))
+# Words a headline often drops from the end of a name ("Justine's Wine Bar" as "Justine's").
+NAME_TAILS = ("wine bar", "cocktail bar", "bar", "restaurant", "cafe", "kitchen", "brewing company", "brewing", "brewery",
+              "lounge", "los angeles", "la")
+
+
+def is_closing(title: str, categories, closing_categories) -> bool:
+    """True for a story filed under a closing category, or whose headline has a closing word."""
+    if set(categories or ()) & set(closing_categories or ()):
+        return True
+    hay = words(title)
+    return any(f" {w} " in hay for w in CLOSING_WORDS)
+
+
+def name_keys(name: str) -> list[str]:
+    """The forms of a place's name to look for, as words() text: the name without a leading "The", and the
+    same without a generic last word when at least two words are left ("Justine's Wine Bar" as "Justine's")."""
+    w = words(name).split()
+    if len(w) > 1 and w[0] == "the":
+        w = w[1:]
+    if not w:
+        return []
+    keys = [" ".join(w)]
+    for tail in NAME_TAILS:
+        t = tail.split()
+        if len(w) - len(t) >= 2 and w[-len(t):] == t:
+            keys.append(" ".join(w[:-len(t)]))
+            break
+    return keys
+
+
+def watched_places() -> list[dict]:
+    """Every active place on the three lists. A list that can't be read is skipped here with a note: its own
+    job reports the mistake, and the feed job shouldn't fail over it."""
+    out = []
+    for file, key, label in PLACE_LISTS:
+        try:
+            rows = load_config(file).get(key) or []
+        except (SystemExit, AttributeError) as e:
+            print(f"[restaurants] closings: skipping config/{file}: {e}", file=sys.stderr)
+            continue
+        for p in rows:
+            if isinstance(p, dict) and p.get("name") and not p.get("paused"):
+                out.append({"name": p["name"], "list": label, "neighborhood": p.get("neighborhood")})
+    return out
+
+
+def closing_matches(text: str, story_hoods: list[str], places: list[dict]) -> list[dict]:
+    """The listed places a closing story names, by whole words. A one-word name under four letters ("Ine")
+    counts only when the story also names the place's neighborhood. A place on two lists is given once, with both."""
+    hay = words(text)
+    found: dict[str, dict] = {}
+    for p in places:
+        keys = name_keys(p["name"])
+        if not keys or not any(f" {k} " in hay for k in keys):
+            continue
+        if " " not in keys[0] and len(keys[0]) < 4 and p.get("neighborhood") not in story_hoods:
+            continue
+        hit = found.setdefault(p["name"], {"name": p["name"], "lists": [], "neighborhood": p.get("neighborhood")})
+        if p["list"] not in hit["lists"]:
+            hit["lists"].append(p["list"])
+    return list(found.values())
+
+
 def read_feed(url: str) -> list[dict]:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=20) as resp:
@@ -86,10 +162,14 @@ def fetch() -> dict:
 
     # Previous stories, so the list keeps growing past the feed's 10 newest.
     try:
-        previous = (json.loads((DATA_DIR / "restaurants.json").read_text()).get("data") or {}).get("stories", [])
+        previous_data = json.loads((DATA_DIR / "restaurants.json").read_text()).get("data") or {}
     except (FileNotFoundError, json.JSONDecodeError):
-        previous = []
+        previous_data = {}
+    previous = previous_data.get("stories", [])
     stories = {s["link"]: s for s in previous}
+    closing_cats = set(cfg.get("closing_categories") or [])
+    places = watched_places()
+    closings = {c["link"]: c for c in previous_data.get("closings", [])}
 
     for item in read_feed(cfg["feed_url"]):
         if item["link"].rstrip("/") == roundup:
@@ -97,6 +177,13 @@ def fetch() -> dict:
         cats = set(item["categories"])
         slug = item["link"].split("://", 1)[-1].split("/", 1)[-1].replace("-", " ").replace("/", " ")
         hits = eastside_matches(f"{item['title']} {slug}", hoods)
+        if is_closing(item["title"], cats, closing_cats):
+            named = closing_matches(f"{item['title']} {slug}", hits, places)
+            if named:
+                closings[item["link"]] = {"title": item["title"], "link": item["link"], "published": item["published"],
+                                          "places": named, "source": cfg.get("source_name", "Eater LA")}
+            else:
+                closings.pop(item["link"], None)  # the place it named has since been paused or removed
         if cats & openings:
             kind = "Opening"
         elif cats & reviews and hits:
@@ -116,8 +203,12 @@ def fetch() -> dict:
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=keep_days)).isoformat()
     kept = sorted((s for s in stories.values() if s["published"] >= cutoff), key=lambda s: s["published"], reverse=True)
+    flagged = sorted((c for c in closings.values() if c["published"] >= cutoff), key=lambda c: c["published"], reverse=True)
+    for c in flagged:
+        print(f"[restaurants] closing story names {', '.join(p['name'] for p in c['places'])}: {c['title']}", file=sys.stderr)
     return {
         "stories": kept,
+        "closings": flagged,
         "keep_days": keep_days,
         "roundup_url": cfg["roundup_url"],
         "source_name": cfg.get("source_name", "Eater LA"),

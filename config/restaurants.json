@@ -1,10 +1,11 @@
 {
-  "_help": "New restaurants (section 3). Stories come from Eater LA's feed; only headlines, dates and links are kept and shown. 'opening_categories' marks a story as an opening; 'review_categories' stories are kept only when they're in the Eastside. 'guide_categories' stories (weekend guides, best-of lists, roundups) are kept as guides; the owner asked for them on November 28, 2026. 'keep_days' is how long a story stays on the list. 'roundup_url' is Eater's running list of LA openings, linked under the section.",
+  "_help": "New restaurants (section 3). Stories come from Eater LA's feed; only headlines, dates and links are kept and shown. 'opening_categories' marks a story as an opening; 'review_categories' stories are kept only when they're in the Eastside. 'guide_categories' stories (weekend guides, best-of lists, roundups) are kept as guides; the owner asked for them on November 28, 2026. 'closing_categories' marks a story as a closing (a closing word in the headline does too); a closing story that names a place on the Restaurants, Drinks or Quick Bites lists opens a GitHub issue asking for a re-check, and nothing is paused or removed by a job. The category name there is a guess by analogy with the openings one: no closing story was in the feed when this was written. 'keep_days' is how long a story stays on the list. 'roundup_url' is Eater's running list of LA openings, linked under the section.",
   "feed_url": "https://la.eater.com/rss/index.xml",
   "source_name": "Eater LA",
   "opening_categories": ["LA Restaurant Openings"],
   "review_categories": ["Dining Reports"],
   "guide_categories": ["Dining Out in LA"],
+  "closing_categories": ["LA Restaurant Closings"],
   "keep_days": 60,
   "roundup_url": "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles"
 }
