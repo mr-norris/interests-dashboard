@@ -1,24 +1,24 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-12T17:00:33+00:00",
- "last_attempt_at": "2026-12-12T17:00:33+00:00",
+ "fetched_at": "2026-12-12T18:00:27+00:00",
+ "last_attempt_at": "2026-12-12T18:00:27+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-12T09:00:00-08:00",
-   "temperature_f": 58.2,
+   "time": "2026-12-12T10:00:00-08:00",
+   "temperature_f": 62.6,
    "weather_code": 1,
    "is_day": true,
-   "wind_mph": 5.0,
-   "wind_dir": "N"
+   "wind_mph": 4.5,
+   "wind_dir": "E"
   },
   "daily": [
    {
     "date": "2026-12-12",
     "weather_code": 3,
-    "high_f": 68.5,
+    "high_f": 68.4,
     "low_f": 50.9,
     "precip_prob": 0
    },
@@ -32,36 +32,36 @@
    {
     "date": "2026-12-14",
     "weather_code": 0,
-    "high_f": 72.2,
+    "high_f": 71.8,
     "low_f": 49.7,
     "precip_prob": 0
    },
    {
     "date": "2026-12-15",
     "weather_code": 3,
-    "high_f": 74.1,
-    "low_f": 60.5,
+    "high_f": 73.2,
+    "low_f": 60.2,
     "precip_prob": 0
    },
    {
     "date": "2026-12-16",
     "weather_code": 3,
-    "high_f": 73.9,
-    "low_f": 61.8,
+    "high_f": 73.2,
+    "low_f": 61.6,
     "precip_prob": 0
    },
    {
     "date": "2026-12-17",
     "weather_code": 3,
-    "high_f": 71.0,
-    "low_f": 60.8,
+    "high_f": 70.5,
+    "low_f": 60.2,
     "precip_prob": 2
    },
    {
     "date": "2026-12-18",
-    "weather_code": 3,
-    "high_f": 70.7,
-    "low_f": 60.6,
+    "weather_code": 2,
+    "high_f": 71.8,
+    "low_f": 58.6,
     "precip_prob": 2
    }
   ],
