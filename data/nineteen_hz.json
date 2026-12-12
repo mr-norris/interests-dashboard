@@ -1,58 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-11T08:23:44+00:00",
- "last_attempt_at": "2026-12-11T08:23:44+00:00",
+ "fetched_at": "2026-12-12T08:23:45+00:00",
+ "last_attempt_at": "2026-12-12T08:23:45+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 557,
+  "events": 550,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Cyberpunk 2077 : Resist and Disorder",
-    "venue": "1720",
-    "city": "Los Angeles",
-    "start": "2026-12-11T20:00:00-08:00",
-    "cover": "$15.45",
-    "link": "https://dice.fm/event/6abc33b6e26fe50001b6cc29",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "1720"
-   },
-   {
-    "title": "Frost Children",
-    "venue": "Fonda Theatre",
-    "city": "Los Angeles",
-    "start": "2026-12-11T21:00:00-08:00",
-    "cover": "$95+",
-    "link": "https://www.axs.com/events/1559242/frost-children-2nd-show-added-tickets?cid=afffboea",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Fonda Theatre"
-   },
-   {
-    "title": "Bajo W. Jeremy Sole & Captain Planet",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2026-12-11T21:00:00-08:00",
-    "cover": "$17.25",
-    "link": "https://ra.co/events/2586662",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
-   {
-    "title": "Reverberation Radio DJ Night",
-    "venue": "Zebulon",
-    "city": "Los Angeles",
-    "start": "2026-12-11T22:00:00-08:00",
-    "cover": "free",
-    "link": "https://dice.fm/event/6a5e9577cb9a860001b01b8a",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Zebulon"
-   },
    {
     "title": "Sam Quealy",
     "venue": "The Echo",
@@ -166,6 +122,17 @@
     "at_venue": "The Airliner"
    },
    {
+    "title": "D.O.S. Definition Of Sound: Scott Martin & Derek Monteiro",
+    "venue": "Gold Diggers",
+    "city": "Los Angeles",
+    "start": "2026-12-30T22:30:00-08:00",
+    "cover": "free",
+    "link": "https://ra.co/events/2603497",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Gold-Diggers"
+   },
+   {
     "title": "The Egyptian Lover",
     "venue": "Zebulon",
     "city": "Los Angeles",
@@ -188,6 +155,17 @@
     "at_venue": "The Belasco"
    },
    {
+    "title": "Electric Feels: Indie Sleaze Prom",
+    "venue": "Echoplex",
+    "city": "Los Angeles",
+    "start": "2026-12-31T21:00:00-08:00",
+    "cover": "$23-28",
+    "link": "https://www.ticketmaster.com/event/0900658218CFBAFA",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Echoplex"
+   },
+   {
     "title": "Abstract Nye Feat. Kozlov, Evissimax, Katha, Kyrxmi",
     "venue": "1720",
     "city": "Los Angeles",
@@ -197,6 +175,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
+   },
+   {
+    "title": "Dance Yourself Clean",
+    "venue": "The Teragram Ballroom",
+    "city": "Los Angeles",
+    "start": "2026-12-31T22:00:00-08:00",
+    "cover": "$39",
+    "link": "https://ticketmaster.evyy.net/c/253158/264167/4272",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Teragram Ballroom"
    },
    {
     "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
@@ -227,6 +216,17 @@
     "start": "2027-01-08T21:00:00-08:00",
     "cover": "$14 b4 1030 / $17-28+",
     "link": "https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
+    "title": "Boolymon",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-09T18:00:00-08:00",
+    "cover": "$27.81",
+    "link": "https://dice.fm/event/6b0f6085f594630001804343",
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"

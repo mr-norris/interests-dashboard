@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-11T08:23:25+00:00",
- "last_attempt_at": "2026-12-11T08:23:25+00:00",
+ "fetched_at": "2026-12-12T08:23:20+00:00",
+ "last_attempt_at": "2026-12-12T08:23:20+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-02",
-    "word": "degomble",
-    "pos": "verb",
-    "definition": "(transitive) To remove gomble (“accreted or accumulated snow”) from (someone or something), for example, before entering a building.",
-    "senses": [
-     "(transitive) To remove gomble (“accreted or accumulated snow”) from (someone or something), for example, before entering a building.",
-     "(intransitive) To remove gomble."
-    ],
-    "link": "https://en.wiktionary.org/wiki/degomble#English"
-   },
    {
     "date": "2026-12-03",
     "word": "grax",
@@ -109,21 +98,20 @@
      "(chiefly in Jewish contexts) A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah."
     ],
     "link": "https://en.wiktionary.org/wiki/latke#English"
+   },
+   {
+    "date": "2026-12-12",
+    "word": "Hanukkah bush",
+    "pos": "noun",
+    "definition": "(chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas as a substitute for a Christmas tree during Hanukkah and the holiday season in December.",
+    "senses": [
+     "(chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas as a substitute for a Christmas tree during Hanukkah and the holiday season in December."
+    ],
+    "link": "https://en.wiktionary.org/wiki/Hanukkah_bush#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-10",
-    "word": "chocar",
-    "pos": "verbo",
-    "meaning_es": "Desagradar mucho.",
-    "gloss_en": "to annoy, to bug",
-    "example": "Me choca que lleguen tarde.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/chocar",
-    "rae_link": "https://dle.rae.es/chocar"
-   },
    {
     "date": "2026-12-11",
     "word": "¿cómo ves?",
@@ -211,6 +199,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/pila",
     "rae_link": "https://dle.rae.es/pila"
+   },
+   {
+    "date": "2026-12-19",
+    "word": "morra",
+    "pos": "sustantivo",
+    "meaning_es": "Muchacha, chica.",
+    "gloss_en": "girl",
+    "example": "Esa morra canta increíble.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/morra",
+    "rae_link": "https://dle.rae.es/morra"
    }
   ],
   "spanish_list_size": 269,

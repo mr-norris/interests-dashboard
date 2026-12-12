@@ -1,10 +1,34 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-11T08:23:32+00:00",
- "last_attempt_at": "2026-12-11T08:23:32+00:00",
+ "fetched_at": "2026-12-12T08:23:31+00:00",
+ "last_attempt_at": "2026-12-12T08:23:31+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "West Hollywood’s Newest Restaurant Turns Dinner Into a Whole Night Out",
+    "link": "https://la.eater.com/restaurant-openings/309221/sonico-restaurant-bar-west-hollywood-opening-nightlife",
+    "published": "2026-12-11T22:46:36+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "Your Los Angeles Restaurant Weekend Guide: December 11",
+    "link": "https://la.eater.com/where-to-eat/309254/your-los-angeles-restaurant-weekend-guide-december-11",
+    "published": "2026-12-11T22:04:33+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "You Asked for It: Kangtown’s Favorite Restaurants in the Valley",
+    "link": "https://la.eater.com/where-to-eat/309244/kangtown-san-fernando-valley-restaurant-recommendations",
+    "published": "2026-12-11T18:20:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "A Culver City Newcomer Serves Nostalgic 1990s Japanese Fare Starting Friday",
     "link": "https://la.eater.com/restaurant-openings/309198/heisei-restaurant-opening-culver-city",
@@ -152,6 +176,7 @@
     "source": "Eater LA"
    }
   ],
+  "closings": [],
   "keep_days": 60,
   "roundup_url": "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles",
   "source_name": "Eater LA",
