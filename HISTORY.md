@@ -10,6 +10,10 @@ How to read it:
 
 ## Changes since the split
 
+- **December 12, 2026, Queens of the Stone Age tracked, and other spellings for 2manydjs (owner's requests):**
+  - **Queens of the Stone Age** added to `config/live-artists.json` (86 entries), with "QOTSA" as another name because titles often use it. MusicBrainz has only one artist by the full name, so no hint or ID was needed; JamBase resolves it on the next daily run (one or two calls, once).
+  - **2manydjs** was already tracked. The owner wrote it "2manydj's", which the name rule didn't match (nor "2 Many DJs"), so those spellings and "2 Many DJ's" are now `also` names. JamBase already linked its shows by artist ID; the gap was hand-entered shows and 19hz.info nights spelled another way. Checked against both name rules (plain whole words and 19hz's `billed`).
+
 - **December 11, 2026, closing stories from the Eater LA feed open a re-check issue (owner: "Yes, build it"):**
   - **Why:** the owner asked how the lists stay current as places open and close, without using up credits, and wants the page kept as free as possible. Nothing re-checked the 259 places after they were added. Earlier that day he had found his Firecrawl credits used up (1,000 a period, refreshing December 29), mostly by 141 map lookups at 10 credits each during the Drinks and Quick Bites checks; he chose to wait for the refresh over setting up a Google Places key (Google's API fits inside its free allowance at this volume but needs a card on file, and its terms bar storing what it returns).
   - **The approach agreed:** free scheduled jobs watch for signs, research goes only on what they flag, and no job removes a place. Four pieces were proposed; this is the first, chosen because it adds no request and no source.

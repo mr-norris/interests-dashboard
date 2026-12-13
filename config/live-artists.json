@@ -23,7 +23,7 @@
     { "name": "Surprise Chef", "note": "The Australian instrumental band." },
     { "name": "OutKast", "note": "Inactive; tracked in case of a reunion." },
     { "name": "Dead & Company" },
-    { "name": "2manydjs", "note": "Mostly club nights; expect gaps." },
+    { "name": "2manydjs", "also": ["2manydj's", "2 Many DJs", "2 Many DJ's"], "note": "Mostly club nights; expect gaps. The other spellings were added by the owner on 2026-12-12, so titles written that way match too." },
     { "name": "Despacio", "match_title": true, "any_location": true, "allow_festivals": true, "note": "Club night and sound system (James Murphy and 2manydjs). Show every date worldwide, festivals included, as \"Despacio at [festival]\"." },
     { "name": "Death Grips" },
     { "name": "Sleaford Mods", "note": "The English duo." },
@@ -85,6 +85,7 @@
     { "name": "The Necks", "note": "The Australian improvising trio. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz." },
     { "name": "Santana", "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632", "note": "Carlos Santana's band. Added by the owner on 2026-12-09. MusicBrainz has eight artists by this name; the ID is the band's (Claude's reading; reported to the owner). The name is one common word, so another act with Santana in its billed name at one of the owner's venues would match too." },
     { "name": "The Claypool Lennon Delirium", "also": ["Claypool Lennon Delirium"], "note": "Les Claypool and Sean Lennon's band. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz. The name without 'The' is matched too." },
-    { "name": "Kamasi Washington", "note": "The Los Angeles jazz saxophonist. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz (a US jazz saxophonist)." }
+    { "name": "Kamasi Washington", "note": "The Los Angeles jazz saxophonist. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz (a US jazz saxophonist)." },
+    { "name": "Queens of the Stone Age", "also": ["QOTSA"], "note": "The Palm Desert rock band. Added by the owner on 2026-12-12. Only one artist by this name in MusicBrainz (a US rock band)." }
   ]
 }
