@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-12T08:23:20+00:00",
- "last_attempt_at": "2026-12-12T08:23:20+00:00",
+ "fetched_at": "2026-12-13T08:23:14+00:00",
+ "last_attempt_at": "2026-12-13T08:23:14+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-03",
-    "word": "grax",
-    "pos": "noun",
-    "definition": "(often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil.",
-    "senses": [
-     "(often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil."
-    ],
-    "link": "https://en.wiktionary.org/wiki/grax#English"
-   },
    {
     "date": "2026-12-04",
     "word": "hang, draw and quarter",
@@ -108,21 +98,22 @@
      "(chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas as a substitute for a Christmas tree during Hanukkah and the holiday season in December."
     ],
     "link": "https://en.wiktionary.org/wiki/Hanukkah_bush#English"
+   },
+   {
+    "date": "2026-12-13",
+    "word": "pestilential",
+    "pos": "adjective",
+    "definition": "Causing or transmitting pestilence (“an epidemic disease that is highly infectious and virulent”), especially bubonic plague.",
+    "senses": [
+     "Causing or transmitting pestilence (“an epidemic disease that is highly infectious and virulent”), especially bubonic plague.",
+     "Of or relating to, or indicating the presence of, pestilence, especially bubonic plague.",
+     "Of a disease: spreading like a pestilence; contagious, infectious; also, epidemic, widespread."
+    ],
+    "link": "https://en.wiktionary.org/wiki/pestilential#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-11",
-    "word": "¿cómo ves?",
-    "pos": "locución",
-    "meaning_es": "¿Qué opinas?",
-    "gloss_en": "what do you think?",
-    "example": "Vamos a Puebla el sábado, ¿cómo ves?",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/ver",
-    "rae_link": "https://dle.rae.es/ver"
-   },
    {
     "date": "2026-12-12",
     "word": "tenis",
@@ -210,6 +201,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/morra",
     "rae_link": "https://dle.rae.es/morra"
+   },
+   {
+    "date": "2026-12-20",
+    "word": "raspado",
+    "pos": "sustantivo",
+    "meaning_es": "Hielo raspado con jarabe de sabor.",
+    "gloss_en": "shaved ice",
+    "example": "Con este calor se antoja un raspado.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/raspado",
+    "rae_link": "https://dle.rae.es/raspado"
    }
   ],
   "spanish_list_size": 269,

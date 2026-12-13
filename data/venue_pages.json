@@ -1,49 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-12T08:23:43+00:00",
- "last_attempt_at": "2026-12-12T08:23:43+00:00",
+ "fetched_at": "2026-12-13T08:23:49+00:00",
+ "last_attempt_at": "2026-12-13T08:23:49+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Exploding Flowers",
-    "start": "2026-12-12T18:00:00-08:00",
-    "doors": null,
-    "cover": "$10",
-    "performers": [
-     "Imaad Wasif (solo)",
-     "Rebecca Schiffman"
-    ],
-    "link": "https://app.opendate.io/e/exploding-flowers-rebecca-schiffman-imaad-wasif-solo-december-12-2026-778830",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Tracey Nelson",
-    "start": "2026-12-12T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [
-     "Hercules"
-    ],
-    "link": "https://link.dice.fm/L83d2594b709",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page",
-    "dice_kind": "music"
-   },
-   {
-    "title": "Karaoke Night w/ KJ Yonny",
-    "start": "2026-12-12T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2026-12-12/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "The Heeters",
     "start": "2026-12-13T18:00:00-08:00",
@@ -89,6 +50,18 @@
     "kind": "karaoke",
     "venue": "The High Low",
     "source": "venue page"
+   },
+   {
+    "title": "Popular Kids Club",
+    "start": "2026-12-16T18:00:00-08:00",
+    "doors": null,
+    "cover": "$15 advance, $17 at the door",
+    "performers": [],
+    "link": "https://link.dice.fm/Z5201993154c",
+    "kind": "comedy",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page",
+    "dice_kind": "comedy"
    },
    {
     "title": "Tommy Pelter",
@@ -239,6 +212,19 @@
     "source": "venue page"
    },
    {
+    "title": "NYE Karaoke Night",
+    "start": "2026-12-31T20:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [
+     "Hosted by OKIllDoIt"
+    ],
+    "link": "https://app.opendate.io/e/new-year-s-eve-karaoke-december-31-2026-817009",
+    "kind": "karaoke",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "Friday Night Karaoke w/ GG",
     "start": "2027-01-01T21:00:00-08:00",
     "doors": null,
@@ -338,6 +324,17 @@
     "source": "venue page"
    },
    {
+    "title": "Karaoke w/ Cousin Vinny!",
+    "start": "2027-01-12T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2027-01-12/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Talk Time",
     "start": "2027-01-15T21:00:00-08:00",
     "doors": null,
@@ -352,12 +349,37 @@
     "source": "venue page"
    },
    {
+    "title": "Ughh",
+    "start": "2027-01-16T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15DOS",
+    "performers": [
+     "Mr. Dinkles",
+     "The Two Seasons"
+    ],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "KFM",
     "start": "2027-01-21T21:00:00-08:00",
     "doors": null,
     "cover": "$10",
     "performers": [],
     "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Pink Fuzz",
+    "start": "2027-01-29T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [],
+    "link": "https://app.opendate.io/e/pink-fuzz-january-29-2027-816191",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
@@ -427,10 +449,24 @@
     "source": "venue page"
    },
    {
+    "title": "Jonie",
+    "start": "2027-02-25T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Trinity Mei",
+     "Ray Wolff"
+    ],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "Baby Fischgrund",
     "start": "2027-02-26T18:00:00-08:00",
     "doors": null,
-    "cover": null,
+    "cover": "$10 advance, $15 at the door",
     "performers": [
      "Sweet Bread"
     ],
@@ -487,19 +523,19 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-12T08:23:44+00:00",
-    "shows": 19,
+    "last_ok": "2026-12-13T08:23:50+00:00",
+    "shows": 22,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-12T08:23:45+00:00",
+    "last_ok": "2026-12-13T08:23:51+00:00",
     "shows": 22,
     "error": null
    }
   },
   "dice": {
-   "asked": 0,
+   "asked": 1,
    "found": 1,
    "failed": 0
   }

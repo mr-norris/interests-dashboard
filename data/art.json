@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-13T01:52:57+00:00",
- "last_attempt_at": "2026-12-13T01:52:57+00:00",
+ "fetched_at": "2026-12-13T08:23:25+00:00",
+ "last_attempt_at": "2026-12-13T08:23:25+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -475,19 +475,6 @@
     "note": "Verified on Jeffrey Deitch Los Angeles page checked 2026-11-30; 925 N. Orange Drive."
    },
    {
-    "title": "Farah Al Qasimi: Rubberneck",
-    "gallery": "François Ghebaly",
-    "neighborhood": "Beverly Hills",
-    "hood": null,
-    "date": "2026-11-04",
-    "time": null,
-    "ends": "2026-12-12",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://ghebaly.com/usr/documents/exhibitions/press_release_url/230/pressrelease_faq_2026.pdf",
-    "note": "Verified on François Ghebaly official press release checked 2026-11-30; Beverly Hills location."
-   },
-   {
     "title": "Richard Avedon: Hollywood",
     "gallery": "Gagosian",
     "neighborhood": "Beverly Hills",
@@ -709,19 +696,6 @@
     "note": "Dates and Los Angeles venue address verified on ALLGORITHIM's Artsy partner listing, 2026-11-30; gallery's own site confirms the show but lists no dates."
    },
    {
-    "title": "Beginnings",
-    "gallery": "Philip Martin Gallery",
-    "neighborhood": "Glassell Park",
-    "hood": "Glassell Park",
-    "date": "2026-11-14",
-    "time": null,
-    "ends": "2026-12-12",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://philipmartingallery.com/exhibitions/319-beginnings-tomory-dodge-rema-ghuloum-christy-matson-david-mcdonald/",
-    "note": "Verified 2026-11-30 on Philip Martin Gallery homepage listing: Beginnings, 14 November - 12 December 2026."
-   },
-   {
     "title": "the correlation between truth and time",
     "gallery": "Matthew Brown Gallery",
     "neighborhood": "Hollywood",
@@ -928,19 +902,6 @@
     "favorite": false,
     "link": "https://www.themiddleroomgallery.com/exhibitions",
     "note": "Verified 2026-12-01 on The Middle Room official exhibitions page: December 12, 2026-January 3, 2027; opening reception December 12, 2026, 6-9pm."
-   },
-   {
-    "title": "Celestial Bodies, a video mixtape presented by Navid Sinaki",
-    "gallery": "MutMuz Gallery",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2026-12-12",
-    "time": "19:00",
-    "ends": null,
-    "kind": "event",
-    "favorite": false,
-    "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-09 on MutMuz official events page: December 12 at 7pm (doors 6pm), DJ set and films."
    },
    {
     "title": "Half Japanese: The Band That Would Be King screening and Q&A",
