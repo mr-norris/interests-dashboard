@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-14T05:15:52+00:00",
- "last_attempt_at": "2026-12-14T05:15:52+00:00",
+ "fetched_at": "2026-12-14T08:23:27+00:00",
+ "last_attempt_at": "2026-12-14T08:23:27+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -871,20 +871,6 @@
     "favorite": false,
     "link": "https://www.mutmuzgallery.com/events",
     "note": "Verified 2026-12-01: date on MutMuz official events page; 6-10pm reception on the gallery flyer. Closing reception January 9, 2027, 6-9pm, verified on the events page 2026-12-09.",
-    "picks": []
-   },
-   {
-    "title": "Show LA art fair",
-    "gallery": "Reef",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2026-12-10",
-    "time": "17:00",
-    "ends": "2026-12-13",
-    "kind": "event",
-    "favorite": false,
-    "link": "https://www.show-la.com/",
-    "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at Reef (styled \"7eef\" on the site), 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening.",
     "picks": []
    },
    {

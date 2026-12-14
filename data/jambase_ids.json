@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -751,6 +751,15 @@
    "jambase_name": "Queens of the Stone Age",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-13"
+  },
+  "Ty Segall||": {
+   "name": "Ty Segall",
+   "mbid": "07a17571-81fc-4cf8-a634-98f0d926d313",
+   "mb_name": "Ty Segall",
+   "jambase": "jambase:47232",
+   "jambase_name": "Ty Segall",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-14"
   }
  },
  "venues": {
@@ -867,7 +876,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -950,7 +959,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -969,7 +978,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",

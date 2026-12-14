@@ -1,59 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-12T08:23:45+00:00",
- "last_attempt_at": "2026-12-13T08:23:53+00:00",
- "error": "ValueError: only 0 events found on the page; its layout may have changed",
+ "fetched_at": "2026-12-14T08:23:42+00:00",
+ "last_attempt_at": "2026-12-14T08:23:42+00:00",
+ "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 550,
+  "events": 495,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Sam Quealy",
-    "venue": "The Echo",
-    "city": "Los Angeles",
-    "start": "2026-12-12T19:00:00-08:00",
-    "cover": "$56+",
-    "link": "https://www.ticketmaster.com/sam-quealy-north-america-tour-los-angeles-california-12-12-2026/event/090064EAA4167E9D",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Echo"
-   },
-   {
-    "title": "Anemone: Linda Lo, R Levantate, Kaleb Marshall, DJ Economy, Rachana, agraybe, tim hg",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2026-12-12T20:00:00-08:00",
-    "cover": "$8-30",
-    "link": "https://ra.co/events/2589775",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
-   {
-    "title": "Bloodrave Wonderland",
-    "venue": "1720",
-    "city": "Los Angeles",
-    "start": "2026-12-12T21:00:00-08:00",
-    "cover": "$27.81",
-    "link": "https://dice.fm/event/6add7d423d073200014c5dcd",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "1720"
-   },
-   {
-    "title": "Vibration Centre",
-    "venue": "Old Towne Pub",
-    "city": "Pasadena",
-    "start": "2026-12-13T18:00:00-08:00",
-    "cover": "Free",
-    "link": "https://www.facebook.com/jaesdj",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Old Towne Pub",
-    "recurring": "monthly"
-   },
    {
     "title": "Scenario",
     "venue": "The Love Song Bar",
@@ -188,6 +143,17 @@
     "at_venue": "Teragram Ballroom"
    },
    {
+    "title": "Free Dance Party w/ DJ Burgers",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2027-01-01T00:15:00-08:00",
+    "cover": "free",
+    "link": "https://dice.fm/event/6b05e68e5628a40001f9b36f",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
     "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
     "venue": "The Regent Theater",
     "city": "Los Angeles",
@@ -287,6 +253,17 @@
     "at_venue": "The Wiltern"
    },
    {
+    "title": "Kx Chr",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-30T21:00:00-08:00",
+    "cover": "$23 b4 11 / $20-39",
+    "link": "https://posh.vip/e/trinity-presents-kx-chr",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
     "title": "Lotus",
     "venue": "Lodge Room",
     "city": "Los Angeles",
@@ -384,6 +361,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "Teragram Ballroom"
+   },
+   {
+    "title": "Altego",
+    "venue": "Fonda Theatre",
+    "city": "Los Angeles",
+    "start": "2027-02-20T21:00:00-08:00",
+    "cover": "$39",
+    "link": "https://www.axs.com/events/1723780",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Fonda Theatre"
    },
    {
     "title": "Modeselektor",
@@ -489,8 +477,6 @@
   "outside_area": [
    "Boris: SWXCH Year One w/ Boris, Asphodele, James Axon, Kitty Logic  (Warehouse, 2026-12-26)"
   ],
-  "unsure_venues": [
-   "Little Joy Echo Park (Los Angeles) for The Echo"
-  ]
+  "unsure_venues": []
  }
 }

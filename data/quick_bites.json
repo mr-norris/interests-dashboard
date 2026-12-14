@@ -1,49 +1,49 @@
 {
  "source": "quick_bites",
- "fetched_at": "2026-12-14T05:15:52+00:00",
- "last_attempt_at": "2026-12-14T05:15:52+00:00",
+ "fetched_at": "2026-12-14T08:23:27+00:00",
+ "last_attempt_at": "2026-12-14T08:23:27+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-07",
+  "week": "2026-12-14",
   "picks": [
    {
-    "name": "Tacos Delta",
-    "neighborhood": "Silver Lake",
+    "name": "Angel's Tijuana Tacos",
+    "neighborhood": "Glassell Park",
     "area": null,
     "types": [
      "tacos"
     ],
-    "cuisine": "Tacos",
+    "cuisine": "Tijuana-style tacos",
     "price": "$",
-    "note": "Family-run taco stand with a patio; opens 7 AM, closes 4 PM on Sundays.",
-    "website": "https://www.tacosdelta.net/",
-    "map": "https://www.google.com/maps/search/?api=1&query=Tacos%20Delta%2C%203806%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "note": "Tijuana-style tacos off the trompo; one of a local chain of stands.",
+    "website": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Angel%27s%20Tijuana%20Tacos%2C%204211%20N%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Viet on Fletcher",
-    "neighborhood": "Glassell Park",
-    "area": null,
-    "types": [
-     "noodles"
-    ],
-    "cuisine": "Vietnamese",
-    "price": "$$",
-    "note": "Pho, banh mi and spring rolls.",
-    "website": "https://vietonfletcher.com/",
-    "map": "https://www.google.com/maps/search/?api=1&query=Viet%20on%20Fletcher%2C%203263%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "Ghost Sando Shop",
+    "name": "Kaminari Gyoza Bar",
     "neighborhood": "Downtown LA",
-    "area": "Historic Core",
+    "area": "Little Tokyo",
+    "types": [
+     "other"
+    ],
+    "cuisine": "Gyoza",
+    "price": "$$",
+    "note": "Gyoza specialist; 11 AM-8 PM, to 10 PM Fri-Sat.",
+    "website": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Kaminari%20Gyoza%20Bar%2C%20323%20E%201st%20St%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Bodega Park",
+    "neighborhood": "Silver Lake",
+    "area": null,
     "types": [
      "sandwiches"
     ],
     "cuisine": "Sandwiches",
     "price": "$$",
-    "note": "Grand Central Market stall for big cold-cut subs; 8 AM-7 PM.",
-    "website": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Ghost%20Sando%20Shop%2C%20317%20S%20Broadway%2C%20Los%20Angeles%2C%20CA"
+    "note": "Sandwich and coffee shop; daytime only (8 AM-3 PM), closed Mondays.",
+    "website": "https://www.bodegapark.la/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Bodega%20Park%2C%202852%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 67,
@@ -55,11 +55,14 @@
    "noodles": 10,
    "other": 16
   },
-  "left_this_cycle": 64,
+  "left_this_cycle": 61,
   "cycle_used": [
    "Tacos Delta",
    "Viet on Fletcher",
-   "Ghost Sando Shop"
+   "Ghost Sando Shop",
+   "Angel's Tijuana Tacos",
+   "Kaminari Gyoza Bar",
+   "Bodega Park"
   ],
   "history": [
    {
@@ -68,6 +71,14 @@
      "Tacos Delta",
      "Viet on Fletcher",
      "Ghost Sando Shop"
+    ]
+   },
+   {
+    "week": "2026-12-14",
+    "picks": [
+     "Angel's Tijuana Tacos",
+     "Kaminari Gyoza Bar",
+     "Bodega Park"
     ]
    }
   ]

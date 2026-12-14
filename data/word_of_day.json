@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-13T08:23:14+00:00",
- "last_attempt_at": "2026-12-13T08:23:14+00:00",
+ "fetched_at": "2026-12-14T08:23:17+00:00",
+ "last_attempt_at": "2026-12-14T08:23:17+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-04",
-    "word": "hang, draw and quarter",
-    "pos": "verb",
-    "definition": "(criminal law, historical) To execute (someone) by hanging until nearly dead, followed by drawing (“disembowelling”) (and often castration as well), and quartering (“cutting the body into four parts”) (which may include beheading), especially as a punishment for high treason.",
-    "senses": [
-     "(criminal law, historical) To execute (someone) by hanging until nearly dead, followed by drawing (“disembowelling”) (and often castration as well), and quartering (“cutting the body into four parts”) (which may include beheading), especially as a punishment for high treason.",
-     "(figurative, hyperbolic) To savagely attack, or to attempt to destroy the reputation of, (someone or something); also, to severely punish or scold (someone)."
-    ],
-    "link": "https://en.wiktionary.org/wiki/hang%2C_draw_and_quarter#English"
-   },
    {
     "date": "2026-12-05",
     "word": "hanukkiah",
@@ -110,21 +99,22 @@
      "Of a disease: spreading like a pestilence; contagious, infectious; also, epidemic, widespread."
     ],
     "link": "https://en.wiktionary.org/wiki/pestilential#English"
+   },
+   {
+    "date": "2026-12-14",
+    "word": "bestiary",
+    "pos": "noun",
+    "definition": "A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
+    "senses": [
+     "A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
+     "(by extension)",
+     "(Ancient Rome, historical, rare) A man who fought with wild beasts during a venatio (“hunting and slaying of wild animals as a form of entertainment”) in public spectacles in Roman amphitheatres."
+    ],
+    "link": "https://en.wiktionary.org/wiki/bestiary#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-12",
-    "word": "tenis",
-    "pos": "sustantivo",
-    "meaning_es": "Zapatos deportivos.",
-    "gloss_en": "sneakers",
-    "example": "Ponte tenis, vamos a caminar mucho.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/tenis",
-    "rae_link": "https://dle.rae.es/tenis"
-   },
    {
     "date": "2026-12-13",
     "word": "ándale",
@@ -212,6 +202,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/raspado",
     "rae_link": "https://dle.rae.es/raspado"
+   },
+   {
+    "date": "2026-12-21",
+    "word": "fúchila",
+    "pos": "interjección",
+    "meaning_es": "Expresa asco o rechazo.",
+    "gloss_en": "ew!",
+    "example": "¡Fúchila, qué olor tan feo!",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/f%C3%BAchila",
+    "rae_link": "https://dle.rae.es/f%C3%BAchila"
    }
   ],
   "spanish_list_size": 269,

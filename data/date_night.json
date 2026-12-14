@@ -1,10 +1,10 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-14T05:15:52+00:00",
- "last_attempt_at": "2026-12-14T05:15:52+00:00",
+ "fetched_at": "2026-12-14T08:23:27+00:00",
+ "last_attempt_at": "2026-12-14T08:23:27+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-07",
+  "week": "2026-12-14",
   "neighborhoods": [
    {
     "label": "Silver Lake",
@@ -82,50 +82,50 @@
   ],
   "picks": [
    {
-    "name": "La Morocha",
+    "name": "Osusume Fumio",
+    "neighborhood": "Atwater Village",
+    "area": null,
+    "price": "$$$$",
+    "tag": "new",
+    "cuisine": "Omakase sushi",
+    "note": "A seven-seat nigiri counter where the two of you watch the chef work up close.",
+    "website": null,
+    "booking": "https://www.exploretock.com/osusume-fumio-los-angeles",
+    "reservations": null,
+    "phone": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Osusume%20Fumio%2C%203133%20Glendale%20Blvd%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Zizou",
+    "neighborhood": "Lincoln Heights",
+    "area": null,
+    "price": "$$",
+    "tag": "proven",
+    "cuisine": "French-Moroccan restaurant and wine bar",
+    "note": "A plain storefront that opens onto a lush garden patio. Tagines, mussels and steak frites with a long wine list. Dinner Wednesday to Sunday.",
+    "website": null,
+    "booking": "https://www.opentable.com/r/zizou-los-angeles",
+    "reservations": null,
+    "phone": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Zizou%2C%202425%20Daly%20St%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Manuela",
     "neighborhood": "Downtown LA",
     "area": "Arts District",
     "price": "$$$",
-    "tag": "new",
-    "cuisine": "Baja seafood, live fire",
-    "note": "The first US restaurant from the chef behind Fauna, with a Baja wine list and a patio.",
-    "website": null,
-    "booking": "https://resy.com/cities/los-angeles-ca/venues/la-morocha",
-    "reservations": null,
-    "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=La%20Morocha%2C%20532%20Mateo%20St%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "The Hummingbird",
-    "neighborhood": "Echo Park",
-    "area": null,
-    "price": "$$",
     "tag": "proven",
-    "cuisine": "Peruvian-Nikkei ceviche",
-    "note": "Ricardo Zarate's lively little ceviche house, with live music and a counter view of the cooks.",
-    "website": "https://thehummingbirdla.com",
-    "booking": "https://www.opentable.com/r/the-hummingbird-ceviche-house-los-angeles",
+    "cuisine": "Southern-inspired American",
+    "note": "Set inside the Hauser & Wirth gallery complex, it pairs a dinner with a stroll through the art and courtyard.",
+    "website": "https://www.manuela-la.com/",
+    "booking": "https://www.sevenrooms.com/explore/manuela/reservations/create/search/",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hummingbird%2C%201600%20N%20Alvarado%20St%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "Kiez Küche & Beer Garden",
-    "neighborhood": "Highland Park",
-    "area": null,
-    "price": "$$",
-    "tag": "proven",
-    "cuisine": "German beer garden",
-    "note": "A lively biergarten with a heated patio, for sharing schnitzel and steins on a playful night out.",
-    "website": "https://www.kiezla.com/",
-    "booking": "https://tables.toasttab.com/restaurants/7aa3f4d9-4877-421f-a69f-2a4ff9979188/findTime",
-    "reservations": null,
-    "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Kiez%20K%C3%BCche%20%26%20Beer%20Garden%2C%204939%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Manuela%2C%20907%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 114,
-  "left_this_cycle": 105,
+  "left_this_cycle": 102,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
@@ -135,7 +135,10 @@
    "Little Ripper",
    "La Morocha",
    "The Hummingbird",
-   "Kiez Küche & Beer Garden"
+   "Kiez Küche & Beer Garden",
+   "Osusume Fumio",
+   "Zizou",
+   "Manuela"
   ],
   "history": [
    {
@@ -160,6 +163,14 @@
      "La Morocha",
      "The Hummingbird",
      "Kiez Küche & Beer Garden"
+    ]
+   },
+   {
+    "week": "2026-12-14",
+    "picks": [
+     "Osusume Fumio",
+     "Zizou",
+     "Manuela"
     ]
    }
   ],
