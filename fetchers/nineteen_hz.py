@@ -44,22 +44,11 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import USER_AGENT, load_config, run
+from common import USER_AGENT, billed, fold, load_config, name_words, run
 
 URL = "https://19hz.info/eventlisting_LosAngeles.php"
 LA = ZoneInfo("America/Los_Angeles")
 MIN_EVENTS = 20  # fewer rows than this means the page's layout changed
-
-# Punctuation that separates billed acts. A hyphen counts only with a space on each side, so "El-P" stays whole.
-SEPARATOR = re.compile(r"[,:;/|()\[\]{}+&•·–—]|\s-\s")
-# Words that separate billed acts.
-CONNECTIVES = {"b2b", "b3b", "with", "w", "x", "vs", "and", "feat", "featuring", "ft", "presents", "present", "meets", "plus"}
-# Words allowed between a name and the nearest separator. "dj" is not a left filler: "DJ Boris" isn't Boris.
-LEFT_FILLER = {"an", "evening", "night", "special", "guest", "guests", "live", "headliner"}
-RIGHT_FILLER = {"all", "night", "long", "live", "dj", "set", "sets", "extended", "hybrid", "open", "to", "close",
-                "friends", "residency", "tour", "show", "solo", "band", "album", "release", "party", "hr", "hour",
-                "hours", "la", "debut", "sunset", "sunrise", "only", "performance"}
-
 
 def get(url: str) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
@@ -69,66 +58,6 @@ def get(url: str) -> str:
 
 def clean(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
-
-
-def fold(s: str) -> str:
-    return unicodedata.normalize("NFKD", s or "").casefold()
-
-
-def tokens(s: str) -> tuple[list[str], list[bool]]:
-    """A title's words (letters and digits only) and, for each word, whether a separator comes before it."""
-    words, sep_before, last = [], [], 0
-    text = fold(s)
-    for m in re.finditer(r"[a-z0-9]+", text):
-        words.append(m.group(0))
-        sep_before.append(not sep_before or bool(SEPARATOR.search(text[last:m.start()])))
-        last = m.end()
-    return words, sep_before
-
-
-def name_words(name: str) -> list[str]:
-    return re.findall(r"[a-z0-9]+", fold(name))
-
-
-def billed(title: str, name: str) -> bool | None:
-    """True when `name` is billed as its own act in `title`; None when it appears but only inside a longer
-    name ("Boris Brejcha" for Boris); False when it doesn't appear at all. "&", "+" and "and" inside a name
-    are interchangeable ("King Gizzard and the Lizard Wizard")."""
-    joined = re.sub(r"\s*[&+]\s*", " and ", name)
-    results = {_billed(title, n) for n in {name, joined, re.sub(r"(?i)\band\b", " ", joined)}}
-    return True if True in results else (None if None in results else False)
-
-
-def _billed(title: str, name: str) -> bool | None:
-    words, sep_before = tokens(title)
-    want = name_words(name)
-    if not want:
-        return False
-    found = False
-    for i in range(len(words) - len(want) + 1):
-        if words[i:i + len(want)] != want:
-            continue
-        found = True
-        j = i + len(want)
-        k, left = i - 1, None
-        while left is None:
-            if k < 0 or sep_before[k + 1] or words[k] in CONNECTIVES:
-                left = True
-            elif words[k] in LEFT_FILLER:
-                k -= 1
-            else:
-                left = False
-        k, right = j, None
-        while right is None:
-            if k >= len(words) or sep_before[k] or words[k] in CONNECTIVES:
-                right = True
-            elif words[k] in RIGHT_FILLER or words[k].isdigit():
-                k += 1
-            else:
-                right = False
-        if left and right:
-            return True
-    return None if found else False
 
 
 def start_time(when: str) -> tuple[int, int]:

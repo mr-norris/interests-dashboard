@@ -41,7 +41,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import musicbrainz
-from common import DATA_DIR, USER_AGENT, load_config, now_iso, run, venue_jambase_ids
+from common import DATA_DIR, USER_AGENT, billed_artists, load_config, now_iso, run, venue_jambase_ids
 
 API = "https://api.data.jambase.com/v3/"
 LA = ZoneInfo("America/Los_Angeles")
@@ -343,6 +343,16 @@ def normalize(ev: dict, why: str) -> dict | None:
     }
 
 
+def tracked_in(event: dict, by_jb: dict, artists: list[dict]) -> tuple[list[str], list[str]]:
+    """The tracked artists on a show, then the ones whose name is only part of a longer name (not counted).
+    An artist counts by its JamBase ID among the performers, or by being billed as its own act in the title or
+    lineup (common.billed_artists), which finds shows JamBase hasn't linked to the artist's page (Gibby Haynes
+    billed as "Love, Gibby") and leaves out other acts that share a word ("Pink Fuzz" is not Fuzz)."""
+    by_id = [by_jb[j]["name"] for j in event.get("performer_ids") or [] if j in by_jb]
+    hits, near = billed_artists(event.get("title") or "", event.get("performers") or [], artists)
+    return sorted(set(by_id) | set(hits)), [n for n in near if n not in by_id]
+
+
 def fetch() -> dict:
     key = os.environ.get("JAMBASE_API_KEY", "").strip()
     cfg = {"period_limit": 600, "run_limit": 80, "reserve_for_searches": 15, "lookahead_days": 180,
@@ -445,26 +455,17 @@ def fetch() -> dict:
     elif vids and sweep_due:
         notes.append(f"venue sweep skipped: not enough calls left this run for {cfg['sweep_pages']}; it will try again next run")
 
-    name_map = {n: a["name"] for a in artists for n in [a["name"], *a.get("also", [])]}
     events: dict[str, dict] = {}
+    near_misses: set[str] = set()
     dropped: dict[str, int] = {}
     listed_at: dict[tuple, str] = {}  # (venue, start, title) -> event ID, for venues with two JamBase entries
     for ev, why in raw:
         n = normalize(ev, why)
         if not n or not n["id"]:
             continue
-        tracked = []
-        for jid in n["performer_ids"]:
-            a = by_jb.get(jid)
-            if not a:
-                continue
-            tracked.append(a["name"])
-        # Also match tracked names and 'also' names in the title and lineup (tribute acts don't count), for
-        # shows JamBase hasn't linked to the artist's page (Gibby Haynes billed as "Love, Gibby").
-        lineup = [p for p in n["performers"] if " tribute " not in f" {norm(p)} "]
-        title_ok = " tribute " not in f" {norm(n['title'])} "  # "A Neil Young Tribute" isn't Neil Young
-        hay = f" {norm(' '.join([n['title'] if title_ok else '', *lineup]))} "
-        tracked += [artist for name_, artist in name_map.items() if f" {norm(name_)} " in hay]
+        tracked, near = tracked_in(n, by_jb, artists)
+        if near and (norm(n["city"]) in la_names or venue_ids.get(n["venue_id"])):
+            near_misses.update(f"{a}: {n['title'][:80]} @ {n['venue']} ({(n['start'] or '')[:10]})" for a in near if a not in tracked)
         if why == "venue-sweep" and not tracked:
             continue  # the sweep keeps only shows by tracked artists
         if why.startswith("title:"):
@@ -499,11 +500,19 @@ def fetch() -> dict:
     if not swept:
         for e in prev.get("events", []):
             if e.get("why") == "venue-sweep" and e.get("id") not in events and e.get("start", "")[:10] > (today + timedelta(days=window)).isoformat():
-                events[e["id"]] = e
+                # Checked again on every run, so a show kept from an earlier sweep leaves when the artist it
+                # was kept for comes off the list or the matching rule changes.
+                e["tracked"], near = tracked_in(e, by_jb, artists)
+                near_misses.update(f"{a}: {e.get('title', '')[:80]} @ {e.get('venue')} ({e.get('start', '')[:10]})" for a in near)
+                if e["tracked"]:
+                    events[e["id"]] = e
 
     if dropped:
         print("[jambase] California shows dropped as outside greater LA and Long Beach (add a city to config/la-county.json if it's wrong): "
               + ", ".join(f"{c} ({k})" for c, k in sorted(dropped.items())), file=sys.stderr)
+    if near_misses:
+        print("[jambase] a tracked name appears but not as its own billed act (not counted; add an 'also' name to "
+              "config/live-artists.json if it is the artist): " + "; ".join(sorted(near_misses)), file=sys.stderr)
     for line in notes:
         print(f"[jambase] {line}", file=sys.stderr)
     print(f"[jambase] {client.used} calls this run ({', '.join(f'{n} {p}' for p, n in spent.items()) or 'none'}); "
@@ -518,6 +527,7 @@ def fetch() -> dict:
         "unresolved_artists": sorted({e.get("name") for e in ids["artists"].values() if not e.get("jambase")} - {None}),
         "unresolved_venues": sorted(n for n, e in ids["venues"].items() if not e.get("jambase")),
         "dropped_cities": dropped,
+        "near_misses": sorted(near_misses),
         "last_venue_sweep": last_sweep,
     }
 

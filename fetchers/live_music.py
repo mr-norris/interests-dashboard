@@ -10,8 +10,8 @@ fetchers/nineteen_hz.py) are added: a tracked artist's when no other source alre
 and a night at one of the owner's venues when no other source lists the same bill there that night.
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
-  - Shows by artists in config/live-artists.json (name, 'also' names, matched as whole words in the title
-    or performers) go under "Your artists" however far ahead they are; the rest only in the next
+  - Shows by artists in config/live-artists.json (name or 'also' names billed as their own act in the title
+    or performers: common.billed_artists) go under "Your artists" however far ahead they are; the rest only in the next
     `window_days` (14).
 
 Run daily. Writes data/live_music.json.
@@ -26,7 +26,7 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
+from common import DATA_DIR, billed_artists, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -203,6 +203,8 @@ def fetch() -> dict:
     venues, window = load_venues()
     shows = load_shows()
     names = tracked_names()
+    artists = load_config("live-artists.json").get("artists", [])
+    near_misses: set[str] = set()
     kinds = artist_kinds()
     rules = show_kind_rules()
     today = datetime.now(LA).date()
@@ -214,10 +216,10 @@ def fetch() -> dict:
     out = []
     hood_names = eastside_names()
     for s in shows:
-        # Tribute acts ("Peenus (Ween tribute)") aren't the artist, so they don't count as a match.
-        performers = [p for p in s.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([s["title"] if " tribute " not in words(s["title"]) else "", *performers]))
-        hits = sorted({artist for n, artist in names.items() if words(n) in hay})
+        # A tracked artist counts only as its own billed act, and tribute acts ("Peenus (Ween tribute)") aren't
+        # the artist (common.billed_artists).
+        hits, near = billed_artists(s["title"], s.get("performers", []), artists)
+        near_misses.update(f"{a}: {s['title'][:80]} @ {s['venue']} ({s.get('date') or 'weekly'})" for a in near)
         last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the window
         if s["venue"] not in known:
             print(f"[live_music] {s['title']}: venue '{s['venue']}' isn't in config/music-venues.json; shown anyway", file=sys.stderr)
@@ -253,9 +255,9 @@ def fetch() -> dict:
     unconfirmed = []
     for s in vp.get("shows", []):
         day = s["start"][:10]
-        perf = [p for p in s.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([s["title"] if " tribute " not in words(s["title"]) else "", *perf]))
-        hits = sorted({artist for n, artist in names.items() if words(n) in hay})
+        hits, near = billed_artists(s["title"], s.get("performers", []), artists)
+        if day >= today.isoformat():
+            near_misses.update(f"{a}: {s['title'][:80]} @ {s['venue']} ({day})" for a in near)
         if day < today.isoformat() or (day > soon.isoformat() and not hits):
             continue
         if (day, words(s["venue"])) in manual_keys:
@@ -282,11 +284,9 @@ def fetch() -> dict:
     jb_count = 0
     for e in jb_events:
         day = e["start"][:10]
-        # JamBase links shows to tracked artists by its artist IDs; also match their names and 'also' names in
-        # the title and performers, for shows billed differently (Gibby Haynes as "Love, Gibby").
-        eb_perf = [p for p in e.get("performers", []) if " tribute " not in words(p)]
-        hay = words(" ".join([e.get("title", "") if " tribute " not in words(e.get("title", "")) else "", *eb_perf]))
-        tracked = sorted(set(e.get("tracked") or []) | {artist for n, artist in names.items() if words(n) in hay})
+        # jambase.py has already decided whose show this is (by JamBase's artist IDs and by billed names); the
+        # names are checked here too, so an artist added to the list since its last run is found at once.
+        tracked = sorted(set(e.get("tracked") or []) | set(billed_artists(e.get("title", ""), e.get("performers", []), artists)[0]))
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue
         if (day, words(e.get("venue") or "")) in manual_keys or (e.get("venue") in page_venues):
@@ -372,6 +372,9 @@ def fetch() -> dict:
         billed_there.setdefault(night, set()).add(words(s["title"]))
         hz_count += 1
 
+    if near_misses:
+        print("[live_music] a tracked name appears but not as its own billed act (not counted; add an 'also' name to "
+              "config/live-artists.json if it is the artist): " + "; ".join(sorted(near_misses)), file=sys.stderr)
     out.sort(key=lambda x: datetime.fromisoformat(x["start"]))
     hoods = eastside_names()
     return {
@@ -381,6 +384,9 @@ def fetch() -> dict:
                     "usage": jambase_usage(jb_file)} if jb_file else None,
         "shows": out,
         "unconfirmed": unconfirmed,
+        # Shows where a tracked name is only part of a longer name ("Pink Fuzz" for Fuzz): not counted as the
+        # artist's. Listed so a real show billed in an unusual way can be given an 'also' name.
+        "near_misses": sorted(near_misses),
         # 'hood' is the venue's Eastside neighborhood under the name the page's filter buttons use, or None.
         "venues": [{"name": v["name"], "neighborhood": v.get("neighborhood"), "hood": eastside_hood(v.get("neighborhood"), hoods),
                     "calendar_url": v["calendar_url"], "pop_in": bool(v.get("pop_in")), "tag": v.get("tag")} for v in venues],

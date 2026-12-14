@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-14T00:29:41+00:00",
- "last_attempt_at": "2026-12-14T00:29:41+00:00",
+ "fetched_at": "2026-12-14T00:30:25+00:00",
+ "last_attempt_at": "2026-12-14T00:30:25+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -11,7 +11,7 @@
    "error": "ValueError: only 0 events found on the page; its layout may have changed"
   },
   "jambase": {
-   "shows": 87,
+   "shows": 86,
    "fetched_at": "2026-12-13T08:23:25+00:00",
    "error": null,
    "usage": {
@@ -1946,22 +1946,6 @@
     "source": "jambase"
    },
    {
-    "title": "Pink Fuzz",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2027-01-29T21:00:00-08:00",
-    "doors": null,
-    "cover": "$10 advance, $15 at the door",
-    "performers": [],
-    "link": "https://app.opendate.io/e/pink-fuzz-january-29-2027-816191",
-    "recurring": false,
-    "tracked": [
-     "Fuzz"
-    ],
-    "kind": "music",
-    "tag": null,
-    "source": "venue page"
-   },
-   {
     "title": "Dwight Yoakam",
     "venue": "The Roxy Theatre, West Hollywood",
     "start": "2027-02-03T20:00:00-08:00",
@@ -2108,25 +2092,6 @@
     "source": "jambase"
    },
    {
-    "title": "Molly Santana",
-    "venue": "The Bellwether",
-    "start": "2027-04-15T20:00:00-07:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmolly-santana-black-punk-tour-los-angeles-california-04-15-2027%2Fevent%2F09006582B2519124&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "recurring": false,
-    "tracked": [
-     "Santana"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
     "title": "Queens of the Stone Age",
     "venue": "Kia Forum, Inglewood",
     "start": "2027-05-02T18:30:00-07:00",
@@ -2151,6 +2116,9 @@
   ],
   "unconfirmed": [
    "KFM (Permanent Records Roadhouse, 2026-12-17)"
+  ],
+  "near_misses": [
+   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)"
   ],
   "venues": [
    {

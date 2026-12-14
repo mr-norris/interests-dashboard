@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 import traceback
@@ -184,6 +185,114 @@ def classify_show(rules: list[dict], title: str, venue: str, source_kind: str | 
     if said and (said != "comedy" or source_kind is None):
         return said
     return "music"
+
+
+
+# ---------- whether a show bills a tracked artist ----------
+#
+# A name counts only as its own billed act: at the start or end of a title or next to a separator, with only
+# filler such as "all night long" or "(DJ set)" in between. "Pink Fuzz" is not Fuzz, "Molly Santana" is not
+# Santana, "Boris Brejcha" is not Boris. Used by every source of shows: jambase.py, live_music.py (hand-entered
+# shows, venue calendars, JamBase) and nineteen_hz.py.
+
+# Punctuation that separates billed acts. A hyphen counts only with a space on each side, so "El-P" stays whole.
+SEPARATOR = re.compile(r"[,:;/|()\[\]{}+&•·–—]|\s-\s")
+# Words that separate billed acts.
+CONNECTIVES = {"b2b", "b3b", "with", "w", "x", "vs", "and", "feat", "featuring", "ft", "presents", "present", "meets", "plus"}
+# Words allowed between a name and the nearest separator. "dj" is not a left filler: "DJ Boris" isn't Boris.
+LEFT_FILLER = {"an", "evening", "night", "special", "guest", "guests", "live", "headliner"}
+RIGHT_FILLER = {"all", "night", "long", "live", "dj", "set", "sets", "extended", "hybrid", "open", "to", "close",
+                "friends", "residency", "tour", "show", "solo", "band", "album", "release", "party", "hr", "hour",
+                "hours", "la", "debut", "sunset", "sunrise", "only", "performance"}
+
+
+def fold(s: str) -> str:
+    return unicodedata.normalize("NFKD", s or "").casefold()
+
+
+def tokens(s: str) -> tuple[list[str], list[bool]]:
+    """A title's words (letters and digits only) and, for each word, whether a separator comes before it."""
+    words, sep_before, last = [], [], 0
+    text = fold(s)
+    for m in re.finditer(r"[a-z0-9]+", text):
+        words.append(m.group(0))
+        sep_before.append(not sep_before or bool(SEPARATOR.search(text[last:m.start()])))
+        last = m.end()
+    return words, sep_before
+
+
+def name_words(name: str) -> list[str]:
+    return re.findall(r"[a-z0-9]+", fold(name))
+
+
+def billed(title: str, name: str) -> bool | None:
+    """True when `name` is billed as its own act in `title`; None when it appears but only inside a longer
+    name ("Boris Brejcha" for Boris); False when it doesn't appear at all. "&", "+" and "and" inside a name
+    are interchangeable ("King Gizzard and the Lizard Wizard")."""
+    joined = re.sub(r"\s*[&+]\s*", " and ", name)
+    results = {_billed(title, n) for n in {name, joined, re.sub(r"(?i)\band\b", " ", joined)}}
+    return True if True in results else (None if None in results else False)
+
+
+def _billed(title: str, name: str) -> bool | None:
+    words, sep_before = tokens(title)
+    want = name_words(name)
+    if not want:
+        return False
+    found = False
+    for i in range(len(words) - len(want) + 1):
+        if words[i:i + len(want)] != want:
+            continue
+        found = True
+        j = i + len(want)
+        k, left = i - 1, None
+        while left is None:
+            if k < 0 or sep_before[k + 1] or words[k] in CONNECTIVES:
+                left = True
+            elif words[k] in LEFT_FILLER:
+                k -= 1
+            else:
+                left = False
+        k, right = j, None
+        while right is None:
+            if k >= len(words) or sep_before[k] or words[k] in CONNECTIVES:
+                right = True
+            elif words[k] in RIGHT_FILLER or words[k].isdigit():
+                k += 1
+            else:
+                right = False
+        if left and right:
+            return True
+    return None if found else False
+
+
+def _whole(text: str, name: str) -> bool:
+    return f" {' '.join(name_words(name))} " in f" {' '.join(name_words(text))} "
+
+
+def billed_artists(title: str, performers: list[str], artists: list[dict]) -> tuple[list[str], list[str]]:
+    """The tracked artists a show bills, then those whose name is there only as part of a longer name (not
+    counted; for the job output). `artists` is the list in config/live-artists.json.
+
+      - An artist's name or one of its `also` names must be billed as its own act (`billed`) in the title or in
+        one of the performers.
+      - An entry with `match_title` is a night or series, not an act ("LA Dead Night"), so its names count
+        wherever they appear as whole words.
+      - A title or performer saying "tribute" is left out: a tribute act isn't the artist.
+    """
+    texts = [t for t in [title, *performers] if t and not _whole(t, "tribute")]
+    hits, near = [], []
+    for a in artists:
+        names = [a["name"], *a.get("also", [])]
+        if a.get("match_title"):
+            results = {True if _whole(t, n) else False for t in texts for n in names}
+        else:
+            results = {billed(t, n) for t in texts for n in names}
+        if True in results:
+            hits.append(a["name"])
+        elif None in results:
+            near.append(a["name"])
+    return sorted(set(hits)), sorted(set(near))
 
 
 def run(source: str, fetch: Callable[[], Any]) -> int:

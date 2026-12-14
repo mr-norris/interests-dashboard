@@ -2595,38 +2595,6 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17597602",
-    "type": "Concert",
-    "title": "Pink Fuzz",
-    "start": "2027-01-29T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Pink Fuzz"
-    ],
-    "performer_ids": [
-     "jambase:4202002"
-    ],
-    "headliner_ids": [
-     "jambase:4202002"
-    ],
-    "link": "https://www.jambase.com/show/pink-fuzz-permanent-records-roadhouse-20270129",
-    "ticket_link": "https://app.opendate.io/e/pink-fuzz-january-29-2027-816191?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue-sweep",
-    "tracked": [
-     "Fuzz"
-    ],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
     "id": "jambase:17482375",
     "type": "Concert",
     "title": "Dwight Yoakam",
@@ -2819,38 +2787,6 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17574945",
-    "type": "Concert",
-    "title": "Molly Santana",
-    "start": "2027-04-15T20:00:00-07:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Bellwether",
-    "venue_id": "jambase:10001134",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Molly Santana"
-    ],
-    "performer_ids": [
-     "jambase:12359759"
-    ],
-    "headliner_ids": [
-     "jambase:12359759"
-    ],
-    "link": "https://www.jambase.com/show/molly-santana-the-bellwether-20270415",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmolly-santana-black-punk-tour-los-angeles-california-04-15-2027%2Fevent%2F09006582B2519124&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue-sweep",
-    "tracked": [
-     "Santana"
-    ],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
     "id": "jambase:17281897",
     "type": "Concert",
     "title": "Queens of the Stone Age",
@@ -2933,6 +2869,10 @@
    "Highland": 1,
    "Sacramento": 1
   },
-  "last_venue_sweep": "2026-12-13"
+  "last_venue_sweep": "2026-12-13",
+  "near_misses": [
+   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
+   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
+  ]
  }
 }
