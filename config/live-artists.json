@@ -86,6 +86,7 @@
     { "name": "Santana", "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632", "note": "Carlos Santana's band. Added by the owner on 2026-12-09. MusicBrainz has eight artists by this name; the ID is the band's (Claude's reading; reported to the owner). Another act with Santana in its name (Molly Santana) is not counted: a name must be billed as its own act." },
     { "name": "The Claypool Lennon Delirium", "also": ["Claypool Lennon Delirium"], "note": "Les Claypool and Sean Lennon's band. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz. The name without 'The' is matched too." },
     { "name": "Kamasi Washington", "note": "The Los Angeles jazz saxophonist. Added by the owner on 2026-12-09. Only one artist by this name in MusicBrainz (a US jazz saxophonist)." },
-    { "name": "Queens of the Stone Age", "also": ["QOTSA"], "note": "The Palm Desert rock band. Added by the owner on 2026-12-12. Only one artist by this name in MusicBrainz (a US rock band)." }
+    { "name": "Queens of the Stone Age", "also": ["QOTSA"], "note": "The Palm Desert rock band. Added by the owner on 2026-12-12. Only one artist by this name in MusicBrainz (a US rock band)." },
+    { "name": "Ty Segall", "note": "The US garage rock musician. Added by the owner on 2026-12-13. Only one artist by this name in MusicBrainz. His bands billed with his name (Ty Segall Band, Ty Segall & Freedom Band) count as his shows; Fuzz is tracked on its own." }
   ]
 }

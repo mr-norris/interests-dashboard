@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 13, 2026, Ty Segall added to the tracked artists (owner: "Add Ty Segall to My Picks"):** one entry in `config/live-artists.json`, now 87. MusicBrainz has one artist by the name (a US garage rock musician), so no ID is pinned. His bands billed with his name (Ty Segall Band, Ty Segall & Freedom Band) count as his shows under the billed-act rule; Fuzz stays its own entry. No show of his was in that day's data; JamBase is asked for his dates from the next daily run.
+
 - **December 13, 2026, a tracked name must be billed as its own act, in every source (owner reported two wrong picks):**
   - **What the owner saw:** Pink Fuzz (Permanent Records Roadhouse, January 29, 2027) and Molly Santana (The Bellwether, April 15, 2027) in My Picks. He tracks Fuzz and Santana, not these.
   - **Cause:** JamBase, hand-entered shows and venue calendars matched a tracked name as plain whole words anywhere in a title or lineup, so the one-word names "Fuzz" and "Santana" matched longer names. Only 19hz.info had the stricter "own billed act" rule (built December 3 for "Boris Brejcha"). Both shows came in through the weekly JamBase venue sweep, which keeps shows at the owner's venues that name a tracked artist; Pink Fuzz also matched on Permanent Records' own calendar. The note on the Santana entry (added December 9) had warned that another act with Santana in its name would match.
