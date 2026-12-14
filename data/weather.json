@@ -1,8 +1,8 @@
 {
  "source": "weather",
  "fetched_at": "2026-12-14T16:00:31+00:00",
- "last_attempt_at": "2026-12-14T16:00:31+00:00",
- "error": null,
+ "last_attempt_at": "2026-12-14T17:00:42+00:00",
+ "error": "RuntimeError: GET https://api.open-meteo.com/v1/forecast failed: HTTP Error 429: Too Many Requests",
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
