@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-13T08:23:25+00:00",
- "last_attempt_at": "2026-12-13T08:23:25+00:00",
+ "fetched_at": "2026-12-14T00:29:41+00:00",
+ "last_attempt_at": "2026-12-14T00:29:41+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -394,7 +394,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.geminigel.com/60th/",
-    "note": "Verified on Gemini G.E.L. 60th Anniversary page checked 2026-11-30; listed as current exhibition."
+    "note": "Verified on Gemini G.E.L. 60th Anniversary page checked 2026-11-30; listed as current exhibition.",
+    "picks": []
    },
    {
     "title": "Night Window: David Smith Spray Paintings, 1958–1964",
@@ -407,7 +408,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.hauserwirth.com/hauser-wirth-exhibitions/night-window-david-smith-spray-paintings-1958-1964/",
-    "note": "Dates verified on Hauser & Wirth West Hollywood location page checked 2026-11-30."
+    "note": "Dates verified on Hauser & Wirth West Hollywood location page checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "String Theory",
@@ -420,7 +422,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.kohngallery.com/arnoldi",
-    "note": "Verified on Michael Kohn Gallery Arnoldi page for opening reception and homepage for Dec 19 closing, checked 2026-11-30."
+    "note": "Verified on Michael Kohn Gallery Arnoldi page for opening reception and homepage for Dec 19 closing, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Lita Albuquerque, 2026",
@@ -433,7 +436,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.kohngallery.com/albuqureque-exhibitions/2026/10/15/lita-albuquerque-2026",
-    "note": "Verified on Michael Kohn Gallery exhibition page, checked 2026-11-30."
+    "note": "Verified on Michael Kohn Gallery exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Dreams of Falling",
@@ -446,7 +450,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.artsy.net/show/allgorithim-dreams-of-falling",
-    "note": "Dates verified on ALLGORITHIM's Artsy partner listing, 2026-11-30."
+    "note": "Dates verified on ALLGORITHIM's Artsy partner listing, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Barry McGee: Another Round",
@@ -459,7 +464,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://deitch.com/los-angeles/",
-    "note": "Verified on Jeffrey Deitch Los Angeles page checked 2026-11-30; 7000 Santa Monica Blvd."
+    "note": "Verified on Jeffrey Deitch Los Angeles page checked 2026-11-30; 7000 Santa Monica Blvd.",
+    "picks": []
    },
    {
     "title": "Kiki Smith: Untethered Journey",
@@ -472,7 +478,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://deitch.com/los-angeles/",
-    "note": "Verified on Jeffrey Deitch Los Angeles page checked 2026-11-30; 925 N. Orange Drive."
+    "note": "Verified on Jeffrey Deitch Los Angeles page checked 2026-11-30; 925 N. Orange Drive.",
+    "picks": []
    },
    {
     "title": "Richard Avedon: Hollywood",
@@ -485,7 +492,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://gagosian.com/exhibitions/2026/richard-avedon-hollywood/",
-    "note": "Verified on Gagosian exhibition page checked 2026-11-30; Beverly Hills."
+    "note": "Verified on Gagosian exhibition page checked 2026-11-30; Beverly Hills.",
+    "picks": []
    },
    {
     "title": "Rigoberto Torres: Vecinos",
@@ -498,7 +506,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.cjamesgallery.com/exhibitions/vecinos",
-    "note": "Verified on gallery exhibitions page, 2026-11-30."
+    "note": "Verified on gallery exhibitions page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Sable Elyse Smith: SKY FENCE GROUND",
@@ -511,7 +520,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.regenprojects.com/exhibitions/sable-elyse-smith2/press-release",
-    "note": "Verified 2026-11-30 on Regen Projects exhibition press-release page: November 6-December 19, 2026."
+    "note": "Verified 2026-11-30 on Regen Projects exhibition press-release page: November 6-December 19, 2026.",
+    "picks": []
    },
    {
     "title": "Emma Soucek: Sky Blue Life",
@@ -524,7 +534,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://sebastiangladstone.com/exhibitions/91-emma-soucek-sky-blue-life-los-angeles/",
-    "note": "Verified 2026-11-30 on Sebastian Gladstone Los Angeles exhibition page: 6 November - 15 December 2026."
+    "note": "Verified 2026-11-30 on Sebastian Gladstone Los Angeles exhibition page: 6 November - 15 December 2026.",
+    "picks": []
    },
    {
     "title": "Collins Obijiaku: Wherever You Are, Remember Me",
@@ -537,7 +548,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.robertsprojectsla.com/exhibitions/collins-obijiaku3",
-    "note": "Verified 2026-11-30 on Roberts Projects exhibition page and homepage: opened November 7, 2026 and on view through December 19, 2026."
+    "note": "Verified 2026-11-30 on Roberts Projects exhibition page and homepage: opened November 7, 2026 and on view through December 19, 2026.",
+    "picks": []
    },
    {
     "title": "Wendy Red Star: False Stars",
@@ -550,7 +562,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.robertsprojectsla.com/exhibitions/wendy-red-star4",
-    "note": "Verified 2026-11-30 on Roberts Projects homepage as on view through December 19, 2026, with November 7, 2026 start confirmed on the ADAA member-gallery listing."
+    "note": "Verified 2026-11-30 on Roberts Projects homepage as on view through December 19, 2026, with November 7, 2026 start confirmed on the ADAA member-gallery listing.",
+    "picks": []
    },
    {
     "title": "New Paintings and Drawings",
@@ -563,7 +576,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.moskowitzbayse.com/richard-tinkler-new-paintings-and-drawings",
-    "note": "Verified on Moskowitz Bayse exhibition page, checked 2026-11-30."
+    "note": "Verified on Moskowitz Bayse exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Liquid In The Light-Form’s Carburetor",
@@ -576,7 +590,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://labeastgallery.com/exhibitions/33-liquid-in-the-light-forms-carburetor-chyrum-lambert/",
-    "note": "Verified on la BEAST gallery exhibition page, checked 2026-11-30."
+    "note": "Verified on la BEAST gallery exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Francesca Gabbiani: Nom de Guerre",
@@ -589,7 +604,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://wildingcran.com/exhibitions/103-francesca-gabbiani-nom-de-guerre/",
-    "note": "Verified 2026-11-30 on Wilding Cran Gallery exhibition page: 8 November - 19 December 2026."
+    "note": "Verified 2026-11-30 on Wilding Cran Gallery exhibition page: 8 November - 19 December 2026.",
+    "picks": []
    },
    {
     "title": "Abraham Lincoln Walker: After World, 1980–1991",
@@ -602,7 +618,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.davidkordanskygallery.com/exhibitions/abraham-lincoln-walker-after-world-1980-19912",
-    "note": "Los Angeles dates verified on gallery exhibitions page, 2026-11-30."
+    "note": "Los Angeles dates verified on gallery exhibitions page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Chris Martin: In Memory of My Feelings",
@@ -615,7 +632,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.davidkordanskygallery.com/exhibitions/chris-martin6",
-    "note": "Los Angeles dates verified on gallery exhibitions page, 2026-11-30."
+    "note": "Los Angeles dates verified on gallery exhibitions page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Ivan Morley: Trees",
@@ -628,7 +646,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.davidkordanskygallery.com/exhibitions/ivan-morley5",
-    "note": "Los Angeles dates verified on gallery exhibitions page, 2026-11-30."
+    "note": "Los Angeles dates verified on gallery exhibitions page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Frank Walter: The World Through",
@@ -641,7 +660,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.davidzwirner.com/galleries/los-angeles",
-    "note": "Los Angeles dates verified on gallery Los Angeles page, 2026-11-30."
+    "note": "Los Angeles dates verified on gallery Los Angeles page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Thomas Ruff: In Series, 1979–2024",
@@ -654,7 +674,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.davidzwirner.com/galleries/los-angeles",
-    "note": "Los Angeles dates verified on gallery Los Angeles page, 2026-11-30."
+    "note": "Los Angeles dates verified on gallery Los Angeles page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "6 Boxes and 6 Sculptures",
@@ -667,7 +688,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://parkergallery.com/exhibitions/nancy-shaver-6-boxes-and-6-sculptures",
-    "note": "Verified on Parker Gallery exhibition page, checked 2026-11-30."
+    "note": "Verified on Parker Gallery exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Picture of Health",
@@ -680,7 +702,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://parkergallery.com/exhibitions/sam-falls-picture-of-health",
-    "note": "Verified on Parker Gallery exhibition page, checked 2026-11-30."
+    "note": "Verified on Parker Gallery exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Black Polished Chrome",
@@ -693,7 +716,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.artsy.net/show/allgorithim-black-polished-chrome",
-    "note": "Dates and Los Angeles venue address verified on ALLGORITHIM's Artsy partner listing, 2026-11-30; gallery's own site confirms the show but lists no dates."
+    "note": "Dates and Los Angeles venue address verified on ALLGORITHIM's Artsy partner listing, 2026-11-30; gallery's own site confirms the show but lists no dates.",
+    "picks": []
    },
    {
     "title": "the correlation between truth and time",
@@ -706,7 +730,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.matthewbrowngallery.com/exhibitions/kenturah-davis3/selected-works?view=thumbnails",
-    "note": "Exhibition confirmed on Matthew Brown gallery page; opening time and Dec 19 end date verified on Curate LA listing, checked 2026-11-30."
+    "note": "Exhibition confirmed on Matthew Brown gallery page; opening time and Dec 19 end date verified on Curate LA listing, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Community Impact Media: Documentaries from Film Students of Cal State LA",
@@ -719,7 +744,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.hauserwirth.com/pt/news/film-as-a-tool-for-social-change-cal-state-la-partnership-creates-career/",
-    "note": "Verified on Hauser & Wirth news page checked 2026-11-30; Screening Lab presentation at Downtown Los Angeles."
+    "note": "Verified on Hauser & Wirth news page checked 2026-11-30; Screening Lab presentation at Downtown Los Angeles.",
+    "picks": []
    },
    {
     "title": "James McClung: At That Moment",
@@ -732,7 +758,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.cjamesgallery.com/exhibitions/atthatmoment",
-    "note": "Verified on gallery exhibitions page, 2026-11-30."
+    "note": "Verified on gallery exhibitions page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Jay Bell: Reason to Believe",
@@ -745,7 +772,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.cjamesgallery.com/exhibitions/reasontobelieve",
-    "note": "Verified on gallery exhibitions page, 2026-11-30."
+    "note": "Verified on gallery exhibitions page, 2026-11-30.",
+    "picks": []
    },
    {
     "title": "CH3–CH2–O–CH2–CH3",
@@ -758,7 +786,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://ghebaly.com/exhibitions/ch3ch2och2ch3/",
-    "note": "Verified on François Ghebaly exhibition page checked 2026-11-30; downtown Los Angeles."
+    "note": "Verified on François Ghebaly exhibition page checked 2026-11-30; downtown Los Angeles.",
+    "picks": []
    },
    {
     "title": "Something Familiar",
@@ -771,7 +800,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.nightgallery.ca/exhibitions/tidawhitney-lek",
-    "note": "Dates verified on NIGHT GALLERY homepage, checked 2026-11-30."
+    "note": "Dates verified on NIGHT GALLERY homepage, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Wrung Out Put Up Wet",
@@ -784,7 +814,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://www.nightgallery.ca/exhibitions/carla-edwards2/press-release",
-    "note": "Dates verified on NIGHT GALLERY press release, checked 2026-12-02: November 21-December 18, 2026."
+    "note": "Dates verified on NIGHT GALLERY press release, checked 2026-12-02: November 21-December 18, 2026.",
+    "picks": []
    },
    {
     "title": "Every Mountain Is an Ocean",
@@ -797,7 +828,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://ochigallery.com/exhibition/matthew-f-fisher-every-mountain-is-an-ocean/",
-    "note": "Verified on OCHI exhibition page, checked 2026-11-30."
+    "note": "Verified on OCHI exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Kiln Gods",
@@ -810,7 +842,8 @@
     "kind": "exhibition",
     "favorite": false,
     "link": "https://ochigallery.com/exhibition/ochi-kiln-gods/",
-    "note": "Verified on OCHI exhibition page, checked 2026-11-30."
+    "note": "Verified on OCHI exhibition page, checked 2026-11-30.",
+    "picks": []
    },
    {
     "title": "Ruven Afanador: GRAND ILLUSION PHOTOGRAPHS",
@@ -823,7 +856,8 @@
     "kind": "opening",
     "favorite": false,
     "link": "https://www.faheykleingallery.com/exhibitions/ruven-afanador3",
-    "note": "Verified 2026-12-01 on Fahey/Klein Gallery exhibition page: December 3, 2026 through January 23, 2027; Artist Reception Thursday, December 3, 7pm to 9pm."
+    "note": "Verified 2026-12-01 on Fahey/Klein Gallery exhibition page: December 3, 2026 through January 23, 2027; Artist Reception Thursday, December 3, 7pm to 9pm.",
+    "picks": []
    },
    {
     "title": "Beautiful Mutants",
@@ -836,7 +870,8 @@
     "kind": "opening",
     "favorite": false,
     "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-01: date on MutMuz official events page; 6-10pm reception on the gallery flyer. Closing reception January 9, 2027, 6-9pm, verified on the events page 2026-12-09."
+    "note": "Verified 2026-12-01: date on MutMuz official events page; 6-10pm reception on the gallery flyer. Closing reception January 9, 2027, 6-9pm, verified on the events page 2026-12-09.",
+    "picks": []
    },
    {
     "title": "Show LA art fair",
@@ -849,7 +884,8 @@
     "kind": "event",
     "favorite": false,
     "link": "https://www.show-la.com/",
-    "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at Reef (styled \"7eef\" on the site), 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening."
+    "note": "Verified 2026-12-07 on show-la.com: art fair, December 10 to 13, 2026 at Reef (styled \"7eef\" on the site), 1933 S. Broadway, Los Angeles; Thursday 5pm-8pm, Friday and Saturday 12pm-6pm, Sunday 12pm-5pm. Ticketed (show-la.com/tickets). Only Thursday's hours are in the evening.",
+    "picks": []
    },
    {
     "title": "Two Landscapes, Two Worlds",
@@ -862,7 +898,8 @@
     "kind": "opening",
     "favorite": false,
     "link": "https://www.shattogallery.com/exhibitions/two-landscapes-two-worlds",
-    "note": "Verified 2026-12-09: dates on Shatto Gallery's site; opening reception Friday, December 11, 4-7pm per the gallery's press announcement."
+    "note": "Verified 2026-12-09: dates on Shatto Gallery's site; opening reception Friday, December 11, 4-7pm per the gallery's press announcement.",
+    "picks": []
    },
    {
     "title": "XX",
@@ -875,7 +912,8 @@
     "kind": "opening",
     "favorite": false,
     "link": "https://www.track16.com/xx---group-exhibition",
-    "note": "Verified 2026-12-09 on Track 16's site: opening reception Saturday, December 12, 5-8pm, performance by Amanda Flowers at 6:30pm; on view December 12, 2026-January 30, 2027."
+    "note": "Verified 2026-12-09 on Track 16's site: opening reception Saturday, December 12, 5-8pm, performance by Amanda Flowers at 6:30pm; on view December 12, 2026-January 30, 2027.",
+    "picks": []
    },
    {
     "title": "Noah Malone: Outlet",
@@ -888,7 +926,8 @@
     "kind": "opening",
     "favorite": false,
     "link": "https://goodmothergallery.com/exhibitions/77-noah-malone-outlet-los-angeles/overview/",
-    "note": "Verified 2026-12-09 on Good Mother Gallery blog post: opening reception Saturday, December 12, 6-8pm with a performance at 7pm; on view December 12, 2026-January 2, 2027."
+    "note": "Verified 2026-12-09 on Good Mother Gallery blog post: opening reception Saturday, December 12, 6-8pm with a performance at 7pm; on view December 12, 2026-January 2, 2027.",
+    "picks": []
    },
    {
     "title": "THE MIDDLE BECOMES ECLECTIC III / Beautiful Purpose: works on paper",
@@ -901,7 +940,8 @@
     "kind": "opening",
     "favorite": false,
     "link": "https://www.themiddleroomgallery.com/exhibitions",
-    "note": "Verified 2026-12-01 on The Middle Room official exhibitions page: December 12, 2026-January 3, 2027; opening reception December 12, 2026, 6-9pm."
+    "note": "Verified 2026-12-01 on The Middle Room official exhibitions page: December 12, 2026-January 3, 2027; opening reception December 12, 2026, 6-9pm.",
+    "picks": []
    },
    {
     "title": "Half Japanese: The Band That Would Be King screening and Q&A",
@@ -914,7 +954,8 @@
     "kind": "event",
     "favorite": false,
     "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-09 on MutMuz official events page: screening December 19, doors 6pm, film 7pm."
+    "note": "Verified 2026-12-09 on MutMuz official events page: screening December 19, doors 6pm, film 7pm.",
+    "picks": []
    },
    {
     "title": "Beautiful Mutants Closing Reception",
@@ -927,7 +968,8 @@
     "kind": "event",
     "favorite": false,
     "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-09 on MutMuz official events page: closing reception January 9, 6-9pm."
+    "note": "Verified 2026-12-09 on MutMuz official events page: closing reception January 9, 6-9pm.",
+    "picks": []
    }
   ]
  }
