@@ -137,10 +137,14 @@ def private_flags(where: str, value) -> list[str]:
 
 def gallery_flags(path: str, d: dict, after) -> list[str]:
     """New galleries missing an address or neighborhood, and new art events left with no neighborhood (its
-    own, or its gallery's). The page files art by neighborhood, so each new one needs it (MUSE.md, job 4)."""
+    own, or its gallery's). The page files art by neighborhood, so each new one needs it (MUSE.md, job 4).
+    Also any change to the owner's watched artists ('artists'), which Muse doesn't edit."""
     if path != "config/galleries.json" or not isinstance(after, dict):
         return []
     flags = []
+    watched = d["lists"].get("artists", {})
+    if any(watched.get(k) for k in ("added", "removed", "changed")):
+        flags.append("The watched artists list (`artists`) changed. The owner keeps that list, so he merges this one.")
     for key, item in d["lists"].get("galleries", {}).get("added", []):
         missing = [f for f in ("address", "neighborhood") if not (isinstance(item, dict) and item.get(f))]
         if missing:

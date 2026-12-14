@@ -8,6 +8,10 @@ validates the file and writes what the page needs:
   - events that haven't ended: openings and one-day events from today on, and exhibitions still on view
     (their 'ends' date is today or later), up to `AHEAD_DAYS` out.
 
+Watched artists (the owner's list, 'artists' at the top of the file): an event whose title or 'artists' list
+names one of them, as whole words, carries that name in 'picks', and the page lists it under My Picks. Such
+an event is kept however far ahead it is, as tracked artists' concerts are.
+
 Each event carries a neighborhood: its own 'neighborhood' when it has one (for a gallery with more than one
 Los Angeles space), otherwise its gallery's. A sub-area the Eastside list files under a neighborhood is
 written as that neighborhood (Chinatown and the Arts District become Downtown LA), so the page has one name
@@ -49,6 +53,34 @@ def neighborhood(item: dict, label: str, names: dict) -> str | None:
     return names.get(squash(raw), raw.strip())
 
 
+def words(text: str) -> str:
+    """Lower case, letters and digits only, one space between words: for matching names as whole words."""
+    return " ".join("".join(ch if ch.isalnum() else " " for ch in text.casefold()).split())
+
+
+def watched(cfg: dict) -> list[str]:
+    """The owner's watched artists ('artists' at the top of config/galleries.json), checked."""
+    raw = cfg.get("artists", [])
+    if not isinstance(raw, list):
+        raise SystemExit("config/galleries.json: 'artists' must be a list, like [{ \"name\": \"Raymond Pettibon\" }]")
+    names, seen = [], set()
+    for i, a in enumerate(raw, 1):
+        name = (a.get("name") if isinstance(a, dict) else None) or ""
+        if not isinstance(name, str) or not name.strip():
+            raise SystemExit(f"config/galleries.json: watched artist {i} needs a 'name'")
+        if words(name) in seen:
+            raise SystemExit(f"config/galleries.json: {name.strip()} is in 'artists' twice")
+        seen.add(words(name))
+        names.append(name.strip())
+    return names
+
+
+def picks_for(event: dict, artists: list[str]) -> list[str]:
+    """The watched artists an event names, in its title or its 'artists' list, as whole words."""
+    texts = [f" {words(t)} " for t in [event.get("title") or "", *(event.get("artists") or [])]]
+    return [a for a in artists if any(f" {words(a)} " in t for t in texts)]
+
+
 def day(value: str, label: str) -> date:
     try:
         return date.fromisoformat(value)
@@ -63,6 +95,7 @@ def fetch() -> dict:
     if not isinstance(galleries, list) or not isinstance(events, list):
         raise SystemExit("config/galleries.json needs 'galleries' and 'events' lists (they can be empty)")
 
+    artists = watched(cfg)
     names = eastside_names()
     eastside = set(names.values())
     seen, out_galleries = set(), []
@@ -102,8 +135,12 @@ def fetch() -> dict:
                 datetime.strptime(e["time"], "%H:%M")
             except ValueError:
                 raise SystemExit(f"config/galleries.json: {label} time must look like 19:00")
+        shown = e.get("artists")
+        if shown is not None and (not isinstance(shown, list) or not all(isinstance(x, str) and x.strip() for x in shown)):
+            raise SystemExit(f"config/galleries.json: {label} artists must be a list of names, like [\"Raymond Pettibon\"]")
         own = neighborhood(e, label, names)
-        if ends < today or start > last:
+        picks = picks_for(e, artists)
+        if ends < today or (start > last and not picks):
             continue
         g = next((x for x in out_galleries if x["name"].casefold() == e["gallery"].casefold()), None)
         out_events.append({
@@ -119,6 +156,7 @@ def fetch() -> dict:
             "favorite": bool((g or {}).get("favorite")),
             "link": e.get("link") or (g or {}).get("link"),
             "note": e.get("note"),
+            "picks": picks,
         })
     out_events.sort(key=lambda e: (e["date"], e.get("time") or ""))
 

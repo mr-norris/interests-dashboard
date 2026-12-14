@@ -267,8 +267,9 @@ function showRows(list, withYear, timeOnly, noStar) {
     const day = zone ? new Intl.DateTimeFormat("en-US", { ...zone, weekday: "short", month: "short", day: "numeric" }) : fmtDay;
     const time = zone ? new Intl.DateTimeFormat("en-US", { ...zone, hour: "numeric", minute: "2-digit", timeZoneName: "short" }) : fmtTime;
     // timeOnly: the day is already given by a heading above the rows (Before/After Dinner).
-    const when = el("span", "rel-date", timeOnly ? "" : day.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
-    if (!s.noTime) when.append(el("span", "sub", zone ? time.format(d) + " local" : time.format(d).replace(/ (PST|PDT)$/, "")));
+    const when = el("span", "rel-date", timeOnly ? "" : s.whenText || day.format(d) + (withYear && fmtYear.format(d) !== fmtYear.format(new Date()) ? `, ${fmtYear.format(d)}` : ""));
+    if (s.whenSub) when.append(el("span", "sub", s.whenSub));
+    else if (!s.noTime) when.append(el("span", "sub", zone ? time.format(d) + " local" : time.format(d).replace(/ (PST|PDT)$/, "")));
     const main = el("span", "rel-main");
     const t = el("span", "rel-title");
     const a = safeLink(s.link, s.title);
@@ -447,7 +448,39 @@ function isComedy(s) {
   return s.kind === "comedy";
 }
 
-function renderMusic(file, ebFile) {
+// Watched artists' art shows in My Picks (owner, December 13, 2026): an event in config/galleries.json that
+// names one of the owner's watched artists carries their names in 'picks' (art.py). An opening, talk or event
+// is a row on its date; an exhibition that has opened and hasn't closed is a row at the top, "On view" until its
+// last day. Its neighborhood is the gallery's, so the buttons narrow these rows like any other art.
+function artPicks(artFile) {
+  const ART = { opening: "Art opening", talk: "Art talk", event: "Art event", exhibition: "Art show opens" };
+  const today = laDate(new Date());
+  const rows = [];
+  for (const e of (artFile && artFile.data && artFile.data.events) || []) {
+    if (!e.picks || !e.picks.length) continue;
+    const title = (e.title || "").toLowerCase();
+    const row = {
+      title: e.title,
+      venue: [e.gallery, e.neighborhood].filter(Boolean).join(" · "),
+      link: e.link,
+      kind: "art",
+      hood: e.hood,
+      // The artist's name, unless the title already says it (a group show's title usually doesn't).
+      performers: e.picks.filter((n) => !title.includes(n.toLowerCase())),
+      tracked: e.picks,
+    };
+    if (e.date >= today) {
+      rows.push({ ...row, start: zonedIso(e.date, e.time || "18:00"), noTime: !e.time,
+        artLabel: [ART[e.kind] || "Art", e.ends ? `on view until ${dayLabel(e.ends)}` : null].filter(Boolean).join(" · ") });
+    } else if (e.ends && e.ends >= today) {
+      rows.push({ ...row, start: new Date().toISOString(), whenText: "On view", whenSub: e.ends === today ? "last day today" : `until ${dayLabel(e.ends)}`,
+        artLabel: "Art show" });
+    }
+  }
+  return rows;
+}
+
+function renderMusic(file, ebFile, artFile) {
   const mine = document.getElementById("picks-body");
   const whatsOn = document.getElementById("music-body");
   const credit = document.getElementById("music-credit");
@@ -463,12 +496,13 @@ function renderMusic(file, ebFile) {
   // pressed neighborhood. A show at a venue that isn't on the owner's venue list has no neighborhood unless it was
   // entered by hand with one, so under the buttons it doesn't show.
   noteVenueHoods(d.venues);
-  hoodRedraws.music = () => renderMusic(file, ebFile);
+  hoodRedraws.music = () => renderMusic(file, ebFile, artFile);
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
   const starred = (s) => s.tracked && s.tracked.length;
   const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now && inHoods(showHood(s)));
-  const yours = future.filter(starred);
+  const art = artPicks(artFile).filter((s) => inHoods(s.hood));
+  const yours = future.filter(starred).concat(art).sort((a, b) => new Date(a.start) - new Date(b.start));
   // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
 
@@ -1432,7 +1466,7 @@ loadData("drinks").then((f) => renderPicks(f, DRINKS)).catch((e) => showLoadErro
 // it may not exist, and both sections work without it. The same data fills Live music and Out tonight.
 Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null), loadData("art").catch(() => null)])
   .then(([music, eb, art]) => {
-    try { renderMusic(music, eb); } catch (e) { for (const id of ["picks-body", "music-body"]) showLoadError(document.getElementById(id), e); }
+    try { renderMusic(music, eb, art); } catch (e) { for (const id of ["picks-body", "music-body"]) showLoadError(document.getElementById(id), e); }
     try { renderOutTonight(music, eb, art); } catch (e) { showLoadError(document.getElementById("tonight-body"), e); }
   })
   .catch((e) => {

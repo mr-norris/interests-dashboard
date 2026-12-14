@@ -10,6 +10,13 @@ How to read it:
 
 ## Changes since the split
 
+- **December 13, 2026, watched artists' art shows in My Picks (owner: "Build it"):**
+  - **Why:** the owner asked to add Raymond Pettibon and Terry Allen to My Picks for their work in galleries. My Picks held only concerts, and art events had no field for who was showing.
+  - **What was built:** an `artists` list at the top of `config/galleries.json` (the owner's, starting with those two), an optional `artists` field on art events, and matching in `art.py` (whole words in the title or that field) that writes `picks` on the event and keeps it however far ahead. The page adds these to My Picks: openings on their date, open exhibitions at the top as "On view" until their last day. The pull-request summary flags any change to the watched list, so Muse can't merge one itself. MUSE.md's job 4 asks Muse to look for LA shows by the watched artists, exhibitions included, and to fill in `artists` on group shows.
+  - **Choices made:** the watched list sits in the art file rather than `config/live-artists.json`, so Pettibon isn't looked up on JamBase and MusicBrainz as a musician; Terry Allen stays tracked for his concerts as well. An already-open exhibition sorts first in My Picks, since it can be seen now.
+  - **Not covered:** no source finds exhibitions on its own, so a show appears only once Muse or the owner enters it. Neither artist had an event in the file when this was built. Pettibon shows with Regen Projects, which is on the gallery list; Terry Allen with L.A. Louver in Venice, which isn't (from general knowledge, not checked).
+  - **Checked:** 9 new tests (160 in all). In the local preview, two made-up events (removed before committing) showed in My Picks as expected, an on-view group show naming Terry Allen at the top and a Pettibon opening on its date, and the Downtown LA button kept the first and hid the Hollywood one.
+
 - **December 12, 2026, Queens of the Stone Age tracked, and other spellings for 2manydjs (owner's requests):**
   - **Queens of the Stone Age** added to `config/live-artists.json` (86 entries), with "QOTSA" as another name because titles often use it. MusicBrainz has only one artist by the full name, so no hint or ID was needed; JamBase resolves it on the next daily run (one or two calls, once).
   - **2manydjs** was already tracked. The owner wrote it "2manydj's", which the name rule didn't match (nor "2 Many DJs"), so those spellings and "2 Many DJ's" are now `also` names. JamBase already linked its shows by artist ID; the gap was hand-entered shows and 19hz.info nights spelled another way. Checked against both name rules (plain whole words and 19hz's `billed`).
