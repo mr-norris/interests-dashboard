@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 14, 2026, Sunn O))) added to the tracked artists (owner: "Add Sunn 0))) to the My Picks"):** one entry in `config/live-artists.json`, now 88, under the band's own spelling (the letter O), with the zero and no-space spellings as `also` names. MusicBrainz has one artist by the name (a US drone metal band) and lists the same spellings as aliases, so no ID is pinned. No show of theirs was in that day's data; JamBase is asked for their dates from the next daily run.
+
 - **December 13, 2026, Ty Segall added to the tracked artists (owner: "Add Ty Segall to My Picks"):** one entry in `config/live-artists.json`, now 87. MusicBrainz has one artist by the name (a US garage rock musician), so no ID is pinned. His bands billed with his name (Ty Segall Band, Ty Segall & Freedom Band) count as his shows under the billed-act rule; Fuzz stays its own entry. No show of his was in that day's data; JamBase is asked for his dates from the next daily run.
 
 - **December 13, 2026, a tracked name must be billed as its own act, in every source (owner reported two wrong picks):**
