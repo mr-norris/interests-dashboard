@@ -1,11 +1,11 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-14T08:23:42+00:00",
- "last_attempt_at": "2026-12-14T08:23:42+00:00",
+ "fetched_at": "2026-12-15T08:23:48+00:00",
+ "last_attempt_at": "2026-12-15T08:23:48+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 495,
+  "events": 494,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [

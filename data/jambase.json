@@ -1,224 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-14T08:23:27+00:00",
- "last_attempt_at": "2026-12-14T08:23:27+00:00",
+ "fetched_at": "2026-12-15T08:23:30+00:00",
+ "last_attempt_at": "2026-12-15T08:23:30+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:16993100",
-    "type": "Concert",
-    "title": "Skaiwater",
-    "start": "2026-12-14T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "postponed",
-    "venue": "Echoplex",
-    "venue_id": "jambase:64280",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Skaiwater"
-    ],
-    "performer_ids": [
-     "jambase:8389108"
-    ],
-    "headliner_ids": [
-     "jambase:8389108"
-    ],
-    "link": "https://www.jambase.com/show/skaiwater-echoplex-20261214",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-events-present-skaiwater-los-angeles-california-12-14-2026%2Fevent%2F090065181D07660D%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16959948",
-    "type": "Concert",
-    "title": "daine",
-    "start": "2026-12-14T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "daine"
-    ],
-    "performer_ids": [
-     "jambase:8834799"
-    ],
-    "headliner_ids": [
-     "jambase:8834799"
-    ],
-    "link": "https://www.jambase.com/show/daine-the-echo-20261214",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpbw-presents-daine-los-angeles-california-12-14-2026%2Fevent%2F09006518DD11CC7F&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17284689",
-    "type": "Concert",
-    "title": "Gretchen Parlato",
-    "start": "2026-12-14T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Gretchen Parlato"
-    ],
-    "performer_ids": [
-     "jambase:241577"
-    ],
-    "headliner_ids": [
-     "jambase:241577"
-    ],
-    "link": "https://www.jambase.com/show/gretchen-parlato-blue-note-los-angeles-20261214-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fgretchen-parlato-blue-note-los-angeles-tickets%2F15024383&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324309",
-    "type": "Concert",
-    "title": "Shintaro Sakamoto",
-    "start": "2026-12-14T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Shintaro Sakamoto",
-     "Jerry Paper"
-    ],
-    "performer_ids": [
-     "jambase:4788735",
-     "jambase:195177"
-    ],
-    "headliner_ids": [
-     "jambase:4788735"
-    ],
-    "link": "https://www.jambase.com/show/shintaro-sakamoto-lodge-room-20261214",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/shintaro-sakamoto/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17212624",
-    "type": "Concert",
-    "title": "f5ve",
-    "start": "2026-12-14T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Fonda Theatre",
-    "venue_id": "jambase:62535",
-    "city": "Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "f5ve"
-    ],
-    "performer_ids": [
-     "jambase:14049224"
-    ],
-    "headliner_ids": [
-     "jambase:14049224"
-    ],
-    "link": "https://www.jambase.com/show/f5ve-the-fonda-theatre-20261214",
-    "ticket_link": "https://www.axs.com/events/1644157/f5ve-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17266072",
-    "type": "Concert",
-    "title": "Holidays in United States",
-    "start": "2026-12-14T20:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Holidays in United States",
-     "Punxsutawney"
-    ],
-    "performer_ids": [
-     "jambase:12385066",
-     "jambase:13718676"
-    ],
-    "headliner_ids": [
-     "jambase:12385066"
-    ],
-    "link": "https://www.jambase.com/show/holidays-in-united-states-zebulon-20261214",
-    "ticket_link": "https://link.dice.fm/B3c287feda53?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17284686",
-    "type": "Concert",
-    "title": "Gretchen Parlato",
-    "start": "2026-12-14T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Gretchen Parlato"
-    ],
-    "performer_ids": [
-     "jambase:241577"
-    ],
-    "headliner_ids": [
-     "jambase:241577"
-    ],
-    "link": "https://www.jambase.com/show/gretchen-parlato-blue-note-los-angeles-20261214",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fgretchen-parlato-blue-note-los-angeles-tickets%2F15024393&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17439044",
     "type": "Concert",
@@ -274,7 +60,7 @@
      "jambase:3758269"
     ],
     "link": "https://www.jambase.com/show/yung-gravy-belasco-theater-20261215",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fyung-gravy-the-joyrider-tour-los-angeles-california-12-15-2026%2Fevent%2F090065149FD56F87&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fyung-gravy-the-joyrider-tour-los-angeles-california-12-15-2026%2Fevent%2F090065149FD56F87%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -1752,6 +1538,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17612425",
+    "type": "Concert",
+    "title": "Yasiin Bey (Mos Def)",
+    "start": "2026-12-19T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yasiin Bey (Mos Def)"
+    ],
+    "performer_ids": [
+     "jambase:216795"
+    ],
+    "headliner_ids": [
+     "jambase:216795"
+    ],
+    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261219",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-money-christmas-and-blue-note-los-angeles-tickets%2F15106013&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17089843",
     "type": "Concert",
     "title": "Lucius at Largo at the Coronet",
@@ -1842,6 +1658,36 @@
     "link": "https://www.jambase.com/show/dub-club-echoplex-20261219",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdub-club-presents-keith-and-tex-los-angeles-california-12-19-2026%2Fevent%2F0900649DB04BD88A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17612432",
+    "type": "Concert",
+    "title": "Yasiin Bey (Mos Def)",
+    "start": "2026-12-19T22:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yasiin Bey (Mos Def)"
+    ],
+    "performer_ids": [
+     "jambase:216795"
+    ],
+    "headliner_ids": [
+     "jambase:216795"
+    ],
+    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261219-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-money-christmas-and-blue-note-los-angeles-tickets%2F15106023&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -2246,6 +2092,258 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17596506",
+    "type": "Concert",
+    "title": "Niko Rubio",
+    "start": "2026-12-22T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Niko Rubio",
+     "Corridos Ketamina",
+     "Zuri Marley"
+    ],
+    "performer_ids": [
+     "jambase:7718843",
+     "jambase:15598699",
+     "jambase:9895251"
+    ],
+    "headliner_ids": [
+     "jambase:7718843"
+    ],
+    "link": "https://www.jambase.com/show/niko-rubio-zebulon-20261222",
+    "ticket_link": "https://link.dice.fm/k9b39252a312?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17161471",
+    "type": "Concert",
+    "title": "Niia",
+    "start": "2026-12-22T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Niia"
+    ],
+    "performer_ids": [
+     "jambase:3955645"
+    ],
+    "headliner_ids": [
+     "jambase:3955645"
+    ],
+    "link": "https://www.jambase.com/show/niia-blue-note-los-angeles-20261222",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fniia-blue-note-los-angeles-tickets%2F14359234&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17545933",
+    "type": "Concert",
+    "title": "The Don Brown Collective",
+    "start": "2026-12-22T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Don Brown Collective"
+    ],
+    "performer_ids": [
+     "jambase:17282006"
+    ],
+    "headliner_ids": [
+     "jambase:17282006"
+    ],
+    "link": "https://www.jambase.com/show/the-don-brown-collective-regent-theatre-20261222",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjijis-jazz-club-present-winter-formal-los-angeles-california-12-22-2026%2Fevent%2F090065810EF6EF1D%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17161474",
+    "type": "Concert",
+    "title": "Niia",
+    "start": "2026-12-22T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Niia"
+    ],
+    "performer_ids": [
+     "jambase:3955645"
+    ],
+    "headliner_ids": [
+     "jambase:3955645"
+    ],
+    "link": "https://www.jambase.com/show/niia-blue-note-los-angeles-20261222-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fniia-blue-note-los-angeles-tickets%2F14359244&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611790",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "artist",
+    "tracked": [
+     "Terrace Martin"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611793",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-16T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "artist",
+    "tracked": [
+     "Terrace Martin"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611796",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "artist",
+    "tracked": [
+     "Terrace Martin"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611799",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-17T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "artist",
+    "tracked": [
+     "Terrace Martin"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:16911187",
     "type": "Concert",
     "title": "E-40",
@@ -2507,7 +2605,7 @@
    }
   ],
   "quota": {
-   "used_before_run": 38,
+   "used_before_run": 49,
    "calls_this_run": 11,
    "calls_by_purpose": {
     "one-time ID lookups": 1,
@@ -2521,7 +2619,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-14T08:23:40+00:00"
+   "checked_at": "2026-12-15T08:23:46+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",

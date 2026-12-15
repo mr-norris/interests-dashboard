@@ -1,186 +1,25 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-14T08:23:17+00:00",
- "last_attempt_at": "2026-12-14T08:23:17+00:00",
+ "fetched_at": "2026-12-15T08:23:20+00:00",
+ "last_attempt_at": "2026-12-15T08:23:20+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
    {
-    "title": "Monday Potluck Hosted by Bruce Gray",
-    "start": "2026-12-14T18:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Bruce Gray"
-    ],
-    "link": "https://events.leapevents.com/event/mic-2026-december14th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Potluck: Friends & Family",
-    "start": "2026-12-14T19:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Bruce Gray"
-    ],
-    "link": "https://events.leapevents.com/event/potluck-2026-december14th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "DOUG LOVES MOVIES: 12 GUESTS OF XMAS",
-    "start": "2026-12-14T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/doug-loves-movies-14-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Jess Hopkins & Friends",
-    "start": "2026-12-14T19:15:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Jess Hopkins",
-     "Nikki Glaser",
-     "Andrew Santino",
-     "Anthony Jeselnik",
-     "Craig Robinson",
-     "Pat Regan"
-    ],
-    "link": "https://improv.com/hollywood/event/jess+hopkins+%26+friends+ft.+jess+hopkins%2c+nikki+glaser%2c+andrew+santino%2c+anthony+jeselnik%2c+craig+robinson%2c+pat+regan+and+more+tba/14384644/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Casey Rocket",
-    "start": "2026-12-14T19:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://thecomedystore.com/calendar/show/4617/2026-12-14t193000-0800-casey-rocket",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Mermaid Comedy Hour 11th Anniversary Show",
-    "start": "2026-12-14T19:30:00-08:00",
+    "title": "Lab Work hosted by Andy Benedetti",
+    "start": "2026-12-15T17:15:00-08:00",
     "room": "The Lab",
     "performers": [
-     "Valerie Tosi",
-     "Kari Assad",
-     "Crystal Marie",
-     "Beth Stelling",
-     "Von Decarlo",
-     "Maddy Kelly",
-     "Christine Little",
-     "Zoe Zakson"
+     "Sam Salem",
+     "Corde Snell",
+     "Mike Lamar",
+     "Arijana Ramic",
+     "Rachel Bonnetta"
     ],
-    "link": "https://improv.com/hollywood/event/mermaid+comedy+hour+11th+anniversary+show+ft.+valerie+tosi%2c+kari+assad%2c+crystal+marie%2c+beth+stelling%2c+von+decarlo%2c+maddy+kelly%2c+christine+little%2c+zoe+zakson/14343494/",
+    "link": "https://improv.com/hollywood/event/lab+work+hosted+by+andy+benedetti+ft.+sam+salem%2c+corde+snell%2c+mike+lamar%2c+arijana+ramic%2c+rachel+bonnetta/14427054/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "*SOLD OUT* An Hour With EJ",
-    "start": "2026-12-14T19:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/sold-out-an-hour-with-ej-december-14-2026-794959",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Demetri Martin",
-    "start": "2026-12-14T20:00:00-08:00",
-    "room": "Main Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/demetri-martin-2026-december14th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Superbloom Comedy",
-    "start": "2026-12-14T20:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-december-14-2026-752980",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "First Draft Hosted by Frazer Smith",
-    "start": "2026-12-14T21:30:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Frazer Smith",
-     "Mary Lynn Rajskub",
-     "Jesus Trejo",
-     "Saul Trujillo",
-     "Dannon Green"
-    ],
-    "link": "https://events.leapevents.com/event/pop-ins-2026-december14th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Ding Dong Show",
-    "start": "2026-12-14T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Don Barris"
-    ],
-    "link": "https://events.leapevents.com/event/dds-2026-december14th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Improv Presents: MONDERAYS with Deray Davis & more",
-    "start": "2026-12-14T21:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "DeRay Davis",
-     "G Thang",
-     "Jugo",
-     "Ray Lipowski",
-     "T Barb",
-     "London Brown and More TBA"
-    ],
-    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more+ft.+deray+davis%2c+g+thang%2c+jugo%2c+ray+lipowski%2c+t+barb%2c+london+brown+and+more+tba/14435864/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "SORRY IM RUNNING LATE",
-    "start": "2026-12-14T21:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/sorry-im-running-late-december-14-2026-815064",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -275,11 +114,11 @@
     "performers": [
      "Annie Lederman",
      "David Spade",
-     "Tim Dillon",
      "Nikki Glaser",
-     "Andrew Santino"
+     "Andrew Santino",
+     "Kevin Sullivan"
     ],
-    "link": "https://events.leapevents.com/event/anniewood-2026-december",
+    "link": "https://thecomedystore.com/calendar/show/4877/2026-12-15t200000-0800-anniewood-friends-with-annie-lederman",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -312,6 +151,7 @@
     "start": "2026-12-15T20:30:00-08:00",
     "room": "Original Room",
     "performers": [
+     "Andrew Santino",
      "Steve Byrne",
      "Jeff Dye",
      "Chris “Comedian CP” Powell",
@@ -403,6 +243,17 @@
     "source": "venue page"
    },
    {
+    "title": "Demetri Martin",
+    "start": "2026-12-16T19:30:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4530/2026-12-18t100000-0800-demetri-martin",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Libbie Higgins & Friends",
     "start": "2026-12-16T19:30:00-08:00",
     "room": "Belly Room",
@@ -410,17 +261,6 @@
      "Libbie Higgins"
     ],
     "link": "https://events.leapevents.com/event/libbie-higgins-2026",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Demetri Martin",
-    "start": "2026-12-16T19:30:00-08:00",
-    "room": "Main Room",
-    "performers": [],
-    "link": "https://thecomedystore.com/calendar/show/4530/2026-12-18t100000-0800-demetri-martin",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -563,20 +403,6 @@
     "source": "venue page"
    },
    {
-    "title": "Cult Comedy",
-    "start": "2026-12-17T19:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Laurie Douglas",
-     "Sam Grody"
-    ],
-    "link": "https://improv.com/hollywood/event/cult+comedy+ft.+laurie+douglas%2c+sam+grody+and+more+tba/14409514/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "Jason Cheny: Half new stuff half old stuff",
     "start": "2026-12-17T20:00:00-08:00",
     "room": "Main Room",
@@ -669,6 +495,24 @@
     "source": "venue page"
    },
    {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-17T21:45:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Kevin Nealon",
+     "Amir K",
+     "Dustin Nickerson",
+     "Denny Love",
+     "Matt Marx"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+kevin+nealon%2c+amir+k%2c+dustin+nickerson%2c+denny+love%2c+matt+marx+and+more+tba/15113063/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Late Night at The Store",
     "start": "2026-12-17T23:30:00-08:00",
     "room": "Original Room",
@@ -696,7 +540,7 @@
     "source": "venue page"
    },
    {
-    "title": "CHRISTMAS WITH A Z! w/ Stephen Root, Sklar Brothers, and Jane Weidlin!",
+    "title": "CHRISTMAS WITH A Z! w/ Stephen Root, Sklar Brothers, and Jane Wiedlin!",
     "start": "2026-12-18T19:00:00-08:00",
     "room": null,
     "performers": [],
@@ -777,11 +621,11 @@
     "source": "venue page"
    },
    {
-    "title": "The Pat Pat Club *IN-PERSON*",
+    "title": "*SOLD OUT* The Pat Pat Club *IN-PERSON*",
     "start": "2026-12-18T19:30:00-08:00",
     "room": "Main Stage",
     "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/the-pat-pat-club-in-person-december-18-2026-801753",
+    "link": "https://calendar.elysiantheater.com/shows/sold-out-the-pat-pat-club-in-person-december-18-2026-801753",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
     "kind": "comedy",
@@ -827,17 +671,6 @@
     "source": "venue page"
    },
    {
-    "title": "Headliners of the OR Late Night",
-    "start": "2026-12-18T21:30:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/930-headliners-2026-december18th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "Fahim Works On Stuff and His Friends Drop By",
     "start": "2026-12-18T21:30:00-08:00",
     "room": "Belly Room",
@@ -845,6 +678,17 @@
      "Fahim Anwar"
     ],
     "link": "https://thecomedystore.com/calendar/show/4629/2026-12-18t213000-0800-fahim-works-on-stuff-and-his-friends-drop-by",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2026-12-18T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2026-december18th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -867,12 +711,14 @@
     "room": "The Main Room",
     "performers": [
      "Nikki Glaser",
+     "Amir K",
      "Greg Fitzsimmons",
+     "Dustin Nickerson",
      "Lachlan Patterson",
      "Grant Cotter",
      "and More TBA"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+greg+fitzsimmons%2c+lachlan+patterson%2c+grant+cotter%2c+and+more+tba/15064263/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+amir+k%2c+greg+fitzsimmons%2c+dustin+nickerson%2c+lachlan+patterson%2c+grant+cotter%2c+and+more+tba/15064263/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -993,6 +839,22 @@
     "link": "https://events.leapevents.com/event/psychic-standup-with-karen-rontowski-12-19-26-7-pm",
     "venue": "The Ice House",
     "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-19T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Rick Glassman",
+     "Amir K",
+     "Orny Adams",
+     "and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+rick+glassman%2c+amir+k%2c+orny+adams%2c+and+more+tba/14454644/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1168,6 +1030,17 @@
     "source": "venue page"
    },
    {
+    "title": "CLOWN DISCO",
+    "start": "2026-12-20T16:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/clown-disco-december-20-2026-819073",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Sunday Potluck Hosted by Faith Ladzinski",
     "start": "2026-12-20T18:00:00-08:00",
     "room": "Original Room",
@@ -1203,11 +1076,36 @@
     "source": "venue page"
    },
    {
-    "title": "Never Ending Comedy",
+    "title": "Never Ending Comedy with Devyn Perry and Avry Ross",
     "start": "2026-12-20T19:00:00-08:00",
     "room": "The Lab",
-    "performers": [],
-    "link": "https://improv.com/hollywood/event/never+ending+comedy+with+devyn+perry+and+avry+ross%21/14317354/",
+    "performers": [
+     "Jamie Acevedo",
+     "Peter Murphy",
+     "Dan Levy",
+     "Steven Marcus Releford",
+     "Justin Herman",
+     "Sweet Dalai Lama",
+     "Greg Hoffman",
+     "David Jackson"
+    ],
+    "link": "https://improv.com/hollywood/event/never+ending+comedy+with+devyn+perry+and+avry+ross+ft.+jamie+acevedo%2c+peter+murphy%2c+dan+levy%2c+steven+marcus+releford%2c+justin+herman%2c+sweet+dalai+lama%2c+greg+hoffman%2c+david+jackson%2c+karen+haber%21/14317354/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-20T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Kevin Nealon",
+     "Ian Fidance",
+     "Loni Love"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+kevin+nealon%2c+ian+fidance%2c+loni+love+and+more+tba/15080743/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1437,49 +1335,167 @@
     "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Lab Work hosted by Andy Benedetti",
+    "start": "2026-12-22T17:15:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Maxi Witrak and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/lab+work+hosted+by+andy+benedetti+ft.+maxi+witrak+and+more+tba/14427104/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "SARAH SILVERMAN",
+    "start": "2026-12-22T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/sarah-silverman-22-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ian Fidance",
+    "start": "2026-12-22T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4639/2026-12-22t193000-0800-ian-fidance",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-22T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Brian Monarch and Very Special Guests"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+brian+monarch+and+very+special+guests/14390454/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Steve Furey & Cronies",
+    "start": "2026-12-22T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Stephen Furey",
+     "David Spade",
+     "Nikki Glaser",
+     "Shapel Lacey",
+     "Craig Conant"
+    ],
+    "link": "https://events.leapevents.com/event/cronies-2026-december",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Regulars",
+    "start": "2026-12-22T20:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2026-december22nd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Roast Battle",
+    "start": "2026-12-22T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Brian Moses"
+    ],
+    "link": "https://events.leapevents.com/event/roast-battle-2026-december22nd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mark Hayes and Friends",
+    "start": "2026-12-22T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Earthquake",
+     "Trevor Wallace",
+     "Craig Conant",
+     "Mark Hayes"
+    ],
+    "link": "https://improv.com/hollywood/event/mark+hayes+and+friends+ft.+nikki+glaser%2c+earthquake%2c+trevor+wallace%2c+craig+conant%2c+mark+hayes%2c+and+more+tba/15080753/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-22T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2026-december22nd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-14T08:23:19+00:00",
-    "last_ok": "2026-12-14T08:23:19+00:00",
-    "shows": 43,
+    "checked": "2026-12-15T08:23:23+00:00",
+    "last_ok": "2026-12-15T08:23:23+00:00",
+    "shows": 42,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-14T08:23:20+00:00",
-    "last_ok": "2026-12-14T08:23:20+00:00",
+    "checked": "2026-12-15T08:23:24+00:00",
+    "last_ok": "2026-12-15T08:23:24+00:00",
     "shows": 10,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-14T08:23:20+00:00",
-    "last_ok": "2026-12-14T08:23:20+00:00",
-    "shows": 16,
+    "checked": "2026-12-15T08:23:24+00:00",
+    "last_ok": "2026-12-15T08:23:24+00:00",
+    "shows": 19,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-14T08:23:20+00:00",
-    "last_ok": "2026-12-14T08:23:20+00:00",
+    "checked": "2026-12-15T08:23:25+00:00",
+    "last_ok": "2026-12-15T08:23:25+00:00",
     "shows": 0,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-14T08:23:21+00:00",
-    "last_ok": "2026-12-14T08:23:21+00:00",
+    "checked": "2026-12-15T08:23:25+00:00",
+    "last_ok": "2026-12-15T08:23:25+00:00",
     "shows": 11,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-14T08:23:21+00:00",
-    "last_ok": "2026-12-14T08:23:21+00:00",
-    "shows": 33,
+    "checked": "2026-12-15T08:23:25+00:00",
+    "last_ok": "2026-12-15T08:23:25+00:00",
+    "shows": 31,
     "error": null
    }
   }

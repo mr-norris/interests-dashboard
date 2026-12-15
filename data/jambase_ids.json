@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -760,6 +760,15 @@
    "jambase_name": "Ty Segall",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-14"
+  },
+  "Sunn O)))||": {
+   "name": "Sunn O)))",
+   "mbid": "1d3da898-4fb4-4445-b704-cd7315e01789",
+   "mb_name": "Sunn O)))",
+   "jambase": "jambase:247253",
+   "jambase_name": "Sunn O)))",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-15"
   }
  },
  "venues": {
@@ -876,7 +885,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -959,7 +968,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -978,7 +987,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",

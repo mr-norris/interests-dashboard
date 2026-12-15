@@ -1,10 +1,26 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-14T08:23:27+00:00",
- "last_attempt_at": "2026-12-14T08:23:27+00:00",
+ "fetched_at": "2026-12-15T08:23:30+00:00",
+ "last_attempt_at": "2026-12-15T08:23:30+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "The Best Dishes Eater Editors Ate This Week: December 14",
+    "link": "https://la.eater.com/where-to-eat/309302/the-best-dishes-eater-editors-ate-this-week-december-14",
+    "published": "2026-12-14T21:14:02+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "The Chef Behind Spoon by H Is Back With a Daytime-Only Culver City Restaurant",
+    "link": "https://la.eater.com/restaurant-openings/309279/yoonjen-culver-city-restaurant-opening-yoonjin-hwang",
+    "published": "2026-12-14T20:47:22+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "West Hollywood’s Newest Restaurant Turns Dinner Into a Whole Night Out",
     "link": "https://la.eater.com/restaurant-openings/309221/sonico-restaurant-bar-west-hollywood-opening-nightlife",

@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-14T08:23:40+00:00",
- "last_attempt_at": "2026-12-14T08:23:40+00:00",
+ "fetched_at": "2026-12-15T08:23:46+00:00",
+ "last_attempt_at": "2026-12-15T08:23:46+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Minaret WJF: Qur’an Shaheed / Sharada Shashidhar",
-    "start": "2026-12-14T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/minaret-wjf-quran-shaheed-sharada-shashidhar/",
-    "kind": null,
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Karaoke w/ Cousin Vinny!",
     "start": "2026-12-15T20:00:00-08:00",
@@ -40,7 +29,7 @@
     "dice_kind": "comedy"
    },
    {
-    "title": "Tommy Pelter",
+    "title": "Tommy Peltier",
     "start": "2026-12-17T18:00:00-08:00",
     "doors": null,
     "cover": "$10 advance, $15 at the door",
@@ -499,14 +488,14 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-14T08:23:41+00:00",
+    "last_ok": "2026-12-15T08:23:46+00:00",
     "shows": 21,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-14T08:23:42+00:00",
-    "shows": 21,
+    "last_ok": "2026-12-15T08:23:48+00:00",
+    "shows": 20,
     "error": null
    }
   },
