@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-15T08:23:30+00:00",
- "last_attempt_at": "2026-12-15T08:23:30+00:00",
+ "fetched_at": "2026-12-16T08:23:29+00:00",
+ "last_attempt_at": "2026-12-16T08:23:29+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -521,20 +521,6 @@
     "favorite": false,
     "link": "https://www.regenprojects.com/exhibitions/sable-elyse-smith2/press-release",
     "note": "Verified 2026-11-30 on Regen Projects exhibition press-release page: November 6-December 19, 2026.",
-    "picks": []
-   },
-   {
-    "title": "Emma Soucek: Sky Blue Life",
-    "gallery": "Sebastian Gladstone Gallery",
-    "neighborhood": "Hollywood",
-    "hood": null,
-    "date": "2026-11-06",
-    "time": null,
-    "ends": "2026-12-15",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://sebastiangladstone.com/exhibitions/91-emma-soucek-sky-blue-life-los-angeles/",
-    "note": "Verified 2026-11-30 on Sebastian Gladstone Los Angeles exhibition page: 6 November - 15 December 2026.",
     "picks": []
    },
    {

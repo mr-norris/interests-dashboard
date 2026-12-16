@@ -1,68 +1,13 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-15T08:23:25+00:00",
- "last_attempt_at": "2026-12-15T08:23:25+00:00",
+ "fetched_at": "2026-12-16T08:23:24+00:00",
+ "last_attempt_at": "2026-12-16T08:23:24+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
    {
-    "title": "Sundance Short Film Tour",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-15T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/sundance-short-film-tour-12-15-2026/",
-    "note": "Q&A with filmmakers",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Project Hail Mary",
-    "venue": "Vidiots",
-    "start": "2026-12-15T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4968324/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-15T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-15-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "World War Z",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-15T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/world-war-z-12-15-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "The Mummy in 4K",
+    "title": "The Mummy",
     "venue": "Academy Museum · Ted Mann",
     "start": "2026-12-16T14:30:00-08:00",
     "link": "https://www.academymuseum.org/programs/detail/the-mummy-01a19dc4-d23c-d97c-7ad6-0505fbda6548",
@@ -169,7 +114,7 @@
     "hood": "Los Feliz"
    },
    {
-    "title": "The Mummy in 4K",
+    "title": "The Mummy",
     "venue": "Academy Museum · Ted Mann",
     "start": "2026-12-17T14:30:00-08:00",
     "link": "https://www.academymuseum.org/programs/detail/the-mummy-01a19dc5-7b45-5234-751e-f82cad01aac2",
@@ -289,7 +234,7 @@
     "hood": null
    },
    {
-    "title": "The Mummy in 4K",
+    "title": "The Mummy",
     "venue": "Academy Museum · Ted Mann",
     "start": "2026-12-18T14:30:00-08:00",
     "link": "https://www.academymuseum.org/programs/detail/the-mummy-01a19dc5-ea34-df10-4176-d8cf40b623a0",
@@ -1201,12 +1146,145 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "The Phantom of the Opera",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2026-12-23T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-phantom-of-the-opera-01a19dc6-fa53-cd87-8621-6198176d5fab",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Club Kid",
+    "venue": "Vidiots",
+    "start": "2026-12-23T16:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5043966/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Elf",
+    "venue": "Vidiots",
+    "start": "2026-12-23T16:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918332/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "DIE HARD in 70mm",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2026-12-23T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/die-hard-in-70mm-12-23-2026/",
+    "note": "Introduction by Bill Hader",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "70mm",
+    "guest": true,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Tangerine",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-23T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/tangerine-12-23-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Godzilla Minus Zero",
+    "venue": "Vidiots",
+    "start": "2026-12-23T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5043967/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-23T19:30:00-08:00",
+    "link": "https://thenewbev.com/program/december-23-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": null
+   },
+   {
+    "title": "It's a Wonderful Life",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2026-12-23T19:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-23-2026/",
+    "note": "Introduction by author Sam Wasson",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": true,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Female Trouble on 35mm",
+    "venue": "Vidiots",
+    "start": "2026-12-23T19:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918334/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Tokyo Godfathers",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2026-12-23T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/tokyo-godfathers-12-23-2026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-15T08:23:26+00:00",
+    "last_ok": "2026-12-16T08:23:25+00:00",
     "screenings": 13,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
@@ -1214,24 +1292,24 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-15T08:23:26+00:00",
-    "screenings": 31,
+    "last_ok": "2026-12-16T08:23:26+00:00",
+    "screenings": 33,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
     "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-15T08:23:27+00:00",
-    "screenings": 32,
+    "last_ok": "2026-12-16T08:23:26+00:00",
+    "screenings": 35,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-15T08:23:30+00:00",
-    "screenings": 14,
+    "last_ok": "2026-12-16T08:23:29+00:00",
+    "screenings": 15,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null

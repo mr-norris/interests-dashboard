@@ -1,226 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-15T08:23:30+00:00",
- "last_attempt_at": "2026-12-15T08:23:30+00:00",
+ "fetched_at": "2026-12-16T08:23:29+00:00",
+ "last_attempt_at": "2026-12-16T08:23:29+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17439044",
-    "type": "Concert",
-    "title": "Tim Kasher",
-    "start": "2026-12-15T17:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Sid The Cat Auditorium",
-    "venue_id": "jambase:14900619",
-    "city": "South Pasadena",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Tim Kasher"
-    ],
-    "performer_ids": [
-     "jambase:48463"
-    ],
-    "headliner_ids": [
-     "jambase:48463"
-    ],
-    "link": "https://www.jambase.com/show/tim-kasher-sid-the-cat-auditorium-20261215",
-    "ticket_link": "https://link.dice.fm/n699ab513873?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16941841",
-    "type": "Concert",
-    "title": "Yung Gravy",
-    "start": "2026-12-15T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Belasco",
-    "venue_id": "jambase:70025",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yung Gravy",
-     "Terror Reid"
-    ],
-    "performer_ids": [
-     "jambase:3758269",
-     "jambase:8509214"
-    ],
-    "headliner_ids": [
-     "jambase:3758269"
-    ],
-    "link": "https://www.jambase.com/show/yung-gravy-belasco-theater-20261215",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fyung-gravy-the-joyrider-tour-los-angeles-california-12-15-2026%2Fevent%2F090065149FD56F87%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17206627",
-    "type": "Concert",
-    "title": "Midwxst",
-    "start": "2026-12-15T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "rescheduled",
-    "venue": "Echoplex",
-    "venue_id": "jambase:64280",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Midwxst"
-    ],
-    "performer_ids": [
-     "jambase:7674382"
-    ],
-    "headliner_ids": [
-     "jambase:7674382"
-    ],
-    "link": "https://www.jambase.com/show/midwxst-echoplex-20261215",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-presents-midwxst-confetti-khel-slyy-los-angeles-california-12-15-2026%2Fevent%2F09006547A3209FD3%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17352376",
-    "type": "Concert",
-    "title": "Teary",
-    "start": "2026-12-15T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Airliner",
-    "venue_id": "jambase:367085",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Teary"
-    ],
-    "performer_ids": [
-     "jambase:16071951"
-    ],
-    "headliner_ids": [
-     "jambase:16071951"
-    ],
-    "link": "https://www.jambase.com/show/teary-the-airliner-20261215",
-    "ticket_link": "https://link.dice.fm/Ed0d411e8bf4?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16523861",
-    "type": "Concert",
-    "title": "Yaelokre",
-    "start": "2026-12-15T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Fonda Theatre",
-    "venue_id": "jambase:62535",
-    "city": "Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yaelokre",
-     "Ben Caplan"
-    ],
-    "performer_ids": [
-     "jambase:14373996",
-     "jambase:50802"
-    ],
-    "headliner_ids": [
-     "jambase:14373996"
-    ],
-    "link": "https://www.jambase.com/show/yaelokre-the-fonda-theatre-20261215",
-    "ticket_link": "https://www.axs.com/events/1489880/yaelokre-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324313",
-    "type": "Concert",
-    "title": "Shintaro Sakamoto",
-    "start": "2026-12-15T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Shintaro Sakamoto",
-     "Pearl & The Oysters"
-    ],
-    "performer_ids": [
-     "jambase:4788735",
-     "jambase:3862923"
-    ],
-    "headliner_ids": [
-     "jambase:4788735"
-    ],
-    "link": "https://www.jambase.com/show/shintaro-sakamoto-lodge-room-20261215",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/shintaro-sakamoto-2/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17446467",
-    "type": "Concert",
-    "title": "Shana Sarett",
-    "start": "2026-12-15T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Shana Sarett"
-    ],
-    "performer_ids": [
-     "jambase:9632311"
-    ],
-    "headliner_ids": [
-     "jambase:9632311"
-    ],
-    "link": "https://www.jambase.com/show/shana-sarett-zebulon-20261215",
-    "ticket_link": "https://link.dice.fm/of67fc826ca2?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17414783",
     "type": "Concert",
@@ -1474,6 +1258,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17612425",
+    "type": "Concert",
+    "title": "Yasiin Bey (Mos Def)",
+    "start": "2026-12-19T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yasiin Bey (Mos Def)"
+    ],
+    "performer_ids": [
+     "jambase:216795"
+    ],
+    "headliner_ids": [
+     "jambase:216795"
+    ],
+    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261219",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-money-christmas-and-blue-note-los-angeles-tickets%2F15106013&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:16862381",
     "type": "Concert",
     "title": "Venna",
@@ -1532,36 +1346,6 @@
     "link": "https://www.jambase.com/show/pokey-lafarge-lodge-room-20261219",
     "ticket_link": "https://www.lodgeroomhlp.com/shows/pokey-lafarge-3/",
     "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17612425",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-19T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-money-christmas-and-blue-note-los-angeles-tickets%2F15106013&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -2022,7 +1806,7 @@
      "jambase:193985"
     ],
     "link": "https://www.jambase.com/show/coyote-regent-theatre-20261221",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcoyote-wspecial-guestsbrealsick-jacken-sirrealistyelohill-more-los-angeles-california-12-21-2026%2Fevent%2F0900655B8ED6547B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcoyote-wspecial-guestsxzibit-breal-sick-jacken-los-angeles-california-12-21-2026%2Fevent%2F0900655B8ED6547B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -2209,6 +1993,66 @@
     ],
     "link": "https://www.jambase.com/show/niia-blue-note-los-angeles-20261222-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fniia-blue-note-los-angeles-tickets%2F14359244&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17213035",
+    "type": "Concert",
+    "title": "Jane Monheit",
+    "start": "2026-12-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jane Monheit"
+    ],
+    "performer_ids": [
+     "jambase:243893"
+    ],
+    "headliner_ids": [
+     "jambase:243893"
+    ],
+    "link": "https://www.jambase.com/show/jane-monheit-blue-note-los-angeles-20261223",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-monheit-the-merriest-blue-note-los-angeles-tickets%2F14370204&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17213038",
+    "type": "Concert",
+    "title": "Jane Monheit",
+    "start": "2026-12-23T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Jane Monheit"
+    ],
+    "performer_ids": [
+     "jambase:243893"
+    ],
+    "headliner_ids": [
+     "jambase:243893"
+    ],
+    "link": "https://www.jambase.com/show/jane-monheit-blue-note-los-angeles-20261223-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-monheit-the-merriest-blue-note-los-angeles-tickets%2F14370214&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
     "why": "venue",
     "tracked": [],
@@ -2440,6 +2284,40 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17624442",
+    "type": "Concert",
+    "title": "Ty Segall",
+    "start": "2027-02-20T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Scribble",
+    "venue_id": "jambase:11182625",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ty Segall",
+     "Shannon Lay"
+    ],
+    "performer_ids": [
+     "jambase:47232",
+     "jambase:3754626"
+    ],
+    "headliner_ids": [
+     "jambase:47232"
+    ],
+    "link": "https://www.jambase.com/show/ty-segall-scribble-20270220",
+    "ticket_link": "https://link.dice.fm/v01a37769f61?utm_source=jambase",
+    "seller": "DICE",
+    "why": "artist",
+    "tracked": [
+     "Ty Segall"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17575361",
     "type": "Concert",
     "title": "Gatta Morta",
@@ -2605,10 +2483,9 @@
    }
   ],
   "quota": {
-   "used_before_run": 49,
-   "calls_this_run": 11,
+   "used_before_run": 60,
+   "calls_this_run": 10,
    "calls_by_purpose": {
-    "one-time ID lookups": 1,
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
@@ -2619,7 +2496,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-15T08:23:46+00:00"
+   "checked_at": "2026-12-16T08:23:42+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",

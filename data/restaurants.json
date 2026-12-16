@@ -1,10 +1,26 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-15T08:23:30+00:00",
- "last_attempt_at": "2026-12-15T08:23:30+00:00",
+ "fetched_at": "2026-12-16T08:23:29+00:00",
+ "last_attempt_at": "2026-12-16T08:23:29+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "The Most Anticipated Los Angeles Restaurant Openings, Winter 2026",
+    "link": "https://la.eater.com/coming-attractions/309342/anticipated-los-angeles-restaurant-openings-winter-2026",
+    "published": "2026-12-16T01:24:55+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "Where to Find the Best Restaurants in Palm Springs",
+    "link": "https://la.eater.com/maps/best-palm-springs-restaurants-bars-indio-coachella",
+    "published": "2026-12-15T22:54:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "The Best Dishes Eater Editors Ate This Week: December 14",
     "link": "https://la.eater.com/where-to-eat/309302/the-best-dishes-eater-editors-ate-this-week-december-14",
