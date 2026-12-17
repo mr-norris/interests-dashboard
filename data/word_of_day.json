@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-16T08:23:22+00:00",
- "last_attempt_at": "2026-12-16T08:23:22+00:00",
+ "fetched_at": "2026-12-17T08:23:23+00:00",
+ "last_attempt_at": "2026-12-17T08:23:23+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-07",
-    "word": "archisynagogue",
-    "pos": "noun",
-    "definition": "(Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles during services.",
-    "senses": [
-     "(Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles during services."
-    ],
-    "link": "https://en.wiktionary.org/wiki/archisynagogue#English"
-   },
    {
     "date": "2026-12-08",
     "word": "Maccabee",
@@ -113,21 +103,22 @@
      "A musician known for playing Beethoven's works."
     ],
     "link": "https://en.wiktionary.org/wiki/Beethovenian#English"
+   },
+   {
+    "date": "2026-12-17",
+    "word": "according to",
+    "pos": "adverb",
+    "definition": "Based on what is said or stated by; on the authority of; by the order of.",
+    "senses": [
+     "Based on what is said or stated by; on the authority of; by the order of.",
+     "Depending on.",
+     "In a manner conforming or corresponding to; in accordance with; in proportion to."
+    ],
+    "link": "https://en.wiktionary.org/wiki/according_to#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-15",
-    "word": "apapachar",
-    "pos": "verbo",
-    "meaning_es": "Abrazar o consentir con cariño.",
-    "gloss_en": "to cuddle, to pamper",
-    "example": "Mi abuela siempre nos apapacha cuando la visitamos.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/apapachar",
-    "rae_link": "https://dle.rae.es/apapachar"
-   },
    {
     "date": "2026-12-16",
     "word": "mordida",
@@ -215,6 +206,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/valer",
     "rae_link": "https://dle.rae.es/valer"
+   },
+   {
+    "date": "2026-12-24",
+    "word": "ponchar",
+    "pos": "verbo",
+    "meaning_es": "Pinchar una llanta.",
+    "gloss_en": "to get a flat",
+    "example": "Se ponchó la llanta en la carretera.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/ponchar",
+    "rae_link": "https://dle.rae.es/ponchar"
    }
   ],
   "spanish_list_size": 269,

@@ -1,7 +1,7 @@
 {
  "source": "nineteen_hz",
  "fetched_at": "2026-12-15T08:23:48+00:00",
- "last_attempt_at": "2026-12-16T08:23:43+00:00",
+ "last_attempt_at": "2026-12-17T08:23:44+00:00",
  "error": "ValueError: only 0 events found on the page; its layout may have changed",
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",

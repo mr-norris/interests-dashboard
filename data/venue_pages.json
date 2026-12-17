@@ -1,22 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-16T08:23:42+00:00",
- "last_attempt_at": "2026-12-16T08:23:42+00:00",
+ "fetched_at": "2026-12-17T08:23:43+00:00",
+ "last_attempt_at": "2026-12-17T08:23:43+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Popular Kids Club",
-    "start": "2026-12-16T18:00:00-08:00",
-    "doors": null,
-    "cover": "$15 advance, $17 at the door",
-    "performers": [],
-    "link": "https://link.dice.fm/Z5201993154c",
-    "kind": "comedy",
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page",
-    "dice_kind": "comedy"
-   },
    {
     "title": "Tommy Peltier",
     "start": "2026-12-17T18:00:00-08:00",
@@ -478,7 +466,7 @@
    "Permanent Records Roadhouse": {
     "ok": false,
     "last_ok": "2026-12-15T08:23:46+00:00",
-    "shows": 21,
+    "shows": 20,
     "error": "ValueError: no shows found on the page; its layout may have changed"
    },
    "The High Low": {

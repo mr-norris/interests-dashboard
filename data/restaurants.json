@@ -1,10 +1,28 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-16T08:23:29+00:00",
- "last_attempt_at": "2026-12-16T08:23:29+00:00",
+ "fetched_at": "2026-12-17T08:23:29+00:00",
+ "last_attempt_at": "2026-12-17T08:23:29+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "La Morocha Brings Ensenada’s Seafood Swagger to the Arts District",
+    "link": "https://la.eater.com/dining-report/309376/la-morocha-brings-ensenadas-seafood-swagger-to-the-arts-district",
+    "published": "2026-12-17T01:14:10+00:00",
+    "kind": "Review",
+    "eastside": [
+     "Downtown LA"
+    ],
+    "source": "Eater LA"
+   },
+   {
+    "title": "Eat Your Way Through Beverly Hills During the Inaugural Golden Globes Restaurant Week",
+    "link": "https://la.eater.com/where-to-eat/309310/golden-globes-restaurant-week-beverly-hills-eater",
+    "published": "2026-12-16T17:00:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "The Most Anticipated Los Angeles Restaurant Openings, Winter 2026",
     "link": "https://la.eater.com/coming-attractions/309342/anticipated-los-angeles-restaurant-openings-winter-2026",

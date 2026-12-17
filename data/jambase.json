@@ -1,288 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-16T08:23:29+00:00",
- "last_attempt_at": "2026-12-16T08:23:29+00:00",
+ "fetched_at": "2026-12-17T08:23:30+00:00",
+ "last_attempt_at": "2026-12-17T08:23:30+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17414783",
-    "type": "Concert",
-    "title": "blackbear",
-    "start": "2026-12-16T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Troubadour",
-    "venue_id": "jambase:62865",
-    "city": "West Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "blackbear"
-    ],
-    "performer_ids": [
-     "jambase:2002176"
-    ],
-    "headliner_ids": [
-     "jambase:2002176"
-    ],
-    "link": "https://www.jambase.com/show/blackbear-the-troubadour-20261216",
-    "ticket_link": "https://www.axs.com/events/1700613/blackbear-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17051487",
-    "type": "Concert",
-    "title": "Syd",
-    "start": "2026-12-16T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Wiltern",
-    "venue_id": "jambase:62766",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Syd",
-     "Jaymin"
-    ],
-    "performer_ids": [
-     "jambase:232195",
-     "jambase:17345163"
-    ],
-    "headliner_ids": [
-     "jambase:232195"
-    ],
-    "link": "https://www.jambase.com/show/syd-the-wiltern-20261216",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsyd-beard-tour-los-angeles-california-12-16-2026%2Fevent%2F0900652E9BE25BF8%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17023856",
-    "type": "Concert",
-    "title": "Josie Edwards",
-    "start": "2026-12-16T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Josie Edwards"
-    ],
-    "performer_ids": [
-     "jambase:14659505"
-    ],
-    "headliner_ids": [
-     "jambase:14659505"
-    ],
-    "link": "https://www.jambase.com/show/josie-edwards-the-echo-20261216",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjosie-edwards-los-angeles-california-12-16-2026%2Fevent%2F09006528215607BE&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17286977",
-    "type": "Concert",
-    "title": "Black Nile",
-    "start": "2026-12-16T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Black Nile"
-    ],
-    "performer_ids": [
-     "jambase:6064278"
-    ],
-    "headliner_ids": [
-     "jambase:6064278"
-    ],
-    "link": "https://www.jambase.com/show/black-nile-blue-note-los-angeles-20261216",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fblacknile-blue-note-los-angeles-tickets%2F14348504&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17383539",
-    "type": "Concert",
-    "title": "The Pan-Afrikan Peoples Arkestra",
-    "start": "2026-12-16T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "2220 Arts + Archives",
-    "venue_id": "jambase:8256968",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Pan-Afrikan Peoples Arkestra"
-    ],
-    "performer_ids": [
-     "jambase:12994474"
-    ],
-    "headliner_ids": [
-     "jambase:12994474"
-    ],
-    "link": "https://www.jambase.com/show/the-pan-afrikan-peoples-arkestra-2220-arts-archives-20261216",
-    "ticket_link": "https://link.dice.fm/B691d6519206?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16829660",
-    "type": "Concert",
-    "title": "David Archuleta",
-    "start": "2026-12-16T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "David Archuleta"
-    ],
-    "performer_ids": [
-     "jambase:254680"
-    ],
-    "headliner_ids": [
-     "jambase:254680"
-    ],
-    "link": "https://www.jambase.com/show/david-archuleta-el-rey-theatre-20261216",
-    "ticket_link": "https://www.axs.com/events/1541590/david-archuleta-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324317",
-    "type": "Concert",
-    "title": "Ruby Haunt",
-    "start": "2026-12-16T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Ruby Haunt",
-     "vhs ghost",
-     "Dream Crease"
-    ],
-    "performer_ids": [
-     "jambase:4638452",
-     "jambase:10992786",
-     "jambase:11911089"
-    ],
-    "headliner_ids": [
-     "jambase:4638452"
-    ],
-    "link": "https://www.jambase.com/show/ruby-haunt-lodge-room-20261216",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/ruby-haunt-3/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17185063",
-    "type": "Concert",
-    "title": "Shane Butler",
-    "start": "2026-12-16T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Shane Butler",
-     "Mary Lattimore"
-    ],
-    "performer_ids": [
-     "jambase:14675405",
-     "jambase:2594662"
-    ],
-    "headliner_ids": [
-     "jambase:14675405"
-    ],
-    "link": "https://www.jambase.com/show/shane-butler-zebulon-20261216",
-    "ticket_link": "https://link.dice.fm/T9c0a4d9c5ef?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17286980",
-    "type": "Concert",
-    "title": "Black Nile",
-    "start": "2026-12-16T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Black Nile"
-    ],
-    "performer_ids": [
-     "jambase:6064278"
-    ],
-    "headliner_ids": [
-     "jambase:6064278"
-    ],
-    "link": "https://www.jambase.com/show/black-nile-blue-note-los-angeles-20261216-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fblacknile-blue-note-los-angeles-tickets%2F14348514&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17175186",
     "type": "Concert",
@@ -566,36 +288,6 @@
     "link": "https://www.jambase.com/show/willi-carlisle-sid-the-cat-auditorium-20261217",
     "ticket_link": "https://link.dice.fm/Pce5525667db?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17015293",
-    "type": "Concert",
-    "title": "Baby Jane",
-    "start": "2026-12-17T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Baby Jane"
-    ],
-    "performer_ids": [
-     "jambase:10967898"
-    ],
-    "headliner_ids": [
-     "jambase:10967898"
-    ],
-    "link": "https://www.jambase.com/show/baby-jane-el-rey-theatre-20261217",
-    "ticket_link": "https://www.axs.com/events/1599952/baby-jane-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -896,11 +588,13 @@
     "country": "US",
     "performers": [
      "Glixen",
-     "Starling"
+     "Starling",
+     "Faetooth"
     ],
     "performer_ids": [
      "jambase:7911921",
-     "jambase:4291506"
+     "jambase:4291506",
+     "jambase:9276889"
     ],
     "headliner_ids": [
      "jambase:7911921"
@@ -1346,6 +1040,36 @@
     "link": "https://www.jambase.com/show/pokey-lafarge-lodge-room-20261219",
     "ticket_link": "https://www.lodgeroomhlp.com/shows/pokey-lafarge-3/",
     "seller": "Ticketing Site",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17635546",
+    "type": "Concert",
+    "title": "First Day Back",
+    "start": "2026-12-19T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "First Day Back"
+    ],
+    "performer_ids": [
+     "jambase:14574530"
+    ],
+    "headliner_ids": [
+     "jambase:14574530"
+    ],
+    "link": "https://www.jambase.com/show/first-day-back-el-rey-theatre-20261219",
+    "ticket_link": "http://www.theelrey.com?utm_source=jambase",
+    "seller": "Venue Website",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -2483,7 +2207,7 @@
    }
   ],
   "quota": {
-   "used_before_run": 60,
+   "used_before_run": 70,
    "calls_this_run": 10,
    "calls_by_purpose": {
     "tracked artists": 4,
@@ -2496,7 +2220,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-16T08:23:42+00:00"
+   "checked_at": "2026-12-17T08:23:43+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
