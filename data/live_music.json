@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-16T08:23:43+00:00",
- "last_attempt_at": "2026-12-16T08:23:43+00:00",
+ "fetched_at": "2026-12-17T03:46:15+00:00",
+ "last_attempt_at": "2026-12-17T03:46:15+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -50,6 +50,23 @@
     "tag": null,
     "source": "manual",
     "hood": "Downtown LA"
+   },
+   {
+    "title": "Small Rooms and Paul Edelstein",
+    "venue": "Solarc Brewing",
+    "start": "2026-12-16T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Small Rooms",
+     "Paul Edelstein"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "blackbear",
@@ -137,6 +154,25 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "AKA BK, Always You, Sean Gunner Lee + Belle Blue",
+    "venue": "The Airliner",
+    "start": "2026-12-16T20:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [
+     "AKA BK",
+     "Always You",
+     "Sean Gunner Lee",
+     "Belle Blue"
+    ],
+    "link": "https://dice.fm/event/nyvqd9-aka-bk-always-you-sean-gunner-lee-belle-blue-16th-dec-the-airliner-los-angeles-tickets",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "David Archuleta",
@@ -334,6 +370,38 @@
     "source": "jambase"
    },
    {
+    "title": "Luciana Rizzo",
+    "venue": "Solarc Brewing",
+    "start": "2026-12-17T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Luciana Rizzo"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "It's Almost Christmas: DJ Tuna",
+    "venue": "Justine's Wine Bar",
+    "start": "2026-12-17T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "DJ Tuna"
+    ],
+    "link": "https://www.instagram.com/justineswinebar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Hunxho",
     "venue": "The Belasco",
     "start": "2026-12-17T19:00:00-08:00",
@@ -434,6 +502,20 @@
     "source": "manual"
    },
    {
+    "title": "30 years of swag",
+    "venue": "The Airliner",
+    "start": "2026-12-17T20:00:00-08:00",
+    "doors": null,
+    "cover": "$13.60",
+    "performers": [],
+    "link": "https://link.dice.fm/c4e78dcc9ae2",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Baby Jane",
     "venue": "El Rey Theatre",
     "start": "2026-12-17T20:00:00-08:00",
@@ -502,6 +584,41 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Dunes Night",
+    "venue": "Solarc Brewing",
+    "start": "2026-12-18T17:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Funky Holiday Dance Party",
+    "venue": "Verdugo Bar",
+    "start": "2026-12-18T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Monalisa",
+     "Aski",
+     "Mixmaster Wolf",
+     "Reg Xelle",
+     "Chico the Vinyl DJ",
+     "Octavio"
+    ],
+    "link": "https://www.instagram.com/verdugobar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Drugdealer",
@@ -627,6 +744,25 @@
     "source": "jambase"
    },
    {
+    "title": "Val McCallum and Band",
+    "venue": "Nichols Canyon Music",
+    "start": "2026-12-18T20:00:00-08:00",
+    "doors": "2026-12-18T19:30:00-08:00",
+    "cover": "$44.52",
+    "performers": [
+     "Val McCallum",
+     "Michael Landau",
+     "Whynot Jansveld",
+     "Mark Stepro"
+    ],
+    "link": "https://www.eventbrite.com/e/val-mccallum-and-his-stellar-band-plays-vals-new-album-and-more-tickets-2004509450727",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Glixen",
     "venue": "El Rey Theatre",
     "start": "2026-12-18T20:00:00-08:00",
@@ -711,6 +847,24 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "Americana Joy Holiday Party",
+    "venue": "Bigfoot Lodge",
+    "start": "2026-12-18T21:00:00-08:00",
+    "doors": "2026-12-18T20:00:00-08:00",
+    "cover": "Free",
+    "performers": [
+     "Eagle Rock Gospel",
+     "Matt Axton",
+     "Hurts So Good"
+    ],
+    "link": "https://www.bigfootlodge.com/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Friday Night Karaoke w/ GG",
@@ -1040,20 +1194,6 @@
     "source": "19hz"
    },
    {
-    "title": "Recession Indicator",
-    "venue": "The Continental Club",
-    "start": "2026-12-19T22:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
-    "recurring": true,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
     "title": "Yasiin Bey (Mos Def)",
     "venue": "Blue Note Los Angeles",
     "start": "2026-12-19T22:30:00-08:00",
@@ -1069,6 +1209,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Recession Indicator",
+    "venue": "The Continental Club",
+    "start": "2026-12-19T23:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Tyler Boudreaux",
@@ -1098,6 +1252,40 @@
     "recurring": true,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "John Fatum Ensemble",
+    "venue": "Solarc Brewing",
+    "start": "2026-12-20T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "John Fatum Ensemble"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Sachi Sato, Billet Doux, I Know I Know",
+    "venue": "The Airliner",
+    "start": "2026-12-20T19:00:00-08:00",
+    "doors": null,
+    "cover": "$14.17",
+    "performers": [
+     "Sachi Sato",
+     "Billet Doux",
+     "I Know I Know"
+    ],
+    "link": "https://link.dice.fm/Aa6f9c9822f7",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
     "tag": null,
     "source": "manual"
    },

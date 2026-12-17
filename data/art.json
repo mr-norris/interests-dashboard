@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-16T08:23:29+00:00",
- "last_attempt_at": "2026-12-16T08:23:29+00:00",
+ "fetched_at": "2026-12-17T03:46:15+00:00",
+ "last_attempt_at": "2026-12-17T03:46:15+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -147,6 +147,14 @@
     "link": "https://houseofseiko.info/exhibitions/",
     "note": "Verify the official site before adding events.",
     "neighborhood": "East Hollywood",
+    "favorite": false
+   },
+   {
+    "name": "Subliminal Projects",
+    "address": "1331 W. Sunset Blvd, Los Angeles, CA",
+    "link": null,
+    "note": "Verify the official site before adding events.",
+    "neighborhood": "Echo Park",
     "favorite": false
    },
    {
@@ -916,6 +924,34 @@
     "picks": []
    },
    {
+    "title": "Quil Lemons: America, Too",
+    "gallery": "HVW8 Gallery",
+    "neighborhood": "Fairfax",
+    "hood": null,
+    "date": "2026-12-18",
+    "time": "19:00",
+    "ends": "2027-01-23",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://hvw8.com/exhibitions/quil-lemons-america-too/",
+    "note": "Verified 2026-12-16 on HVW8 Gallery exhibition page: opening reception Friday, December 18, 2026, 7-10pm, by RSVP, 18+; on view December 18, 2026-January 23, 2027.",
+    "picks": []
+   },
+   {
+    "title": "Glen E. Friedman book signing and print release",
+    "gallery": "Subliminal Projects",
+    "neighborhood": "Echo Park",
+    "hood": "Echo Park",
+    "date": "2026-12-19",
+    "time": "17:00",
+    "ends": null,
+    "kind": "event",
+    "favorite": false,
+    "link": "https://obeygiant.com/obey-seasonal-disobedience-holiday-market-opens-on-dec-19-20th-at-subliminal-projects/",
+    "note": "Verified 2026-12-16 on the Obey Giant event page: Saturday, December 19, 2026, 5-8pm at Subliminal Projects, 1331 W. Sunset Blvd; book signing for We've Got a Bigger Problem Now, with a print release. RSVP requested.",
+    "picks": []
+   },
+   {
     "title": "Half Japanese: The Band That Would Be King screening and Q&A",
     "gallery": "MutMuz Gallery",
     "neighborhood": "Downtown LA",
@@ -930,6 +966,20 @@
     "picks": []
    },
    {
+    "title": "Carlos Rolón: Boulevard of Dreams",
+    "gallery": "Charlie James Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2027-01-08",
+    "time": "17:00",
+    "ends": "2027-02-06",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.cjamesgallery.com/exhibitions/boulevardofdreams",
+    "note": "Verified 2026-12-16 on Charlie James Gallery exhibition page: opening reception Friday, January 8, 2027, 5-8pm at 961 Chung King Road; on view January 8-February 6, 2027.",
+    "picks": []
+   },
+   {
     "title": "Beautiful Mutants Closing Reception",
     "gallery": "MutMuz Gallery",
     "neighborhood": "Downtown LA",
@@ -941,6 +991,62 @@
     "favorite": false,
     "link": "https://www.mutmuzgallery.com/events",
     "note": "Verified 2026-12-09 on MutMuz official events page: closing reception January 9, 6-9pm.",
+    "picks": []
+   },
+   {
+    "title": "Brandon D. Landers: WIT A SIDE OF GREENS",
+    "gallery": "Regen Projects",
+    "neighborhood": "Hollywood",
+    "hood": null,
+    "date": "2027-01-09",
+    "time": "18:00",
+    "ends": "2027-02-28",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.regenprojects.com/exhibitions/brandon-d-landers",
+    "note": "Verified 2026-12-16 on Regen Projects exhibition page: opening reception Saturday, January 9, 2027, 6-8pm; on view January 9-February 28, 2027.",
+    "picks": []
+   },
+   {
+    "title": "Huma Bhabha: Another Table",
+    "gallery": "David Kordansky Gallery",
+    "neighborhood": "Mid-City",
+    "hood": null,
+    "date": "2027-01-15",
+    "time": "18:00",
+    "ends": "2027-02-28",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.davidkordanskygallery.com/exhibitions/huma-bhabha",
+    "note": "Verified 2026-12-16 on David Kordansky Gallery exhibition page: opening reception Friday, January 15, 2027, 6-8pm at 5130 W. Edgewood Pl; on view January 15-February 28, 2027.",
+    "picks": []
+   },
+   {
+    "title": "Lauren Halsey",
+    "gallery": "David Kordansky Gallery",
+    "neighborhood": "Mid-City",
+    "hood": null,
+    "date": "2027-01-15",
+    "time": "18:00",
+    "ends": "2027-02-28",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.davidkordanskygallery.com/exhibitions/lauren-halsey3",
+    "note": "Verified 2026-12-16 on David Kordansky Gallery exhibition page: new wall-based engravings, opening reception Friday, January 15, 2027, 6-8pm at 5130 W Edgewood Pl; on view January 15-February 28, 2027. No exhibition title given on the page.",
+    "picks": []
+   },
+   {
+    "title": "Sam Gilliam: Sewn",
+    "gallery": "David Kordansky Gallery",
+    "neighborhood": "Mid-City",
+    "hood": null,
+    "date": "2027-01-15",
+    "time": "18:00",
+    "ends": "2027-02-28",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.davidkordanskygallery.com/exhibitions/sam-gilliam4",
+    "note": "Verified 2026-12-16 on David Kordansky Gallery exhibition page: opening reception Friday, January 15, 2027, 6-8pm at 5130 W Edgewood Pl; on view January 15-February 28, 2027.",
     "picks": []
    }
   ]
