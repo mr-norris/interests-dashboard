@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-17T08:23:43+00:00",
- "last_attempt_at": "2026-12-17T08:23:43+00:00",
+ "fetched_at": "2026-12-18T01:14:35+00:00",
+ "last_attempt_at": "2026-12-18T01:14:35+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -291,6 +291,17 @@
     "source": "venue page"
    },
    {
+    "title": "Friday Night Karaoke w/ GG",
+    "start": "2027-01-15T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-15/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Ughh",
     "start": "2027-01-16T18:00:00-08:00",
     "doors": null,
@@ -302,6 +313,17 @@
     "link": "https://www.permanentrecordsroadhouse.com/",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Karaoke Night w/ KJ Yonny",
+    "start": "2027-01-16T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2027-01-16/",
+    "kind": "karaoke",
+    "venue": "The High Low",
     "source": "venue page"
    },
    {
@@ -464,16 +486,16 @@
   ],
   "venues": {
    "Permanent Records Roadhouse": {
-    "ok": false,
-    "last_ok": "2026-12-15T08:23:46+00:00",
+    "ok": true,
+    "last_ok": "2026-12-18T01:14:36+00:00",
     "shows": 20,
-    "error": "ValueError: no shows found on the page; its layout may have changed"
+    "error": null
    },
    "The High Low": {
-    "ok": false,
-    "last_ok": "2026-12-15T08:23:48+00:00",
-    "shows": 19,
-    "error": "ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
+    "ok": true,
+    "last_ok": "2026-12-18T01:14:38+00:00",
+    "shows": 21,
+    "error": null
    }
   },
   "dice": {

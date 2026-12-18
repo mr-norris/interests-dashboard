@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-17T08:23:29+00:00",
- "last_attempt_at": "2026-12-17T08:23:29+00:00",
+ "fetched_at": "2026-12-18T01:14:23+00:00",
+ "last_attempt_at": "2026-12-18T01:14:23+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "Cocktail Bars Heating Up LA Right Now",
+    "link": "https://la.eater.com/maps/best-hottest-new-bars-lounges-cocktails-los-angeles",
+    "published": "2026-12-17T21:37:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "La Morocha Brings Ensenada’s Seafood Swagger to the Arts District",
     "link": "https://la.eater.com/dining-report/309376/la-morocha-brings-ensenadas-seafood-swagger-to-the-arts-district",
@@ -226,7 +234,23 @@
     "source": "Eater LA"
    }
   ],
-  "closings": [],
+  "closings": [
+   {
+    "title": "The Arts District’s Camélia Will Close in January 2027",
+    "link": "https://la.eater.com/restaurant-closings/309392/camelia-closure-arts-district-downtown-los-angeles",
+    "published": "2026-12-17T22:20:49+00:00",
+    "places": [
+     {
+      "name": "Camélia",
+      "lists": [
+       "Restaurants"
+      ],
+      "neighborhood": "Downtown LA"
+     }
+    ],
+    "source": "Eater LA"
+   }
+  ],
   "keep_days": 60,
   "roundup_url": "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles",
   "source_name": "Eater LA",

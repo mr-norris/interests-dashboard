@@ -1,24 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-17T08:23:25+00:00",
- "last_attempt_at": "2026-12-17T08:23:25+00:00",
+ "fetched_at": "2026-12-18T01:14:18+00:00",
+ "last_attempt_at": "2026-12-18T01:14:18+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "The Mummy",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-17T14:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/the-mummy-01a19dc5-7b45-5234-751e-f82cad01aac2",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
    {
     "title": "Student Confidential",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -73,19 +60,6 @@
     "guest": true,
     "directors": [],
     "hood": null
-   },
-   {
-    "title": "Vidiots Holiday Shindig!",
-    "venue": "Vidiots",
-    "start": "2026-12-17T20:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4999999/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
    },
    {
     "title": "Carol",
@@ -740,7 +714,7 @@
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-20T19:00:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/being-heumann-coda-12-20-2026/",
-    "note": "Q&A with filmmaker Siân Heder",
+    "note": "Q&A with filmmaker Siân Heder. Moderated by Stacey Wilson Hunt.",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -1349,7 +1323,7 @@
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-17T08:23:26+00:00",
+    "last_ok": "2026-12-18T01:14:18+00:00",
     "screenings": 14,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
@@ -1357,7 +1331,7 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-17T08:23:27+00:00",
+    "last_ok": "2026-12-18T01:14:19+00:00",
     "screenings": 36,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
@@ -1365,16 +1339,16 @@
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-17T08:23:27+00:00",
-    "screenings": 38,
+    "last_ok": "2026-12-18T01:14:20+00:00",
+    "screenings": 37,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-17T08:23:29+00:00",
-    "screenings": 13,
+    "last_ok": "2026-12-18T01:14:23+00:00",
+    "screenings": 12,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null

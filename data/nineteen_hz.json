@@ -1,26 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-15T08:23:48+00:00",
- "last_attempt_at": "2026-12-17T08:23:44+00:00",
- "error": "ValueError: only 0 events found on the page; its layout may have changed",
+ "fetched_at": "2026-12-18T01:14:38+00:00",
+ "last_attempt_at": "2026-12-18T01:14:38+00:00",
+ "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 494,
+  "events": 492,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Scenario",
-    "venue": "The Love Song Bar",
-    "city": "Los Angeles",
-    "start": "2026-12-16T21:00:00-08:00",
-    "cover": "Free w/RSVP",
-    "link": "https://www.eventbrite.com/o/scenario-33789237499",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Love Song Bar",
-    "recurring": "weekly"
-   },
    {
     "title": "Baby Jane",
     "venue": "El Rey Theatre",
@@ -55,6 +43,17 @@
     "at_venue": "The Airliner"
    },
    {
+    "title": "El Nick Dgo, DJ Softpaws, Chemical Buse, Duroduro",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2026-12-18T22:00:00-08:00",
+    "cover": "$10-20",
+    "link": "https://posh.vip/e/lickndip-1218-1720-warehouse",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
+   },
+   {
     "title": "Rave Jesus - Rave Revival Fall Tour",
     "venue": "Teragram Ballroom",
     "city": "Los Angeles",
@@ -75,6 +74,29 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Airliner"
+   },
+   {
+    "title": "Disco Christmas w/ Shana Sarett - Free Dance Party",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2026-12-23T21:00:00-08:00",
+    "cover": "free",
+    "link": "https://dice.fm/event/6b185102385908000116fdeb",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "city": "Los Angeles",
+    "start": "2026-12-23T21:00:00-08:00",
+    "cover": "Free w/RSVP",
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Love Song Bar",
+    "recurring": "weekly"
    },
    {
     "title": "D.O.S. Definition Of Sound: Scott Martin & Derek Monteiro",
@@ -185,6 +207,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
+   },
+   {
+    "title": "C*Nty Classics Dance Party, Shana Sarett & Vince Rossi DJs",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2027-01-08T22:00:00-08:00",
+    "cover": "free",
+    "link": "https://dice.fm/event/6b178ea3e14abe0001718062",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
    },
    {
     "title": "Boolymon",

@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-17T08:23:30+00:00",
- "last_attempt_at": "2026-12-17T08:23:30+00:00",
+ "fetched_at": "2026-12-18T01:14:23+00:00",
+ "last_attempt_at": "2026-12-18T01:14:23+00:00",
  "error": null,
  "data": {
   "events": [
@@ -194,7 +194,7 @@
      "jambase:8734305"
     ],
     "link": "https://www.jambase.com/show/hunxho-belasco-theater-20261217",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-2night-only-tour-los-angeles-california-12-17-2026%2Fevent%2F09006536B17C945A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-2night-only-tour-los-angeles-california-12-17-2026%2Fevent%2F09006536B17C945A&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -756,7 +756,7 @@
      "jambase:6107136"
     ],
     "link": "https://www.jambase.com/show/groop-the-echo-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-19-2026%2Fevent%2F09006583E2A10DEA%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-19-2026%2Fevent%2F09006583E2A10DEA&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -1314,7 +1314,7 @@
      "jambase:13369638"
     ],
     "link": "https://www.jambase.com/show/ksuuvi-echoplex-20261220",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fksuuvi-los-angeles-california-12-20-2026%2Fevent%2F0900655ACC2AB763%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fksuuvi-los-angeles-california-12-20-2026%2Fevent%2F0900655ACC2AB763&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
@@ -1976,6 +1976,38 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17647844",
+    "type": "Concert",
+    "title": "Gatta Morta",
+    "start": "2027-02-12T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Alex’s Bar",
+    "venue_id": "jambase:63385",
+    "city": "Long Beach",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Gatta Morta"
+    ],
+    "performer_ids": [
+     "jambase:17536122"
+    ],
+    "headliner_ids": [
+     "jambase:17536122"
+    ],
+    "link": "https://www.jambase.com/show/gatta-morta-alexs-bar-20270212",
+    "ticket_link": "https://link.dice.fm/Ze54e50f8558?utm_source=jambase",
+    "seller": "DICE",
+    "why": "artist",
+    "tracked": [
+     "Gatta Morta"
+    ],
+    "at_followed_venue": false,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17440473",
     "type": "Concert",
     "title": "Nu Genea",
@@ -2207,7 +2239,7 @@
    }
   ],
   "quota": {
-   "used_before_run": 70,
+   "used_before_run": 80,
    "calls_this_run": 10,
    "calls_by_purpose": {
     "tracked artists": 4,
@@ -2220,7 +2252,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-17T08:23:43+00:00"
+   "checked_at": "2026-12-18T01:14:35+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -2235,17 +2267,18 @@
   "dropped_cities": {
    "San Francisco": 17,
    "Stockton": 1,
-   "Fresno": 1,
-   "Bakersfield": 1,
+   "Fresno": 2,
+   "Bakersfield": 2,
    "Valley Center": 1,
    "Pomona": 1,
    "Felton": 1,
    "Del Mar": 1,
    "Solana Beach": 1,
    "Napa": 1,
-   "Pioneertown": 2,
+   "Pioneertown": 3,
    "Oakland": 4,
    "Roseville": 1,
+   "Santa Cruz": 1,
    "San Diego": 2,
    "Highland": 1,
    "Sacramento": 1

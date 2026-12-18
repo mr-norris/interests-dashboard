@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-17T08:23:23+00:00",
- "last_attempt_at": "2026-12-17T08:23:23+00:00",
+ "fetched_at": "2026-12-18T01:14:12+00:00",
+ "last_attempt_at": "2026-12-18T01:14:12+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-08",
-    "word": "Maccabee",
-    "pos": "noun",
-    "definition": "(Judaism, biblical, historical, chiefly in the plural, also attributive) A member or follower of the family of Judas Maccabeus, who led a revolt against the Seleucid Empire during the second century B.C.E., which eventually resulted in the establishment of Jewish independence in the Land of Israel.",
-    "senses": [
-     "(Judaism, biblical, historical, chiefly in the plural, also attributive) A member or follower of the family of Judas Maccabeus, who led a revolt against the Seleucid Empire during the second century B.C.E., which eventually resulted in the establishment of Jewish independence in the Land of Israel.",
-     "(figurative) A rebel, a revolutionary."
-    ],
-    "link": "https://en.wiktionary.org/wiki/Maccabee#English"
-   },
    {
     "date": "2026-12-09",
     "word": "gelt",
@@ -115,6 +104,16 @@
      "In a manner conforming or corresponding to; in accordance with; in proportion to."
     ],
     "link": "https://en.wiktionary.org/wiki/according_to#English"
+   },
+   {
+    "date": "2026-12-18",
+    "word": "shaheed",
+    "pos": "noun",
+    "definition": "(Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise.",
+    "senses": [
+     "(Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise."
+    ],
+    "link": "https://en.wiktionary.org/wiki/shaheed#English"
    }
   ],
   "english_error": null,

@@ -1,21 +1,21 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-17T08:23:44+00:00",
- "last_attempt_at": "2026-12-17T08:23:44+00:00",
+ "fetched_at": "2026-12-18T01:14:39+00:00",
+ "last_attempt_at": "2026-12-18T01:14:39+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "nineteen_hz": {
-   "shows": 4,
-   "fetched_at": "2026-12-15T08:23:48+00:00",
-   "error": "ValueError: only 0 events found on the page; its layout may have changed"
+   "shows": 7,
+   "fetched_at": "2026-12-18T01:14:38+00:00",
+   "error": null
   },
   "jambase": {
    "shows": 67,
-   "fetched_at": "2026-12-17T08:23:30+00:00",
+   "fetched_at": "2026-12-18T01:14:23+00:00",
    "error": null,
    "usage": {
-    "used": 80,
+    "used": 90,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"
@@ -156,7 +156,7 @@
     "cover": null,
     "tz": null,
     "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-2night-only-tour-los-angeles-california-12-17-2026%2Fevent%2F09006536B17C945A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-2night-only-tour-los-angeles-california-12-17-2026%2Fevent%2F09006536B17C945A&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
@@ -671,6 +671,20 @@
     "source": "manual"
    },
    {
+    "title": "El Nick Dgo, DJ Softpaws, Chemical Buse, Duroduro",
+    "venue": "1720",
+    "start": "2026-12-18T22:00:00-08:00",
+    "doors": null,
+    "cover": "$10-20",
+    "performers": [],
+    "link": "https://posh.vip/e/lickndip-1218-1720-warehouse",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "GROOP",
     "venue": "The Echo",
     "start": "2026-12-19T16:30:00-08:00",
@@ -682,7 +696,7 @@
      "Shannon Lay",
      "Emily Rose and the Rounders"
     ],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-19-2026%2Fevent%2F09006583E2A10DEA%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-19-2026%2Fevent%2F09006583E2A10DEA&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
@@ -1093,7 +1107,7 @@
     "cover": null,
     "tz": null,
     "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fksuuvi-los-angeles-california-12-20-2026%2Fevent%2F0900655ACC2AB763%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fksuuvi-los-angeles-california-12-20-2026%2Fevent%2F0900655ACC2AB763&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
@@ -1519,6 +1533,34 @@
     "kind": "trivia",
     "tag": null,
     "source": "manual"
+   },
+   {
+    "title": "Disco Christmas w/ Shana Sarett - Free Dance Party",
+    "venue": "Zebulon",
+    "start": "2026-12-23T21:00:00-08:00",
+    "doors": null,
+    "cover": "free",
+    "performers": [],
+    "link": "https://dice.fm/event/6b185102385908000116fdeb",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "start": "2026-12-23T21:00:00-08:00",
+    "doors": null,
+    "cover": "Free w/RSVP",
+    "performers": [],
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "Jane Monheit",

@@ -1,7 +1,7 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-17T08:23:23+00:00",
- "last_attempt_at": "2026-12-17T08:23:23+00:00",
+ "fetched_at": "2026-12-18T01:14:13+00:00",
+ "last_attempt_at": "2026-12-18T01:14:13+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -70,10 +70,11 @@
     "start": "2026-12-17T21:00:00-08:00",
     "room": "Original Room",
     "performers": [
-     "Katherine Blanford",
+     "Kevin Nealon",
      "Chris Spencer",
+     "Francisco Ramos",
      "Dean Delray",
-     "Dustin Ybarra"
+     "Fahim Anwar"
     ],
     "link": "https://events.leapevents.com/event/originals-2026-december17th",
     "venue": "The Comedy Store",
@@ -278,10 +279,10 @@
     "room": "Main Room",
     "performers": [
      "Nikki Glaser",
-     "Vicki Barbolak",
+     "Pauly Shore",
+     "Harland Williams",
      "Chris “Comedian CP” Powell",
-     "Rick Ingraham",
-     "Stephen Furey"
+     "Alycia Cooper"
     ],
     "link": "https://events.leapevents.com/event/bots-2026-december18th",
     "venue": "The Comedy Store",
@@ -328,7 +329,13 @@
     "title": "Headliners of the OR Late Night",
     "start": "2026-12-18T21:30:00-08:00",
     "room": "Original Room",
-    "performers": [],
+    "performers": [
+     "Orny Adams",
+     "Amy Miller",
+     "Amir K",
+     "Blair Socci",
+     "Lara Beitz"
+    ],
     "link": "https://events.leapevents.com/event/930-headliners-2026-december18th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
@@ -404,9 +411,15 @@
     "room": "The Lab",
     "performers": [
      "Kayla Hardy",
-     "Amber Easton"
+     "Jonesy",
+     "Steve Hernandez",
+     "Wendy Jean",
+     "Jesse Zand",
+     "Mike Courchain",
+     "Kyle Tomlin",
+     "Jake Caddel"
     ],
-    "link": "https://improv.com/hollywood/event/la+vs.+transplants+ft.+kayla+hardy%2c+amber+easton+and+more+tba/14410084/",
+    "link": "https://improv.com/hollywood/event/la+vs.+transplants+ft.+kayla+hardy%2c+jonesy%2c+steve+hernandez%2c+wendy+jean%2c+jesse+zand%2c+mike+courchain%2c+kyle+tomlin%2c+jake+caddel%2c+cocky+rocky+and+more+tba/14410084/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -450,10 +463,11 @@
     "start": "2026-12-19T19:00:00-08:00",
     "room": "Main Room",
     "performers": [
+     "Harland Williams",
+     "Marc Maron",
      "Chris Spencer",
      "Lara Beitz",
-     "Argus Hamilton",
-     "Rick Ingraham"
+     "Argus Hamilton"
     ],
     "link": "https://events.leapevents.com/event/bots-2026-december19th",
     "venue": "The Comedy Store",
@@ -530,15 +544,15 @@
     "room": "The Lab",
     "performers": [
      "Ramsey Badawi",
+     "Dvontre Coleman",
      "Zack Chapaloni",
      "Arijana Ramic",
      "Ellen Harrold",
      "Jenny Johnson",
      "Arzo Dotson",
-     "Julian Fernandez",
-     "and More TBA"
+     "Julian Fernandez"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+lab+ft.+ramsey+badawi%2c+zack+chapaloni%2c+arijana+ramic%2c+ellen+harrold%2c+jenny+johnson%2c+arzo+dotson%2c+julian+fernandez%2c+and+more+tba/14430114/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+lab+ft.+ramsey+badawi%2c+dvontre+coleman%2c+zack+chapaloni%2c+arijana+ramic%2c+ellen+harrold%2c+jenny+johnson%2c+arzo+dotson%2c+julian+fernandez%2c+and+more+tba/14430114/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -548,7 +562,13 @@
     "title": "Headliners of the OR",
     "start": "2026-12-19T20:00:00-08:00",
     "room": "Original Room",
-    "performers": [],
+    "performers": [
+     "Chris Estrada",
+     "Brent Morin",
+     "Kelly Ryan",
+     "Jessie “Jetski” Johnson",
+     "Kevin Christy"
+    ],
     "link": "https://events.leapevents.com/event/8pm-headliners-2026-december19th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
@@ -605,13 +625,14 @@
     "room": "The Main Room",
     "performers": [
      "Harland Williams",
+     "Donnell Rawlings",
      "Jessie \"Jetski\" Johnson",
      "Jay Larson",
      "Lara Beitz",
      "Mark Ellis",
      "Justine Marino"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+harland+williams%2c+jessie+%22jetski%22+johnson%2c+jay+larson%2c+lara+beitz%2c+mark+ellis%2c+justine+marino+and+more+tba/14454654/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+harland+williams%2c+donnell+rawlings%2c+jessie+%22jetski%22+johnson%2c+jay+larson%2c+lara+beitz%2c+mark+ellis%2c+justine+marino+and+more+tba/14454654/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -644,11 +665,11 @@
     "start": "2026-12-19T22:00:00-08:00",
     "room": "Main Room",
     "performers": [
+     "Fahim Anwar",
      "Orny Adams",
-     "Ron G",
      "Nicole Aimee Schreiber",
-     "Jeremiah Watkins",
-     "Earl Skakel"
+     "Dean Delray",
+     "Blair Socci"
     ],
     "link": "https://events.leapevents.com/event/late-night-2026-december19th",
     "venue": "The Comedy Store",
@@ -660,7 +681,13 @@
     "title": "Headliners of the OR Late Night",
     "start": "2026-12-19T22:30:00-08:00",
     "room": "Original Room",
-    "performers": [],
+    "performers": [
+     "Mark Ellis",
+     "Tom Thakkar",
+     "Felicia Folkes",
+     "Jessica Michelle Singleton",
+     "Zack Chapaloni"
+    ],
     "link": "https://events.leapevents.com/event/930-headliners-2026-december19th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
@@ -775,10 +802,11 @@
      "Kevin Nealon",
      "Ian Fidance",
      "Loni Love",
+     "Charles Fleischer",
      "Dan Levy",
      "Kelly Ryan"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+kevin+nealon%2c+ian+fidance%2c+loni+love%2c+dan+levy%2c+kelly+ryan+and+more+tba/15080743/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+kevin+nealon%2c+ian+fidance%2c+loni+love%2c+charles+fleischer%2c+dan+levy%2c+kelly+ryan+and+more+tba/15080743/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -829,9 +857,10 @@
     "room": "Original Room",
     "performers": [
      "Chris Estrada",
-     "Blair Socci",
      "Amy Miller",
-     "Asif Ali"
+     "Asif Ali",
+     "Logan Guntzelman",
+     "Kevin Nealon"
     ],
     "link": "https://events.leapevents.com/event/headliners-2026-december20th",
     "venue": "The Comedy Store",
@@ -906,9 +935,12 @@
      "Nikki Glaser",
      "Anthony Jeselnik",
      "Jay Leno",
-     "Brian Monarch and Very Special Guests"
+     "Kira Soltanovich",
+     "Brian Monarch",
+     "Leah Knauer",
+     "and Very Special Guests"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+anthony+jeselnik%2c+jay+leno%2c+brian+monarch+and+very+special+guests/14430074/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+anthony+jeselnik%2c+jay+leno%2c+kira+soltanovich%2c+brian+monarch%2c+leah+knauer%2c+and+very+special+guests/14430074/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1049,12 +1081,14 @@
     "start": "2026-12-22T19:30:00-08:00",
     "room": "The Main Room",
     "performers": [
+     "Sebastian Maniscalco",
      "Jay Leno",
+     "Arsenio Hall",
      "Craig Robinson",
-     "Ron Funches",
-     "Brian Monarch and Very Special Guests"
+     "Brian Monarch",
+     "Maxi Witrak and Very Special Guests"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+jay+leno%2c+craig+robinson%2c+ron+funches%2c+brian+monarch+and+very+special+guests/14390454/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+sebastian+maniscalco%2c+jay+leno%2c+arsenio+hall%2c+craig+robinson%2c+brian+monarch%2c+maxi+witrak+and+very+special+guests/14390454/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1067,9 +1101,9 @@
     "performers": [
      "Stephen Furey",
      "David Spade",
-     "Nikki Glaser",
      "Shapel Lacey",
-     "Craig Conant"
+     "Craig Conant",
+     "Ron Funches"
     ],
     "link": "https://events.leapevents.com/event/cronies-2026-december",
     "venue": "The Comedy Store",
@@ -1081,7 +1115,12 @@
     "title": "The Regulars",
     "start": "2026-12-22T20:30:00-08:00",
     "room": "Original Room",
-    "performers": [],
+    "performers": [
+     "Surprise Guest",
+     "Fahim Anwar",
+     "Caroline Rhea",
+     "Orny Adams"
+    ],
     "link": "https://events.leapevents.com/event/headliners-2026-december22nd",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
@@ -1141,6 +1180,17 @@
     "source": "venue page"
    },
    {
+    "title": "Ian Fidance",
+    "start": "2026-12-23T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/ian-fidance-2026-dec23",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Nikki Glaser, Chris Millhouse, Jason Collings",
     "start": "2026-12-23T19:45:00-08:00",
     "room": "Legendary Room",
@@ -1148,6 +1198,19 @@
     "link": "https://events.leapevents.com/event/the-comedy-spotlight-12-23-26-745pm",
     "venue": "The Ice House",
     "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Rene Vaca: Leg Day",
+    "start": "2026-12-23T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Rene Vaca"
+    ],
+    "link": "https://events.leapevents.com/event/rene-vaca-2026",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1163,57 +1226,124 @@
     "source": "venue page"
    },
    {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-23T20:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Iliza Shlesinger",
+     "Oliver Polak"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+oliver+polak+and+more+tba/15086633/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2026-12-23T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Katherine Blanford",
+     "Jeremiah Watkins",
+     "Ron G"
+    ],
+    "link": "https://events.leapevents.com/event/headliners-2026-december23rd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2026-12-23T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/set-mic-2026-december23rd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2026-12-23T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2026-december23rd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Christmas Eve",
     "start": "2026-12-24T19:30:00-08:00",
     "room": "The Main Room",
     "performers": [],
-    "link": "https://improv.com/hollywood/event/christmas+eve+with+jay+leno%2c+brian+monarch+and+very+special+guests/14390464/",
+    "link": "https://improv.com/hollywood/event/christmas+eve+with+jay+leno%2c+trevor+wallace%2c+brian+monarch%2c+eric+freedman%2c+and+very+special+guests/14390464/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Originals",
+    "start": "2026-12-24T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Jeff Dye",
+     "Logan Guntzelman",
+     "Dean Delray",
+     "Sandy Danto"
+    ],
+    "link": "https://events.leapevents.com/event/originals-2026-december24th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
-    "ok": false,
-    "checked": "2026-12-17T08:23:24+00:00",
-    "last_ok": "2026-12-15T08:23:23+00:00",
-    "shows": 32,
-    "error": "ValueError: no shows found on the page; its layout may have changed"
+    "ok": true,
+    "checked": "2026-12-18T01:14:16+00:00",
+    "last_ok": "2026-12-18T01:14:16+00:00",
+    "shows": 38,
+    "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-17T08:23:24+00:00",
-    "last_ok": "2026-12-17T08:23:24+00:00",
+    "checked": "2026-12-18T01:14:17+00:00",
+    "last_ok": "2026-12-18T01:14:17+00:00",
     "shows": 9,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-17T08:23:24+00:00",
-    "last_ok": "2026-12-17T08:23:24+00:00",
-    "shows": 18,
+    "checked": "2026-12-18T01:14:17+00:00",
+    "last_ok": "2026-12-18T01:14:17+00:00",
+    "shows": 19,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": false,
-    "checked": "2026-12-17T08:23:25+00:00",
-    "last_ok": "2026-12-15T08:23:25+00:00",
+    "ok": true,
+    "checked": "2026-12-18T01:14:17+00:00",
+    "last_ok": "2026-12-18T01:14:17+00:00",
     "shows": 0,
-    "error": "ValueError: no shows found on the page; its layout may have changed"
+    "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-17T08:23:25+00:00",
-    "last_ok": "2026-12-17T08:23:25+00:00",
+    "checked": "2026-12-18T01:14:17+00:00",
+    "last_ok": "2026-12-18T01:14:17+00:00",
     "shows": 10,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-17T08:23:25+00:00",
-    "last_ok": "2026-12-17T08:23:25+00:00",
+    "checked": "2026-12-18T01:14:18+00:00",
+    "last_ok": "2026-12-18T01:14:18+00:00",
     "shows": 21,
     "error": null
    }
