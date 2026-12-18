@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-18T01:19:43+00:00",
- "last_attempt_at": "2026-12-18T01:19:43+00:00",
+ "fetched_at": "2026-12-18T01:26:54+00:00",
+ "last_attempt_at": "2026-12-18T01:26:54+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -1896,6 +1896,38 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "King Gizzard & the Lizard Wizard",
+    "venue": "Hollywood Forever",
+    "start": "2027-08-05T19:00:00-07:00",
+    "doors": "2027-08-05T18:00:00-07:00",
+    "cover": null,
+    "performers": [],
+    "link": "https://hollywoodforever.com/event/king-gizzard-the-lizard-wizard/",
+    "recurring": false,
+    "tracked": [
+     "King Gizzard & the Lizard Wizard"
+    ],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "King Gizzard & the Lizard Wizard",
+    "venue": "Hollywood Forever",
+    "start": "2027-08-06T19:00:00-07:00",
+    "doors": "2027-08-06T18:00:00-07:00",
+    "cover": null,
+    "performers": [],
+    "link": "https://hollywoodforever.com/event/king-gizzard-the-lizard-wizard/",
+    "recurring": false,
+    "tracked": [
+     "King Gizzard & the Lizard Wizard"
+    ],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    }
   ],
   "unconfirmed": [
