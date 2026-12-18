@@ -65,12 +65,12 @@ def check_artists(artists: list) -> None:
 
 
 def picks_window(cfg: dict) -> int:
-    """How many days ahead My Picks looks: 'picks_window_days' in config/live-artists.json (90, about three months,
-    at the owner's request, December 17, 2026: a show further out appears once it comes inside it). The data keeps
-    every show however far ahead; the page applies the window, so a show enters it on the right day."""
-    days = cfg.get("picks_window_days", 90)
+    """How many days ahead My Picks looks: 'picks_window_days' in config/live-artists.json (180, about six months,
+    the owner's choice: a show further out appears once it comes inside it). The data keeps every show however far
+    ahead; the page applies the window, so a show enters it on the right day."""
+    days = cfg.get("picks_window_days", 180)
     if not isinstance(days, int) or isinstance(days, bool) or not 7 <= days <= 400:
-        raise SystemExit("config/live-artists.json: 'picks_window_days' should be a whole number of days from 7 to 400 (90 is about three months)")
+        raise SystemExit("config/live-artists.json: 'picks_window_days' should be a whole number of days from 7 to 400 (180 is about six months)")
     return days
 
 

@@ -23,9 +23,9 @@ class CheckArtists(unittest.TestCase):
 
 
 class PicksWindow(unittest.TestCase):
-    def test_three_months_unless_the_file_says_otherwise(self):
-        self.assertEqual(picks_window({}), 90)
-        self.assertEqual(picks_window({"picks_window_days": 180}), 180)
+    def test_six_months_unless_the_file_says_otherwise(self):
+        self.assertEqual(picks_window({}), 180)
+        self.assertEqual(picks_window({"picks_window_days": 90}), 90)
 
     def test_anything_but_a_sensible_number_of_days_stops(self):
         for bad in ("90", 0, 3, 9000, 90.5, True, None):

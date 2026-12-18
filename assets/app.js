@@ -489,7 +489,7 @@ function renderMusic(file, ebFile, artFile) {
     for (const box of [mine, whatsOn]) box.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
     return;
   }
-  // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, about three months ahead
+  // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, about six months ahead
   // (each shown once, here; headed "My Picks"; it was "Your favorites in town" until December 7, 2026), and Live Music, headed "Who else is playing this week" until December 8, 2026 (all venues, next 7 days) on the right. They stack on
   // a phone.
   // Both lists follow the neighborhood buttons (owner, December 8, 2026): a show counts when its venue is in a
@@ -502,10 +502,10 @@ function renderMusic(file, ebFile, artFile) {
   const starred = (s) => s.tracked && s.tracked.length;
   const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now && inHoods(showHood(s)));
   const art = artPicks(artFile).filter((s) => inHoods(s.hood));
-  // My Picks looks about three months ahead (owner, December 17, 2026): a tracked artist's show further out than
+  // My Picks looks about six months ahead (the owner's choice): a tracked artist's show further out than
   // 'picks_window_days' stays in the data and appears once it comes inside the window. Watched artists' art
   // shows are not held to it.
-  const picksDays = d.picks_window_days || 90;
+  const picksDays = d.picks_window_days || 180;
   const picksEnd = Date.now() + picksDays * 864e5;
   const yours = future.filter((s) => starred(s) && new Date(s.start).getTime() <= picksEnd).concat(art).sort((a, b) => new Date(a.start) - new Date(b.start));
   // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
