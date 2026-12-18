@@ -17,6 +17,7 @@ good data with its age.
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -197,7 +198,11 @@ last_page = ""
 def describe_response(status: int, ctype: str | None, body: bytes) -> str:
     """One line saying what a site sent: status, type, size and how it starts (never more than 80 characters of it)."""
     start = re.sub(r"\s+", " ", body[:80].decode("utf-8", "replace")).strip()
-    return f"HTTP {status}, {ctype or 'no content type'}, {len(body)} bytes, starts {start!r}"
+    # A holding page (a bot check, a maintenance notice) says what it is in its title, which is past the first 80 bytes.
+    m = re.search(r"<title[^>]*>(.*?)</title>", body[:20000].decode("utf-8", "replace"), re.S | re.I)
+    title = re.sub(r"\s+", " ", html.unescape(m.group(1))).strip()[:60] if m else ""
+    return f"HTTP {status}, {ctype or 'no content type'}, {len(body)} bytes, titled {title!r}, starts {start!r}" if title else \
+        f"HTTP {status}, {ctype or 'no content type'}, {len(body)} bytes, starts {start!r}"
 
 
 def get_page(url: str, accept: str = "text/html") -> str:

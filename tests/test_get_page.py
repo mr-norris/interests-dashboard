@@ -56,6 +56,14 @@ class GetPage(unittest.TestCase):
         common.last_page = ""
         self.assertEqual(common.empty_page_note(), "")
 
+    def test_a_page_title_is_given_because_a_holding_page_names_itself_there(self):
+        page = b'<!DOCTYPE html> <html lang="en"> <head> <meta charset="utf8"> <meta name="viewport" content="width=device-width">' \
+               b"<title>\n  One moment &amp; please  </title></head><body>" + b"x" * 9000
+        got = common.describe_response(200, "text/html", page)
+        self.assertIn("titled 'One moment & please'", got)
+        self.assertIn("starts '<!DOCTYPE html>", got)
+        self.assertNotIn("titled", common.describe_response(200, "application/json", b'{"events":[]}'))
+
     def test_only_the_start_of_a_page_is_quoted(self):
         self.assertLess(len(common.describe_response(200, "text/html", b"x" * 5000)), 160)
 
