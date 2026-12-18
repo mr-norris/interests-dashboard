@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 18, 2026, no same-day retries (owner: "Leave as is"):** offered up to two more tries a day of only the failed page readers, each from whichever GitHub server the run lands on, the owner declined, as he had on December 17. A failed night keeps its last good rows and the warnings until the next regular run. The 12:23 AM run that night read all five sites and cleared the page (no problems in the health check).
+
 - **December 17, 2026, the failing readers' sites share no host (owner asked why the errors were still showing and for a fix):** the page still carried the 5:35 PM run's failures because no run had happened since; the next was the 12:23 AM run. Looking the five sites up by name: The Comedy Store is on DigitalOcean, The Upstairs behind Cloudflare, 19hz.info on Namecheap's hosting, Permanent Records Roadhouse on Amazon's network and The High Low on Google Cloud. Four of them sent the same small page, so it cannot be any one site's or host's own doing; a shared list of suspect addresses, used by security software on many hosts, fits (unconfirmed). In the same failed run the same code read Hollywood Improv, Dynasty Typewriter, The Elysian, The Ice House and all four cinemas normally. The only free remedies are waiting for the next run or trying again from another GitHub server, and the second is the owner's call under rule 4; it was put to him.
 
 - **December 17, 2026, Eagles of Death Metal and Kyuss tracked; Danzig's entry repaired (owner: "Add Danzig (if not included yet) and Eagles of Death Metal and Kyuss to My Picks"):**
