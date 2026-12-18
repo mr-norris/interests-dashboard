@@ -489,7 +489,7 @@ function renderMusic(file, ebFile, artFile) {
     for (const box of [mine, whatsOn]) box.replaceChildren(failureNote(file) || el("p", "note", "No live music data yet."));
     return;
   }
-  // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, however far ahead
+  // Two columns (owner's layout, November 29, 2026): your artists' shows on the left, about three months ahead
   // (each shown once, here; headed "My Picks"; it was "Your favorites in town" until December 7, 2026), and Live Music, headed "Who else is playing this week" until December 8, 2026 (all venues, next 7 days) on the right. They stack on
   // a phone.
   // Both lists follow the neighborhood buttons (owner, December 8, 2026): a show counts when its venue is in a
@@ -502,7 +502,12 @@ function renderMusic(file, ebFile, artFile) {
   const starred = (s) => s.tracked && s.tracked.length;
   const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now && inHoods(showHood(s)));
   const art = artPicks(artFile).filter((s) => inHoods(s.hood));
-  const yours = future.filter(starred).concat(art).sort((a, b) => new Date(a.start) - new Date(b.start));
+  // My Picks looks about three months ahead (owner, December 17, 2026): a tracked artist's show further out than
+  // 'picks_window_days' stays in the data and appears once it comes inside the window. Watched artists' art
+  // shows are not held to it.
+  const picksDays = d.picks_window_days || 90;
+  const picksEnd = Date.now() + picksDays * 864e5;
+  const yours = future.filter((s) => starred(s) && new Date(s.start).getTime() <= picksEnd).concat(art).sort((a, b) => new Date(a.start) - new Date(b.start));
   // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
 
@@ -511,7 +516,7 @@ function renderMusic(file, ebFile, artFile) {
   if (yours.length) {
     appendShort(mine, yours, true, (n) => `${n} more picks`, true);
   } else {
-    mine.append(el("p", "note", hoodFilter.size ? `No shows by your picks in ${hoodPhrase()}.` : "No dates announced yet."));
+    mine.append(el("p", "note", hoodFilter.size ? `No shows by your picks in ${hoodPhrase()}.` : `No shows in the next ${picksDays % 30 ? `${picksDays} days` : picksDays === 30 ? "month" : `${picksDays / 30} months`}.`));
   }
 
   if (soon.length) {

@@ -11,7 +11,7 @@ and a night at one of the owner's venues when no other source lists the same bil
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name or 'also' names billed as their own act in the title
-    or performers: common.billed_artists) go under "Your artists" however far ahead they are; the rest only in the next
+    or performers: common.billed_artists) go under My Picks, kept however far ahead (the page shows the next `picks_window_days`); the rest only in the next
     `window_days` (14).
 
 Run daily. Writes data/live_music.json.
@@ -62,6 +62,16 @@ def check_artists(artists: list) -> None:
         if key in seen:
             raise SystemExit(f"config/live-artists.json: {a['name']!r} is on the list twice; keep one entry")
         seen[key] = True
+
+
+def picks_window(cfg: dict) -> int:
+    """How many days ahead My Picks looks: 'picks_window_days' in config/live-artists.json (90, about three months,
+    at the owner's request, December 17, 2026: a show further out appears once it comes inside it). The data keeps
+    every show however far ahead; the page applies the window, so a show enters it on the right day."""
+    days = cfg.get("picks_window_days", 90)
+    if not isinstance(days, int) or isinstance(days, bool) or not 7 <= days <= 400:
+        raise SystemExit("config/live-artists.json: 'picks_window_days' should be a whole number of days from 7 to 400 (90 is about three months)")
+    return days
 
 
 def tracked_names() -> dict[str, str]:
@@ -203,7 +213,9 @@ def fetch() -> dict:
     venues, window = load_venues()
     shows = load_shows()
     names = tracked_names()
-    artists = load_config("live-artists.json").get("artists", [])
+    artists_cfg = load_config("live-artists.json")
+    artists = artists_cfg.get("artists", [])
+    picks_days = picks_window(artists_cfg)
     near_misses: set[str] = set()
     kinds = artist_kinds()
     rules = show_kind_rules()
@@ -379,6 +391,7 @@ def fetch() -> dict:
     hoods = eastside_names()
     return {
         "window_days": window,
+        "picks_window_days": picks_days,
         "nineteen_hz": {"shows": hz_count, "fetched_at": hz_file.get("fetched_at"), "error": hz_file.get("error")} if hz_file else None,
         "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error"),
                     "usage": jambase_usage(jb_file)} if jb_file else None,
