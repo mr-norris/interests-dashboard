@@ -1,169 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-18T01:28:43+00:00",
- "last_attempt_at": "2026-12-18T01:28:43+00:00",
+ "fetched_at": "2026-12-18T08:23:27+00:00",
+ "last_attempt_at": "2026-12-18T08:23:27+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "HOLLYWOOD CRIME SCENE",
-    "start": "2026-12-17T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/hollywood-crime-scene-17-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Tuckcracker! Yule Be Gagged",
-    "start": "2026-12-17T19:00:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/the-tuckcracker-yule-be-gagged-december-17-2026-754813",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Kevin Sullivan & Friends",
-    "start": "2026-12-17T19:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Kevin Sullivan"
-    ],
-    "link": "https://events.leapevents.com/event/kevin-sullivan-2026-december",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Jason Cheny: Half new stuff half old stuff",
-    "start": "2026-12-17T20:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Jason Cheny"
-    ],
-    "link": "https://thecomedystore.com/calendar/show/4351/2026-12-17t200000-0800-jason-cheny-half-new-stuff-half-old-stuff-with-friends-show",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Duce Night",
-    "start": "2026-12-17T20:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/duce-night-december-17-2026-752984",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Originals",
-    "start": "2026-12-17T21:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Kevin Nealon",
-     "Chris Spencer",
-     "Francisco Ramos",
-     "Dean Delray",
-     "Fahim Anwar"
-    ],
-    "link": "https://events.leapevents.com/event/originals-2026-december17th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Rachel Feinstein",
-    "start": "2026-12-17T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Rachel Feinstein"
-    ],
-    "link": "https://events.leapevents.com/event/rachel-feinstein-2026",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Comedy Mayhem",
-    "start": "2026-12-17T21:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Joel Kim Booster",
-     "Dana Eagle",
-     "Jonathan Kite",
-     "Pardis Parker",
-     "Andre Kelley"
-    ],
-    "link": "https://improv.com/hollywood/event/comedy+mayhem+ft.+joel+kim+booster%2c+dana+eagle%2c+jonathan+kite%2c+pardis+parker%2c+andre+kelley+and+more+tba/14374034/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "AN EVENING AT THE GRAND GUIGNOL",
-    "start": "2026-12-17T21:30:00-08:00",
-    "room": "Skunk Room",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/an-evening-at-the-grand-guignol-december-17-2026-804595",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "ANNA GARCIA PRESENTS: MONOSCENE NIGHT",
-    "start": "2026-12-17T21:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/anna-garcia-presents-monoscene-night-december-17-2026-801751",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2026-12-17T21:45:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Kevin Nealon",
-     "Amir K",
-     "Dustin Nickerson",
-     "Denny Love",
-     "Saul Trujillo",
-     "Matt Marx"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+kevin+nealon%2c+amir+k%2c+dustin+nickerson%2c+denny+love%2c+saul+trujillo%2c+matt+marx+and+more+tba/15113063/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Late Night at The Store",
-    "start": "2026-12-17T23:30:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/late-2026-december17th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Keys to the Store",
     "start": "2026-12-18T19:00:00-08:00",
@@ -274,6 +116,17 @@
     "source": "venue page"
    },
    {
+    "title": "The Upstairs Comedy Showcase",
+    "start": "2026-12-18T19:45:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/218069",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Best of the Store XL",
     "start": "2026-12-18T20:00:00-08:00",
     "room": "Main Room",
@@ -313,19 +166,6 @@
     "source": "venue page"
    },
    {
-    "title": "Fahim Works On Stuff and His Friends Drop By",
-    "start": "2026-12-18T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Fahim Anwar"
-    ],
-    "link": "https://thecomedystore.com/calendar/show/4629/2026-12-18t213000-0800-fahim-works-on-stuff-and-his-friends-drop-by",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "Headliners of the OR Late Night",
     "start": "2026-12-18T21:30:00-08:00",
     "room": "Original Room",
@@ -337,6 +177,19 @@
      "Lara Beitz"
     ],
     "link": "https://events.leapevents.com/event/930-headliners-2026-december18th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Fahim Works On Stuff and His Friends Drop By",
+    "start": "2026-12-18T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Fahim Anwar"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4629/2026-12-18t213000-0800-fahim-works-on-stuff-and-his-friends-drop-by",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -362,11 +215,12 @@
      "Amir K",
      "Greg Fitzsimmons",
      "Dustin Nickerson",
+     "Dean Delray",
      "Lachlan Patterson",
      "Grant Cotter",
      "and More TBA"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+amir+k%2c+greg+fitzsimmons%2c+dustin+nickerson%2c+lachlan+patterson%2c+grant+cotter%2c+and+more+tba/15064263/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+amir+k%2c+greg+fitzsimmons%2c+dustin+nickerson%2c+dean+delray%2c+lachlan+patterson%2c+grant+cotter%2c+and+more+tba/15064263/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1112,6 +966,17 @@
     "source": "venue page"
    },
    {
+    "title": "The Upstairs Comedy Showcase",
+    "start": "2026-12-22T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/219310",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "The Regulars",
     "start": "2026-12-22T20:30:00-08:00",
     "room": "Original Room",
@@ -1231,9 +1096,11 @@
     "room": "The Main Room",
     "performers": [
      "Iliza Shlesinger",
-     "Oliver Polak"
+     "Finesse Mitchell",
+     "Oliver Polak",
+     "Saul Trujillo"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+oliver+polak+and+more+tba/15086633/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+finesse+mitchell%2c+oliver+polak%2c+saul+trujillo+and+more+tba/15086633/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1302,49 +1169,66 @@
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "A Very Jewish Christmas",
+    "start": "2026-12-25T19:30:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Marc Maron",
+     "Frankie Quiñones",
+     "Moshe Kasher",
+     "Taylor Williamson",
+     "Argus Hamilton"
+    ],
+    "link": "https://events.leapevents.com/event/christmas-2026",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
-    "ok": false,
-    "checked": "2026-12-18T01:28:43+00:00",
-    "last_ok": "2026-12-18T01:14:16+00:00",
-    "shows": 38,
-    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12152 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')"
+    "ok": true,
+    "checked": "2026-12-18T08:23:30+00:00",
+    "last_ok": "2026-12-18T08:23:30+00:00",
+    "shows": 34,
+    "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-18T01:28:44+00:00",
-    "last_ok": "2026-12-18T01:28:44+00:00",
+    "checked": "2026-12-18T08:23:31+00:00",
+    "last_ok": "2026-12-18T08:23:31+00:00",
     "shows": 9,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-18T01:28:44+00:00",
-    "last_ok": "2026-12-18T01:28:44+00:00",
-    "shows": 19,
+    "checked": "2026-12-18T08:23:31+00:00",
+    "last_ok": "2026-12-18T08:23:31+00:00",
+    "shows": 17,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": false,
-    "checked": "2026-12-18T01:28:45+00:00",
-    "last_ok": "2026-12-18T01:14:17+00:00",
-    "shows": 0,
-    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13653 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')"
+    "ok": true,
+    "checked": "2026-12-18T08:23:31+00:00",
+    "last_ok": "2026-12-18T08:23:31+00:00",
+    "shows": 2,
+    "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-18T01:28:45+00:00",
-    "last_ok": "2026-12-18T01:28:45+00:00",
-    "shows": 10,
+    "checked": "2026-12-18T08:23:31+00:00",
+    "last_ok": "2026-12-18T08:23:31+00:00",
+    "shows": 9,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-18T01:28:45+00:00",
-    "last_ok": "2026-12-18T01:28:45+00:00",
-    "shows": 21,
+    "checked": "2026-12-18T08:23:31+00:00",
+    "last_ok": "2026-12-18T08:23:31+00:00",
+    "shows": 17,
     "error": null
    }
   }

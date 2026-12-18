@@ -1,337 +1,28 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-18T06:33:54+00:00",
- "last_attempt_at": "2026-12-18T06:33:54+00:00",
+ "fetched_at": "2026-12-18T08:24:08+00:00",
+ "last_attempt_at": "2026-12-18T08:24:08+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "picks_window_days": 180,
   "nineteen_hz": {
    "shows": 7,
-   "fetched_at": "2026-12-18T01:14:38+00:00",
-   "error": "ValueError: only 0 events found on the page; its layout may have changed (got HTTP 200, text/html, 12075 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')"
+   "fetched_at": "2026-12-18T08:24:07+00:00",
+   "error": null
   },
   "jambase": {
-   "shows": 67,
-   "fetched_at": "2026-12-18T01:28:49+00:00",
+   "shows": 57,
+   "fetched_at": "2026-12-18T08:23:35+00:00",
    "error": null,
    "usage": {
-    "used": 100,
+    "used": 118,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"
    }
   },
   "shows": [
-   {
-    "title": "Death Angel",
-    "venue": "1720",
-    "start": "2026-12-17T17:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/72025344/death-angel-los-angeles-1720?utm_source=jambase",
-    "seller": "eTix",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Jake Faulkner",
-    "venue": "Sid The Cat Auditorium",
-    "start": "2026-12-17T17:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://link.dice.fm/x3662eb68ead?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Tommy Peltier",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-17T18:00:00-08:00",
-    "doors": null,
-    "cover": "$10 advance, $15 at the door",
-    "performers": [
-     "Foot Ox",
-     "Iji"
-    ],
-    "link": "https://app.opendate.io/e/tommy-peltier-foot-ox-iji-december-17-2026-797063",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "venue page"
-   },
-   {
-    "title": "Brian Aubert",
-    "venue": "Echoplex",
-    "start": "2026-12-17T18:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "SadGirl",
-     "Tropa Magica",
-     "The Henry Clay People",
-     "Very Be Careful"
-    ],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-17-2026%2Fevent%2F090065821AA4BB18%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Set Your Goals",
-    "venue": "The Regent Theater",
-    "start": "2026-12-17T18:30:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "I Am the Avalanche",
-     "Doomsday",
-     "Giveaway"
-    ],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsos-presents-set-your-goals-los-angeles-california-12-17-2026%2Fevent%2F090064FBECBCCC9B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Luciana Rizzo",
-    "venue": "Solarc Brewing",
-    "start": "2026-12-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [
-     "Luciana Rizzo"
-    ],
-    "link": "https://www.instagram.com/solarcbrewing",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "It's Almost Christmas: DJ Tuna",
-    "venue": "Justine's Wine Bar",
-    "start": "2026-12-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [
-     "DJ Tuna"
-    ],
-    "link": "https://www.instagram.com/justineswinebar",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Hunxho",
-    "venue": "The Belasco",
-    "start": "2026-12-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-2night-only-tour-los-angeles-california-12-17-2026%2Fevent%2F09006536B17C945A&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Billy F Gibbons",
-    "venue": "Troubadour",
-    "start": "2026-12-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.axs.com/events/1625645/billy-gibbons-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "recurring": false,
-    "tracked": [
-     "Billy Gibbons"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Jane Lynch",
-    "venue": "Blue Note Los Angeles",
-    "start": "2026-12-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-lynchs-a-swingin-little-blue-note-los-angeles-tickets%2F14790653&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Willi Carlisle",
-    "venue": "Sid The Cat Auditorium",
-    "start": "2026-12-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Amelia Day"
-    ],
-    "link": "https://link.dice.fm/Pce5525667db?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Shitshow Bingo",
-    "venue": "Verdugo Bar",
-    "start": "2026-12-17T20:00:00-08:00",
-    "doors": null,
-    "cover": "Free",
-    "performers": [],
-    "link": "https://www.instagram.com/verdugobar",
-    "recurring": true,
-    "tracked": [],
-    "kind": "bingo",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Wonderful Christmastime",
-    "venue": "Bigfoot Lodge",
-    "start": "2026-12-17T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [
-     "Will Gramling"
-    ],
-    "link": "https://www.bigfootlodge.com/",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "30 years of swag",
-    "venue": "The Airliner",
-    "start": "2026-12-17T20:00:00-08:00",
-    "doors": null,
-    "cover": "$13.60",
-    "performers": [],
-    "link": "https://link.dice.fm/c4e78dcc9ae2",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Whitney Johnson",
-    "venue": "Zebulon",
-    "start": "2026-12-17T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Lia Kohl",
-     "Jeremiah Chiu",
-     "Gregory Uhlmann"
-    ],
-    "link": "https://link.dice.fm/aaad91807b43?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Baby Jane",
-    "venue": "El Rey Theatre",
-    "start": "2026-12-17T20:00:00-08:00",
-    "doors": null,
-    "cover": "$33",
-    "performers": [],
-    "link": "https://www.axs.com/events/1599953",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "KFM",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-17T21:00:00-08:00",
-    "doors": null,
-    "cover": "$10",
-    "performers": [],
-    "link": "https://www.permanentrecordsroadhouse.com/",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "venue page",
-    "unconfirmed": true
-   },
-   {
-    "title": "Jane Lynch",
-    "venue": "Blue Note Los Angeles",
-    "start": "2026-12-17T21:30:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-lynchs-a-swingin-little-blue-note-los-angeles-tickets%2F14790663&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
    {
     "title": "Dunes Night",
     "venue": "Solarc Brewing",
@@ -368,6 +59,25 @@
     "source": "manual"
    },
    {
+    "title": "Billy F Gibbons",
+    "venue": "Troubadour",
+    "start": "2026-12-18T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.axs.com/events/1625662/billy-gibbons-tickets?cid=usaffjambase",
+    "seller": "AXS",
+    "recurring": false,
+    "tracked": [
+     "Billy Gibbons"
+    ],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Drugdealer",
     "venue": "Zebulon",
     "start": "2026-12-18T19:00:00-08:00",
@@ -396,25 +106,6 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Billy F Gibbons",
-    "venue": "Troubadour",
-    "start": "2026-12-18T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.axs.com/events/1625662/billy-gibbons-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "recurring": false,
-    "tracked": [
-     "Billy Gibbons"
-    ],
     "kind": "music",
     "tag": null,
     "status": null,
@@ -727,6 +418,25 @@
     "source": "venue page"
    },
    {
+    "title": "Billy F Gibbons",
+    "venue": "Troubadour",
+    "start": "2026-12-19T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://www.axs.com/events/1625664/billy-gibbons-tickets?cid=usaffjambase",
+    "seller": "AXS",
+    "recurring": false,
+    "tracked": [
+     "Billy Gibbons"
+    ],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
+   },
+   {
     "title": "Drugdealer",
     "venue": "Zebulon",
     "start": "2026-12-19T19:00:00-08:00",
@@ -755,25 +465,6 @@
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Billy F Gibbons",
-    "venue": "Troubadour",
-    "start": "2026-12-19T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.axs.com/events/1625664/billy-gibbons-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "recurring": false,
-    "tracked": [
-     "Billy Gibbons"
-    ],
     "kind": "music",
     "tag": null,
     "status": null,
@@ -1177,6 +868,20 @@
     "source": "jambase"
    },
    {
+    "title": "Electronic Music: 3AM, Marc Laidlaw, Queen of the Tadpoles, Humongous Frog, Zendeer, Mood of Space, CG Prod",
+    "venue": "Old Towne Pub",
+    "start": "2026-12-20T19:00:00-08:00",
+    "doors": null,
+    "cover": "$5",
+    "performers": [],
+    "link": "https://ra.co/events/2607211",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "Lucius at Largo at the Coronet",
     "venue": "Largo at the Coronet",
     "start": "2026-12-20T20:00:00-08:00",
@@ -1296,7 +1001,7 @@
      "Sick Jacken",
      "YeloHill"
     ],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcoyote-wspecial-guestsxzibit-breal-sick-jacken-los-angeles-california-12-21-2026%2Fevent%2F0900655B8ED6547B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcoyote-wspecial-guestsxzibit-breal-sirrealist-more-los-angeles-california-12-21-2026%2Fevent%2F0900655B8ED6547B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
     "recurring": false,
     "tracked": [],
@@ -1597,6 +1302,34 @@
     "recurring": true,
     "tracked": [],
     "kind": "bingo",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Friday Night Karaoke w/ GG",
+    "venue": "The High Low",
+    "start": "2026-12-25T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2026-12-25/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "venue page"
+   },
+   {
+    "title": "Friday club night",
+    "venue": "The Continental Club",
+    "start": "2026-12-25T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
     "tag": null,
     "source": "manual"
    },
@@ -1905,9 +1638,7 @@
     "source": "jambase"
    }
   ],
-  "unconfirmed": [
-   "KFM (Permanent Records Roadhouse, 2026-12-17)"
-  ],
+  "unconfirmed": [],
   "near_misses": [
    "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)"
   ],

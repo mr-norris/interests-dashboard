@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -769,6 +769,69 @@
    "jambase_name": "Sunn O)))",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-15"
+  },
+  "Justice||860b2707-6153-4e3a-aa57-74d2b42c55b5": {
+   "name": "Justice",
+   "mbid": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+   "mb_name": "Justice",
+   "jambase": "jambase:241965",
+   "jambase_name": "Justice",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-18"
+  },
+  "Billy Gibbons||": {
+   "name": "Billy Gibbons",
+   "mbid": "f2c2f494-c2c3-42f9-85a8-576da85f9b90",
+   "mb_name": "Billy Gibbons",
+   "jambase": "jambase:287321",
+   "jambase_name": "Billy F Gibbons",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-18"
+  },
+  "ZZ Top||": {
+   "name": "ZZ Top",
+   "mbid": "a81259a0-a2f5-464b-866e-71220f2739f1",
+   "mb_name": "ZZ Top",
+   "jambase": "jambase:43326",
+   "jambase_name": "ZZ Top",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-18"
+  },
+  "Mac Sabbath||": {
+   "name": "Mac Sabbath",
+   "mbid": "117756b3-08f1-4b8b-ae40-d65193ba08bf",
+   "mb_name": "Mac Sabbath",
+   "jambase": "jambase:195162",
+   "jambase_name": "Mac Sabbath",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-18"
+  },
+  "Them Crooked Vultures||": {
+   "name": "Them Crooked Vultures",
+   "mbid": "4bc09c51-5d42-4c93-9ba6-8cc21a0edb8d",
+   "mb_name": "Them Crooked Vultures",
+   "jambase": "jambase:267886",
+   "jambase_name": "Them Crooked Vultures",
+   "status": "resolved by exact name",
+   "checked": "2026-12-18"
+  },
+  "Eagles of Death Metal||": {
+   "name": "Eagles of Death Metal",
+   "mbid": "de11b037-d880-40e0-8901-0397c768c457",
+   "mb_name": "Eagles of Death Metal",
+   "jambase": "jambase:43733",
+   "jambase_name": "Eagles of Death Metal",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-18"
+  },
+  "Kyuss||ea0f2a37-7007-4217-a812-396227f5013a": {
+   "name": "Kyuss",
+   "mbid": "ea0f2a37-7007-4217-a812-396227f5013a",
+   "mb_name": "Kyuss",
+   "jambase": "jambase:235433",
+   "jambase_name": "Kyuss",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-18"
   }
  },
  "venues": {
@@ -885,7 +948,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -968,7 +1031,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -987,7 +1050,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",

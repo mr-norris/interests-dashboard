@@ -1,7 +1,7 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-18T01:28:42+00:00",
- "last_attempt_at": "2026-12-18T01:28:42+00:00",
+ "fetched_at": "2026-12-18T08:23:26+00:00",
+ "last_attempt_at": "2026-12-18T08:23:26+00:00",
  "error": null,
  "data": {
   "english": [
@@ -119,17 +119,6 @@
   "english_error": null,
   "spanish": [
    {
-    "date": "2026-12-16",
-    "word": "mordida",
-    "pos": "sustantivo",
-    "meaning_es": "Soborno.",
-    "gloss_en": "bribe",
-    "example": "El policía quería una mordida.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/mordida",
-    "rae_link": "https://dle.rae.es/mordida"
-   },
-   {
     "date": "2026-12-17",
     "word": "mofle",
     "pos": "sustantivo",
@@ -216,6 +205,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/ponchar",
     "rae_link": "https://dle.rae.es/ponchar"
+   },
+   {
+    "date": "2026-12-25",
+    "word": "refri",
+    "pos": "sustantivo",
+    "meaning_es": "Refrigerador.",
+    "gloss_en": "fridge",
+    "example": "Hay agua fría en el refri.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/refrigerador",
+    "rae_link": "https://dle.rae.es/refrigerador"
    }
   ],
   "spanish_list_size": 269,

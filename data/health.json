@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-18T01:29:03+00:00",
- "last_attempt_at": "2026-12-18T01:29:03+00:00",
+ "fetched_at": "2026-12-18T08:24:08+00:00",
+ "last_attempt_at": "2026-12-18T08:24:08+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -9,7 +9,7 @@
     "key": "file:weather",
     "label": "Weather",
     "status": "ok",
-    "detail": "updated 0.5 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    },
@@ -112,63 +112,31 @@
    {
     "key": "file:nineteen_hz",
     "label": "19hz.info listing",
-    "status": "fail",
-    "detail": "last update failed: ValueError: only 0 events found on the page; its layout may have changed (got HTTP 200, text/html, 12075 bytes, starts '<!DOCTYPE html> <htm",
-    "streak": 1,
-    "since": "2026-12-18T01:29:03+00:00"
-   },
-   {
-    "key": "reader:The Comedy Store",
-    "label": "The Comedy Store's calendar",
-    "status": "fail",
-    "detail": "couldn't be read: ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12152 bytes, starts '<!DOCTYPE html> <html lan; showing the last good shows",
-    "streak": 1,
-    "since": "2026-12-18T01:29:03+00:00"
-   },
-   {
-    "key": "reader:The Upstairs Comedy Club",
-    "label": "The Upstairs Comedy Club's calendar",
-    "status": "fail",
-    "detail": "couldn't be read: ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13653 bytes, starts '<!DOCTYPE html> <html lan; showing the last good shows",
-    "streak": 1,
-    "since": "2026-12-18T01:29:03+00:00"
-   },
-   {
-    "key": "reader:Permanent Records Roadhouse",
-    "label": "Permanent Records Roadhouse's calendar",
-    "status": "fail",
-    "detail": "couldn't be read: ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html; charset=utf-8, 7129 bytes, starts '<!DOCTYPE h; showing the last good shows",
-    "streak": 1,
-    "since": "2026-12-18T01:29:03+00:00"
-   },
-   {
-    "key": "reader:The High Low",
-    "label": "The High Low's calendar",
-    "status": "fail",
-    "detail": "couldn't be read: ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='; showing the last good shows",
-    "streak": 1,
-    "since": "2026-12-18T01:29:03+00:00"
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
    },
    {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    }
   ],
-  "problems": 5,
+  "problems": 0,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
     16,
-    16,
     19,
     18,
     18,
     19,
-    19
+    19,
+    17
    ],
    "comedy:The Upstairs Comedy Club": [
     0,
@@ -177,67 +145,67 @@
     0,
     0,
     0,
-    0
+    2
    ],
    "comedy:Dynasty Typewriter": [
-    12,
     11,
     11,
     11,
     10,
     10,
-    10
+    10,
+    9
    ],
    "comedy:The Elysian": [
-    38,
     33,
     31,
     26,
     21,
     21,
-    21
+    21,
+    17
    ],
    "venue:Permanent Records Roadhouse": [
-    22,
     21,
     21,
     21,
     20,
     20,
-    20
+    20,
+    18
    ],
    "jambase:events": [
-    92,
     80,
     83,
     79,
     70,
     71,
-    71
+    71,
+    60
    ],
    "eventbrite:Lyric Hyperion": [
-    22,
     18,
     19,
     16,
     15,
     14,
-    14
+    14,
+    12
    ],
    "eventbrite:Laugh Factory": [
-    15,
     14,
     15,
     15,
     13,
     13,
-    13
+    13,
+    11
    ],
    "eventbrite:Nico's": [
-    10,
     9,
     9,
     8,
+    7,
     7,
     7,
     7
@@ -249,7 +217,7 @@
     1,
     1,
     1,
-    1
+    0
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
     1,
@@ -261,74 +229,74 @@
     1
    ],
    "comedy:The Comedy Store": [
-    40,
     43,
     42,
     37,
     32,
     38,
-    38
+    38,
+    34
    ],
    "comedy:The Ice House": [
-    12,
     10,
     10,
     11,
     9,
     9,
+    9,
     9
    ],
    "venue:The High Low": [
-    22,
     21,
     20,
     19,
     19,
     21,
-    21
+    21,
+    22
    ],
    "cinema:New Beverly Cinema": [
-    14,
     13,
     13,
     13,
     14,
     14,
-    14
+    14,
+    15
    ],
    "cinema:American Cinematheque": [
-    32,
     30,
     31,
     33,
     36,
     36,
-    36
+    36,
+    34
    ],
    "cinema:Vidiots": [
-    31,
     30,
     32,
     35,
     38,
     37,
-    37
+    37,
+    40
    ],
    "cinema:Academy Museum": [
-    15,
     15,
     14,
     15,
     13,
     12,
-    12
+    12,
+    11
    ],
    "19hz:events": [
-    550,
     495,
     494,
     494,
     494,
+    492,
     492,
     492
    ],
@@ -337,9 +305,11 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "eventbrite:Ukrainian Cultural Center, Los Angeles": [
+    3,
     3,
     3,
     3,

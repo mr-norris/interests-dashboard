@@ -1,79 +1,11 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-18T01:28:45+00:00",
- "last_attempt_at": "2026-12-18T01:28:45+00:00",
+ "fetched_at": "2026-12-18T08:23:31+00:00",
+ "last_attempt_at": "2026-12-18T08:23:31+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "screenings": [
-   {
-    "title": "Student Confidential",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-17T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/student-confidential-12-17-2026/",
-    "note": "Q&A with filmmaker Nicholas McCarthy",
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": true,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-17T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-17-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "A Very Cher-y Holiday - Presented by Museum of Home Video",
-    "venue": "Vidiots",
-    "start": "2026-12-17T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4942951/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "Screamplay in 4K with Rufus Butler Seder",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-17T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/screamplay-01a19e36-6cd2-3b94-6502-41226986e8de",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": true,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "Carol",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-17T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/carol-12-17-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
    {
     "title": "The Curse of the Cat People",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -1318,37 +1250,118 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "Duck Soup / The Cocoanuts",
+    "venue": "New Beverly",
+    "start": "2026-12-25T14:00:00-08:00",
+    "link": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Godzilla Minus Zero",
+    "venue": "Vidiots",
+    "start": "2026-12-25T15:45:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5043990/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Wizard of Oz",
+    "venue": "Vidiots",
+    "start": "2026-12-25T16:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918337/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Die Hard",
+    "venue": "Vidiots",
+    "start": "2026-12-25T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/4918338/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "New Beverly",
+    "start": "2026-12-25T19:30:00-08:00",
+    "link": "https://thenewbev.com/program/december-25-the-further-mis-adventures-of-cliff-booth/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "New Beverly Cinema",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": null
+   },
+   {
+    "title": "Bitter Christmas",
+    "venue": "Vidiots",
+    "start": "2026-12-25T19:30:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5043991/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-18T01:28:45+00:00",
-    "screenings": 14,
+    "last_ok": "2026-12-18T08:23:32+00:00",
+    "screenings": 15,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
     "hood": null
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-18T01:28:46+00:00",
-    "screenings": 36,
+    "last_ok": "2026-12-18T08:23:32+00:00",
+    "screenings": 34,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
     "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-18T01:28:47+00:00",
-    "screenings": 37,
+    "last_ok": "2026-12-18T08:23:33+00:00",
+    "screenings": 40,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-18T01:28:49+00:00",
-    "screenings": 12,
+    "last_ok": "2026-12-18T08:23:34+00:00",
+    "screenings": 11,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null
