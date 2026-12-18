@@ -680,6 +680,24 @@
       "time": "19:00",
       "title": "Sachi Sato, Billet Doux, I Know I Know",
       "venue": "The Airliner"
+    },
+    {
+      "date": "2027-08-05",
+      "doors": "18:00",
+      "link": "https://hollywoodforever.com/event/king-gizzard-the-lizard-wizard/",
+      "note": "Entered 2026-12-17 because JamBase's plan reaches only six months ahead; its own listing should take over from about February 2027. Date and venue from the tour announcement; gates 6 PM and show 7 PM from the venue's and ticket sellers' listings, found by search. The venue is named as JamBase names it, so the two rows don't double up.",
+      "time": "19:00",
+      "title": "King Gizzard & the Lizard Wizard",
+      "venue": "Hollywood Forever"
+    },
+    {
+      "date": "2027-08-06",
+      "doors": "18:00",
+      "link": "https://hollywoodforever.com/event/king-gizzard-the-lizard-wizard/",
+      "note": "Entered 2026-12-17 because JamBase's plan reaches only six months ahead; its own listing should take over from about February 2027. Date and venue from the tour announcement; gates 6 PM and show 7 PM from the venue's and ticket sellers' listings, found by search. The venue is named as JamBase names it, so the two rows don't double up.",
+      "time": "19:00",
+      "title": "King Gizzard & the Lizard Wizard",
+      "venue": "Hollywood Forever"
     }
   ]
 }

@@ -17,7 +17,7 @@
     { "name": "Boris", "hint": "Japanese", "note": "The Japanese band." },
     { "name": "Bill Frisell", "note": "Include shows billed under his name." },
     { "name": "Kaytranada" },
-    { "name": "King Gizzard & the Lizard Wizard" },
+    { "name": "King Gizzard & the Lizard Wizard", "also": ["King Gizzard", "KGLW"], "note": "The short names are matched too, for venue calendars and hand-entered shows; JamBase matches by the band's ID." },
     { "name": "Fuzz", "hint": "rock 2012", "note": "Ty Segall's band (with Charles Moothart and Chad Ubovich); MusicBrainz lists it as a USA rock band formed in 2012." },
     { "name": "Soulwax", "hint": "Belgian" },
     { "name": "Surprise Chef", "note": "The Australian instrumental band." },

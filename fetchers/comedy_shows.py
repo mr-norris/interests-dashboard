@@ -88,16 +88,30 @@ def improv(today: date) -> list[dict]:
 
 def upstairs(today: date) -> list[dict]:
     s = get("https://theupstairsla.com/")
-    out = []
-    # Each show: a post title link, then "<i>Thu, Dec 3</i> at <var>08:00 PM PST</var>".
+    out, unread = [], []
+    # Each show: a post title link, then a line reading "Thu, Dec 3 at 8:00 PM PST at The Upstairs Comedy Club".
+    # The line is typed by hand, with its tags in a different place from one show to the next
+    # ("<i>Thu, Dec 3</i> at <var>08:00 PM PST</var>", "<var>Fri, Dec 18</var>&nbsp;at 7<var>:45 PM PST</var>"),
+    # so it is read as plain text with the tags taken out.
     for href, title, rest in re.findall(r'<h2 class="elementor-heading-title[^"]*"><a href="(https://theupstairsla\.com/[^"]+)">(.*?)</a></h2>(.*?)(?=<h2 class="elementor-heading-title|$)', s, re.S):
-        m = re.search(r"<i>\s*[A-Za-z]{3},\s*([A-Za-z]{3})[a-z]*\s+(\d{1,2})\s*</i>\s*at\s*<var>\s*([^<]+)</var>", rest)
-        if not m:
+        m = None
+        for para in re.findall(r"<p[^>]*>(.*?)</p>", rest, re.S):
+            line = " ".join(html.unescape(re.sub(r"<[^>]+>", "", para)).split())
+            m = re.match(r"[A-Za-z]{3,9},\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s+at\s+(\d{1,2}(?::\d{2})?\s*[AaPp]\.?[Mm])", line)
+            if m:
+                break
+        if not m or m.group(1).lower() not in MONTHS:
+            unread.append(clean(title))
             continue
         d = month_day(m.group(1), int(m.group(2)), today)
         tix = re.search(r'href="(https://(?:www\.)?tixr\.com/[^"]+)"', rest)
         out.append({"title": clean(title).title() if clean(title).isupper() else clean(title), "start": at(d, clock(m.group(3))),
                     "room": None, "performers": [], "link": tix.group(1) if tix else href})
+    if unread:
+        print(f"[comedy_shows] The Upstairs Comedy Club: {len(unread)} of {len(unread) + len(out)} shows on the page have no "
+              f"date line the reader could read (left out): {'; '.join(unread)[:300]}", file=sys.stderr)
+        if len(unread) > len(out):
+            raise ValueError(f"only {len(out)} of {len(unread) + len(out)} shows on the page could be read; its layout may have changed")
     return out
 
 
