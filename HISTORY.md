@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 17, 2026, Them Crooked Vultures tracked (owner: "Add Them Crooked Vultures to My Picks"):** entry 93. MusicBrainz has one artist by the name, so it is not pinned. No show of theirs was in the data that day; JamBase is first asked on the next daily run (one or two calls, once).
+
 - **December 17, 2026, ZZ Top and Mac Sabbath tracked (owner: "Add ZZ Top and Mac Sabbath to My Picks"):** entries 91 and 92. MusicBrainz has one artist by each name, so neither is pinned. No show by either was in the data from JamBase, the venue calendars or 19hz.info that day; JamBase is first asked on the next daily run (one or two calls each, once). Billy Gibbons stays as his own entry, so a ZZ Top show and a solo show each count once. **One gap noted, not fixed:** the rule that a tribute night never counts also drops a title that calls Mac Sabbath a tribute ("Mac Sabbath (Black Sabbath tribute)") in a title-only source. JamBase is unaffected, because it matches by the band's ID.
 
 - **December 17, 2026, My Picks back to six months, and Billy Gibbons tracked (owner: "Change it back to 6 months instead of 90 days. Also, add Billy Gibbons to My Picks"):**
