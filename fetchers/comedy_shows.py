@@ -26,20 +26,18 @@ import html
 import json
 import re
 import sys
-import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, USER_AGENT, load_config, now_iso, run
+import common
+from common import DATA_DIR, load_config, now_iso, run
 
 LA = ZoneInfo("America/Los_Angeles")
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
 def get(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", "replace")
+    return common.get_page(url)
 
 
 def clean(s: str) -> str:
@@ -220,9 +218,10 @@ def fetch() -> dict:
     for name, reader in READERS.items():
         v = venues.get(name, {})
         try:
+            common.last_page = ""  # so an empty result is described by this reader's own page
             found = reader(today)
             if not found:
-                raise ValueError("no shows found on the page; its layout may have changed")
+                raise ValueError("no shows found on the page; its layout may have changed" + common.empty_page_note())
             kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last.isoformat()]
             clubs[name] = {"ok": True, "checked": now_iso(), "last_ok": now_iso(), "shows": len(kept), "error": None}
         except Exception as e:  # noqa: BLE001

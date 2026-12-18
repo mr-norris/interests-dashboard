@@ -25,6 +25,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
+import common
 from common import DATA_DIR, USER_AGENT, load_config, now_iso, run, title_kind
 
 LA = ZoneInfo("America/Los_Angeles")
@@ -35,9 +36,7 @@ SKIP = re.compile(r"(?i)closed for|record store open|details coming soon|private
 
 
 def get(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", "replace")
+    return common.get_page(url)
 
 
 def clean(s: str) -> str:
@@ -240,9 +239,10 @@ def fetch() -> dict:
     shows, venues = [], {}
     for name, reader in READERS.items():
         try:
+            common.last_page = ""  # so an empty result is described by this reader's own page
             found = reader(today)
             if not found:
-                raise ValueError("no shows found on the page; its layout may have changed")
+                raise ValueError("no shows found on the page; its layout may have changed" + common.empty_page_note())
             kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last]
             venues[name] = {"ok": True, "last_ok": now_iso(), "shows": len(kept), "error": None}
             shows += [{**s, "venue": name, "source": "venue page"} for s in kept]

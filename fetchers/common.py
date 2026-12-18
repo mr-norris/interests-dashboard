@@ -188,6 +188,38 @@ def classify_show(rules: list[dict], title: str, venue: str, source_kind: str | 
 
 
 
+# ---------- reading a site's page ----------
+
+# What the last get_page call got back, for a reader's own error when a page arrives but holds nothing it expects.
+last_page = ""
+
+
+def describe_response(status: int, ctype: str | None, body: bytes) -> str:
+    """One line saying what a site sent: status, type, size and how it starts (never more than 80 characters of it)."""
+    start = re.sub(r"\s+", " ", body[:80].decode("utf-8", "replace")).strip()
+    return f"HTTP {status}, {ctype or 'no content type'}, {len(body)} bytes, starts {start!r}"
+
+
+def get_page(url: str, accept: str = "text/html") -> str:
+    """A site's page as text, asked for once with the dashboard's User-Agent. An answer other than a plain 200
+    is not the page (HTTP 202 with a few bytes is a bot check's holding page), so it raises and says what came
+    back. Nothing here retries or answers a check: when a site refuses the job, the reader fails and keeps its
+    last good rows."""
+    global last_page
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        status, ctype, body = resp.status, resp.headers.get("Content-Type"), resp.read()
+    last_page = describe_response(status, ctype, body)
+    if status != 200:
+        raise ValueError(f"the site didn't send the page: {last_page}")
+    return body.decode("utf-8", "replace")
+
+
+def empty_page_note() -> str:
+    """Appended to a reader's "nothing found" error: what the page that held nothing looked like."""
+    return f" (got {last_page})" if last_page else ""
+
+
 # ---------- whether a show bills a tracked artist ----------
 #
 # A name counts only as its own billed act: at the start or end of a title or next to a separator, with only

@@ -40,20 +40,18 @@ import html
 import re
 import sys
 import unicodedata
-import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import USER_AGENT, billed, fold, load_config, name_words, run
+import common
+from common import billed, fold, load_config, name_words, run
 
 URL = "https://19hz.info/eventlisting_LosAngeles.php"
 LA = ZoneInfo("America/Los_Angeles")
 MIN_EVENTS = 20  # fewer rows than this means the page's layout changed
 
 def get(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", "replace")
+    return common.get_page(url)
 
 
 def clean(s: str) -> str:
@@ -272,7 +270,7 @@ def fetch() -> dict:
     page = get(URL)
     events = [e for e in parse(page) if e["start"][:10] >= today]
     if len(events) < MIN_EVENTS:
-        raise ValueError(f"only {len(events)} events found on the page; its layout may have changed")
+        raise ValueError(f"only {len(events)} events found on the page; its layout may have changed" + common.empty_page_note())
 
     # The Recurring table (issue #51): its rows become nights inside the Live music window, like a hand-entered
     # weekly night. They are counted apart from 'events', which the health check watches for the dated table.
