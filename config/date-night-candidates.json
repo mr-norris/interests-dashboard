@@ -64,8 +64,9 @@
       "cuisine": "French-Japanese bistro",
       "website": "https://cameliadtla.com/",
       "note": "A wood-paneled, orb-lit brasserie from the Tsubaki team that feels upscale but fun.",
-      "checked": "2026-11-28: Infatuation date-night guide, Nov 18 2026",
-      "booking": "https://www.opentable.com/restref/client/?restref=1361119"
+      "checked": "2026-11-28: Infatuation date-night guide, Nov 18 2026. Paused 2026-12-17: Eater LA reported that day that it will close in January 2027 (issue #61); the last day of service wasn't found.",
+      "booking": "https://www.opentable.com/restref/client/?restref=1361119",
+      "paused": true
     },
     {
       "name": "Redbird",
