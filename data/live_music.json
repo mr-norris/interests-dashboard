@@ -1,21 +1,21 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-18T01:26:54+00:00",
- "last_attempt_at": "2026-12-18T01:26:54+00:00",
+ "fetched_at": "2026-12-18T01:29:02+00:00",
+ "last_attempt_at": "2026-12-18T01:29:02+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "nineteen_hz": {
    "shows": 7,
    "fetched_at": "2026-12-18T01:14:38+00:00",
-   "error": null
+   "error": "ValueError: only 0 events found on the page; its layout may have changed (got HTTP 200, text/html, 12075 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')"
   },
   "jambase": {
    "shows": 67,
-   "fetched_at": "2026-12-18T01:14:23+00:00",
+   "fetched_at": "2026-12-18T01:28:49+00:00",
    "error": null,
    "usage": {
-    "used": 90,
+    "used": 100,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"

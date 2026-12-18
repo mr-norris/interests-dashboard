@@ -1,7 +1,7 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-18T01:14:13+00:00",
- "last_attempt_at": "2026-12-18T01:14:13+00:00",
+ "fetched_at": "2026-12-18T01:28:43+00:00",
+ "last_attempt_at": "2026-12-18T01:28:43+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -1306,44 +1306,44 @@
   ],
   "clubs": {
    "The Comedy Store": {
-    "ok": true,
-    "checked": "2026-12-18T01:14:16+00:00",
+    "ok": false,
+    "checked": "2026-12-18T01:28:43+00:00",
     "last_ok": "2026-12-18T01:14:16+00:00",
     "shows": 38,
-    "error": null
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12152 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')"
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-18T01:14:17+00:00",
-    "last_ok": "2026-12-18T01:14:17+00:00",
+    "checked": "2026-12-18T01:28:44+00:00",
+    "last_ok": "2026-12-18T01:28:44+00:00",
     "shows": 9,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-18T01:14:17+00:00",
-    "last_ok": "2026-12-18T01:14:17+00:00",
+    "checked": "2026-12-18T01:28:44+00:00",
+    "last_ok": "2026-12-18T01:28:44+00:00",
     "shows": 19,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": true,
-    "checked": "2026-12-18T01:14:17+00:00",
+    "ok": false,
+    "checked": "2026-12-18T01:28:45+00:00",
     "last_ok": "2026-12-18T01:14:17+00:00",
     "shows": 0,
-    "error": null
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13653 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')"
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-18T01:14:17+00:00",
-    "last_ok": "2026-12-18T01:14:17+00:00",
+    "checked": "2026-12-18T01:28:45+00:00",
+    "last_ok": "2026-12-18T01:28:45+00:00",
     "shows": 10,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-18T01:14:18+00:00",
-    "last_ok": "2026-12-18T01:14:18+00:00",
+    "checked": "2026-12-18T01:28:45+00:00",
+    "last_ok": "2026-12-18T01:28:45+00:00",
     "shows": 21,
     "error": null
    }

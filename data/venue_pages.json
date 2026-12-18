@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-18T01:14:35+00:00",
- "last_attempt_at": "2026-12-18T01:14:35+00:00",
+ "fetched_at": "2026-12-18T01:29:01+00:00",
+ "last_attempt_at": "2026-12-18T01:29:01+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -486,16 +486,16 @@
   ],
   "venues": {
    "Permanent Records Roadhouse": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-18T01:14:36+00:00",
     "shows": 20,
-    "error": null
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html; charset=utf-8, 7129 bytes, starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta nam"
    },
    "The High Low": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-18T01:14:38+00:00",
     "shows": 21,
-    "error": null
+    "error": "ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
    }
   },
   "dice": {

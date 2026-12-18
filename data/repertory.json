@@ -1,7 +1,7 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-18T01:14:18+00:00",
- "last_attempt_at": "2026-12-18T01:14:18+00:00",
+ "fetched_at": "2026-12-18T01:28:45+00:00",
+ "last_attempt_at": "2026-12-18T01:28:45+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -1323,7 +1323,7 @@
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-18T01:14:18+00:00",
+    "last_ok": "2026-12-18T01:28:45+00:00",
     "screenings": 14,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
@@ -1331,7 +1331,7 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-18T01:14:19+00:00",
+    "last_ok": "2026-12-18T01:28:46+00:00",
     "screenings": 36,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
@@ -1339,7 +1339,7 @@
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-18T01:14:20+00:00",
+    "last_ok": "2026-12-18T01:28:47+00:00",
     "screenings": 37,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
@@ -1347,7 +1347,7 @@
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-18T01:14:23+00:00",
+    "last_ok": "2026-12-18T01:28:49+00:00",
     "screenings": 12,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
