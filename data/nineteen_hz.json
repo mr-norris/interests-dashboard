@@ -1,47 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-18T08:24:07+00:00",
- "last_attempt_at": "2026-12-18T08:24:07+00:00",
+ "fetched_at": "2026-12-19T08:23:52+00:00",
+ "last_attempt_at": "2026-12-19T08:23:52+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 492,
+  "events": 446,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Rhythms *N* Grooves w/ Agraybe, Naomi Green, Saish K @ Baby Battista",
-    "venue": "Nico's",
-    "city": "Los Angeles",
-    "start": "2026-12-18T20:00:00-08:00",
-    "cover": "free",
-    "link": "https://ra.co/events/2598625",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Nico's"
-   },
-   {
-    "title": "The One Hundred: Samo, DJ Jiwa",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2026-12-18T21:00:00-08:00",
-    "cover": "$12",
-    "link": "https://ra.co/events/2597585",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
-   {
-    "title": "El Nick Dgo, DJ Softpaws, Chemical Buse, Duroduro",
-    "venue": "1720",
-    "city": "Los Angeles",
-    "start": "2026-12-18T22:00:00-08:00",
-    "cover": "$10-20",
-    "link": "https://posh.vip/e/lickndip-1218-1720-warehouse",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "1720"
-   },
    {
     "title": "Rave Jesus - Rave Revival Fall Tour",
     "venue": "Teragram Ballroom",

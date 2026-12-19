@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-18T08:24:05+00:00",
- "last_attempt_at": "2026-12-18T08:24:05+00:00",
+ "fetched_at": "2026-12-19T08:23:49+00:00",
+ "last_attempt_at": "2026-12-19T08:23:49+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Friday Night Karaoke w/ GG",
-    "start": "2026-12-18T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2026-12-18/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "The Spyrals",
     "start": "2026-12-19T18:00:00-08:00",
@@ -468,19 +457,30 @@
     "kind": null,
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
+   },
+   {
+    "title": "KFM",
+    "start": "2027-06-17T21:00:00-07:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
    }
   ],
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-18T08:24:05+00:00",
-    "shows": 18,
+    "last_ok": "2026-12-19T08:23:50+00:00",
+    "shows": 19,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-18T08:24:07+00:00",
-    "shows": 22,
+    "last_ok": "2026-12-19T08:23:52+00:00",
+    "shows": 21,
     "error": null
    }
   },

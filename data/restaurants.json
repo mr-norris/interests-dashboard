@@ -1,10 +1,26 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-18T08:23:34+00:00",
- "last_attempt_at": "2026-12-18T08:23:34+00:00",
+ "fetched_at": "2026-12-19T08:23:37+00:00",
+ "last_attempt_at": "2026-12-19T08:23:37+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "Your Los Angeles Restaurant Weekend Guide: December 18",
+    "link": "https://la.eater.com/where-to-eat/309439/your-los-angeles-restaurant-weekend-guide-december-18",
+    "published": "2026-12-18T19:43:11+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
+   {
+    "title": "The Chef Behind D.C.’s Two-Michelin-Starred Jônt Opens His First Los Angeles Restaurant",
+    "link": "https://la.eater.com/restaurant-news/309427/ode-by-jont-opening-los-angeles-west-hollywood",
+    "published": "2026-12-18T19:30:00+00:00",
+    "kind": "Opening",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "Cocktail Bars Heating Up LA Right Now",
     "link": "https://la.eater.com/maps/best-hottest-new-bars-lounges-cocktails-los-angeles",

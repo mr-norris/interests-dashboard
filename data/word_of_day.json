@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-18T08:23:26+00:00",
- "last_attempt_at": "2026-12-18T08:23:26+00:00",
+ "fetched_at": "2026-12-19T08:23:26+00:00",
+ "last_attempt_at": "2026-12-19T08:23:26+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-09",
-    "word": "gelt",
-    "pos": "noun",
-    "definition": "(originally UK, especially thieves' cant and Polari, now slang, uncountable) Money; (countable, rare) an amount of money.",
-    "senses": [
-     "(originally UK, especially thieves' cant and Polari, now slang, uncountable) Money; (countable, rare) an amount of money."
-    ],
-    "link": "https://en.wiktionary.org/wiki/gelt#English"
-   },
    {
     "date": "2026-12-10",
     "word": "mamash",
@@ -114,21 +104,22 @@
      "(Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise."
     ],
     "link": "https://en.wiktionary.org/wiki/shaheed#English"
+   },
+   {
+    "date": "2026-12-19",
+    "word": "tarnish",
+    "pos": "verb",
+    "definition": "(transitive)",
+    "senses": [
+     "(transitive)",
+     "(intransitive)",
+     "(uncountable) The condition of having become dull (“not shiny”) or discoloured; discoloration, dullness; (countable) an instance of this."
+    ],
+    "link": "https://en.wiktionary.org/wiki/tarnish#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-17",
-    "word": "mofle",
-    "pos": "sustantivo",
-    "meaning_es": "Silenciador del escape de un coche.",
-    "gloss_en": "muffler",
-    "example": "Se le cayó el mofle al carro.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/mofle",
-    "rae_link": "https://dle.rae.es/mofle"
-   },
    {
     "date": "2026-12-18",
     "word": "ponerse las pilas",
@@ -216,6 +207,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/refrigerador",
     "rae_link": "https://dle.rae.es/refrigerador"
+   },
+   {
+    "date": "2026-12-26",
+    "word": "tapatío",
+    "pos": "sustantivo, adjetivo",
+    "meaning_es": "Persona originaria de Guadalajara.",
+    "gloss_en": "person from Guadalajara",
+    "example": "Los tapatíos defienden la torta ahogada.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/tapat%C3%ADo",
+    "rae_link": "https://dle.rae.es/tapat%C3%ADo"
    }
   ],
   "spanish_list_size": 269,

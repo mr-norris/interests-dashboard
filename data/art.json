@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-18T08:23:34+00:00",
- "last_attempt_at": "2026-12-18T08:23:34+00:00",
+ "fetched_at": "2026-12-19T08:23:37+00:00",
+ "last_attempt_at": "2026-12-19T08:23:37+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -753,20 +753,6 @@
     "favorite": false,
     "link": "https://www.nightgallery.ca/exhibitions/tidawhitney-lek",
     "note": "Dates verified on NIGHT GALLERY homepage, checked 2026-11-30.",
-    "picks": []
-   },
-   {
-    "title": "Wrung Out Put Up Wet",
-    "gallery": "NIGHT GALLERY",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2026-11-21",
-    "time": null,
-    "ends": "2026-12-18",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.nightgallery.ca/exhibitions/carla-edwards2/press-release",
-    "note": "Dates verified on NIGHT GALLERY press release, checked 2026-12-02: November 21-December 18, 2026.",
     "picks": []
    },
    {
