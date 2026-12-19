@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-19T08:23:53+00:00",
- "last_attempt_at": "2026-12-19T08:23:53+00:00",
+ "fetched_at": "2026-12-19T19:07:05+00:00",
+ "last_attempt_at": "2026-12-19T19:07:05+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -311,6 +311,23 @@
     "source": "19hz"
    },
    {
+    "title": "Bad Taste (holiday edition)",
+    "venue": "Bigfoot Lodge",
+    "start": "2026-12-19T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Rick Barzell",
+     "James Matthew Seven"
+    ],
+    "link": "https://www.bigfootlodge.com/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Yasiin Bey (Mos Def)",
     "venue": "Blue Note Los Angeles",
     "start": "2026-12-19T22:30:00-08:00",
@@ -616,6 +633,24 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Sarah Silverman and Friends",
+    "venue": "Largo at the Coronet",
+    "start": "2026-12-21T20:00:00-08:00",
+    "doors": "2026-12-21T19:00:00-08:00",
+    "cover": "$40",
+    "performers": [
+     "Sarah Silverman",
+     "Atsuko Okatsuka",
+     "Dvontre Coleman"
+    ],
+    "link": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet",
+    "recurring": false,
+    "tracked": [],
+    "kind": "comedy",
     "tag": null,
     "source": "manual"
    },
