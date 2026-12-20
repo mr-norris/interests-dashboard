@@ -1,34 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-19T08:23:49+00:00",
- "last_attempt_at": "2026-12-19T08:23:49+00:00",
+ "fetched_at": "2026-12-20T08:24:06+00:00",
+ "last_attempt_at": "2026-12-20T08:24:06+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "The Spyrals",
-    "start": "2026-12-19T18:00:00-08:00",
-    "doors": null,
-    "cover": "$10",
-    "performers": [
-     "Alex E.T."
-    ],
-    "link": "https://app.opendate.io/e/the-spyrals-album-release-party-with-the-alex-e-t-three-december-19-2026-801730",
-    "kind": null,
-    "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
-   },
-   {
-    "title": "Karaoke Night w/ KJ Yonny",
-    "start": "2026-12-19T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2026-12-19/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Heavy Karaoke w/ Jack",
     "start": "2026-12-20T21:00:00-08:00",
@@ -472,16 +448,16 @@
   ],
   "venues": {
    "Permanent Records Roadhouse": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-19T08:23:50+00:00",
-    "shows": 19,
-    "error": null
+    "shows": 18,
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html; charset=utf-8, 7104 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head>"
    },
    "The High Low": {
-    "ok": true,
+    "ok": false,
     "last_ok": "2026-12-19T08:23:52+00:00",
-    "shows": 21,
-    "error": null
+    "shows": 20,
+    "error": "ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
    }
   },
   "dice": {

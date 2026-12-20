@@ -1,280 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-19T08:23:26+00:00",
- "last_attempt_at": "2026-12-19T08:23:26+00:00",
+ "fetched_at": "2026-12-20T08:23:38+00:00",
+ "last_attempt_at": "2026-12-20T08:23:38+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "Rachel Bloom: The G Rated Remix",
-    "start": "2026-12-19T15:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/rachel-bloom-the-g-rated-remix-19-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Best of the Store",
-    "start": "2026-12-19T19:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Harland Williams",
-     "Marc Maron",
-     "Chris Spencer",
-     "Lara Beitz",
-     "Argus Hamilton"
-    ],
-    "link": "https://events.leapevents.com/event/bots-2026-december19th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Psychic Standup with Karen Rontowski",
-    "start": "2026-12-19T19:00:00-08:00",
-    "room": "California Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/psychic-standup-with-karen-rontowski-12-19-26-7-pm",
-    "venue": "The Ice House",
-    "neighborhood": "Pasadena",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2026-12-19T19:00:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Rick Glassman",
-     "Amir K",
-     "Orny Adams",
-     "Nika King",
-     "Doug Benson",
-     "Suli McCullough",
-     "Julia Hladkowicz and More TBA"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+rick+glassman%2c+amir+k%2c+orny+adams%2c+nika+king%2c+doug+benson%2c+suli+mccullough%2c+julia+hladkowicz+and+more+tba/14454644/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "BELT! The 90s!",
-    "start": "2026-12-19T19:00:00-08:00",
-    "room": "Skunk Room",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/belt-the-90s-december-19-2026-775388",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Michael Yo",
-    "start": "2026-12-19T19:15:00-08:00",
-    "room": "Legendary Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/michael-yo-12-19-26-7-15-pm",
-    "venue": "The Ice House",
-    "neighborhood": "Pasadena",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Mario Adrion LIVE: New Material & Crowdwork",
-    "start": "2026-12-19T19:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://thecomedystore.com/calendar/show/4349/2026-12-19t193000-0800-mario-adrion-live-new-material-crowdwork",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Lab",
-    "start": "2026-12-19T19:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Ramsey Badawi",
-     "Dvontre Coleman",
-     "Zack Chapaloni",
-     "Arijana Ramic",
-     "Ellen Harrold",
-     "Jenny Johnson",
-     "Arzo Dotson",
-     "Julian Fernandez"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+lab+ft.+ramsey+badawi%2c+dvontre+coleman%2c+zack+chapaloni%2c+arijana+ramic%2c+ellen+harrold%2c+jenny+johnson%2c+arzo+dotson%2c+julian+fernandez%2c+and+more+tba/14430114/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Headliners of the OR",
-    "start": "2026-12-19T20:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Chris Estrada",
-     "Brent Morin",
-     "Kelly Ryan",
-     "Jessie “Jetski” Johnson",
-     "Kevin Christy"
-    ],
-    "link": "https://events.leapevents.com/event/8pm-headliners-2026-december19th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "WHITE ELEPHANT",
-    "start": "2026-12-19T20:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/white-elephant-19-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Holy Holy!: Winter Laser Spectacular!",
-    "start": "2026-12-19T20:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/holy-holy-winter-laser-spectacular-december-19-2026-757746",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Laugh Bombs",
-    "start": "2026-12-19T21:00:00-08:00",
-    "room": "California Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/laugh-bombs-12-19-26-9-pm",
-    "venue": "The Ice House",
-    "neighborhood": "Pasadena",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Live from the Belly Room",
-    "start": "2026-12-19T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/lftbr-2026-december19th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2026-12-19T21:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Harland Williams",
-     "Donnell Rawlings",
-     "Jessie \"Jetski\" Johnson",
-     "Jay Larson",
-     "Lara Beitz",
-     "Mark Ellis",
-     "Justine Marino"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+harland+williams%2c+donnell+rawlings%2c+jessie+%22jetski%22+johnson%2c+jay+larson%2c+lara+beitz%2c+mark+ellis%2c+justine+marino+and+more+tba/14454654/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Biz Baz",
-    "start": "2026-12-19T21:30:00-08:00",
-    "room": "Skunk Room",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/biz-baz-december-19-2026-754761",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "TOMORROW! w/ Ron Lynch *9:30 Edition!*",
-    "start": "2026-12-19T21:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-9-30-edition-december-19-2026-752987",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Late Show",
-    "start": "2026-12-19T22:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Fahim Anwar",
-     "Orny Adams",
-     "Nicole Aimee Schreiber",
-     "Dean Delray",
-     "Blair Socci"
-    ],
-    "link": "https://events.leapevents.com/event/late-night-2026-december19th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Headliners of the OR Late Night",
-    "start": "2026-12-19T22:30:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Mark Ellis",
-     "Tom Thakkar",
-     "Felicia Folkes",
-     "Jessica Michelle Singleton",
-     "Zack Chapaloni"
-    ],
-    "link": "https://events.leapevents.com/event/930-headliners-2026-december19th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Laugh Heist",
-    "start": "2026-12-19T22:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/laugh-heist-december-19-2026-752985",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Late Night at The Store",
-    "start": "2026-12-19T23:59:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/at-the-store-2026-december19th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "The Muppet Christmas Carol — Michael Caine Tribute Screening",
     "start": "2026-12-20T14:00:00-08:00",
@@ -590,11 +321,19 @@
     "source": "venue page"
    },
    {
-    "title": "Improv Presents: MONDERAYS",
+    "title": "Improv Presents: MONDERAYS with Deray Davis & more",
     "start": "2026-12-21T21:30:00-08:00",
     "room": "The Main Room",
-    "performers": [],
-    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/14435874/",
+    "performers": [
+     "Deray Davis",
+     "G Thang",
+     "Scruncho",
+     "Bre Webber",
+     "Sean Gouch",
+     "Esau McGraw",
+     "and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more+ft.+deray+davis%2c+g+thang%2c+scruncho%2c+bre+webber%2c+sean+gouch%2c+esau+mcgraw%2c+and+more+tba/14435874/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1039,49 +778,86 @@
     "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "DINA MARTINA",
+    "start": "2026-12-27T15:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/dina-martina-27-dec-98d0e",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Spotlight",
+    "start": "2026-12-27T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Jesus Trejo",
+     "Chris Millhouse"
+    ],
+    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+jesus+trejo%2c+chris+millhouse+and+more+tba/14384584/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "DINA MARTINA",
+    "start": "2026-12-27T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/dina-martina-27-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
-    "ok": true,
-    "checked": "2026-12-19T08:23:29+00:00",
+    "ok": false,
+    "checked": "2026-12-20T08:23:39+00:00",
     "last_ok": "2026-12-19T08:23:29+00:00",
-    "shows": 35,
-    "error": null
+    "shows": 28,
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12177 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset"
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-19T08:23:29+00:00",
-    "last_ok": "2026-12-19T08:23:29+00:00",
-    "shows": 9,
+    "checked": "2026-12-20T08:23:39+00:00",
+    "last_ok": "2026-12-20T08:23:39+00:00",
+    "shows": 6,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-19T08:23:29+00:00",
-    "last_ok": "2026-12-19T08:23:29+00:00",
-    "shows": 13,
+    "checked": "2026-12-20T08:23:40+00:00",
+    "last_ok": "2026-12-20T08:23:40+00:00",
+    "shows": 11,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": true,
-    "checked": "2026-12-19T08:23:30+00:00",
+    "ok": false,
+    "checked": "2026-12-20T08:23:40+00:00",
     "last_ok": "2026-12-19T08:23:30+00:00",
     "shows": 1,
-    "error": null
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13542 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset"
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-19T08:23:30+00:00",
-    "last_ok": "2026-12-19T08:23:30+00:00",
+    "checked": "2026-12-20T08:23:40+00:00",
+    "last_ok": "2026-12-20T08:23:40+00:00",
     "shows": 8,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-19T08:23:30+00:00",
-    "last_ok": "2026-12-19T08:23:30+00:00",
-    "shows": 12,
+    "checked": "2026-12-20T08:23:40+00:00",
+    "last_ok": "2026-12-20T08:23:40+00:00",
+    "shows": 7,
     "error": null
    }
   }

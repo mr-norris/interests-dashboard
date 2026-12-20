@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-19T19:07:05+00:00",
- "last_attempt_at": "2026-12-19T19:07:05+00:00",
+ "fetched_at": "2026-12-20T08:23:45+00:00",
+ "last_attempt_at": "2026-12-20T08:23:45+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -420,34 +420,6 @@
     "picks": []
    },
    {
-    "title": "String Theory",
-    "gallery": "Michael Kohn Gallery",
-    "neighborhood": "Hollywood",
-    "hood": null,
-    "date": "2026-10-03",
-    "time": "18:00",
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.kohngallery.com/arnoldi",
-    "note": "Verified on Michael Kohn Gallery Arnoldi page for opening reception and homepage for Dec 19 closing, checked 2026-11-30.",
-    "picks": []
-   },
-   {
-    "title": "Lita Albuquerque, 2026",
-    "gallery": "Michael Kohn Gallery",
-    "neighborhood": "Hollywood",
-    "hood": null,
-    "date": "2026-10-16",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.kohngallery.com/albuqureque-exhibitions/2026/10/15/lita-albuquerque-2026",
-    "note": "Verified on Michael Kohn Gallery exhibition page, checked 2026-11-30.",
-    "picks": []
-   },
-   {
     "title": "Dreams of Falling",
     "gallery": "ALLGORITHIM",
     "neighborhood": null,
@@ -490,90 +462,6 @@
     "picks": []
    },
    {
-    "title": "Richard Avedon: Hollywood",
-    "gallery": "Gagosian",
-    "neighborhood": "Beverly Hills",
-    "hood": null,
-    "date": "2026-11-04",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://gagosian.com/exhibitions/2026/richard-avedon-hollywood/",
-    "note": "Verified on Gagosian exhibition page checked 2026-11-30; Beverly Hills.",
-    "picks": []
-   },
-   {
-    "title": "Rigoberto Torres: Vecinos",
-    "gallery": "Charlie James Gallery",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2026-11-06",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.cjamesgallery.com/exhibitions/vecinos",
-    "note": "Verified on gallery exhibitions page, 2026-11-30.",
-    "picks": []
-   },
-   {
-    "title": "Sable Elyse Smith: SKY FENCE GROUND",
-    "gallery": "Regen Projects",
-    "neighborhood": "Hollywood",
-    "hood": null,
-    "date": "2026-11-06",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.regenprojects.com/exhibitions/sable-elyse-smith2/press-release",
-    "note": "Verified 2026-11-30 on Regen Projects exhibition press-release page: November 6-December 19, 2026.",
-    "picks": []
-   },
-   {
-    "title": "Collins Obijiaku: Wherever You Are, Remember Me",
-    "gallery": "Roberts Projects",
-    "neighborhood": "Mid-Wilshire",
-    "hood": null,
-    "date": "2026-11-07",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.robertsprojectsla.com/exhibitions/collins-obijiaku3",
-    "note": "Verified 2026-11-30 on Roberts Projects exhibition page and homepage: opened November 7, 2026 and on view through December 19, 2026.",
-    "picks": []
-   },
-   {
-    "title": "Wendy Red Star: False Stars",
-    "gallery": "Roberts Projects",
-    "neighborhood": "Mid-Wilshire",
-    "hood": null,
-    "date": "2026-11-07",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.robertsprojectsla.com/exhibitions/wendy-red-star4",
-    "note": "Verified 2026-11-30 on Roberts Projects homepage as on view through December 19, 2026, with November 7, 2026 start confirmed on the ADAA member-gallery listing.",
-    "picks": []
-   },
-   {
-    "title": "New Paintings and Drawings",
-    "gallery": "Moskowitz Bayse",
-    "neighborhood": "Hollywood",
-    "hood": null,
-    "date": "2026-11-07",
-    "time": "18:00",
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.moskowitzbayse.com/richard-tinkler-new-paintings-and-drawings",
-    "note": "Verified on Moskowitz Bayse exhibition page, checked 2026-11-30.",
-    "picks": []
-   },
-   {
     "title": "Liquid In The Light-Form’s Carburetor",
     "gallery": "la BEAST gallery",
     "neighborhood": "Cypress Park",
@@ -585,20 +473,6 @@
     "favorite": false,
     "link": "https://labeastgallery.com/exhibitions/33-liquid-in-the-light-forms-carburetor-chyrum-lambert/",
     "note": "Verified on la BEAST gallery exhibition page, checked 2026-11-30.",
-    "picks": []
-   },
-   {
-    "title": "Francesca Gabbiani: Nom de Guerre",
-    "gallery": "WILDING CRAN GALLERY",
-    "neighborhood": "Melrose Hill",
-    "hood": null,
-    "date": "2026-11-08",
-    "time": null,
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://wildingcran.com/exhibitions/103-francesca-gabbiani-nom-de-guerre/",
-    "note": "Verified 2026-11-30 on Wilding Cran Gallery exhibition page: 8 November - 19 December 2026.",
     "picks": []
    },
    {
@@ -669,20 +543,6 @@
     "favorite": false,
     "link": "https://www.artsy.net/show/allgorithim-black-polished-chrome",
     "note": "Dates and Los Angeles venue address verified on ALLGORITHIM's Artsy partner listing, 2026-11-30; gallery's own site confirms the show but lists no dates.",
-    "picks": []
-   },
-   {
-    "title": "the correlation between truth and time",
-    "gallery": "Matthew Brown Gallery",
-    "neighborhood": "Hollywood",
-    "hood": null,
-    "date": "2026-11-14",
-    "time": "18:00",
-    "ends": "2026-12-19",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.matthewbrowngallery.com/exhibitions/kenturah-davis3/selected-works?view=thumbnails",
-    "note": "Exhibition confirmed on Matthew Brown gallery page; opening time and Dec 19 end date verified on Curate LA listing, checked 2026-11-30.",
     "picks": []
    },
    {
@@ -879,34 +739,6 @@
     "favorite": false,
     "link": "https://hvw8.com/exhibitions/quil-lemons-america-too/",
     "note": "Verified 2026-12-16 on HVW8 Gallery exhibition page: opening reception Friday, December 18, 2026, 7-10pm, by RSVP, 18+; on view December 18, 2026-January 23, 2027.",
-    "picks": []
-   },
-   {
-    "title": "Glen E. Friedman book signing and print release",
-    "gallery": "Subliminal Projects",
-    "neighborhood": "Echo Park",
-    "hood": "Echo Park",
-    "date": "2026-12-19",
-    "time": "17:00",
-    "ends": null,
-    "kind": "event",
-    "favorite": false,
-    "link": "https://obeygiant.com/obey-seasonal-disobedience-holiday-market-opens-on-dec-19-20th-at-subliminal-projects/",
-    "note": "Verified 2026-12-16 on the Obey Giant event page: Saturday, December 19, 2026, 5-8pm at Subliminal Projects, 1331 W. Sunset Blvd; book signing for We've Got a Bigger Problem Now, with a print release. RSVP requested.",
-    "picks": []
-   },
-   {
-    "title": "Half Japanese: The Band That Would Be King screening and Q&A",
-    "gallery": "MutMuz Gallery",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2026-12-19",
-    "time": "19:00",
-    "ends": null,
-    "kind": "event",
-    "favorite": false,
-    "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-09 on MutMuz official events page: screening December 19, doors 6pm, film 7pm.",
     "picks": []
    },
    {

@@ -1,486 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-19T08:23:37+00:00",
- "last_attempt_at": "2026-12-19T08:23:37+00:00",
+ "fetched_at": "2026-12-20T08:23:45+00:00",
+ "last_attempt_at": "2026-12-20T08:23:45+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17565883",
-    "type": "Concert",
-    "title": "GROOP",
-    "start": "2026-12-19T16:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "GROOP",
-     "Slang Chickens",
-     "Shannon Lay",
-     "Emily Rose and the Rounders"
-    ],
-    "performer_ids": [
-     "jambase:6107136",
-     "jambase:270378",
-     "jambase:3754626",
-     "jambase:9815646"
-    ],
-    "headliner_ids": [
-     "jambase:6107136"
-    ],
-    "link": "https://www.jambase.com/show/groop-the-echo-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-stepping-stone-presents-echo-los-angeles-california-12-19-2026%2Fevent%2F09006583E2A10DEA&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17446792",
-    "type": "Concert",
-    "title": "The Spyrals",
-    "start": "2026-12-19T18:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Permanent Records Roadhouse",
-    "venue_id": "jambase:193254",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Spyrals"
-    ],
-    "performer_ids": [
-     "jambase:266279"
-    ],
-    "headliner_ids": [
-     "jambase:266279"
-    ],
-    "link": "https://www.jambase.com/show/the-spyrals-permanent-records-roadhouse-20261219",
-    "ticket_link": "https://app.opendate.io/e/the-spyrals-album-release-party-with-the-alex-e-t-three-december-19-2026-801730?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17097961",
-    "type": "Concert",
-    "title": "Billy F Gibbons",
-    "start": "2026-12-19T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Troubadour",
-    "venue_id": "jambase:62865",
-    "city": "West Hollywood",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Billy F Gibbons"
-    ],
-    "performer_ids": [
-     "jambase:287321"
-    ],
-    "headliner_ids": [
-     "jambase:287321"
-    ],
-    "link": "https://www.jambase.com/show/billy-f-gibbons-the-troubadour-20261219",
-    "ticket_link": "https://www.axs.com/events/1625664/billy-gibbons-tickets?cid=usaffjambase",
-    "seller": "AXS",
-    "why": "venue",
-    "tracked": [
-     "Billy Gibbons"
-    ],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17286540",
-    "type": "Concert",
-    "title": "Drugdealer",
-    "start": "2026-12-19T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Drugdealer"
-    ],
-    "performer_ids": [
-     "jambase:3356205"
-    ],
-    "headliner_ids": [
-     "jambase:3356205"
-    ],
-    "link": "https://www.jambase.com/show/drugdealer-zebulon-20261219",
-    "ticket_link": "https://link.dice.fm/B78f083ee300?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16643839",
-    "type": "Concert",
-    "title": "Have Heart",
-    "start": "2026-12-19T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Belasco",
-    "venue_id": "jambase:70025",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Have Heart"
-    ],
-    "performer_ids": [
-     "jambase:255335"
-    ],
-    "headliner_ids": [
-     "jambase:255335"
-    ],
-    "link": "https://www.jambase.com/show/have-heart-belasco-theater-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsound-and-fury-presents-have-heart-los-angeles-california-12-19-2026%2Fevent%2F090064DB0BC89B80&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16959963",
-    "type": "Concert",
-    "title": "Rave Jesus",
-    "start": "2026-12-19T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Teragram Ballroom",
-    "venue_id": "jambase:73662",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Rave Jesus"
-    ],
-    "performer_ids": [
-     "jambase:13752043"
-    ],
-    "headliner_ids": [
-     "jambase:13752043"
-    ],
-    "link": "https://www.jambase.com/show/rave-jesus-teragram-ballroom-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frave-jesus-rave-revival-fall-tour-los-angeles-california-12-19-2026%2Fevent%2F0900651AA110608F%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17441093",
-    "type": "Concert",
-    "title": "Scout Gillett",
-    "start": "2026-12-19T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Scout Gillett",
-     "Zelma Stone",
-     "Mia Day",
-     "Super Hit",
-     "Crumpler"
-    ],
-    "performer_ids": [
-     "jambase:5941186",
-     "jambase:5269871",
-     "jambase:9977347",
-     "jambase:11999913",
-     "jambase:5287150"
-    ],
-    "headliner_ids": [
-     "jambase:5941186"
-    ],
-    "link": "https://www.jambase.com/show/scout-gillett-gold-diggers-20261219",
-    "ticket_link": "https://link.dice.fm/X8ec47b3c699?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17612425",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-19T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-money-christmas-and-blue-note-los-angeles-tickets%2F15106013&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16862381",
-    "type": "Concert",
-    "title": "Venna",
-    "start": "2026-12-19T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Bellwether",
-    "venue_id": "jambase:10001134",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Venna",
-     "Liim"
-    ],
-    "performer_ids": [
-     "jambase:269077",
-     "jambase:8892578"
-    ],
-    "headliner_ids": [
-     "jambase:269077"
-    ],
-    "link": "https://www.jambase.com/show/venna-the-bellwether-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fkcrw-presents-venna-los-angeles-california-12-19-2026%2Fevent%2F09006504CE81A8EE%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16336574",
-    "type": "Concert",
-    "title": "Pokey LaFarge",
-    "start": "2026-12-19T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Pokey LaFarge",
-     "Cicada Rhythm"
-    ],
-    "performer_ids": [
-     "jambase:45187",
-     "jambase:51181"
-    ],
-    "headliner_ids": [
-     "jambase:45187"
-    ],
-    "link": "https://www.jambase.com/show/pokey-lafarge-lodge-room-20261219",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/pokey-lafarge-3/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17635546",
-    "type": "Concert",
-    "title": "First Day Back",
-    "start": "2026-12-19T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "El Rey Theatre",
-    "venue_id": "jambase:62384",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "First Day Back"
-    ],
-    "performer_ids": [
-     "jambase:14574530"
-    ],
-    "headliner_ids": [
-     "jambase:14574530"
-    ],
-    "link": "https://www.jambase.com/show/first-day-back-el-rey-theatre-20261219",
-    "ticket_link": "http://www.theelrey.com?utm_source=jambase",
-    "seller": "Venue Website",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17089843",
-    "type": "Concert",
-    "title": "Lucius at Largo at the Coronet",
-    "start": "2026-12-19T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Largo at the Coronet",
-    "venue_id": "jambase:73366",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Lucius"
-    ],
-    "performer_ids": [
-     "jambase:49209"
-    ],
-    "headliner_ids": [
-     "jambase:49209"
-    ],
-    "link": "https://www.jambase.com/show/lucius-largo-at-the-coronet-20261219",
-    "ticket_link": "https://www.largo-la.com/?utm_source=jambase",
-    "seller": "Venue Website",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17116334",
-    "type": "Concert",
-    "title": "Brooke Candy",
-    "start": "2026-12-19T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "rescheduled",
-    "venue": "1720",
-    "venue_id": "jambase:3764321",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Brooke Candy",
-     "Violet Chachki"
-    ],
-    "performer_ids": [
-     "jambase:3437933",
-     "jambase:9658876"
-    ],
-    "headliner_ids": [
-     "jambase:3437933"
-    ],
-    "link": "https://www.jambase.com/show/brooke-candy-1720-20261219",
-    "ticket_link": "https://link.dice.fm/z439dc932c35?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16221004",
-    "type": "Concert",
-    "title": "Dub Club",
-    "start": "2026-12-19T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Echoplex",
-    "venue_id": "jambase:64280",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Dub Club",
-     "Keith & Tex",
-     "Keith Poppin"
-    ],
-    "performer_ids": [
-     "jambase:3609390",
-     "jambase:2407869",
-     "jambase:16221209"
-    ],
-    "headliner_ids": [
-     "jambase:3609390"
-    ],
-    "link": "https://www.jambase.com/show/dub-club-echoplex-20261219",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdub-club-presents-keith-and-tex-los-angeles-california-12-19-2026%2Fevent%2F0900649DB04BD88A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17612432",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-19T22:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261219-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-money-christmas-and-blue-note-los-angeles-tickets%2F15106023&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17439879",
     "type": "Concert",
@@ -1202,6 +726,188 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17354801",
+    "type": "Concert",
+    "title": "Cory Henry",
+    "start": "2026-12-27T11:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Cory Henry"
+    ],
+    "performer_ids": [
+     "jambase:297931"
+    ],
+    "headliner_ids": [
+     "jambase:297931"
+    ],
+    "link": "https://www.jambase.com/show/cory-henry-blue-note-los-angeles-20261227-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fcory-henry-presents-the-gospel-blue-note-los-angeles-tickets%2F14416454&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17354798",
+    "type": "Concert",
+    "title": "Cory Henry",
+    "start": "2026-12-27T13:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Cory Henry"
+    ],
+    "performer_ids": [
+     "jambase:297931"
+    ],
+    "headliner_ids": [
+     "jambase:297931"
+    ],
+    "link": "https://www.jambase.com/show/cory-henry-blue-note-los-angeles-20261227",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fcory-henry-presents-the-gospel-blue-note-los-angeles-tickets%2F14416464&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17359280",
+    "type": "Concert",
+    "title": "Macy Gray",
+    "start": "2026-12-27T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Macy Gray"
+    ],
+    "performer_ids": [
+     "jambase:41892"
+    ],
+    "headliner_ids": [
+     "jambase:41892"
+    ],
+    "link": "https://www.jambase.com/show/macy-gray-blue-note-los-angeles-20261227-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmacy-gray-blue-note-los-angeles-tickets%2F14420074&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17169119",
+    "type": "Concert",
+    "title": "Friends in Real Life",
+    "start": "2026-12-27T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Friends in Real Life",
+     "Moon Bandits"
+    ],
+    "performer_ids": [
+     "jambase:14229643",
+     "jambase:11943307"
+    ],
+    "headliner_ids": [
+     "jambase:14229643"
+    ],
+    "link": "https://www.jambase.com/show/friends-in-real-life-zebulon-20261227",
+    "ticket_link": "https://link.dice.fm/Qc27ca704649?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17545909",
+    "type": "Concert",
+    "title": "Outside Dog",
+    "start": "2026-12-27T19:45:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Outside Dog"
+    ],
+    "performer_ids": [
+     "jambase:16145095"
+    ],
+    "headliner_ids": [
+     "jambase:16145095"
+    ],
+    "link": "https://www.jambase.com/show/outside-dog-gold-diggers-20261227",
+    "ticket_link": "https://app.opendate.io/e/outside-dog-december-27-2026-807606?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17359277",
+    "type": "Concert",
+    "title": "Macy Gray",
+    "start": "2026-12-27T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Macy Gray"
+    ],
+    "performer_ids": [
+     "jambase:41892"
+    ],
+    "headliner_ids": [
+     "jambase:41892"
+    ],
+    "link": "https://www.jambase.com/show/macy-gray-blue-note-los-angeles-20261227",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmacy-gray-blue-note-los-angeles-tickets%2F14420064&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17611790",
     "type": "Concert",
     "title": "Terrace Martin",
@@ -1226,7 +932,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -1258,7 +964,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -1290,7 +996,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -1322,7 +1028,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -1450,7 +1156,7 @@
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Nu Genea"
     ],
@@ -1548,7 +1254,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Daniel Donato"
     ],
@@ -1580,7 +1286,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -1612,7 +1318,7 @@
     "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
     "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
     "seller": "DICE",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Mike Watt"
     ],
@@ -1657,20 +1363,21 @@
    }
   ],
   "quota": {
-   "used_before_run": 117,
-   "calls_this_run": 10,
+   "used_before_run": 127,
+   "calls_this_run": 17,
    "calls_by_purpose": {
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
-    "venues this week": 2
+    "venues this week": 2,
+    "weekly venue sweep": 7
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-19T08:23:49+00:00"
+   "checked_at": "2026-12-20T08:24:06+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -1706,7 +1413,10 @@
    "Alpine": 1,
    "Sacramento": 1
   },
-  "near_misses": [],
-  "last_venue_sweep": "2026-12-13"
+  "near_misses": [
+   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
+   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
+  ],
+  "last_venue_sweep": "2026-12-20"
  }
 }

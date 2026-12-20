@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-19T08:23:26+00:00",
- "last_attempt_at": "2026-12-19T08:23:26+00:00",
+ "fetched_at": "2026-12-20T08:23:38+00:00",
+ "last_attempt_at": "2026-12-20T08:23:38+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-10",
-    "word": "mamash",
-    "pos": "adverb",
-    "definition": "Exactly, precisely, specifically.",
-    "senses": [
-     "Exactly, precisely, specifically.",
-     "Really, truly, very."
-    ],
-    "link": "https://en.wiktionary.org/wiki/mamash#English"
-   },
    {
     "date": "2026-12-11",
     "word": "latke",
@@ -116,21 +105,20 @@
      "(uncountable) The condition of having become dull (“not shiny”) or discoloured; discoloration, dullness; (countable) an instance of this."
     ],
     "link": "https://en.wiktionary.org/wiki/tarnish#English"
+   },
+   {
+    "date": "2026-12-20",
+    "word": "palfrey",
+    "pos": "noun",
+    "definition": "(equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for riding (as contrasted with a warhorse).",
+    "senses": [
+     "(equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for riding (as contrasted with a warhorse)."
+    ],
+    "link": "https://en.wiktionary.org/wiki/palfrey#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-18",
-    "word": "ponerse las pilas",
-    "pos": "locución verbal",
-    "meaning_es": "Ponerse atento o activo.",
-    "gloss_en": "to get on the ball",
-    "example": "Ponte las pilas, ya casi es el examen.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/pila",
-    "rae_link": "https://dle.rae.es/pila"
-   },
    {
     "date": "2026-12-19",
     "word": "morra",
@@ -218,6 +206,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/tapat%C3%ADo",
     "rae_link": "https://dle.rae.es/tapat%C3%ADo"
+   },
+   {
+    "date": "2026-12-27",
+    "word": "pendejo",
+    "pos": "adjetivo, sustantivo",
+    "meaning_es": "Tonto (insulto).",
+    "gloss_en": "idiot",
+    "example": "No seas pendejo, apaga la estufa.",
+    "register": "vulgar",
+    "dem_link": "https://dem.colmex.mx/Ver/pendejo",
+    "rae_link": "https://dle.rae.es/pendejo"
    }
   ],
   "spanish_list_size": 269,
