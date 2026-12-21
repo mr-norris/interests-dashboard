@@ -1,282 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-20T08:23:45+00:00",
- "last_attempt_at": "2026-12-20T08:23:45+00:00",
+ "fetched_at": "2026-12-21T08:23:49+00:00",
+ "last_attempt_at": "2026-12-21T08:23:49+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17439879",
-    "type": "Concert",
-    "title": "Tyler Boudreaux",
-    "start": "2026-12-20T17:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Sid The Cat Auditorium",
-    "venue_id": "jambase:14900619",
-    "city": "South Pasadena",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Tyler Boudreaux"
-    ],
-    "performer_ids": [
-     "jambase:9084419"
-    ],
-    "headliner_ids": [
-     "jambase:9084419"
-    ],
-    "link": "https://www.jambase.com/show/tyler-boudreaux-sid-the-cat-auditorium-20261220",
-    "ticket_link": "https://link.dice.fm/Cd744f528820?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17141761",
-    "type": "Concert",
-    "title": "Chrisette Michele",
-    "start": "2026-12-20T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Chrisette Michele"
-    ],
-    "performer_ids": [
-     "jambase:43782"
-    ],
-    "headliner_ids": [
-     "jambase:43782"
-    ],
-    "link": "https://www.jambase.com/show/chrisette-michele-blue-note-los-angeles-20261220",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fchrisette-michele-a-holiday-celebration-blue-note-los-angeles-tickets%2F14352124&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17153340",
-    "type": "Concert",
-    "title": "SosMula",
-    "start": "2026-12-20T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Echo",
-    "venue_id": "jambase:63379",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "SosMula"
-    ],
-    "performer_ids": [
-     "jambase:12724124"
-    ],
-    "headliner_ids": [
-     "jambase:12724124"
-    ],
-    "link": "https://www.jambase.com/show/sosmula-the-echo-20261220",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsosmula-till-the-last-star-dies-los-angeles-california-12-20-2026%2Fevent%2F0900653ECD8C2F10%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17387423",
-    "type": "Concert",
-    "title": "ksuuvi",
-    "start": "2026-12-20T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Echoplex",
-    "venue_id": "jambase:64280",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "ksuuvi"
-    ],
-    "performer_ids": [
-     "jambase:13369638"
-    ],
-    "headliner_ids": [
-     "jambase:13369638"
-    ],
-    "link": "https://www.jambase.com/show/ksuuvi-echoplex-20261220",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fksuuvi-los-angeles-california-12-20-2026%2Fevent%2F0900655ACC2AB763&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16774883",
-    "type": "Concert",
-    "title": "Shaun Cassidy",
-    "start": "2026-12-20T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Wiltern",
-    "venue_id": "jambase:62766",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Shaun Cassidy"
-    ],
-    "performer_ids": [
-     "jambase:5932068"
-    ],
-    "headliner_ids": [
-     "jambase:5932068"
-    ],
-    "link": "https://www.jambase.com/show/shaun-cassidy-the-wiltern-20261220",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fshaun-cassidy-unwrapped-songs-stories-for-los-angeles-california-12-20-2026%2Fevent%2F090064F1CC72F13B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17313155",
-    "type": "Concert",
-    "title": "Media Jeweler",
-    "start": "2026-12-20T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Media Jeweler",
-     "Hundred Bliss"
-    ],
-    "performer_ids": [
-     "jambase:543932",
-     "jambase:14927594"
-    ],
-    "headliner_ids": [
-     "jambase:543932"
-    ],
-    "link": "https://www.jambase.com/show/media-jeweler-zebulon-20261220",
-    "ticket_link": "https://link.dice.fm/uf309a05ef83?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17476255",
-    "type": "Concert",
-    "title": "Wand",
-    "start": "2026-12-20T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Sid The Cat Auditorium",
-    "venue_id": "jambase:14900619",
-    "city": "South Pasadena",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Wand"
-    ],
-    "performer_ids": [
-     "jambase:52318"
-    ],
-    "headliner_ids": [
-     "jambase:52318"
-    ],
-    "link": "https://www.jambase.com/show/wand-sid-the-cat-auditorium-20261220",
-    "ticket_link": "https://link.dice.fm/l5a4c7040394?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17089865",
-    "type": "Concert",
-    "title": "Lucius at Largo at the Coronet",
-    "start": "2026-12-20T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Largo at the Coronet",
-    "venue_id": "jambase:73366",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Lucius"
-    ],
-    "performer_ids": [
-     "jambase:49209"
-    ],
-    "headliner_ids": [
-     "jambase:49209"
-    ],
-    "link": "https://www.jambase.com/show/lucius-largo-at-the-coronet-20261220",
-    "ticket_link": "https://www.largo-la.com/?utm_source=jambase",
-    "seller": "Venue Website",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17141764",
-    "type": "Concert",
-    "title": "Chrisette Michele",
-    "start": "2026-12-20T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Chrisette Michele"
-    ],
-    "performer_ids": [
-     "jambase:43782"
-    ],
-    "headliner_ids": [
-     "jambase:43782"
-    ],
-    "link": "https://www.jambase.com/show/chrisette-michele-blue-note-los-angeles-20261220-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fchrisette-michele-a-holiday-celebration-blue-note-los-angeles-tickets%2F14352134&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:16124874",
     "type": "Concert",
@@ -908,6 +636,38 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17412291",
+    "type": "Concert",
+    "title": "The Heaven",
+    "start": "2026-12-28T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Heaven",
+     "little truck"
+    ],
+    "performer_ids": [
+     "jambase:13753424",
+     "jambase:17410212"
+    ],
+    "headliner_ids": [
+     "jambase:13753424"
+    ],
+    "link": "https://www.jambase.com/show/the-heaven-zebulon-20261228",
+    "ticket_link": "https://link.dice.fm/H8655c405e09?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17611790",
     "type": "Concert",
     "title": "Terrace Martin",
@@ -932,7 +692,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Terrace Martin"
     ],
@@ -964,7 +724,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Terrace Martin"
     ],
@@ -996,7 +756,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Terrace Martin"
     ],
@@ -1028,7 +788,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Terrace Martin"
     ],
@@ -1154,9 +914,9 @@
      "jambase:7830316"
     ],
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9&utm_medium=affiliate&utm_source=jambase",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Nu Genea"
     ],
@@ -1254,7 +1014,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Daniel Donato"
     ],
@@ -1286,7 +1046,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -1318,7 +1078,7 @@
     "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
     "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Mike Watt"
     ],
@@ -1363,21 +1123,20 @@
    }
   ],
   "quota": {
-   "used_before_run": 127,
-   "calls_this_run": 17,
+   "used_before_run": 144,
+   "calls_this_run": 10,
    "calls_by_purpose": {
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
-    "venues this week": 2,
-    "weekly venue sweep": 7
+    "venues this week": 2
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-20T08:24:06+00:00"
+   "checked_at": "2026-12-21T08:24:01+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -1401,10 +1160,10 @@
    "Solana Beach": 1,
    "Napa": 1,
    "Pioneertown": 3,
-   "Oakland": 4,
    "Roseville": 1,
    "Santa Cruz": 1,
    "San Diego": 2,
+   "Oakland": 3,
    "Highland": 1,
    "Santa Rosa": 1,
    "Lincoln": 1,
@@ -1413,10 +1172,7 @@
    "Alpine": 1,
    "Sacramento": 1
   },
-  "near_misses": [
-   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
-   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
-  ],
+  "near_misses": [],
   "last_venue_sweep": "2026-12-20"
  }
 }

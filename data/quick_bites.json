@@ -1,49 +1,49 @@
 {
  "source": "quick_bites",
- "fetched_at": "2026-12-20T08:23:45+00:00",
- "last_attempt_at": "2026-12-20T08:23:45+00:00",
+ "fetched_at": "2026-12-21T08:23:49+00:00",
+ "last_attempt_at": "2026-12-21T08:23:49+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-14",
+  "week": "2026-12-21",
   "picks": [
    {
-    "name": "Angel's Tijuana Tacos",
-    "neighborhood": "Glassell Park",
+    "name": "Spoke Bicycle Cafe",
+    "neighborhood": "Frogtown",
+    "area": null,
+    "types": [
+     "other"
+    ],
+    "cuisine": "Cafe",
+    "price": "$$",
+    "note": "Bike-path cafe: sandwiches, bowls and beer; closes 6 PM (8 PM Sundays).",
+    "website": "https://www.spokebicyclecafe.com/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Spoke%20Bicycle%20Cafe%2C%203050%20N%20Coolidge%20Ave%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Taquería Frontera",
+    "neighborhood": "Cypress Park",
     "area": null,
     "types": [
      "tacos"
     ],
-    "cuisine": "Tijuana-style tacos",
+    "cuisine": "Tacos and burritos",
     "price": "$",
-    "note": "Tijuana-style tacos off the trompo; one of a local chain of stands.",
+    "note": "Carne asada tacos, queso tacos and burritos, mostly under $12.",
     "website": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Angel%27s%20Tijuana%20Tacos%2C%204211%20N%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Taquer%C3%ADa%20Frontera%2C%20700%20Cypress%20Ave%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Kaminari Gyoza Bar",
+    "name": "Prime Pizza",
     "neighborhood": "Downtown LA",
     "area": "Little Tokyo",
     "types": [
-     "other"
+     "pizza"
     ],
-    "cuisine": "Gyoza",
-    "price": "$$",
-    "note": "Gyoza specialist; 11 AM-8 PM, to 10 PM Fri-Sat.",
-    "website": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Kaminari%20Gyoza%20Bar%2C%20323%20E%201st%20St%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "Bodega Park",
-    "neighborhood": "Silver Lake",
-    "area": null,
-    "types": [
-     "sandwiches"
-    ],
-    "cuisine": "Sandwiches",
-    "price": "$$",
-    "note": "Sandwich and coffee shop; daytime only (8 AM-3 PM), closed Mondays.",
-    "website": "https://www.bodegapark.la/",
-    "map": "https://www.google.com/maps/search/?api=1&query=Bodega%20Park%2C%202852%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "cuisine": "New York-style pizza",
+    "price": "$",
+    "note": "New York-style slices and pies; local chain; to midnight Fri-Sat.",
+    "website": "https://primepizza.com/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Prime%20Pizza%2C%20141%20S%20Central%20Ave%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 67,
@@ -55,14 +55,17 @@
    "noodles": 10,
    "other": 16
   },
-  "left_this_cycle": 61,
+  "left_this_cycle": 58,
   "cycle_used": [
    "Tacos Delta",
    "Viet on Fletcher",
    "Ghost Sando Shop",
    "Angel's Tijuana Tacos",
    "Kaminari Gyoza Bar",
-   "Bodega Park"
+   "Bodega Park",
+   "Spoke Bicycle Cafe",
+   "Taquería Frontera",
+   "Prime Pizza"
   ],
   "history": [
    {
@@ -79,6 +82,14 @@
      "Angel's Tijuana Tacos",
      "Kaminari Gyoza Bar",
      "Bodega Park"
+    ]
+   },
+   {
+    "week": "2026-12-21",
+    "picks": [
+     "Spoke Bicycle Cafe",
+     "Taquería Frontera",
+     "Prime Pizza"
     ]
    }
   ]

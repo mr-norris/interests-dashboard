@@ -1,50 +1,51 @@
 {
  "source": "drinks",
- "fetched_at": "2026-12-20T08:23:45+00:00",
- "last_attempt_at": "2026-12-20T08:23:45+00:00",
+ "fetched_at": "2026-12-21T08:23:49+00:00",
+ "last_attempt_at": "2026-12-21T08:23:49+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-14",
+  "week": "2026-12-21",
   "picks": [
    {
-    "name": "4100 Bar",
-    "neighborhood": "Silver Lake",
+    "name": "The Grant",
+    "neighborhood": "Glassell Park",
     "area": null,
     "types": [
+     "cocktails",
      "bars"
     ],
     "price": null,
-    "note": "Dark, couch-filled neighborhood bar at Sunset Junction.",
-    "website": "https://www.4100bar.com/",
+    "note": "Neighborhood cocktail bar beside Solarc and Dunsmoor.",
+    "website": "https://www.thegrantbarla.com/",
     "booking": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=4100%20Bar%2C%201087%20Manzanita%20St%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=The%20Grant%2C%203515%20N%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "El Prado",
-    "neighborhood": "Echo Park",
+    "name": "Kippered",
+    "neighborhood": "Downtown LA",
     "area": null,
     "types": [
-     "wine",
-     "beer"
+     "wine"
     ],
     "price": null,
-    "note": "Wood-paneled natural wine and craft beer bar with vinyl DJs.",
-    "website": null,
+    "note": "Historic Core wine and tinned-fish bar from the DTLA Cheese team.",
+    "website": "https://www.dtlacheese.com/about-4",
     "booking": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=El%20Prado%2C%201805%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Kippered%2C%20361%20S%20Broadway%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Johnny's Cocktails & Hi-Fi",
+    "name": "The Hermosillo",
     "neighborhood": "Highland Park",
     "area": null,
     "types": [
-     "cocktails"
+     "beer",
+     "wine"
     ],
     "price": null,
-    "note": "Old York Blvd dive reopened as an all-black vinyl bar with a hi-fi system.",
-    "website": "https://www.johnnysla.com/",
+    "note": "Taproom for Highland Park Brewery with wine, bar food and a patio.",
+    "website": null,
     "booking": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Johnny%27s%20Cocktails%20%26%20Hi-Fi%2C%205006%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hermosillo%2C%205125%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 77,
@@ -54,14 +55,17 @@
    "beer": 19,
    "bars": 21
   },
-  "left_this_cycle": 71,
+  "left_this_cycle": 68,
   "cycle_used": [
    "Walt's Bar",
    "Bar Stella",
    "Tony's Saloon",
    "4100 Bar",
    "El Prado",
-   "Johnny's Cocktails & Hi-Fi"
+   "Johnny's Cocktails & Hi-Fi",
+   "The Grant",
+   "Kippered",
+   "The Hermosillo"
   ],
   "history": [
    {
@@ -78,6 +82,14 @@
      "4100 Bar",
      "El Prado",
      "Johnny's Cocktails & Hi-Fi"
+    ]
+   },
+   {
+    "week": "2026-12-21",
+    "picks": [
+     "The Grant",
+     "Kippered",
+     "The Hermosillo"
     ]
    }
   ]

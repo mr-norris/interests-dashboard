@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-20T08:24:06+00:00",
- "last_attempt_at": "2026-12-20T08:24:06+00:00",
+ "fetched_at": "2026-12-21T08:24:01+00:00",
+ "last_attempt_at": "2026-12-21T08:24:01+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Heavy Karaoke w/ Jack",
-    "start": "2026-12-20T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2026-12-20/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Music Mondays: Devin Daniels / Julien Knowles",
     "start": "2026-12-21T20:00:00-08:00",
@@ -184,6 +173,20 @@
     "source": "venue page"
    },
    {
+    "title": "Dustin Wong",
+    "start": "2027-01-09T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Lentils",
+     "Pregnant"
+    ],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "Karaoke Night w/ KJ Yonny",
     "start": "2027-01-09T21:00:00-08:00",
     "doors": null,
@@ -250,7 +253,21 @@
      "Mr. Dinkles",
      "The Two Seasons"
     ],
-    "link": "https://www.permanentrecordsroadhouse.com/",
+    "link": "https://app.opendate.io/e/ughh-mr-dinkles-the-two-seasons-january-16-2027-802948",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Fragile Porcelain Mice",
+    "start": "2027-01-16T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $15 at the door",
+    "performers": [
+     "Trap Girl",
+     "Duderella"
+    ],
+    "link": "https://app.opendate.io/e/fragile-porcelain-duderella-mice-trap-girl-january-16-2027-819153",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
@@ -278,6 +295,31 @@
     "source": "venue page"
    },
    {
+    "title": "Karaoke w/ Cousin Vinny!",
+    "start": "2027-01-19T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2027-01-19/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
+    "title": "Talulah Paisley",
+    "start": "2027-01-21T18:00:00-08:00",
+    "doors": null,
+    "cover": "$10 advance, $12 at the door",
+    "performers": [
+     "Diners",
+     "Fake Tala"
+    ],
+    "link": "https://app.opendate.io/e/talulah-paisley-diners-fake-tala-january-21-2027-819144",
+    "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "KFM",
     "start": "2027-01-21T21:00:00-08:00",
     "doors": null,
@@ -285,6 +327,17 @@
     "performers": [],
     "link": "https://www.permanentrecordsroadhouse.com/",
     "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "start": "2027-01-28T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
    },
@@ -310,6 +363,28 @@
     ],
     "link": "https://app.opendate.io/e/slow-coast-plastic-nancy-field-daze-january-30-2027-758114",
     "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Cupid Comedy",
+    "start": "2027-02-05T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "comedy",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "start": "2027-02-11T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
    },
@@ -364,6 +439,17 @@
     "source": "venue page"
    },
    {
+    "title": "Music Trivia",
+    "start": "2027-02-25T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "Jonie",
     "start": "2027-02-25T18:00:00-08:00",
     "doors": null,
@@ -391,6 +477,17 @@
     "source": "venue page"
    },
    {
+    "title": "Music Trivia",
+    "start": "2027-03-11T18:00:00-08:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "KFM",
     "start": "2027-03-18T21:00:00-07:00",
     "doors": null,
@@ -402,6 +499,28 @@
     "source": "venue page"
    },
    {
+    "title": "Music Trivia",
+    "start": "2027-03-25T18:00:00-07:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "start": "2027-04-08T18:00:00-07:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
     "title": "KFM",
     "start": "2027-04-15T21:00:00-07:00",
     "doors": null,
@@ -409,6 +528,17 @@
     "performers": [],
     "link": "https://www.permanentrecordsroadhouse.com/",
     "kind": null,
+    "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Music Trivia",
+    "start": "2027-04-22T18:00:00-07:00",
+    "doors": null,
+    "cover": "$5 per player",
+    "performers": [],
+    "link": "https://www.permanentrecordsroadhouse.com/",
+    "kind": "trivia",
     "venue": "Permanent Records Roadhouse",
     "source": "venue page"
    },
@@ -448,16 +578,16 @@
   ],
   "venues": {
    "Permanent Records Roadhouse": {
-    "ok": false,
-    "last_ok": "2026-12-19T08:23:50+00:00",
-    "shows": 18,
-    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html; charset=utf-8, 7104 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head>"
+    "ok": true,
+    "last_ok": "2026-12-21T08:24:02+00:00",
+    "shows": 29,
+    "error": null
    },
    "The High Low": {
-    "ok": false,
-    "last_ok": "2026-12-19T08:23:52+00:00",
+    "ok": true,
+    "last_ok": "2026-12-21T08:24:03+00:00",
     "shows": 20,
-    "error": "ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
+    "error": null
    }
   },
   "dice": {

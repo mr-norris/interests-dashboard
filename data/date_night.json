@@ -1,10 +1,10 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-20T08:23:45+00:00",
- "last_attempt_at": "2026-12-20T08:23:45+00:00",
+ "fetched_at": "2026-12-21T08:23:49+00:00",
+ "last_attempt_at": "2026-12-21T08:23:49+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-14",
+  "week": "2026-12-21",
   "neighborhoods": [
    {
     "label": "Silver Lake",
@@ -82,50 +82,50 @@
   ],
   "picks": [
    {
-    "name": "Osusume Fumio",
-    "neighborhood": "Atwater Village",
-    "area": null,
-    "price": "$$$$",
+    "name": "Rasarumah",
+    "neighborhood": "Historic Filipinotown",
+    "area": "Beverly Blvd, western edge",
+    "price": "$$$",
     "tag": "new",
-    "cuisine": "Omakase sushi",
-    "note": "A seven-seat nigiri counter where the two of you watch the chef work up close.",
-    "website": null,
-    "booking": "https://www.exploretock.com/osusume-fumio-los-angeles",
+    "cuisine": "Malaysian (Chinese-Malaysian)",
+    "note": "38-seat retro tiki-tinged room from chef Johnny Lee (ex-Pearl River Deli) with bold sambals, curries, shareable plates and rum drinks; Michelin-listed.",
+    "website": "https://rasarumah.com/",
+    "booking": "https://www.opentable.com/r/rasarumah-los-angeles",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Osusume%20Fumio%2C%203133%20Glendale%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Rasarumah%2C%203107%20Beverly%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Zizou",
-    "neighborhood": "Lincoln Heights",
+    "name": "Bar Sawa",
+    "neighborhood": "Downtown LA",
+    "area": "Little Tokyo",
+    "price": "$$$$",
+    "tag": "proven",
+    "cuisine": "Sushi omakase and cocktails",
+    "note": "Sushi Kaneyoshi's sister bar: an unmarked, eight-seat basement counter pairing Edomae nigiri with serious cocktails, and much easier to book than Kaneyoshi.",
+    "website": "https://restaurants.kaneyoshi.us/sawa.html",
+    "booking": "https://www.sevenrooms.com/explore/barsawa/reservations/create/search/?venues=barsawa,sushikaneyoshi,maisonkanatha,restaurantki",
+    "reservations": null,
+    "phone": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Bar%20Sawa%2C%20111%20S%20San%20Pedro%20St%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Red Lion Tavern",
+    "neighborhood": "Silver Lake",
     "area": null,
     "price": "$$",
     "tag": "proven",
-    "cuisine": "French-Moroccan restaurant and wine bar",
-    "note": "A plain storefront that opens onto a lush garden patio. Tagines, mussels and steak frites with a long wine list. Dinner Wednesday to Sunday.",
-    "website": null,
-    "booking": "https://www.opentable.com/r/zizou-los-angeles",
-    "reservations": null,
-    "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Zizou%2C%202425%20Daly%20St%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "Manuela",
-    "neighborhood": "Downtown LA",
-    "area": "Arts District",
-    "price": "$$$",
-    "tag": "proven",
-    "cuisine": "Southern-inspired American",
-    "note": "Set inside the Hauser & Wirth gallery complex, it pairs a dinner with a stroll through the art and courtyard.",
-    "website": "https://www.manuela-la.com/",
-    "booking": "https://www.sevenrooms.com/explore/manuela/reservations/create/search/",
-    "reservations": null,
-    "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Manuela%2C%20907%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA"
+    "cuisine": "German tavern",
+    "note": "A dark, wood-paneled beer hall with an upstairs patio and full German plates, for a casual, offbeat date.",
+    "website": "https://www.redliontavern.net",
+    "booking": null,
+    "reservations": "phone",
+    "phone": "(323) 662-5337",
+    "map": "https://www.google.com/maps/search/?api=1&query=Red%20Lion%20Tavern%2C%202366%20Glendale%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 113,
-  "left_this_cycle": 101,
+  "left_this_cycle": 98,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
@@ -138,7 +138,10 @@
    "Kiez Küche & Beer Garden",
    "Osusume Fumio",
    "Zizou",
-   "Manuela"
+   "Manuela",
+   "Rasarumah",
+   "Bar Sawa",
+   "Red Lion Tavern"
   ],
   "history": [
    {
@@ -171,6 +174,14 @@
      "Osusume Fumio",
      "Zizou",
      "Manuela"
+    ]
+   },
+   {
+    "week": "2026-12-21",
+    "picks": [
+     "Rasarumah",
+     "Bar Sawa",
+     "Red Lion Tavern"
     ]
    }
   ],

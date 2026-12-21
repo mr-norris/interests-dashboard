@@ -1,47 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-19T08:23:52+00:00",
- "last_attempt_at": "2026-12-20T08:24:06+00:00",
- "error": "ValueError: only 0 events found on the page; its layout may have changed (got HTTP 200, text/html, 12090 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')",
+ "fetched_at": "2026-12-21T08:24:04+00:00",
+ "last_attempt_at": "2026-12-21T08:24:04+00:00",
+ "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 446,
+  "events": 449,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Rave Jesus - Rave Revival Fall Tour",
-    "venue": "Teragram Ballroom",
-    "city": "Los Angeles",
-    "start": "2026-12-19T19:00:00-08:00",
-    "cover": "$27-81",
-    "link": "https://www.ticketmaster.com/event/0900651AA110608F",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Teragram Ballroom"
-   },
-   {
-    "title": "Commonthread w/ Eva Noxious, Santiago Salazar, Yessi, Three6sashia",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2026-12-19T21:00:00-08:00",
-    "cover": "$21.7",
-    "link": "https://ra.co/events/2587644",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
-   {
-    "title": "Electronic Music: 3AM, Marc Laidlaw, Queen of the Tadpoles, Humongous Frog, Zendeer, Mood of Space, CG Prod",
-    "venue": "Old Towne Pub",
-    "city": "Pasadena/Los Angeles",
-    "start": "2026-12-20T19:00:00-08:00",
-    "cover": "$5",
-    "link": "https://ra.co/events/2607211",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Old Towne Pub"
-   },
    {
     "title": "Disco Christmas w/ Shana Sarett - Free Dance Party",
     "venue": "Zebulon",
@@ -66,6 +33,28 @@
     "recurring": "weekly"
    },
    {
+    "title": "The Day After Xmas Holiday Party",
+    "venue": "Lodge Room",
+    "city": "Los Angeles",
+    "start": "2026-12-26T20:00:00-08:00",
+    "cover": "$13 pre",
+    "link": "https://lodgeroomhlp.com/shows/utopia-tribe-presents-the-day-after-xmas-holiday-party/",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Lodge Room"
+   },
+   {
+    "title": "Reflections: Holiday Bounce - Force Placement, Glo Phase, Adult Hits, Jeremy Groove, Abbyliciouss, LUPE, Landopolo, Evade Robots, Sir. Roscoe, Big Sam, DJ Shroomie, Dirt Vibes, 323 AM",
+    "venue": "The Airliner",
+    "city": "Los Angeles",
+    "start": "2026-12-26T20:30:00-08:00",
+    "cover": "free",
+    "link": "https://ra.co/events/2606372",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Airliner"
+   },
+   {
     "title": "D.O.S. Definition Of Sound: Scott Martin & Derek Monteiro",
     "venue": "Gold Diggers",
     "city": "Los Angeles",
@@ -86,6 +75,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "Zebulon"
+   },
+   {
+    "title": "Soul Source: Patrick Wilson, blksoap, Packrat, January, Mr. Choc, Woes, Jayski, Mantron",
+    "venue": "The Airliner",
+    "city": "Los Angeles",
+    "start": "2026-12-31T20:00:00-08:00",
+    "cover": "$20",
+    "link": "https://ra.co/events/2610169",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Airliner"
    },
    {
     "title": "Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate",
@@ -163,6 +163,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
+   },
+   {
+    "title": "Diamonds & Wood: Fat Tony, Zayallcaps, Lucas/Heaven, Sasha Ortiz, Rapmane Shane",
+    "venue": "The Airliner",
+    "city": "Los Angeles",
+    "start": "2027-01-07T19:00:00-08:00",
+    "cover": "free",
+    "link": "https://technobeatscloud.com/en/events/event/diamonds-wood-the-airliner-2027-01-07#google_vignette",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Airliner"
    },
    {
     "title": "Stan Christ",
