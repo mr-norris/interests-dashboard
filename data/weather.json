@@ -1,26 +1,26 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-21T09:00:34+00:00",
- "last_attempt_at": "2026-12-21T09:00:34+00:00",
+ "fetched_at": "2026-12-21T10:00:42+00:00",
+ "last_attempt_at": "2026-12-21T10:00:42+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-21T01:00:00-08:00",
-   "temperature_f": 60.2,
-   "weather_code": 51,
+   "time": "2026-12-21T02:00:00-08:00",
+   "temperature_f": 59.6,
+   "weather_code": 3,
    "is_day": false,
-   "wind_mph": 3.4,
-   "wind_dir": "SSE"
+   "wind_mph": 3.8,
+   "wind_dir": "NE"
   },
   "daily": [
    {
     "date": "2026-12-21",
-    "weather_code": 53,
-    "high_f": 61.1,
+    "weather_code": 51,
+    "high_f": 61.3,
     "low_f": 45.9,
-    "precip_prob": 45
+    "precip_prob": 41
    },
    {
     "date": "2026-12-22",
@@ -68,7 +68,7 @@
   "alerts": [
    {
     "event": "Wind Advisory",
-    "headline": "Wind Advisory issued December 20 at 6:58PM PST until December 22 at 6:00PM PST by NWS Los Angeles/Oxnard CA",
+    "headline": "Wind Advisory issued December 21 at 1:13AM PST until December 22 at 6:00PM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Moderate",
     "onset": "2026-12-21T16:00:00-08:00",
     "ends": "2026-12-22T18:00:00-08:00"
