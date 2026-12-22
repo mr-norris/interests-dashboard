@@ -1,136 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-21T08:23:49+00:00",
- "last_attempt_at": "2026-12-21T08:23:49+00:00",
+ "fetched_at": "2026-12-22T08:23:34+00:00",
+ "last_attempt_at": "2026-12-22T08:23:34+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:16124874",
-    "type": "Concert",
-    "title": "David Murray",
-    "start": "2026-12-21T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "David Murray"
-    ],
-    "performer_ids": [
-     "jambase:285504"
-    ],
-    "headliner_ids": [
-     "jambase:285504"
-    ],
-    "link": "https://www.jambase.com/show/david-murray-blue-note-los-angeles-20261221-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fdavid-murray-quartet-feat-francesca-blue-note-los-angeles-tickets%2F14869643&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17350231",
-    "type": "Concert",
-    "title": "Coyote",
-    "start": "2026-12-21T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Regent Theater",
-    "venue_id": "jambase:67270",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Coyote",
-     "Sick Jacken",
-     "YeloHill"
-    ],
-    "performer_ids": [
-     "jambase:193985",
-     "jambase:48090",
-     "jambase:9183156"
-    ],
-    "headliner_ids": [
-     "jambase:193985"
-    ],
-    "link": "https://www.jambase.com/show/coyote-regent-theatre-20261221",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcoyote-wspecial-guestsxzibit-breal-sirrealist-more-los-angeles-california-12-21-2026%2Fevent%2F0900655B8ED6547B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17324325",
-    "type": "Concert",
-    "title": "El Vez",
-    "start": "2026-12-21T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Lodge Room",
-    "venue_id": "jambase:3816603",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "El Vez",
-     "The Film Company"
-    ],
-    "performer_ids": [
-     "jambase:232386",
-     "jambase:13558227"
-    ],
-    "headliner_ids": [
-     "jambase:232386"
-    ],
-    "link": "https://www.jambase.com/show/el-vez-lodge-room-20261221",
-    "ticket_link": "https://www.lodgeroomhlp.com/shows/el-vez-mex-mas/",
-    "seller": "Ticketing Site",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16124871",
-    "type": "Concert",
-    "title": "David Murray",
-    "start": "2026-12-21T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "David Murray"
-    ],
-    "performer_ids": [
-     "jambase:285504"
-    ],
-    "headliner_ids": [
-     "jambase:285504"
-    ],
-    "link": "https://www.jambase.com/show/david-murray-blue-note-los-angeles-20261221",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fdavid-murray-quartet-feat-francesca-blue-note-los-angeles-tickets%2F14869653&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17596506",
     "type": "Concert",
@@ -668,6 +542,38 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17472231",
+    "type": "Concert",
+    "title": "Mike Dillon & Punkadelick",
+    "start": "2026-12-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mike Dillon & Punkadelick",
+     "Petra Haden"
+    ],
+    "performer_ids": [
+     "jambase:7673985",
+     "jambase:44295"
+    ],
+    "headliner_ids": [
+     "jambase:7673985"
+    ],
+    "link": "https://www.jambase.com/show/mike-dillon-punkadelick-gold-diggers-20261229",
+    "ticket_link": "https://app.opendate.io/e/mike-dillon-and-punkadelick-featuring-nikki-glaspie-and-brian-haas-december-29-2026-805187?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17611790",
     "type": "Concert",
     "title": "Terrace Martin",
@@ -1123,7 +1029,7 @@
    }
   ],
   "quota": {
-   "used_before_run": 144,
+   "used_before_run": 154,
    "calls_this_run": 10,
    "calls_by_purpose": {
     "tracked artists": 4,
@@ -1136,7 +1042,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-21T08:24:01+00:00"
+   "checked_at": "2026-12-22T08:23:46+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",

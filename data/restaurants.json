@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-21T08:23:49+00:00",
- "last_attempt_at": "2026-12-21T08:23:49+00:00",
+ "fetched_at": "2026-12-22T08:23:33+00:00",
+ "last_attempt_at": "2026-12-22T08:23:33+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "The Best Dishes Eater Editors Ate This Week: December 21",
+    "link": "https://la.eater.com/where-to-eat/309466/the-best-dishes-eater-editors-ate-this-week-december-21",
+    "published": "2026-12-21T19:07:23+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "Your Los Angeles Restaurant Weekend Guide: December 18",
     "link": "https://la.eater.com/where-to-eat/309439/your-los-angeles-restaurant-weekend-guide-december-18",

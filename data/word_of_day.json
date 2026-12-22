@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-21T08:23:40+00:00",
- "last_attempt_at": "2026-12-21T08:23:40+00:00",
+ "fetched_at": "2026-12-22T08:23:25+00:00",
+ "last_attempt_at": "2026-12-22T08:23:25+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-12",
-    "word": "Hanukkah bush",
-    "pos": "noun",
-    "definition": "(chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas as a substitute for a Christmas tree during Hanukkah and the holiday season in December.",
-    "senses": [
-     "(chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas as a substitute for a Christmas tree during Hanukkah and the holiday season in December."
-    ],
-    "link": "https://en.wiktionary.org/wiki/Hanukkah_bush#English"
-   },
    {
     "date": "2026-12-13",
     "word": "pestilential",
@@ -117,21 +107,22 @@
      "(dated) Synonym of incessantly (“in an incessant (adjective sense 1) manner; without pause or stop, especially to the point of annoyance; ceaselessly, unceasingly”)."
     ],
     "link": "https://en.wiktionary.org/wiki/incessant#English"
+   },
+   {
+    "date": "2026-12-22",
+    "word": "chopstick",
+    "pos": "noun",
+    "definition": "(usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating implement; they are held together between the thumb, index finger, and middle finger of one hand to grip or scoop food. [...]",
+    "senses": [
+     "(usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating implement; they are held together between the thumb, index finger, and middle finger of one hand to grip or scoop food. [...]",
+     "(transitive) To eat (food or a meal) with, or as if with, chopsticks (etymology 1, noun sense 1).",
+     "(intransitive) To eat with chopsticks."
+    ],
+    "link": "https://en.wiktionary.org/wiki/chopstick#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-20",
-    "word": "raspado",
-    "pos": "sustantivo",
-    "meaning_es": "Hielo raspado con jarabe de sabor.",
-    "gloss_en": "shaved ice",
-    "example": "Con este calor se antoja un raspado.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/raspado",
-    "rae_link": "https://dle.rae.es/raspado"
-   },
    {
     "date": "2026-12-21",
     "word": "fúchila",
@@ -219,6 +210,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/tranza",
     "rae_link": "https://dle.rae.es/tranza"
+   },
+   {
+    "date": "2026-12-29",
+    "word": "molcajete",
+    "pos": "sustantivo",
+    "meaning_es": "Mortero de piedra volcánica.",
+    "gloss_en": "stone mortar",
+    "example": "La salsa sabe mejor hecha en molcajete.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/molcajete",
+    "rae_link": "https://dle.rae.es/molcajete"
    }
   ],
   "spanish_list_size": 269,

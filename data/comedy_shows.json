@@ -1,169 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-21T08:23:40+00:00",
- "last_attempt_at": "2026-12-21T08:23:40+00:00",
+ "fetched_at": "2026-12-22T08:23:26+00:00",
+ "last_attempt_at": "2026-12-22T08:23:26+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "Monday Potluck Hosted by Joe Marrese",
-    "start": "2026-12-21T18:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Joe Marrese"
-    ],
-    "link": "https://events.leapevents.com/event/mic-2026-december21st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Potluck: Friends & Family",
-    "start": "2026-12-21T19:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Joe Marrese"
-    ],
-    "link": "https://events.leapevents.com/event/potluck-2026-december21st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "THEATER IDIOT",
-    "start": "2026-12-21T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/theater-idiot-21-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2026-12-21T19:15:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Jay Leno",
-     "Kira Soltanovich",
-     "Brian Monarch",
-     "Leah Knauer",
-     "and Very Special Guests"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+jay+leno%2c+kira+soltanovich%2c+brian+monarch%2c+leah+knauer%2c+and+very+special+guests/14430074/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Funny Music Christmas Show",
-    "start": "2026-12-21T19:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Taylor Williamson"
-    ],
-    "link": "https://events.leapevents.com/event/funny-music-christmas-show-2026",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Comedy and Cocktails",
-    "start": "2026-12-21T19:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Bill Devlin",
-     "Dwayne Perkins",
-     "Murray Valeriano",
-     "Michael Gelbart",
-     "Jamie Kaler",
-     "Jann Karam"
-    ],
-    "link": "https://improv.com/hollywood/event/comedy+and+cocktails+ft.+bill+devlin%2c+dwayne+perkins%2c+murray+valeriano%2c+michael+gelbart%2c+jamie+kaler%2c+jann+karam/14445744/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Comedy Store Presents...",
-    "start": "2026-12-21T20:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "David Spade",
-     "Whitney Cummings",
-     "Shapel Lacey"
-    ],
-    "link": "https://events.leapevents.com/event/presents-2026-december21st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Superbloom Comedy",
-    "start": "2026-12-21T20:30:00-08:00",
-    "room": "The Vault",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-december-21-2026-752986",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Ding Dong Show",
-    "start": "2026-12-21T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Don Barris"
-    ],
-    "link": "https://events.leapevents.com/event/dds-2026-december21st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "First Draft Hosted by Frazer Smith",
-    "start": "2026-12-21T21:30:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Argus Hamilton"
-    ],
-    "link": "https://events.leapevents.com/event/pop-ins-2026-december21st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Improv Presents: MONDERAYS with Deray Davis & more",
-    "start": "2026-12-21T21:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Deray Davis",
-     "G Thang",
-     "Scruncho",
-     "Bre Webber",
-     "Sean Gouch",
-     "Esau McGraw",
-     "and More TBA"
-    ],
-    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more+ft.+deray+davis%2c+g+thang%2c+scruncho%2c+bre+webber%2c+sean+gouch%2c+esau+mcgraw%2c+and+more+tba/14435874/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Lab Work hosted by Andy Benedetti",
     "start": "2026-12-22T17:15:00-08:00",
@@ -325,17 +167,6 @@
     "source": "venue page"
    },
    {
-    "title": "Nikki Glaser, Craig Robinson, Chris Millhouse, Jason Collings",
-    "start": "2026-12-23T19:45:00-08:00",
-    "room": "Legendary Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/the-comedy-spotlight-12-23-26-745pm",
-    "venue": "The Ice House",
-    "neighborhood": "Pasadena",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "Rene Vaca: Leg Day",
     "start": "2026-12-23T20:00:00-08:00",
     "room": "Main Room",
@@ -349,29 +180,20 @@
     "source": "venue page"
    },
    {
-    "title": "Comedy Spotlight: Nikki Glaser, Craig Robinson, Chris Millhouse, Jason Collings",
-    "start": "2026-12-23T20:00:00-08:00",
-    "room": "California Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/comedy-spotlight-12-23-26-8PM",
-    "venue": "The Ice House",
-    "neighborhood": "Pasadena",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "Tonight at the Improv",
     "start": "2026-12-23T20:00:00-08:00",
     "room": "The Main Room",
     "performers": [
      "Iliza Shlesinger",
      "Jeff Dye",
+     "Caroline Rhea",
+     "Brett Gelman",
      "Finesse Mitchell",
      "Laurie Kilmartin",
      "Oliver Polak",
      "Saul Trujillo"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+jeff+dye%2c+finesse+mitchell%2c+laurie+kilmartin%2c+oliver+polak%2c+saul+trujillo+and+more+tba/15086633/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+jeff+dye%2c+caroline+rhea%2c+brett+gelman%2c+finesse+mitchell%2c+laurie+kilmartin%2c+oliver+polak%2c+saul+trujillo+and+more+tba/15086633/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -419,7 +241,7 @@
     "start": "2026-12-24T19:30:00-08:00",
     "room": "The Main Room",
     "performers": [],
-    "link": "https://improv.com/hollywood/event/christmas+eve+with+jay+leno%2c+trevor+wallace%2c+brian+monarch%2c+eric+freedman%2c+and+very+special+guests/14390464/",
+    "link": "https://improv.com/hollywood/event/christmas+eve+with+jay+leno%2c+donnell+rawlings%2c+trevor+wallace%2c+brian+monarch%2c+eric+freedman%2c+and+very+special+guests/14390464/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -487,6 +309,23 @@
     "source": "venue page"
    },
    {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-26T19:00:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Ron Funches",
+     "Esther Povitsky",
+     "Orny Adams",
+     "Mary Lynn Rajskub",
+     "Bobby Collins"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+ron+funches%2c+esther+povitsky%2c+orny+adams%2c+mary+lynn+rajskub%2c+bobby+collins+and+more+tba/14454664/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "DINA MARTINA",
     "start": "2026-12-26T19:00:00-08:00",
     "room": null,
@@ -511,13 +350,29 @@
     "source": "venue page"
    },
    {
-    "title": "The Comedy Spotlight w/ Iliza & Millhouse",
+    "title": "The Comedy Spotlight w/ Iliza, Millhouse & More!",
     "start": "2026-12-26T19:30:00-08:00",
     "room": "Legendary Room",
     "performers": [],
     "link": "https://events.leapevents.com/event/The-Comedy-Spotlight-12-26-26-7-30-pm",
     "venue": "The Ice House",
     "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Lab",
+    "start": "2026-12-26T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Omid Singh",
+     "Torio Van Grol",
+     "Danielle Perez",
+     "Andy Benedetti"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+lab+ft.+omid+singh%2c+torio+van+grol%2c+danielle+perez%2c+andy+benedetti+and+more+tba/14430124/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -551,6 +406,22 @@
     "link": "https://events.leapevents.com/event/lftbr-2026-december26th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-26T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Amir K",
+     "Caroline Rhea",
+     "Moses Storm",
+     "Owen Smith"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+amir+k%2c+caroline+rhea%2c+moses+storm%2c+owen+smith+and+more+tba/14454674/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -635,9 +506,11 @@
     "performers": [
      "Nikki Glaser",
      "Jesus Trejo",
-     "Chris Millhouse"
+     "Damon Wayans Jr.",
+     "Chris Millhouse",
+     "Gary Cannon"
     ],
-    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+jesus+trejo%2c+chris+millhouse+and+more+tba/14384584/",
+    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+jesus+trejo%2c+damon+wayans+jr.%2c+chris+millhouse%2c+gary+cannon+and+more+tba/14384584/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -678,6 +551,22 @@
     "link": "https://events.leapevents.com/event/headliners-2026-december27th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Spotlight",
+    "start": "2026-12-27T21:15:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Ian Edwards",
+     "Chris Millhouse",
+     "Gary Cannon"
+    ],
+    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+ian+edwards%2c+chris+millhouse%2c+gary+cannon+and+more+tba/15137603/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -752,9 +641,15 @@
     "room": "The Lab",
     "performers": [
      "Adam Barnhardt",
-     "Lizzie Rose"
+     "Lizzie Rose",
+     "Karen Haber",
+     "Daniel Lobell",
+     "Max Kestenbaum",
+     "America Hill",
+     "Yudhi Sharma",
+     "Lina Green"
     ],
-    "link": "https://improv.com/hollywood/event/the+other+show+ft.+adam+barnhardt%2c+lizzie+rose+and+more+tba/14452124/",
+    "link": "https://improv.com/hollywood/event/the+other+show+ft.+adam+barnhardt%2c+lizzie+rose%2c+karen+haber%2c+daniel+lobell%2c+max+kestenbaum%2c+america+hill%2c+yudhi+sharma%2c+lina+green%2c+ryan+clagg/14452124/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -823,49 +718,108 @@
     "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "DINA MARTINA",
+    "start": "2026-12-29T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/dina-martina-29-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "John Campanelli & Special Guests",
+    "start": "2026-12-29T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Jennie Mintz",
+     "Bob Kushell",
+     "Alex Hult",
+     "Nick Reed"
+    ],
+    "link": "https://improv.com/hollywood/event/john+campanelli+%26+special+guests+ft.+jennie+mintz%2c+bob+kushell%2c+alex+hult%2c+nick+reed/15010803/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2026-12-29T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Sebastian Maniscalco",
+     "Nikki Glaser",
+     "David Spade",
+     "Jay Leno",
+     "Brian Monarch",
+     "Julia Jasunas and more TBD"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+sebastian+maniscalco%2c+nikki+glaser%2c+david+spade%2c+jay+leno%2c+brian+monarch%2c+julia+jasunas+and+more+tbd/14390474/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set Me Up",
+    "start": "2026-12-29T21:45:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Vinny Fasline",
+     "Tony Pape"
+    ],
+    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline%2c+tony+pape+and+more+tba/15127173/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
-    "ok": true,
-    "checked": "2026-12-21T08:23:44+00:00",
+    "ok": false,
+    "checked": "2026-12-22T08:23:26+00:00",
     "last_ok": "2026-12-21T08:23:44+00:00",
-    "shows": 33,
-    "error": null
+    "shows": 27,
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12186 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset"
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-21T08:23:44+00:00",
-    "last_ok": "2026-12-21T08:23:44+00:00",
-    "shows": 5,
+    "checked": "2026-12-22T08:23:27+00:00",
+    "last_ok": "2026-12-22T08:23:27+00:00",
+    "shows": 3,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-21T08:23:45+00:00",
-    "last_ok": "2026-12-21T08:23:45+00:00",
-    "shows": 12,
+    "checked": "2026-12-22T08:23:27+00:00",
+    "last_ok": "2026-12-22T08:23:27+00:00",
+    "shows": 16,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": true,
-    "checked": "2026-12-21T08:23:45+00:00",
+    "ok": false,
+    "checked": "2026-12-22T08:23:28+00:00",
     "last_ok": "2026-12-21T08:23:45+00:00",
     "shows": 2,
-    "error": null
+    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13657 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset"
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-21T08:23:45+00:00",
-    "last_ok": "2026-12-21T08:23:45+00:00",
+    "checked": "2026-12-22T08:23:29+00:00",
+    "last_ok": "2026-12-22T08:23:29+00:00",
     "shows": 7,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-21T08:23:45+00:00",
-    "last_ok": "2026-12-21T08:23:45+00:00",
-    "shows": 3,
+    "checked": "2026-12-22T08:23:29+00:00",
+    "last_ok": "2026-12-22T08:23:29+00:00",
+    "shows": 2,
     "error": null
    }
   }
