@@ -1,24 +1,24 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-23T18:00:40+00:00",
- "last_attempt_at": "2026-12-23T18:00:40+00:00",
+ "fetched_at": "2026-12-23T19:00:35+00:00",
+ "last_attempt_at": "2026-12-23T19:00:35+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-23T10:00:00-08:00",
-   "temperature_f": 55.2,
+   "time": "2026-12-23T11:00:00-08:00",
+   "temperature_f": 58.9,
    "weather_code": 0,
    "is_day": true,
-   "wind_mph": 1.1,
-   "wind_dir": "WSW"
+   "wind_mph": 3.4,
+   "wind_dir": "SW"
   },
   "daily": [
    {
     "date": "2026-12-23",
     "weather_code": 0,
-    "high_f": 62.6,
+    "high_f": 62.7,
     "low_f": 40.4,
     "precip_prob": 0
    },
@@ -65,8 +65,8 @@
     "precip_prob": 46
    }
   ],
-  "alerts": null,
-  "alerts_error": "GET https://api.weather.gov/alerts/active failed: HTTP Error 502: Bad Gateway",
+  "alerts": [],
+  "alerts_error": null,
   "forecast_link": "https://forecast.weather.gov/MapClick.php?lat=34.05&lon=-118.24"
  }
 }
