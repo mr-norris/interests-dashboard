@@ -8,7 +8,8 @@ For each check it records ok, warn or fail:
     sources 36 hours, Eventbrite 6 hours).
   - warn: a page reader or feed found far fewer items than usual: under a third of its median over the last
     seven runs, when that median is at least 6. That's the sign of a redesign that still loads but no longer
-    parses. Also JamBase near this dashboard's monthly stop.
+    parses. Page readers are counted by everything they read from the page ('on_page'), not only the coming
+    week, so a venue's quiet week doesn't look like a broken page. Also JamBase near this dashboard's monthly stop.
 A problem counts toward an alert only after two daily runs in a row ("streak"), so a one-off timeout doesn't
 email anyone. The workflow opens one GitHub issue (label "data-health") for problems with a streak of 2 or
 more, updates it while they last, and closes it when everything recovers.
@@ -66,14 +67,17 @@ def counts() -> dict[str, tuple[str, int]]:
     """Item counts worth watching for sudden drops: key -> (label, count)."""
     out: dict[str, tuple[str, int]] = {}
     cs = (load("comedy_shows").get("data") or {})
+    # A reader's 'on_page' (every item it read from the page, however far ahead) when it has one, so a quiet week
+    # at a venue isn't taken for a broken page; otherwise (a failed read, or older data) what's inside the window.
+    seen = lambda c, inside: int(c.get("on_page", c.get(inside)) or 0)  # noqa: E731
     for club, c in (cs.get("clubs") or {}).items():
-        out[f"comedy:{club}"] = (f"{club}'s calendar", int(c.get("shows") or 0))
+        out[f"comedy:{club}"] = (f"{club}'s calendar", seen(c, "shows"))
     vp = (load("venue_pages").get("data") or {})
     for venue, v in (vp.get("venues") or {}).items():
-        out[f"venue:{venue}"] = (f"{venue}'s calendar", int(v.get("shows") or 0))
+        out[f"venue:{venue}"] = (f"{venue}'s calendar", seen(v, "shows"))
     rp = (load("repertory").get("data") or {})
     for cinema, c in (rp.get("cinemas") or {}).items():
-        out[f"cinema:{cinema}"] = (f"{cinema}'s schedule", int(c.get("screenings") or 0))
+        out[f"cinema:{cinema}"] = (f"{cinema}'s schedule", seen(c, "screenings"))
     jb = (load("jambase").get("data") or {})
     if jb:
         out["jambase:events"] = ("JamBase shows", len(jb.get("events") or []))

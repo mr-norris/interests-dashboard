@@ -244,7 +244,8 @@ def fetch() -> dict:
             if not found:
                 raise ValueError("no shows found on the page; its layout may have changed" + common.empty_page_note())
             kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last]
-            venues[name] = {"ok": True, "last_ok": now_iso(), "shows": len(kept), "error": None}
+            # 'on_page': every show read, however far ahead (what the health check watches; see comedy_shows.py).
+            venues[name] = {"ok": True, "last_ok": now_iso(), "shows": len(kept), "on_page": len(found), "error": None}
             shows += [{**s, "venue": name, "source": "venue page"} for s in kept]
             print(f"[venue_pages] {name}: {len(kept)} shows", file=sys.stderr)
         except Exception as e:  # noqa: BLE001

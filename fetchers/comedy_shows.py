@@ -237,7 +237,10 @@ def fetch() -> dict:
             if not found:
                 raise ValueError("no shows found on the page; its layout may have changed" + common.empty_page_note())
             kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last.isoformat()]
-            clubs[name] = {"ok": True, "checked": now_iso(), "last_ok": now_iso(), "shows": len(kept), "error": None}
+            # 'on_page' is every show the reader read, however far ahead: what the health check watches, so a
+            # club's quiet week (The Elysian dark over the holidays) isn't taken for a page that stopped parsing.
+            clubs[name] = {"ok": True, "checked": now_iso(), "last_ok": now_iso(), "shows": len(kept),
+                           "on_page": len(found), "error": None}
         except Exception as e:  # noqa: BLE001
             kept = [s for s in prev.get("shows", []) if s.get("venue") == name and s["start"][:10] >= today.isoformat()]
             clubs[name] = {"ok": False, "checked": now_iso(), "last_ok": (prev_clubs.get(name) or {}).get("last_ok"),

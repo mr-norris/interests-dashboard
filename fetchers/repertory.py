@@ -293,7 +293,9 @@ def fetch() -> dict:
                 kept.append({**{k: v for k, v in s.items() if k not in ("year", "decade")}, "cinema": name,
                              "print": m["print"], "guest": m["guest"],
                              "directors": directors_for(text_for_directors, s.get("year"), s.get("decade"), directors)})
-            cinemas[name] = {"ok": True, "last_ok": now_iso(), "screenings": len(kept), "error": None, "link": c["link"]}
+            # 'on_page': every screening read (what the health check watches; see comedy_shows.py).
+            cinemas[name] = {"ok": True, "last_ok": now_iso(), "screenings": len(kept), "on_page": len(found),
+                             "error": None, "link": c["link"]}
             screenings += kept
             print(f"[repertory] {name}: {len(kept)} screenings in the next {window} days", file=sys.stderr)
         except Exception as e:  # noqa: BLE001
