@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-22T08:23:25+00:00",
- "last_attempt_at": "2026-12-22T08:23:25+00:00",
+ "fetched_at": "2026-12-23T08:23:26+00:00",
+ "last_attempt_at": "2026-12-23T08:23:26+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-13",
-    "word": "pestilential",
-    "pos": "adjective",
-    "definition": "Causing or transmitting pestilence (“an epidemic disease that is highly infectious and virulent”), especially bubonic plague.",
-    "senses": [
-     "Causing or transmitting pestilence (“an epidemic disease that is highly infectious and virulent”), especially bubonic plague.",
-     "Of or relating to, or indicating the presence of, pestilence, especially bubonic plague.",
-     "Of a disease: spreading like a pestilence; contagious, infectious; also, epidemic, widespread."
-    ],
-    "link": "https://en.wiktionary.org/wiki/pestilential#English"
-   },
    {
     "date": "2026-12-14",
     "word": "bestiary",
@@ -119,21 +107,20 @@
      "(intransitive) To eat with chopsticks."
     ],
     "link": "https://en.wiktionary.org/wiki/chopstick#English"
+   },
+   {
+    "date": "2026-12-23",
+    "word": "comfy",
+    "pos": "adjective",
+    "definition": "(informal) Synonym of comfortable.",
+    "senses": [
+     "(informal) Synonym of comfortable."
+    ],
+    "link": "https://en.wiktionary.org/wiki/comfy#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-21",
-    "word": "fúchila",
-    "pos": "interjección",
-    "meaning_es": "Expresa asco o rechazo.",
-    "gloss_en": "ew!",
-    "example": "¡Fúchila, qué olor tan feo!",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/f%C3%BAchila",
-    "rae_link": "https://dle.rae.es/f%C3%BAchila"
-   },
    {
     "date": "2026-12-22",
     "word": "mero",
@@ -221,6 +208,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/molcajete",
     "rae_link": "https://dle.rae.es/molcajete"
+   },
+   {
+    "date": "2026-12-30",
+    "word": "chingar",
+    "pos": "verbo",
+    "meaning_es": "Molestar; también arruinar.",
+    "gloss_en": "to bug; to screw up",
+    "example": "Deja de chingar a tu hermano.",
+    "register": "vulgar",
+    "dem_link": "https://dem.colmex.mx/Ver/chingar",
+    "rae_link": "https://dle.rae.es/chingar"
    }
   ],
   "spanish_list_size": 269,

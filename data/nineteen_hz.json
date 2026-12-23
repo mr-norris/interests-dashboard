@@ -1,11 +1,11 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-21T08:24:04+00:00",
- "last_attempt_at": "2026-12-22T08:23:47+00:00",
- "error": "ValueError: only 0 events found on the page; its layout may have changed (got HTTP 200, text/html, 12041 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')",
+ "fetched_at": "2026-12-23T08:23:48+00:00",
+ "last_attempt_at": "2026-12-23T08:23:48+00:00",
+ "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 449,
+  "events": 490,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
@@ -53,6 +53,18 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Airliner"
+   },
+   {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "city": "Los Angeles",
+    "start": "2026-12-30T21:00:00-08:00",
+    "cover": "Free w/RSVP",
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Love Song Bar",
+    "recurring": "weekly"
    },
    {
     "title": "D.O.S. Definition Of Sound: Scott Martin & Derek Monteiro",
@@ -220,6 +232,28 @@
     "at_venue": "El Rey Theatre"
    },
    {
+    "title": "Reverberation Radio DJ Night",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2027-01-09T22:00:00-08:00",
+    "cover": "free",
+    "link": "https://dice.fm/event/6b178eab1eeb3e0001ddb829",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
+    "title": "Immersion (Colin Newman and Malka Spigel)",
+    "venue": "Zebulon",
+    "city": "Los Angeles",
+    "start": "2027-01-13T20:00:00-08:00",
+    "cover": "$33.89",
+    "link": "https://dice.fm/event/6aa999df0e140c0001627448",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Zebulon"
+   },
+   {
     "title": "Twinsick",
     "venue": "Fonda Theatre",
     "city": "Los Angeles",
@@ -312,8 +346,8 @@
     "venue": "1720",
     "city": "Los Angeles",
     "start": "2027-02-05T21:00:00-08:00",
-    "cover": "$26 b4 11 / $23-39",
-    "link": "https://posh.vip/e/trinity-presents-riot-shift-la-debut",
+    "cover": "$15 b4 1030 / $26 b4 11 / $20-39",
+    "link": "https://www.eventbrite.com/e/wated-x-trinity-riot-shift-la-debut-1720-warehouse-18-tickets-2004759481576",
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"

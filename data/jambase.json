@@ -1,134 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-22T08:23:34+00:00",
- "last_attempt_at": "2026-12-22T08:23:34+00:00",
+ "fetched_at": "2026-12-23T08:23:34+00:00",
+ "last_attempt_at": "2026-12-23T08:23:34+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17596506",
-    "type": "Concert",
-    "title": "Niko Rubio",
-    "start": "2026-12-22T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Niko Rubio",
-     "Corridos Ketamina",
-     "Zuri Marley"
-    ],
-    "performer_ids": [
-     "jambase:7718843",
-     "jambase:15598699",
-     "jambase:9895251"
-    ],
-    "headliner_ids": [
-     "jambase:7718843"
-    ],
-    "link": "https://www.jambase.com/show/niko-rubio-zebulon-20261222",
-    "ticket_link": "https://link.dice.fm/k9b39252a312?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17161471",
-    "type": "Concert",
-    "title": "Niia",
-    "start": "2026-12-22T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Niia"
-    ],
-    "performer_ids": [
-     "jambase:3955645"
-    ],
-    "headliner_ids": [
-     "jambase:3955645"
-    ],
-    "link": "https://www.jambase.com/show/niia-blue-note-los-angeles-20261222",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fniia-blue-note-los-angeles-tickets%2F14359234&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17545933",
-    "type": "Concert",
-    "title": "The Don Brown Collective",
-    "start": "2026-12-22T19:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Regent Theater",
-    "venue_id": "jambase:67270",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Don Brown Collective"
-    ],
-    "performer_ids": [
-     "jambase:17282006"
-    ],
-    "headliner_ids": [
-     "jambase:17282006"
-    ],
-    "link": "https://www.jambase.com/show/the-don-brown-collective-regent-theatre-20261222",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjijis-jazz-club-present-winter-formal-los-angeles-california-12-22-2026%2Fevent%2F090065810EF6EF1D%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17161474",
-    "type": "Concert",
-    "title": "Niia",
-    "start": "2026-12-22T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Niia"
-    ],
-    "performer_ids": [
-     "jambase:3955645"
-    ],
-    "headliner_ids": [
-     "jambase:3955645"
-    ],
-    "link": "https://www.jambase.com/show/niia-blue-note-los-angeles-20261222-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fniia-blue-note-los-angeles-tickets%2F14359244&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17213035",
     "type": "Concert",
@@ -510,6 +386,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17673617",
+    "type": "Concert",
+    "title": "Yasiin Bey (Mos Def)",
+    "start": "2026-12-28T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yasiin Bey (Mos Def)"
+    ],
+    "performer_ids": [
+     "jambase:216795"
+    ],
+    "headliner_ids": [
+     "jambase:216795"
+    ],
+    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261228",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-beyondoom-bey-rhymes-blue-note-los-angeles-tickets%2F15136633&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17412291",
     "type": "Concert",
     "title": "The Heaven",
@@ -542,6 +448,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17673628",
+    "type": "Concert",
+    "title": "Yasiin Bey (Mos Def)",
+    "start": "2026-12-28T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Yasiin Bey (Mos Def)"
+    ],
+    "performer_ids": [
+     "jambase:216795"
+    ],
+    "headliner_ids": [
+     "jambase:216795"
+    ],
+    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261228-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-beyye-bey-rhymes-blue-note-los-angeles-tickets%2F15136643&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17472231",
     "type": "Concert",
     "title": "Mike Dillon & Punkadelick",
@@ -568,6 +504,38 @@
     "link": "https://www.jambase.com/show/mike-dillon-punkadelick-gold-diggers-20261229",
     "ticket_link": "https://app.opendate.io/e/mike-dillon-and-punkadelick-featuring-nikki-glaspie-and-brian-haas-december-29-2026-805187?utm_source=jambase",
     "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17432657",
+    "type": "Concert",
+    "title": "Rocco DeLuca",
+    "start": "2026-12-30T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Rocco DeLuca",
+     "Liberate Elemental Forces"
+    ],
+    "performer_ids": [
+     "jambase:242177",
+     "jambase:4859844"
+    ],
+    "headliner_ids": [
+     "jambase:242177"
+    ],
+    "link": "https://www.jambase.com/show/rocco-deluca-zebulon-20261230",
+    "ticket_link": "https://link.dice.fm/B64023b5a9a8?utm_source=jambase",
+    "seller": "DICE",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -1029,7 +997,7 @@
    }
   ],
   "quota": {
-   "used_before_run": 154,
+   "used_before_run": 164,
    "calls_this_run": 10,
    "calls_by_purpose": {
     "tracked artists": 4,
@@ -1042,7 +1010,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-22T08:23:46+00:00"
+   "checked_at": "2026-12-23T08:23:46+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
