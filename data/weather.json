@@ -1,24 +1,24 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-23T21:00:49+00:00",
- "last_attempt_at": "2026-12-23T21:00:49+00:00",
+ "fetched_at": "2026-12-23T22:00:33+00:00",
+ "last_attempt_at": "2026-12-23T22:00:33+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-23T13:00:00-08:00",
-   "temperature_f": 61.5,
+   "time": "2026-12-23T14:00:00-08:00",
+   "temperature_f": 62.4,
    "weather_code": 0,
    "is_day": true,
-   "wind_mph": 3.5,
-   "wind_dir": "SSW"
+   "wind_mph": 2.6,
+   "wind_dir": "SW"
   },
   "daily": [
    {
     "date": "2026-12-23",
     "weather_code": 0,
-    "high_f": 62.6,
+    "high_f": 62.4,
     "low_f": 40.4,
     "precip_prob": 0
    },
@@ -26,7 +26,7 @@
     "date": "2026-12-24",
     "weather_code": 3,
     "high_f": 67.3,
-    "low_f": 43.6,
+    "low_f": 43.5,
     "precip_prob": 0
    },
    {
@@ -65,7 +65,15 @@
     "precip_prob": 43
    }
   ],
-  "alerts": [],
+  "alerts": [
+   {
+    "event": "Air Quality Alert",
+    "headline": "Air Quality Alert issued December 23 at 1:07PM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Unknown",
+    "onset": "2026-12-23T13:07:00-08:00",
+    "ends": "2026-12-25T00:00:00-08:00"
+   }
+  ],
   "alerts_error": null,
   "forecast_link": "https://forecast.weather.gov/MapClick.php?lat=34.05&lon=-118.24"
  }
