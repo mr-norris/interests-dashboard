@@ -4,7 +4,7 @@ A personal dashboard page: compact conditions tiles at the top, then sections fo
 
 ## How it works
 
-- **The page** (`index.html`, `assets/`) is plain HTML, CSS and JavaScript. It only reads the JSON files in `data/`. Opening it never calls an outside service.
+- **The page** (`index.html`, `assets/`) is plain HTML, CSS and JavaScript. It only reads the JSON files in `data/`. Opening it never calls an outside service. It can be added to a phone's home screen (Share, then Add to Home Screen on an iPhone; Install app in Chrome on Android) and then opens full screen from its own icon; the manifest is `assets/manifest.webmanifest` and `tools/make_icons.py` draws the icons.
 - **Fetchers** (`fetchers/*.py`, Python standard library only) each get data from one source and write `data/<source>.json` with a `fetched_at` time. If a fetch fails, the previous data is kept and the error is recorded, and the page shows the last good data with its age.
 - **GitHub Actions** runs the fetchers, commits the updated data files, and publishes the site to GitHub Pages. An outside scheduler (cron-job.org) starts the runs on time; GitHub's own schedule is the backup (see Workflows).
 - **Settings** you're likely to change live in `config/`, not in code.

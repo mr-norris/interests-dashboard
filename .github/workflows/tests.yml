@@ -1,11 +1,11 @@
 name: Tests
 
-# Runs the checks in tests/ when the fetchers, their config or the tests change. No outside calls.
+# Runs the checks in tests/ when the fetchers, their config, the tests or the home screen app's files change. No outside calls.
 # A failure doesn't block the data updates; GitHub emails the repository owner about it.
 on:
   push:
     branches: [main]
-    paths: ["fetchers/**", "tests/**", "config/show-kinds.json"]
+    paths: ["fetchers/**", "tests/**", "config/show-kinds.json", "index.html", "assets/manifest.webmanifest", "assets/icons/**"]
   workflow_dispatch:
 
 permissions:

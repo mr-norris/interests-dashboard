@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Interests Dashboard</title>
+<!-- Home screen app (issue #52): added from a phone's browser (Share, then Add to Home Screen on an iPhone; Install
+     app in Chrome on Android), the page opens full screen from its own icon, named "Dashboard". These are this
+     site's own files, so opening the page still asks nothing of any other site. There is no offline copy (the
+     owner's choice, December 23, 2026): the app needs a connection, so it can never show old weather or shows.
+     The icons are drawn by tools/make_icons.py. -->
+<link rel="manifest" href="assets/manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Dashboard">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f6f8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12151b">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/app.js" defer></script>
 </head>
