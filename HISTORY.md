@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 23, 2026, issue #52 closed (owner: "I think we can close this issue and create new issues as needed"):** the owner tried the home screen app on his own phone and had the issue closed. He didn't report a problem. Follow-ups (Android, a wrapped or native app, widgets) get their own issues if they come up. Android is still untested from this side.
+
 - **December 23, 2026, the page can be added to a phone's home screen (issue #52; the owner's choices):**
   - **Route:** the issue's first option, an installable web app, because it is free, needs no account and can be undone. A wrapped or native app needs a paid developer account and was not chosen.
   - **The owner chose:** the name "Dashboard" under the icon (over "Interests" and "Eastside"), a tile-grid icon (over a sun on the horizon, or supplying his own), and no offline copy (over opening with the last data and a note). So there is no service worker: with no signal the phone shows its own offline message.
