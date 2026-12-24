@@ -759,17 +759,30 @@ function fitTonight() {
   const dn = document.getElementById("datenight-body");
   const items = tonightItems();
   const bar = document.getElementById("tonight-filters");
-  drawTonight(items.length);
-  const hasView = !!root.querySelector("details.on-view");
-  // The filter buttons sit above the list, so they come out of the height the restaurant cards allow.
-  const height = (node) => (node ? node.getBoundingClientRect().height : 0);
-  const limit = dn && dn.querySelector(".dn-cards") ? height(dn) - (bar ? height(bar) + 8 : 0) : 0;
-  if (!limit || root.getBoundingClientRect().height <= limit) return; // the cards haven't loaded yet, or all fits
-  const top = root.getBoundingClientRect().top;
-  const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
-  const rows = [...root.querySelectorAll(":scope > ul > li")];
-  const fits = rows.filter((li) => li.getBoundingClientRect().bottom - top <= room).length;
-  drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, items.length)));
+  // The row's two columns are stretched to one height so their buttons line up (style.css); "fitting" turns that
+  // off while measuring, so the cards and the list are each their own height.
+  const row = root.closest(".split");
+  if (row) row.classList.add("fitting");
+  // Drawing every row first leaves no "more this week" expander, so remember here whether it was open.
+  const before = root.querySelector("details.tonight-more");
+  const moreOpen = !!(before && before.open);
+  try {
+    drawTonight(items.length);
+    const hasView = !!root.querySelector("details.on-view");
+    // The filter buttons sit above the list, so they come out of the height the restaurant cards allow.
+    const height = (node) => (node ? node.getBoundingClientRect().height : 0);
+    const limit = dn && dn.querySelector(".dn-cards") ? height(dn) - (bar ? height(bar) + 8 : 0) : 0;
+    if (!limit || root.getBoundingClientRect().height <= limit) return; // the cards haven't loaded yet, or all fits
+    const top = root.getBoundingClientRect().top;
+    const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
+    const rows = [...root.querySelectorAll(":scope > ul > li")];
+    const fits = rows.filter((li) => li.getBoundingClientRect().bottom - top <= room).length;
+    drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, items.length)));
+  } finally {
+    const more = root.querySelector("details.tonight-more");
+    if (more && moreOpen) more.open = true;
+    if (row) row.classList.remove("fitting");
+  }
 }
 
 if (window.ResizeObserver) {
@@ -786,6 +799,37 @@ if (window.ResizeObserver) {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", watch);
   else watch();
 }
+
+// ---------- The buttons under the lists, even across a row ----------
+// On a wide screen style.css lines up the two columns' buttons ("N more…", Refresh) while every expander in the row
+// is closed (owner, December 24, 2026). Opening one lets both columns go back to their own heights, which would move
+// the button out from under the pointer, so just before one opens the space above each button is pinned as it
+// stands. It is let go once the row's expanders are all closed again, or when the window changes size.
+const pinned = new Set();
+const unpin = (row) => {
+  for (const node of pinned) {
+    if (row && node.isConnected && node.closest(".split") !== row) continue;
+    node.style.minHeight = "";
+    pinned.delete(node);
+  }
+};
+document.addEventListener("click", (e) => {
+  const summary = e.target.closest ? e.target.closest("details.schedule > summary") : null;
+  const row = summary && summary.closest(".split");
+  if (!row || summary.parentElement.open || row.querySelector("details.schedule[open]")) return;
+  if (!window.matchMedia("(min-width: 700px)").matches) return; // one column: nothing is lined up
+  for (const button of row.querySelectorAll(".dn-foot, details.schedule:not(.on-view)")) {
+    const above = button.previousElementSibling;
+    if (!above) continue;
+    above.style.minHeight = `${above.getBoundingClientRect().height}px`;
+    pinned.add(above);
+  }
+}, true);
+document.addEventListener("toggle", (e) => { // toggle doesn't bubble, so it is caught on the way down
+  const row = e.target.closest ? e.target.closest(".split") : null;
+  if (row && e.target.matches("details.schedule") && !row.querySelector("details.schedule[open]")) unpin(row);
+}, true);
+window.addEventListener("resize", () => unpin(null));
 
 // ---------- Comedy ----------
 

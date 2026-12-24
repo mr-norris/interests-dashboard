@@ -180,6 +180,23 @@ details.schedule[open] summary::after { content: "–"; }
 .split .restaurants { max-width: none; }
 .split .dn-cards { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 @media (max-width: 699px) { .split { grid-template-columns: minmax(0, 1fr); } }
+/* Side by side only (owner, December 24, 2026): the button under each list, "N more…" or Refresh, sits at the same
+   height in both columns of a row. Both columns take the row's height and the list above the button takes up the
+   slack, so the buttons meet at the bottom; Refresh gets the expander's height. It holds while every expander in
+   the row is closed: an open one puts both columns back as they were, so a long open list never strands the
+   other column's button far down the page. "fitting" is set while Before/After Dinner measures the restaurant
+   cards (fitTonight in app.js), which needs their own height, not the row's. */
+@media (min-width: 700px) {
+  .split:not(.fitting, :has(details.schedule[open])) { align-items: stretch; }
+  /* The section's body, and the plain box Movies and Comedy put their list in. */
+  .split:not(.fitting, :has(details.schedule[open])) > .section > :last-child,
+  .split:not(.fitting, :has(details.schedule[open])) > .section > :last-child > div:has(> details.schedule) { flex: 1 0 auto; display: flex; flex-direction: column; }
+  .split:not(.fitting, :has(details.schedule[open])) > .section > :last-child > :is(:has(+ .dn-foot), :has(+ details.schedule:not(.on-view))),
+  .split:not(.fitting, :has(details.schedule[open])) > .section > :last-child > div > :has(+ details.schedule:not(.on-view)) { flex-grow: 1; }
+  .split .dn-cards { align-content: start; }
+  .split .dn-controls:last-child { margin-bottom: 0; }
+  .split .dn-refresh, .split .dn-back { padding: 10px 14px; line-height: 1.4; }
+}
 
 /* Date night: three picks a week, as cards. */
 .dn-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
