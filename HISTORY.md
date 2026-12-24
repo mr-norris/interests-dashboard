@@ -19,6 +19,7 @@ How to read it:
   - **A rule changed by what came back:** the first version kept anything with "reading" in its title, which let the Society's reading group through (three nights). Now the format the organizer chose on Eventbrite decides when there is one, and title words are only the fallback.
   - **Told the owner wrongly, then corrected:** that "Talks" was short enough to keep five buttons on one line on a phone. At 375 px they wrap to two lines; the four buttons already did once a count reached two digits, so the section is no taller than before.
   - **Checked:** 15 new tests (206 in all). In the preview, with stand-in talks: the button counted and showed a bar talk and a gallery talk; the gallery talk also showed under Art; a daytime talk stayed off; the Silver Lake button narrowed the count; no talk appeared in Live Music.
+  - **Issues #13 and #14 closed** at the owner's word, once both sources were on the page; #56 stays open for what is left.
   - **Not done:** museum talks, bookstore readings and university lectures as sources; asking Muse to look for talks (its guide now only says how to mark a gallery talk it already enters); a list of talks of its own.
 
 - **December 23, 2026, issue #52 closed (owner: "I think we can close this issue and create new issues as needed"):** the owner tried the home screen app on his own phone and had the issue closed. He didn't report a problem. Follow-ups (Android, a wrapped or native app, widgets) get their own issues if they come up. Android is still untested from this side.
