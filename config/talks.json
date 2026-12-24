@@ -5,19 +5,17 @@
     {
       "name": "Lectures on Tap",
       "eventbrite": {
-        "event": "2004614797823"
+        "organizer": "86136754923"
       },
       "keep": "all",
-      "hold": true,
       "checked": "2026-12-23: an event series of talks by professors and experts in bars; its Los Angeles listings are on Eventbrite, which gives an area in place of the bar's name. The owner chose all topics, greater LA and Long Beach (issue #14)."
     },
     {
       "name": "Philosophical Research Society",
       "eventbrite": {
-        "event": "1978762636312"
+        "organizer": "14834044496"
       },
       "keep": "talks",
-      "hold": true,
       "venue": "Philosophical Research Society",
       "neighborhood": "Los Feliz",
       "checked": "2026-12-23: 3910 Los Feliz Blvd; its own site sends ticket buyers to Eventbrite. It also lists workshops, screenings and concerts, which 'keep' leaves out (issue #13)."

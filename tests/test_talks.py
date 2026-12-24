@@ -58,10 +58,15 @@ class WhatCounts(unittest.TestCase):
                       "Two Authors in Conversation"):
             self.assertTrue(is_talk(listing(title), HOME, []), title)
 
-    def test_the_format_eventbrite_gives_counts(self):
+    def test_the_format_eventbrite_gives_decides_when_there_is_one(self):
         self.assertTrue(is_talk(listing("Building Belief", fmt="Seminar or Talk"), HOME, []))
+        self.assertTrue(is_talk(listing("A Century of Hollywood", fmt="Appearance or Signing"), HOME, []))
         self.assertFalse(is_talk(listing("Building Belief", fmt="Concert or Performance"), HOME, []))
         self.assertFalse(is_talk(listing("Building Belief"), HOME, []))
+        # Filed as a class: a reading group is not an author's reading, whatever its title says.
+        self.assertFalse(is_talk(listing("The Reading Group", fmt="Class, Training, or Workshop"), HOME, []))
+        self.assertFalse(is_talk(listing("Monthly Astrology Gathering and Talk", fmt="Meeting or Networking Event"), HOME, []))
+        self.assertFalse(is_talk(listing("A Poet's Life: Screening & Conversation", fmt="Screening"), HOME, []))
 
     def test_workshops_classes_and_screenings_do_not(self):
         for title in ("Quantum Reality (Workshop)", "A Six-Week Class on the Tarot", "Film Screening and Talk",

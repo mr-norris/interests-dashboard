@@ -119,10 +119,16 @@ def kind_of(ev: dict) -> str | None:
 
 # What counts as a talk (the owner, December 23, 2026): lectures, artist talks, author readings, panels and
 # conversations. Screenings, classes and workshops don't. For a series whose listings are all talks
-# ('keep': "all") nothing is judged. For any other, a listing is a talk when Eventbrite's own format says so
-# ("Seminar or Talk") or its title has one of TALK_WORDS, and it is not one when its title has one of
-# NOT_TALK_WORDS. Title words are safe here in a way they aren't for bands: these are talk organizers' own
-# listings. A hand correction in config/show-kinds.json ('venue' is the series' name) wins either way.
+# ('keep': "all") nothing is judged. For any other:
+#   - a title with one of NOT_TALK_WORDS is never a talk ("Sound Bath and Lecture", "ONLINE CLASS SERIES");
+#   - otherwise the format the organizer chose on Eventbrite decides: "Seminar or Talk" and "Appearance or
+#     Signing" (an author's book event) are talks, and any other format is not ("Class, Training, or Workshop",
+#     "Screening", "Tour", "Meeting or Networking Event"). That is what keeps a reading group, filed as a class,
+#     out, and a screening with a conversation after it;
+#   - a listing with no format falls back to its title: one of TALK_WORDS makes it a talk. Title words are safe
+#     here in a way they aren't for bands, because these are talk organizers' own listings.
+# A hand correction in config/show-kinds.json ('venue' is the series' name) wins either way.
+TALK_FORMATS = ["seminar or talk", "appearance or signing"]
 TALK_WORDS = ["lecture", "lectures", "talk", "talks", "reading", "readings", "panel", "conversation",
               "conversations", "symposium", "book launch", "book talk", "author"]
 NOT_TALK_WORDS = ["workshop", "workshops", "class", "classes", "course", "screening", "screenings", "concert",
@@ -170,7 +176,7 @@ def is_talk(ev: dict, series: dict, rules: list[dict]) -> bool:
     if has_word(title, NOT_TALK_WORDS):
         return False
     fmt = (ev.get("format") or {}).get("name") or ""
-    return has_word(fmt, ["talk", "seminar"]) or has_word(title, TALK_WORDS)
+    return has_word(fmt, TALK_FORMATS) if fmt.strip() else has_word(title, TALK_WORDS)
 
 
 def talk_place(ev: dict, series: dict, la_names: set[str], hoods: dict) -> tuple[str, str | None] | None:
@@ -389,7 +395,7 @@ def fetch() -> dict:
             held.append({"series": s["name"], "listings": judged})
         else:
             shows.extend(rows)
-        print(f"[eventbrite] {s['name']}: {len(rows)} talks in the area of {len(judged)} listed this week"
+        print(f"[eventbrite] {s['name']}: {len(rows)} talks in the area of {len(judged)} listed"
               + (" (on hold: not on the page)" if s.get("hold") else ""), file=sys.stderr)
 
     if errors and not shows:
