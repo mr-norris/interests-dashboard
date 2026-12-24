@@ -48,6 +48,15 @@ class ClassifyShow(unittest.TestCase):
         self.assertEqual(self.kind("Highest In The Room 5", source="wrestling"), "wrestling")
         self.assertEqual(self.kind("Holiday Market", source="event"), "event")
 
+    def test_a_talk_comes_from_the_source_never_from_the_title(self):
+        # Issue #56: "talk", "reading" and "lecture" turn up in band names and song titles.
+        self.assertEqual(self.kind("The Science of Friendship", source="talk"), "talk")
+        self.assertEqual(self.kind("Karaoke and a Talk", source="talk"), "talk")
+        self.assertEqual(self.kind("Talk Talk Tribute"), "music")
+        self.assertEqual(self.kind("Reading Rainbow Lecture Series", source="music"), "music")
+        rules = RULES + [{"title": _norm("Lecture Night"), "venue": None, "kind": "talk"}]
+        self.assertEqual(self.kind("Lecture Night: Bats", rules=rules), "talk")
+
     def test_hand_corrections_win_over_everything(self):
         self.assertEqual(self.kind("Popular Kids Club: Holiday Special", "Permanent Records Roadhouse"), "comedy")
         self.assertEqual(self.kind("Popular Kids Club", "Another Room"), "music")  # the correction names its venue

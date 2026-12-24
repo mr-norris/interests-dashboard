@@ -5,7 +5,7 @@ name: Tests
 on:
   push:
     branches: [main]
-    paths: ["fetchers/**", "tests/**", "config/show-kinds.json", "index.html", "assets/manifest.webmanifest", "assets/icons/**"]
+    paths: ["fetchers/**", "tests/**", "config/show-kinds.json", "config/talks.json", "index.html", "assets/manifest.webmanifest", "assets/icons/**"]
   workflow_dispatch:
 
 permissions:

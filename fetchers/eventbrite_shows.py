@@ -15,6 +15,11 @@ venue's Eventbrite organizer page through the Eventbrite API ("list events by or
     "eventbrite_title_words" to keep only shows whose title names them). Their shows are kept only when the
     venue's city is in Los Angeles County (config/la-county.json), however far ahead, and go under
     "Coming up: your artists" on the page.
+  - Talk series opt in from config/talks.json (issue #56; the owner approved Lectures on Tap and the
+    Philosophical Research Society on December 23, 2026): each names its Eventbrite organizer, and its
+    lectures, talks, readings, panels and conversations in the area go under the Talks button in
+    Before/After Dinner, with kind "talk". A series marked 'hold' is read but kept off the page: its
+    listings go under "held" in the output, with how each was judged, so they can be looked over first.
   - Needs a free personal token from the owner's Eventbrite account, in the EVENTBRITE_TOKEN secret.
     Without it the script does nothing.
 
@@ -44,7 +49,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import USER_AGENT, classify_show, load_config, run, show_kind_override, show_kind_rules
+from common import USER_AGENT, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules
 
 LA = ZoneInfo("America/Los_Angeles")
 API = "https://www.eventbriteapi.com/v3/"
@@ -81,14 +86,14 @@ def eb_get(path: str, token: str, params: dict | None = None) -> dict:
         raise RuntimeError(f"{path} answered {e.code} ({why})") from None
 
 
-def organizer_events(org_id: str, token: str, last: date) -> list[dict]:
+def organizer_events(org_id: str, token: str, last: date, expand: str = "venue,category,subcategory") -> list[dict]:
     out, page = [], 1
     while page <= 4:
         d = eb_get(f"organizers/{org_id}/events/", token, {
             "status": "live", "order_by": "start_asc", "only_public": "true",
             "start_date.range_start": datetime.now(LA).strftime("%Y-%m-%dT00:00:00"),
             "start_date.range_end": f"{last.isoformat()}T23:59:59",
-            "expand": "venue,category,subcategory", "page": page,
+            "expand": expand, "page": page,
         })
         events = d.get("events", [])
         out.extend(events)
@@ -108,6 +113,116 @@ def kind_of(ev: dict) -> str | None:
     if str(ev.get("category_id")) == MUSIC_CATEGORY or has_word(title, MUSIC_WORDS):
         return "music"
     return None
+
+
+# ---------- talk series (config/talks.json, issue #56) ----------
+
+# What counts as a talk (the owner, December 23, 2026): lectures, artist talks, author readings, panels and
+# conversations. Screenings, classes and workshops don't. For a series whose listings are all talks
+# ('keep': "all") nothing is judged. For any other, a listing is a talk when Eventbrite's own format says so
+# ("Seminar or Talk") or its title has one of TALK_WORDS, and it is not one when its title has one of
+# NOT_TALK_WORDS. Title words are safe here in a way they aren't for bands: these are talk organizers' own
+# listings. A hand correction in config/show-kinds.json ('venue' is the series' name) wins either way.
+TALK_WORDS = ["lecture", "lectures", "talk", "talks", "reading", "readings", "panel", "conversation",
+              "conversations", "symposium", "book launch", "book talk", "author"]
+NOT_TALK_WORDS = ["workshop", "workshops", "class", "classes", "course", "screening", "screenings", "concert",
+                  "film", "meditation", "sound bath", "retreat", "training", "yoga"]
+KEEP = ("all", "talks")
+
+
+def talk_series(cfg: dict) -> list[dict]:
+    """config/talks.json's series, checked. Stops the run with a clear message on a malformed entry."""
+    out, names = [], set()
+    if not isinstance(cfg.get("series"), list):
+        raise SystemExit("config/talks.json: needs a 'series' list")
+    for i, s in enumerate(cfg["series"], 1):
+        where = f"config/talks.json series {i}"
+        if not isinstance(s, dict) or not str(s.get("name") or "").strip():
+            raise SystemExit(f"{where}: needs a 'name'")
+        where = f"config/talks.json: {s['name']}"
+        if s["name"] in names:
+            raise SystemExit(f"{where}: listed twice")
+        names.add(s["name"])
+        eb = s.get("eventbrite")
+        ids = [str(eb.get(k)) for k in ("organizer", "event") if eb.get(k)] if isinstance(eb, dict) else []
+        if len(ids) != 1 or not ids[0].isdigit():
+            raise SystemExit(f"{where}: 'eventbrite' needs one of 'organizer' (the organizer's number) or 'event' "
+                             "(the number at the end of one of its event links), as digits")
+        if s.get("keep", "talks") not in KEEP:
+            raise SystemExit(f"{where}: 'keep' must be \"all\" or \"talks\"")
+        for key in ("venue", "neighborhood"):
+            if key in s and (not isinstance(s[key], str) or not s[key].strip()):
+                raise SystemExit(f"{where}: '{key}' must be text")
+        if "hold" in s and not isinstance(s["hold"], bool):
+            raise SystemExit(f"{where}: 'hold' must be true or false")
+        out.append(s)
+    return out
+
+
+def is_talk(ev: dict, series: dict, rules: list[dict]) -> bool:
+    """Whether this listing is a talk (see TALK_WORDS above)."""
+    title = (ev.get("name") or {}).get("text") or ""
+    fixed = show_kind_override(rules, title, series["name"])
+    if fixed:
+        return fixed == "talk"
+    if series.get("keep", "talks") == "all":
+        return True
+    if has_word(title, NOT_TALK_WORDS):
+        return False
+    fmt = (ev.get("format") or {}).get("name") or ""
+    return has_word(fmt, ["talk", "seminar"]) or has_word(title, TALK_WORDS)
+
+
+def talk_place(ev: dict, series: dict, la_names: set[str], hoods: dict) -> tuple[str, str | None] | None:
+    """Where a talk is, as (the row's venue text, its Eastside neighborhood or None); None when it's online or
+    outside the area (config/la-county.json). A series with a home ('venue', 'neighborhood') uses those. A
+    series that moves around takes Eventbrite's venue name and city; some give only an area as the venue
+    ("Silver Lake"), which is then the neighborhood too."""
+    venue = ev.get("venue") or {}
+    addr = venue.get("address") or {}
+    city = addr.get("city") or ""
+    if ev.get("online_event") or norm(city) not in la_names or addr.get("region") not in (None, "CA"):
+        return None
+    if series.get("venue"):
+        return series["venue"], eastside_hood(series.get("neighborhood"), hoods)
+    name = (venue.get("name") or "").strip()
+    hood = eastside_hood(series.get("neighborhood"), hoods) or eastside_hood(name, hoods)
+    return ", ".join(x for x in dict.fromkeys((name, city)) if x) or "Venue to be announced", hood
+
+
+def talk_rows(series: dict, events: list[dict], rules: list[dict], la_names: set[str], hoods: dict,
+              today: date, last: date, seen: set) -> tuple[list[dict], list[dict]]:
+    """One series' listings as (rows for the page, every listing with how it was judged)."""
+    rows, judged = [], []
+    for ev in events:
+        title = ((ev.get("name") or {}).get("text") or "").strip()
+        start_local = (ev.get("start") or {}).get("local")
+        url = ev.get("url") or ""
+        if not title or not start_local or not url.startswith("https://") or ev.get("id") in seen:
+            continue
+        if not (today <= date.fromisoformat(start_local[:10]) <= last):
+            continue
+        place = talk_place(ev, series, la_names, hoods)
+        talk = is_talk(ev, series, rules)
+        venue = ev.get("venue") or {}
+        judged.append({
+            "title": title, "start": start_local, "link": url, "talk": talk, "in_area": place is not None,
+            "format": (ev.get("format") or {}).get("name"), "category": (ev.get("category") or {}).get("name"),
+            "venue_name": venue.get("name"), "city": (venue.get("address") or {}).get("city"),
+            "street": (venue.get("address") or {}).get("address_1"), "online": bool(ev.get("online_event")),
+            "sold_out": bool((ev.get("ticket_availability") or {}).get("is_sold_out")),
+        })
+        if not talk or place is None:
+            continue
+        seen.add(ev.get("id"))
+        rows.append({
+            "title": title, "venue": place[0], "hood": place[1], "series": series["name"],
+            "start": datetime.fromisoformat(start_local).replace(tzinfo=LA).isoformat(),
+            "doors": None, "cover": "Free" if ev.get("is_free") else None, "performers": [], "link": url,
+            "kind": "talk", "recurring": False, "tracked": [], "source": "eventbrite",
+            "status": "Sold out" if (ev.get("ticket_availability") or {}).get("is_sold_out") else None,
+        })
+    return rows, judged
 
 
 def same_place(ev: dict, venue: dict) -> bool:
@@ -243,13 +358,45 @@ def fetch() -> dict:
                 })
             print(f"[eventbrite] {a['name']}: {kept} Los Angeles shows of {len(events)} announced", file=sys.stderr)
 
+    # Talk series (config/talks.json): lectures, talks, readings, panels and conversations in the area, for the
+    # Talks button in Before/After Dinner. A series on hold is read but kept off the page.
+    # A mistake in config/talks.json stops only the talks: this file is never committed, so there is no last
+    # good copy to fall back on, and the venues' and clubs' shows above must still be published.
+    hoods = eastside_names()
+    held = []
+    try:
+        tcfg = load_config("talks.json")
+        tlast = today + timedelta(days=int(tcfg.get("window_days", 7)))
+        series = talk_series(tcfg)
+    except (SystemExit, ValueError, TypeError) as e:
+        errors.append(f"talks left out: {e}")
+        series = []
+    for s in series:
+        try:
+            org = s["eventbrite"].get("organizer")
+            if not org:  # one extra call: which organizer runs this event
+                org = eb_get(f"events/{s['eventbrite']['event']}/", token).get("organizer_id")
+                print(f"[eventbrite] {s['name']}: organizer {org} (from event {s['eventbrite']['event']}); "
+                      "put it in config/talks.json as 'organizer' to save the lookup", file=sys.stderr)
+            events = organizer_events(str(org), token, tlast, "venue,category,format,ticket_availability")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{s['name']}: {e}")
+            continue
+        rows, judged = talk_rows(s, events, rules, la_names, hoods, today, tlast, seen)
+        if s.get("hold"):
+            held.append({"series": s["name"], "listings": judged})
+        else:
+            shows.extend(rows)
+        print(f"[eventbrite] {s['name']}: {len(rows)} talks in the area of {len(judged)} listed this week"
+              + (" (on hold: not on the page)" if s.get("hold") else ""), file=sys.stderr)
+
     if errors and not shows:
         raise RuntimeError("; ".join(errors))
     for e in errors:
         print(f"[eventbrite] {e}", file=sys.stderr)
     shows.sort(key=lambda s: s["start"])
     print(f"[eventbrite] {len(shows)} shows kept", file=sys.stderr)
-    return {"window_days": window, "shows": shows}
+    return {"window_days": window, "shows": shows, **({"held": held} if held else {})}
 
 
 if __name__ == "__main__":

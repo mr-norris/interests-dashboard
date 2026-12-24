@@ -135,7 +135,10 @@ def venue_jambase_ids(venue: dict) -> list[str]:
 #   bingo      Misc. in Before/After Dinner; still listed in Live music (the owner asked only for karaoke and trivia)
 #   wrestling  labeled on the row
 #   event      neither music nor comedy (a market, a fair): Misc.
-SHOW_KINDS = {"music", "comedy", "trivia", "karaoke", "bingo", "wrestling", "event"}
+#   talk       a lecture, artist talk, author reading, panel or conversation: Before/After Dinner (Talks), not
+#              Live music. Never guessed from a title ("talk" and "reading" turn up in band names): it comes
+#              from the source (a talks series, a hand entry) or a hand correction. (Issue #56.)
+SHOW_KINDS = {"music", "comedy", "trivia", "karaoke", "bingo", "wrestling", "event", "talk"}
 # A word in the title that settles the kind, checked in this order, as whole words.
 TITLE_KINDS = [("karaoke", "karaoke"), ("trivia", "trivia"), ("bingo", "bingo")]
 
@@ -171,8 +174,9 @@ def classify_show(rules: list[dict], title: str, venue: str, source_kind: str | 
     """The kind of night a show is: always one of SHOW_KINDS. In order:
 
     1. a hand correction in config/show-kinds.json (rules from show_kind_rules());
-    2. what the source says when it's specific: comedy, wrestling or event (a club's calendar, Eventbrite's
-       category, DICE's event type, a tracked act's own kind), or karaoke, trivia or bingo;
+    2. what the source says when it's specific: comedy, wrestling, event or talk (a club's calendar,
+       Eventbrite's category, DICE's event type, a tracked act's own kind, a hand entry), or karaoke, trivia or
+       bingo;
     3. a word in the title: karaoke, trivia or bingo, even when the source filed it under music;
     4. "comedy" in the title, when the source gave no kind at all;
     5. otherwise music.

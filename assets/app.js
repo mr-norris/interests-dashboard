@@ -433,7 +433,7 @@ function allShows(d, ebFile) {
   return (d.shows || []).concat(extra).sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
-// What kind of night a show is (music, comedy, karaoke, trivia, bingo, wrestling, event) is decided once, by the
+// What kind of night a show is (music, comedy, karaoke, trivia, bingo, wrestling, event, talk) is decided once, by the
 // daily job: classify_show in fetchers/common.py. The page only reads `kind`; it never looks at a title to guess.
 //   - Comedy belongs only in the comedy sections (owner, December 1, 2026): Comedy, and Before/After Dinner's
 //     Comedy filter.
@@ -441,8 +441,10 @@ function allShows(d, ebFile) {
 //     (Misc.) but not Live music. Bingo wasn't part of that request, so it still shows in Live music.
 //   - Misc. in Before/After Dinner: karaoke, trivia, bingo, other events, and venue-calendar rows not confirmed
 //     as music (`unconfirmed`, from live_music.py's JamBase cross-check).
-const KIND_LABELS = { comedy: "Comedy", wrestling: "Wrestling", trivia: "Trivia", karaoke: "Karaoke" };
-const NOT_CONCERTS = new Set(["comedy", "karaoke", "trivia"]);
+//   - A talk (a lecture, artist talk, reading, panel or conversation; issue #56) is not a concert either: it
+//     shows in Before/After Dinner under Talks, at any venue, and never in Live music.
+const KIND_LABELS = { comedy: "Comedy", wrestling: "Wrestling", trivia: "Trivia", karaoke: "Karaoke", talk: "Talk" };
+const NOT_CONCERTS = new Set(["comedy", "karaoke", "trivia", "talk"]);
 const MISC_KINDS = new Set(["karaoke", "trivia", "bingo", "event"]);
 function isComedy(s) {
   return s.kind === "comedy";
@@ -568,6 +570,7 @@ function artAsShows(artFile) {
     noTime: !e.time,
     link: e.link,
     kind: "art",
+    artKind: e.kind, // a gallery talk counts under Talks as well as Art (tonightBuckets)
     hood: e.hood,
     // The note stays in the data (Muse's checking notes) but not on the row.
     artLabel: [ART[e.kind] || "Art", e.ends ? `on view until ${dayLabel(e.ends)}` : null].filter(Boolean).join(" · "),
@@ -621,7 +624,8 @@ function renderOutTonight(musicFile, ebFile, artFile) {
   // Museum nights follow the same evening-only rule as art (4 PM or later); a museum's daytime concerts stay
   // in Live music only.
   const laHour = (iso) => Number(new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", hourCycle: "h23" }).format(new Date(iso)));
-  const shows = (d ? allShows(d, ebFile).filter((s) => spots.includes(s.venue) && !(s.tag && laHour(s.start) < 16)) : [])
+  // A talk is listed wherever it is, pop-in venue or not (issue #56), and only from 4 PM, as art is.
+  const shows = (d ? allShows(d, ebFile).filter((s) => (s.kind === "talk" ? laHour(s.start) >= 16 : spots.includes(s.venue) && !(s.tag && laHour(s.start) < 16))) : [])
     .map((s) => ({ ...s, hood: showHood(s) }));
   const items = shows.concat(artAsShows(artFile))
     .filter((s) => new Date(s.start).getTime() > now && days.includes(laDate(new Date(s.start))))
@@ -637,17 +641,19 @@ function renderOutTonight(musicFile, ebFile, artFile) {
 let tonightState = null;
 const TONIGHT_MIN = 3;
 
-// Filters (owner, December 1, 2026): Art, Comedy, Music and Misc. buttons above the list. None pressed shows
-// everything; pressing one or more shows only those kinds. Misc. is MISC_KINDS plus unconfirmed rows (see the
-// note above isComedy); everything else that isn't art or comedy is music. The choice is remembered in this
-// browser.
-const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"], ["misc", "Misc."]];
+// Filters (owner, December 1, 2026): Art, Comedy, Music and Misc. buttons above the list, and Talks (owner,
+// December 23, 2026; issue #56). None pressed shows everything; pressing one or more shows only those kinds.
+// Misc. is MISC_KINDS plus unconfirmed rows (see the note above isComedy); everything else that isn't art,
+// comedy or a talk is music. A gallery talk is under both Art and Talks (the owner's choice), so a row can
+// sit under two buttons and count in both. The choice is remembered in this browser.
+const TONIGHT_FILTERS = [["art", "Art"], ["comedy", "Comedy"], ["music", "Music"], ["talks", "Talks"], ["misc", "Misc."]];
 const TONIGHT_KEY = "tonight-filters";
-function tonightBucket(s) {
-  if (s.kind === "art") return "art";
-  if (s.kind === "comedy") return "comedy";
-  if (MISC_KINDS.has(s.kind) || s.unconfirmed) return "misc";
-  return "music";
+function tonightBuckets(s) {
+  if (s.kind === "art") return s.artKind === "talk" ? ["art", "talks"] : ["art"];
+  if (s.kind === "talk") return ["talks"];
+  if (s.kind === "comedy") return ["comedy"];
+  if (MISC_KINDS.has(s.kind) || s.unconfirmed) return ["misc"];
+  return ["music"];
 }
 function tonightLoadFilters() {
   try {
@@ -665,7 +671,7 @@ function tonightInHoods() {
 function tonightItems() {
   const { filters } = tonightState;
   const items = tonightInHoods();
-  return filters.size ? items.filter((s) => filters.has(tonightBucket(s))) : items;
+  return filters.size ? items.filter((s) => tonightBuckets(s).some((b) => filters.has(b))) : items;
 }
 // The buttons sit in their own bar above the list, so a redraw of the list never moves focus off them.
 function drawTonightFilters() {
@@ -681,7 +687,7 @@ function drawTonightFilters() {
   const { filters } = tonightState;
   const items = tonightInHoods(); // the counts follow the neighborhood filter
   const counts = {};
-  for (const s of items) counts[tonightBucket(s)] = (counts[tonightBucket(s)] || 0) + 1;
+  for (const s of items) for (const b of tonightBuckets(s)) counts[b] = (counts[b] || 0) + 1;
   const buttons = TONIGHT_FILTERS.map(([key, label]) => {
     const b = el("button", "tonight-filter");
     b.type = "button";
@@ -723,7 +729,7 @@ function drawTonight(shownCount) {
   const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
   const shown = items.slice(0, shownCount);
   const rest = items.slice(shownCount);
-  const NOUN = { art: "art", comedy: "comedy", music: "music", misc: "karaoke, trivia or bingo" };
+  const NOUN = { art: "art", comedy: "comedy", music: "music", talks: "talks", misc: "karaoke, trivia or bingo" };
   const names = TONIGHT_FILTERS.filter(([key]) => filters.has(key)).map(([key]) => NOUN[key]);
   const where = hoodFilter.size ? ` in ${hoodPhrase()}` : "";
   const none = filters.size ? `No ${names.join(" or ")} listed${where} this week.` : `Nothing listed${where} this week.`;

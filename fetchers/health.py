@@ -87,7 +87,9 @@ def counts() -> dict[str, tuple[str, int]]:
     eb = (published_eventbrite().get("data") or {})
     by_venue: dict[str, int] = {}
     for s in eb.get("shows") or []:
-        by_venue[s.get("venue") or "?"] = by_venue.get(s.get("venue") or "?", 0) + 1
+        # A talk series moves from bar to bar, so it's counted by its own name, not by each night's venue.
+        name = s.get("series") or s.get("venue") or "?"
+        by_venue[name] = by_venue.get(name, 0) + 1
     for venue, n in by_venue.items():
         out[f"eventbrite:{venue}"] = (f"Eventbrite: {venue}", n)
     for key in [k for k in load("health").get("data", {}).get("history", {}) if k.startswith("eventbrite:")]:

@@ -1,0 +1,26 @@
+{
+  "_help": "Talk series for the Talks button in Before/After Dinner (issue #56), read through the Eventbrite API by fetchers/eventbrite_shows.py at each deploy; nothing from Eventbrite is stored in the repository. The owner adds a series here; Muse is not asked to. Each entry: 'name' (required). 'eventbrite' (required): { \"organizer\": \"<the organizer's number>\" }, or { \"event\": \"<the number at the end of any one of its event links>\" } and the job looks the organizer up (it prints the number in its output). 'keep': \"all\" when everything the organizer lists is a talk, or \"talks\" (the default) to keep only lectures, talks, readings, panels and conversations and leave out workshops, classes and screenings; a wrong call on one listing is fixed in config/show-kinds.json with 'venue' set to the series' name. 'venue' and 'neighborhood': for a series with one home, the name shown on its rows and its neighborhood by the names in config/eastside.json; leave both out for a series that moves around. 'hold': true reads the series but keeps it off the page, listing what it found under 'held' in the published file, to look over first. 'checked' and 'note' are free text. Only talks in the area in config/la-county.json are kept, and the page shows them from 4 PM, as it does art. 'window_days' is how far ahead to read (7: the section shows a week).",
+  "window_days": 7,
+  "series": [
+    {
+      "name": "Lectures on Tap",
+      "eventbrite": {
+        "event": "2004614797823"
+      },
+      "keep": "all",
+      "hold": true,
+      "checked": "2026-12-23: an event series of talks by professors and experts in bars; its Los Angeles listings are on Eventbrite, which gives an area in place of the bar's name. The owner chose all topics, greater LA and Long Beach (issue #14)."
+    },
+    {
+      "name": "Philosophical Research Society",
+      "eventbrite": {
+        "event": "1978762636312"
+      },
+      "keep": "talks",
+      "hold": true,
+      "venue": "Philosophical Research Society",
+      "neighborhood": "Los Feliz",
+      "checked": "2026-12-23: 3910 Los Feliz Blvd; its own site sends ticket buyers to Eventbrite. It also lists workshops, screenings and concerts, which 'keep' leaves out (issue #13)."
+    }
+  ]
+}
