@@ -794,7 +794,12 @@ if (window.ResizeObserver) {
   };
   const watch = () => {
     const dn = document.getElementById("datenight-body");
-    if (dn) new ResizeObserver(refit).observe(dn);
+    if (!dn) return;
+    new ResizeObserver(refit).observe(dn);
+    // The cards arriving or changing must refit the list too. A change of size alone misses it when this list drew
+    // first: the row's columns share one height (style.css), so the cards' box is already as tall as the full list
+    // and doesn't change size when the cards land in it (owner, December 24, 2026: the list stayed fully open).
+    if (window.MutationObserver) new MutationObserver(refit).observe(dn, { childList: true });
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", watch);
   else watch();
