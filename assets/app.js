@@ -723,7 +723,7 @@ function tonightOnView() {
   return tonightState.filters.has("art") ? tonightState.onView.filter((e) => inHoods(e.hood)) : [];
 }
 // With Art pressed and nothing to list this week (no openings, and nothing under any other pressed button), the
-// exhibitions on view are the list, in place of "No art listed this week" over a closed expander (owner,
+// exhibitions on view are the list, in place of a "nothing listed" line over a closed expander (owner,
 // December 24, 2026). As soon as there is a row to list, they go back behind their "On view now" expander.
 function tonightExhibitsOnly() {
   return !tonightItems().length && tonightOnView().length > 0;
@@ -764,7 +764,10 @@ function drawTonight(shownCount) {
   const NOUN = { art: "art", comedy: "comedy", music: "music", talks: "talks", misc: "karaoke, trivia or bingo" };
   const names = TONIGHT_FILTERS.filter(([key]) => filters.has(key)).map(([key]) => NOUN[key]);
   const where = hoodFilter.size ? ` in ${hoodPhrase()}` : "";
-  const none = filters.size ? `No ${names.join(" or ")} listed${where} this week.` : `Nothing listed${where} this week.`;
+  // Art alone reads "No openings…" (owner, December 24, 2026): it shows only when no exhibition is on view either.
+  const artOnly = filters.size === 1 && filters.has("art");
+  const none = artOnly ? `No openings${where} this week.`
+    : filters.size ? `No ${names.join(" or ")} listed${where} this week.` : `Nothing listed${where} this week.`;
   const parts = items.length ? tonightGroups(shown, days) : [el("p", "note", none)];
   if (rest.length) {
     const more = el("details", "schedule tonight-more");
