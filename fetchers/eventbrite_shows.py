@@ -378,11 +378,13 @@ def fetch() -> dict:
                 org = eb_get(f"events/{s['eventbrite']['event']}/", token).get("organizer_id")
                 print(f"[eventbrite] {s['name']}: organizer {org} (from event {s['eventbrite']['event']}); "
                       "put it in config/talks.json as 'organizer' to save the lookup", file=sys.stderr)
-            events = organizer_events(str(org), token, tlast, "venue,category,format,ticket_availability")
+            # A series on hold is read six weeks ahead, so there's enough to judge how its listings sort.
+            until = today + timedelta(days=45) if s.get("hold") else tlast
+            events = organizer_events(str(org), token, until, "venue,category,format,ticket_availability")
         except Exception as e:  # noqa: BLE001
             errors.append(f"{s['name']}: {e}")
             continue
-        rows, judged = talk_rows(s, events, rules, la_names, hoods, today, tlast, seen)
+        rows, judged = talk_rows(s, events, rules, la_names, hoods, today, until, seen)
         if s.get("hold"):
             held.append({"series": s["name"], "listings": judged})
         else:
