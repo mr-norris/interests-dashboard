@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-24T05:44:35+00:00",
- "last_attempt_at": "2026-12-24T05:44:35+00:00",
+ "fetched_at": "2026-12-24T05:52:57+00:00",
+ "last_attempt_at": "2026-12-24T05:52:57+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -866,7 +866,7 @@
    },
    {
     "title": "Ty Segall",
-    "venue": "Scribble, Los Angeles",
+    "venue": "Scribble",
     "start": "2027-02-20T19:00:00-08:00",
     "doors": null,
     "cover": null,
@@ -1010,6 +1010,14 @@
     "neighborhood": "Highland Park",
     "hood": "Highland Park",
     "calendar_url": "https://www.lodgeroomhlp.com/",
+    "pop_in": false,
+    "tag": null
+   },
+   {
+    "name": "Scribble",
+    "neighborhood": "Highland Park",
+    "hood": "Highland Park",
+    "calendar_url": "https://www.scribblecommunity.com/events",
     "pop_in": false,
     "tag": null
    },
@@ -1255,8 +1263,8 @@
    },
    {
     "name": "Healing Force of the Universe",
-    "neighborhood": "Pasadena",
-    "hood": null,
+    "neighborhood": "Atwater Village",
+    "hood": "Atwater Village",
     "calendar_url": "https://healingforcerecords.com/",
     "pop_in": false,
     "tag": null
