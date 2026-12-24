@@ -718,12 +718,44 @@ function tonightGroups(list, days) {
   return nodes;
 }
 
+// Exhibitions on view appear only while the Art button is pressed (owner, December 1, 2026).
+function tonightOnView() {
+  return tonightState.filters.has("art") ? tonightState.onView.filter((e) => inHoods(e.hood)) : [];
+}
+// With Art pressed and nothing to list this week (no openings, and nothing under any other pressed button), the
+// exhibitions on view are the list, in place of "No art listed this week" over a closed expander (owner,
+// December 24, 2026). As soon as there is a row to list, they go back behind their "On view now" expander.
+function tonightExhibitsOnly() {
+  return !tonightItems().length && tonightOnView().length > 0;
+}
+// How many rows the list has to fit beside the restaurant cards.
+function tonightTotal() {
+  return tonightExhibitsOnly() ? tonightOnView().length : tonightItems().length;
+}
+
 function drawTonight(shownCount) {
   const root = document.getElementById("tonight-body");
   const { days, filters } = tonightState;
   const items = tonightItems();
-  // Exhibitions on view appear only while the Art button is pressed (owner, December 1, 2026).
-  const onView = filters.has("art") ? tonightState.onView.filter((e) => inHoods(e.hood)) : [];
+  const onView = tonightOnView();
+  if (tonightExhibitsOnly()) {
+    const moreWasOpen = !!(root.querySelector("details.tonight-more") || {}).open;
+    const first = el("ul", "rel-list");
+    first.append(...onViewRows(onView.slice(0, shownCount)));
+    const parts = [el("h4", "sub-h", "On view now"), first];
+    const rest = onView.slice(shownCount);
+    if (rest.length) {
+      const more = el("details", "schedule tonight-more");
+      more.open = moreWasOpen;
+      more.append(el("summary", null, `${rest.length} more on view`));
+      const ul = el("ul", "rel-list");
+      ul.append(...onViewRows(rest));
+      more.append(ul);
+      parts.push(more);
+    }
+    root.replaceChildren(...parts);
+    return;
+  }
   // Keep an expander open across a redraw (the list refits whenever the cards beside it change size).
   const wasOpen = (cls) => { const d = root.querySelector(`details.${cls}`); return !!(d && d.open); };
   const moreOpen = wasOpen("tonight-more"), viewOpen = wasOpen("on-view");
@@ -757,7 +789,7 @@ function fitTonight() {
   if (!tonightState) return;
   const root = document.getElementById("tonight-body");
   const dn = document.getElementById("datenight-body");
-  const items = tonightItems();
+  const total = tonightTotal();
   const bar = document.getElementById("tonight-filters");
   // The row's two columns are stretched to one height so their buttons line up (style.css); "fitting" turns that
   // off while measuring, so the cards and the list are each their own height.
@@ -767,7 +799,7 @@ function fitTonight() {
   const before = root.querySelector("details.tonight-more");
   const moreOpen = !!(before && before.open);
   try {
-    drawTonight(items.length);
+    drawTonight(total);
     const hasView = !!root.querySelector("details.on-view");
     // The filter buttons sit above the list, so they come out of the height the restaurant cards allow.
     const height = (node) => (node ? node.getBoundingClientRect().height : 0);
@@ -777,7 +809,7 @@ function fitTonight() {
     const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
     const rows = [...root.querySelectorAll(":scope > ul > li")];
     const fits = rows.filter((li) => li.getBoundingClientRect().bottom - top <= room).length;
-    drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, items.length)));
+    drawTonight(Math.max(TONIGHT_MIN, Math.min(fits, total)));
   } finally {
     const more = root.querySelector("details.tonight-more");
     if (more && moreOpen) more.open = true;
