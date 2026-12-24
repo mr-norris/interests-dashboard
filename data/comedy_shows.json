@@ -1,105 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-23T08:23:26+00:00",
- "last_attempt_at": "2026-12-23T08:23:26+00:00",
+ "fetched_at": "2026-12-24T08:23:23+00:00",
+ "last_attempt_at": "2026-12-24T08:23:23+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "SARAH SILVERMAN",
-    "start": "2026-12-23T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/sarah-silverman-23-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Ian Fidance",
-    "start": "2026-12-23T19:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/ian-fidance-2026-dec23",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Rene Vaca: Leg Day",
-    "start": "2026-12-23T20:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Rene Vaca"
-    ],
-    "link": "https://events.leapevents.com/event/rene-vaca-2026",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2026-12-23T20:00:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Iliza Shlesinger",
-     "Jeff Dye",
-     "Caroline Rhea",
-     "Brett Gelman",
-     "Finesse Mitchell",
-     "Laurie Kilmartin",
-     "Oliver Polak",
-     "Saul Trujillo"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+iliza+shlesinger%2c+jeff+dye%2c+caroline+rhea%2c+brett+gelman%2c+finesse+mitchell%2c+laurie+kilmartin%2c+oliver+polak%2c+saul+trujillo+and+more+tba/15086633/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Headliners of the OR",
-    "start": "2026-12-23T21:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Katherine Blanford",
-     "Ron G",
-     "Harland Williams",
-     "Ali Macofsky",
-     "Fahim Anwar"
-    ],
-    "link": "https://events.leapevents.com/event/headliners-2026-december23rd",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Set of the Night",
-    "start": "2026-12-23T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/set-mic-2026-december23rd",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Late Night at The Store",
-    "start": "2026-12-23T23:30:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/late-2026-december23rd",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Christmas Eve",
     "start": "2026-12-24T19:30:00-08:00",
@@ -150,7 +56,7 @@
      "Taylor Williamson",
      "Argus Hamilton"
     ],
-    "link": "https://events.leapevents.com/event/christmas-2026",
+    "link": "https://thecomedystore.com/calendar/show/3447/2026-12-25t193000-0800-a-very-jewish-christmas",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -259,10 +165,11 @@
      "Torio Van Grol",
      "Alex Hooper",
      "Danielle Perez",
+     "Jackson Banks",
      "Daniel Moquin",
      "Andy Benedetti"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+lab+ft.+brent+weinbach%2c+omid+singh%2c+torio+van+grol%2c+alex+hooper%2c+danielle+perez%2c+daniel+moquin%2c+andy+benedetti+and+more+tba/14430124/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+lab+ft.+brent+weinbach%2c+omid+singh%2c+torio+van+grol%2c+alex+hooper%2c+danielle+perez%2c+jackson+banks%2c+daniel+moquin%2c+andy+benedetti+and+more+tba/14430124/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -276,8 +183,8 @@
      "Esther Povitsky",
      "Orny Adams",
      "Chris Spencer",
-     "Jay Larson",
-     "Kevin Christy"
+     "Kevin Christy",
+     "Dean Delray"
     ],
     "link": "https://events.leapevents.com/event/8pm-headliners-2026-december26th",
     "venue": "The Comedy Store",
@@ -480,10 +387,11 @@
     "performers": [
      "Nikki Glaser",
      "Ian Edwards",
+     "Laurie Kilmartin",
      "Chris Millhouse",
      "Gary Cannon"
     ],
-    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+ian+edwards%2c+chris+millhouse%2c+gary+cannon+and+more+tba/15137603/",
+    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+ian+edwards%2c+laurie+kilmartin%2c+chris+millhouse%2c+gary+cannon+and+more+tba/15137603/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -624,9 +532,9 @@
     "room": "Original Room",
     "performers": [
      "Frazer Smith",
-     "Brian Sheil",
      "Darius Bennett",
-     "Frank Castillo"
+     "Frank Castillo",
+     "Karen Haber"
     ],
     "link": "https://events.leapevents.com/event/pop-ins-2026-december28th",
     "venue": "The Comedy Store",
@@ -722,7 +630,12 @@
     "title": "The Regulars",
     "start": "2026-12-29T20:30:00-08:00",
     "room": "Original Room",
-    "performers": [],
+    "performers": [
+     "Craig Conant",
+     "Stephen Furey",
+     "Blair Socci",
+     "Sam Tripoli"
+    ],
     "link": "https://events.leapevents.com/event/headliners-2026-december29th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
@@ -857,7 +770,12 @@
     "title": "Headliners of the OR",
     "start": "2026-12-30T21:00:00-08:00",
     "room": "Original Room",
-    "performers": [],
+    "performers": [
+     "Jeff Dye",
+     "Sklar Brothers",
+     "Kelly Ryan",
+     "Chris Spencer"
+    ],
     "link": "https://events.leapevents.com/event/headliners-2026-december30th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
@@ -881,11 +799,13 @@
     "room": "The Main Room",
     "performers": [
      "Nikki Glaser",
+     "Iliza Shlesinger",
      "Bassem Youssef",
      "Brittany Furlan",
-     "Faysal Lawrence"
+     "Faysal Lawrence",
+     "Jay Washington"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+bassem+youssef%2c+brittany+furlan%2c+faysal+lawrence+and+more+tba/15086473/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+iliza+shlesinger%2c+bassem+youssef%2c+brittany+furlan%2c+faysal+lawrence%2c+jay+washington%2c+and+more+tba/15086473/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -901,49 +821,214 @@
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Horribly Funny",
+    "start": "2026-12-31T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "David Spade",
+     "Jim Jefferies",
+     "Arsenio Hall",
+     "Patton Oswalt"
+    ],
+    "link": "https://events.leapevents.com/event/early-horribly-2026-december31st",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Early New Year's Eve in the OR",
+    "start": "2026-12-31T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/early-nye-2026",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Year's Eve At The Improv",
+    "start": "2026-12-31T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Pete Holmes",
+     "Ron Funches",
+     "Eddie Pepitone",
+     "Kira Soltanovich",
+     "Andre Kelley"
+    ],
+    "link": "https://improv.com/hollywood/event/new+year%27s+eve+at+the+improv+ft.+nikki+glaser%2c+pete+holmes%2c+ron+funches%2c+eddie+pepitone%2c+kira+soltanovich%2c+andre+kelley+and+more+tba/15114003/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Rated R for RADICAL Presents: NYE EXTRAVAGANZA",
+    "start": "2026-12-31T20:00:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Grant Cotter",
+     "Stephen Furey",
+     "Chad Kroeger",
+     "Francisco Ramos"
+    ],
+    "link": "https://events.leapevents.com/event/rated-r-for-radical-nye-2026",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Deon Cole",
+    "start": "2026-12-31T20:00:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/deon-cole-2026-december31",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Year's Eve at Dynasty Typewriter! w/ Megan Gailey, Guy Branum, Ashley Ray, Felicia Folkes, Biniam Bizuneh, Luke Mones + More!",
+    "start": "2026-12-31T21:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-branum-more-31-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Year's Eve At The Improv",
+    "start": "2026-12-31T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Iliza Shlesinger",
+     "Craig Conant",
+     "Natasha Leggero",
+     "Moshe Kasher",
+     "Frankie Quinones",
+     "Julia Hladkowicz"
+    ],
+    "link": "https://improv.com/hollywood/event/new+year%27s+eve+at+the+improv+ft.+nikki+glaser%2c+iliza+shlesinger%2c+craig+conant%2c+natasha+leggero%2c+moshe+kasher%2c+frankie+quinones%2c+julia+hladkowicz+and+more+tba/15114013/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Horribly Funny",
+    "start": "2026-12-31T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "David Spade",
+     "Jim Jefferies",
+     "Patton Oswalt",
+     "Iliza Shlesinger"
+    ],
+    "link": "https://events.leapevents.com/event/late-horribly-2026-december31st",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Deon Cole",
+    "start": "2026-12-31T22:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/deon-cole-2026-december31-late",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "A Heavy Handed New Years hosted by Handren Seavey",
+    "start": "2026-12-31T22:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Handren Seavey",
+     "Kelly Ryan",
+     "Jessie “Jetski” Johnson",
+     "Joey Cerone",
+     "Josh Potter"
+    ],
+    "link": "https://events.leapevents.com/event/heavy-handed-nye-2026",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Year's Eve in the OR",
+    "start": "2026-12-31T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/or-late-nye-2026",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-23T08:23:28+00:00",
-    "last_ok": "2026-12-23T08:23:28+00:00",
-    "shows": 33,
+    "checked": "2026-12-24T08:23:27+00:00",
+    "last_ok": "2026-12-24T08:23:27+00:00",
+    "shows": 36,
+    "on_page": 46,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-23T08:23:29+00:00",
-    "last_ok": "2026-12-23T08:23:29+00:00",
+    "checked": "2026-12-24T08:23:27+00:00",
+    "last_ok": "2026-12-24T08:23:27+00:00",
     "shows": 3,
+    "on_page": 152,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-23T08:23:29+00:00",
-    "last_ok": "2026-12-23T08:23:29+00:00",
-    "shows": 16,
+    "checked": "2026-12-24T08:23:27+00:00",
+    "last_ok": "2026-12-24T08:23:27+00:00",
+    "shows": 17,
+    "on_page": 75,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-23T08:23:29+00:00",
-    "last_ok": "2026-12-23T08:23:29+00:00",
+    "checked": "2026-12-24T08:23:28+00:00",
+    "last_ok": "2026-12-24T08:23:28+00:00",
     "shows": 4,
+    "on_page": 16,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-23T08:23:29+00:00",
-    "last_ok": "2026-12-23T08:23:29+00:00",
+    "checked": "2026-12-24T08:23:28+00:00",
+    "last_ok": "2026-12-24T08:23:28+00:00",
     "shows": 7,
+    "on_page": 42,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-23T08:23:29+00:00",
-    "last_ok": "2026-12-23T08:23:29+00:00",
+    "checked": "2026-12-24T08:23:28+00:00",
+    "last_ok": "2026-12-24T08:23:28+00:00",
     "shows": 2,
+    "on_page": 137,
     "error": null
    }
   }

@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-23T08:23:26+00:00",
- "last_attempt_at": "2026-12-23T08:23:26+00:00",
+ "fetched_at": "2026-12-24T08:23:23+00:00",
+ "last_attempt_at": "2026-12-24T08:23:23+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-14",
-    "word": "bestiary",
-    "pos": "noun",
-    "definition": "A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
-    "senses": [
-     "A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
-     "(by extension)",
-     "(Ancient Rome, historical, rare) A man who fought with wild beasts during a venatio (“hunting and slaying of wild animals as a form of entertainment”) in public spectacles in Roman amphitheatres."
-    ],
-    "link": "https://en.wiktionary.org/wiki/bestiary#English"
-   },
    {
     "date": "2026-12-15",
     "word": "slippery slope",
@@ -117,21 +105,22 @@
      "(informal) Synonym of comfortable."
     ],
     "link": "https://en.wiktionary.org/wiki/comfy#English"
+   },
+   {
+    "date": "2026-12-24",
+    "word": "convivial",
+    "pos": "adjective",
+    "definition": "Of or relating to, or befitting, a banquet or feast; festive.",
+    "senses": [
+     "Of or relating to, or befitting, a banquet or feast; festive.",
+     "Of an atmosphere, event, etc.: friendly and lively, and thus enjoyable.",
+     "Of a person or a group: fond of merry company, especially when drinking or feasting together."
+    ],
+    "link": "https://en.wiktionary.org/wiki/convivial#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-22",
-    "word": "mero",
-    "pos": "adjetivo",
-    "meaning_es": "Mismo, exacto; también el principal.",
-    "gloss_en": "very, exact; the main one",
-    "example": "Vive en el mero centro.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/mero",
-    "rae_link": "https://dle.rae.es/mero"
-   },
    {
     "date": "2026-12-23",
     "word": "me vale",
@@ -219,6 +208,17 @@
     "register": "vulgar",
     "dem_link": "https://dem.colmex.mx/Ver/chingar",
     "rae_link": "https://dle.rae.es/chingar"
+   },
+   {
+    "date": "2026-12-31",
+    "word": "huevón",
+    "pos": "adjetivo",
+    "meaning_es": "Flojo, perezoso.",
+    "gloss_en": "lazy",
+    "example": "No seas huevón y ayúdame a lavar los trastes.",
+    "register": "vulgar",
+    "dem_link": "https://dem.colmex.mx/Ver/huev%C3%B3n",
+    "rae_link": "https://dle.rae.es/huev%C3%B3n"
    }
   ],
   "spanish_list_size": 269,

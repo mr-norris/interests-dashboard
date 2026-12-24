@@ -1,70 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-23T08:23:34+00:00",
- "last_attempt_at": "2026-12-23T08:23:34+00:00",
+ "fetched_at": "2026-12-24T08:23:32+00:00",
+ "last_attempt_at": "2026-12-24T08:23:32+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17213035",
-    "type": "Concert",
-    "title": "Jane Monheit",
-    "start": "2026-12-23T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Jane Monheit"
-    ],
-    "performer_ids": [
-     "jambase:243893"
-    ],
-    "headliner_ids": [
-     "jambase:243893"
-    ],
-    "link": "https://www.jambase.com/show/jane-monheit-blue-note-los-angeles-20261223",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-monheit-the-merriest-blue-note-los-angeles-tickets%2F14370204&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17213038",
-    "type": "Concert",
-    "title": "Jane Monheit",
-    "start": "2026-12-23T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Jane Monheit"
-    ],
-    "performer_ids": [
-     "jambase:243893"
-    ],
-    "headliner_ids": [
-     "jambase:243893"
-    ],
-    "link": "https://www.jambase.com/show/jane-monheit-blue-note-los-angeles-20261223-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjane-monheit-the-merriest-blue-note-los-angeles-tickets%2F14370214&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17359283",
     "type": "Concert",
@@ -542,6 +482,132 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17619556",
+    "type": "Concert",
+    "title": "Tropa Magica",
+    "start": "2026-12-31T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tropa Magica"
+    ],
+    "performer_ids": [
+     "jambase:4142470"
+    ],
+    "headliner_ids": [
+     "jambase:4142470"
+    ],
+    "link": "https://www.jambase.com/show/tropa-magica-gold-diggers-20261231",
+    "ticket_link": "https://app.opendate.io/e/tropa-magica-ft-thee-commons-los-quinceaneras-acoustic-nortenas-dj-nalgona-supertar-december-31-2026-817336?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16882604",
+    "type": "Concert",
+    "title": "Egyptian Lover",
+    "start": "2026-12-31T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Egyptian Lover"
+    ],
+    "performer_ids": [
+     "jambase:255000"
+    ],
+    "headliner_ids": [
+     "jambase:255000"
+    ],
+    "link": "https://www.jambase.com/show/egyptian-lover-zebulon-20261231",
+    "ticket_link": "https://link.dice.fm/ob3cdc7fc01c?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17619537",
+    "type": "Concert",
+    "title": "Antarctigo Vespucci",
+    "start": "2026-12-31T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Antarctigo Vespucci",
+     "Suzie True",
+     "Guppy"
+    ],
+    "performer_ids": [
+     "jambase:298630",
+     "jambase:5460806",
+     "jambase:5395357"
+    ],
+    "headliner_ids": [
+     "jambase:298630"
+    ],
+    "link": "https://www.jambase.com/show/antarctigo-vespucci-sid-the-cat-auditorium-20261231",
+    "ticket_link": "https://link.dice.fm/jcdd9333178a?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17430302",
+    "type": "Concert",
+    "title": "KØZLØV",
+    "start": "2026-12-31T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "KØZLØV",
+     "evissimax"
+    ],
+    "performer_ids": [
+     "jambase:6825983",
+     "jambase:9793394"
+    ],
+    "headliner_ids": [
+     "jambase:6825983"
+    ],
+    "link": "https://www.jambase.com/show/kozlov-1720-20261231",
+    "ticket_link": "https://link.dice.fm/s480c5655399?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17611790",
     "type": "Concert",
     "title": "Terrace Martin",
@@ -828,7 +894,7 @@
     "tracked": [
      "Ty Segall"
     ],
-    "at_followed_venue": false,
+    "at_followed_venue": true,
     "anywhere": false
    },
    {
@@ -997,9 +1063,10 @@
    }
   ],
   "quota": {
-   "used_before_run": 164,
-   "calls_this_run": 10,
+   "used_before_run": 174,
+   "calls_this_run": 11,
    "calls_by_purpose": {
+    "one-time ID lookups": 1,
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
@@ -1010,7 +1077,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-23T08:23:46+00:00"
+   "checked_at": "2026-12-24T08:23:45+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",

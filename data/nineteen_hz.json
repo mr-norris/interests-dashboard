@@ -1,37 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-23T08:23:48+00:00",
- "last_attempt_at": "2026-12-23T08:23:48+00:00",
+ "fetched_at": "2026-12-24T08:23:47+00:00",
+ "last_attempt_at": "2026-12-24T08:23:47+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 490,
+  "events": 520,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Disco Christmas w/ Shana Sarett - Free Dance Party",
-    "venue": "Zebulon",
-    "city": "Los Angeles",
-    "start": "2026-12-23T21:00:00-08:00",
-    "cover": "free",
-    "link": "https://dice.fm/event/6b185102385908000116fdeb",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Zebulon"
-   },
-   {
-    "title": "Scenario",
-    "venue": "The Love Song Bar",
-    "city": "Los Angeles",
-    "start": "2026-12-23T21:00:00-08:00",
-    "cover": "Free w/RSVP",
-    "link": "https://www.eventbrite.com/o/scenario-33789237499",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Love Song Bar",
-    "recurring": "weekly"
-   },
    {
     "title": "The Day After Xmas Holiday Party",
     "venue": "Lodge Room",
