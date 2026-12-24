@@ -1040,13 +1040,6 @@
    "status": "resolved",
    "checked": "2026-12-01"
   },
-  "Healing Force of the Universe": {
-   "jambase": "jambase:11600953",
-   "jambase_name": "Healing Force of the Universe",
-   "city": "Pasadena",
-   "status": "resolved",
-   "checked": "2026-12-01"
-  },
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",

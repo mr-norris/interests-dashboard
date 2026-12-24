@@ -10,6 +10,14 @@
       "ticketing": "Own ticket site (tickets.lodgeroomhlp.com); some shows via Ticketmaster"
     },
     {
+      "name": "Scribble",
+      "neighborhood": "Highland Park",
+      "address": "5541 York Blvd",
+      "calendar_url": "https://www.scribblecommunity.com/events",
+      "jambase_id": "jambase:11182625",
+      "ticketing": "Nonprofit counseling center that is also a 225-capacity, all-ages, alcohol-free music and arts venue; tickets on DICE. Added by the owner on 2026-12-23 (issue #57), for its concerts only, not as a pop-in venue. Checked that day on its own site: open, 23 events listed from January 2 to March 18, 2027, mostly concerts, plus comedy, open mics, art nights, workshops, markets and readings. Shows come from JamBase, which carries its concerts; the ID is from a show JamBase already listed there. Its other nights have no source, and no page of its own is read by a job."
+    },
+    {
       "name": "Gold-Diggers",
       "neighborhood": "East Hollywood",
       "address": "5632 Santa Monica Blvd",
@@ -258,11 +266,11 @@
     },
     {
       "name": "Healing Force of the Universe",
-      "neighborhood": "Pasadena",
-      "address": "1200 E Walnut St, Pasadena",
+      "neighborhood": "Atwater Village",
+      "address": "3218 Glendale Blvd",
       "calendar_url": "https://healingforcerecords.com/",
       "jambase_search": "Healing Force",
-      "ticketing": "Record store with intimate concerts (jazz, experimental, songwriters), tickets on DICE (dice.fm/venue/healing-force-of-the-universe-8l92). Added by the owner on 2026-12-01; shows come from JamBase. Checked 2026-12-01: it plans to leave Pasadena after this season for G-Son Studios on Glendale Blvd in Atwater Village, if its fundraising comes through. When it moves, update the address and neighborhood, and delete its entry in data/jambase_ids.json if JamBase lists the new room as a new venue."
+      "ticketing": "Record store with intimate concerts (jazz, experimental, songwriters, some country nights), tickets on DICE. Added by the owner on 2026-12-01 as a Pasadena venue (1200 E Walnut St). Moved 2026-12-23 (issue #57): its last Pasadena show was October 31, 2026, and its own site, checked December 23, gives its new home as G-Son Studios, 3218 Glendale Blvd, Atwater Village, under construction with an official launch expected in 2027; one preview night was held there on December 13 and nothing later was listed. While between rooms it put on free nights next door at Club Tee Gee. Shows come from JamBase: its saved match (the Pasadena entry, jambase:11600953) was cleared the same day so the job looks it up again; if JamBase lists the new room separately, set 'jambase_id' here."
     },
     {
       "name": "LACMA",
