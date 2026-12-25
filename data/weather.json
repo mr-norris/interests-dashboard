@@ -1,32 +1,25 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-25T07:00:54+00:00",
- "last_attempt_at": "2026-12-25T07:00:54+00:00",
+ "fetched_at": "2026-12-25T08:00:37+00:00",
+ "last_attempt_at": "2026-12-25T08:00:37+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-24T23:00:00-08:00",
-   "temperature_f": 48.0,
-   "weather_code": 0,
+   "time": "2026-12-25T00:00:00-08:00",
+   "temperature_f": 47.3,
+   "weather_code": 1,
    "is_day": false,
-   "wind_mph": 5.5,
+   "wind_mph": 5.8,
    "wind_dir": "NNE"
   },
   "daily": [
    {
-    "date": "2026-12-24",
-    "weather_code": 3,
-    "high_f": 67.0,
-    "low_f": 40.1,
-    "precip_prob": 0
-   },
-   {
     "date": "2026-12-25",
     "weather_code": 2,
-    "high_f": 65.5,
-    "low_f": 43.7,
+    "high_f": 65.6,
+    "low_f": 43.6,
     "precip_prob": 0
    },
    {
@@ -63,6 +56,13 @@
     "high_f": 61.4,
     "low_f": 57.1,
     "precip_prob": 82
+   },
+   {
+    "date": "2026-12-31",
+    "weather_code": 81,
+    "high_f": 61.3,
+    "low_f": 56.2,
+    "precip_prob": 82
    }
   ],
   "alerts": [
@@ -72,13 +72,6 @@
     "severity": "Unknown",
     "onset": "2026-12-24T12:53:00-08:00",
     "ends": "2026-12-26T00:00:00-08:00"
-   },
-   {
-    "event": "Air Quality Alert",
-    "headline": "Air Quality Alert issued December 23 at 1:07PM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Unknown",
-    "onset": "2026-12-23T13:07:00-08:00",
-    "ends": "2026-12-25T00:00:00-08:00"
    }
   ],
   "alerts_error": null,
