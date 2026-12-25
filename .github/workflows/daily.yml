@@ -133,7 +133,15 @@ jobs:
         working-directory: fetchers
         run: python nineteen_hz.py
 
-      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase, venue-page and 19hz shows above.
+      # The Adventurers' Club's Thursday programs, from the club's own calendar file (issue #12). One request;
+      # only Open Nights are kept, and they show as talks under Before/After Dinner.
+      - name: The Adventurers' Club
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: fetchers
+        run: python adventurers_club.py
+
+      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase, venue-page, 19hz and club shows above.
       - name: Live music
         continue-on-error: true
         working-directory: fetchers

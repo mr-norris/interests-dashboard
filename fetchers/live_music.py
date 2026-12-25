@@ -7,7 +7,9 @@ finds on Instagram (Muse runs outside this project; the dashboard never reads In
 Despacio anywhere, and the next two weeks at the owner's venues. A hand-entered show wins over a JamBase
 show on the same date at the same venue. Club nights from 19hz.info (data/nineteen_hz.json, written by
 fetchers/nineteen_hz.py) are added: a tracked artist's when no other source already has that artist that day,
-and a night at one of the owner's venues when no other source lists the same bill there that night.
+and a night at one of the owner's venues when no other source lists the same bill there that night. The
+Adventurers' Club's Thursday programs (data/adventurers_club.json, written by fetchers/adventurers_club.py) are
+added as talks inside the window.
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name or 'also' names billed as their own act in the title
@@ -161,6 +163,42 @@ def load_19hz() -> tuple[list[dict], dict]:
     except (FileNotFoundError, json.JSONDecodeError):
         return [], {}
     return (f.get("data") or {}).get("shows", []), f
+
+
+def load_club() -> list[dict]:
+    """The Adventurers' Club's coming nights (adventurers_club.py), or none when that file isn't there yet."""
+    try:
+        f = json.loads((DATA_DIR / "adventurers_club.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+    return (f.get("data") or {}).get("shows", [])
+
+
+def club_rows(nights: list[dict], first: str, last: str, manual_nights: set, rules, hood_names: dict) -> list[dict]:
+    """The Adventurers' Club's nights from 'first' to 'last' (dates) as rows for the merged list (issue #12).
+    Each is a talk unless config/show-kinds.json says otherwise, and carries its own neighborhood, because the
+    club isn't a venue in config/music-venues.json. A hand-entered show there that night wins."""
+    rows = []
+    for s in nights:
+        day = s["start"][:10]
+        if not first <= day <= last or (day, venue_key(s["venue"])) in manual_nights:
+            continue
+        rows.append({
+            "title": s["title"],
+            "venue": s["venue"],
+            "start": s["start"],
+            "doors": None,
+            "cover": None,
+            "performers": [],
+            "link": s.get("link"),
+            "recurring": False,
+            "tracked": [],
+            "kind": classify_show(rules, s["title"], s["venue"], "talk"),
+            "tag": None,
+            "source": "adventurers club",
+            **({"hood": eastside_hood(s["neighborhood"], hood_names)} if s.get("neighborhood") else {}),
+        })
+    return rows
 
 
 def venue_key(s: str) -> str:
@@ -383,6 +421,10 @@ def fetch() -> dict:
         taken.update((day, t) for t in tracked)
         billed_there.setdefault(night, set()).add(words(s["title"]))
         hz_count += 1
+
+    # The Adventurers' Club's Thursday programs (adventurers_club.py, issue #12): talks, shown inside the window.
+    club = club_rows(load_club(), today.isoformat(), soon.isoformat(), manual_nights, rules, hood_names)
+    out += club
 
     if near_misses:
         print("[live_music] a tracked name appears but not as its own billed act (not counted; add an 'also' name to "

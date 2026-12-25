@@ -1,0 +1,77 @@
+{
+ "source": "adventurers_club",
+ "fetched_at": "2026-12-25T06:19:52+00:00",
+ "last_attempt_at": "2026-12-25T06:19:52+00:00",
+ "error": null,
+ "data": {
+  "venue": "The Adventurers' Club",
+  "neighborhood": "Lincoln Heights",
+  "on_page": 11,
+  "shows": [
+   {
+    "title": "Nomad: A Love Story Filmed on Seven Continents - Screening and Q&A",
+    "venue": "The Adventurers' Club",
+    "start": "2027-01-07T18:00:00-08:00",
+    "link": "https://www.adventurersclub.org/events/nomad-a-love-story-filmed-on-seven-continents-screening-and-qa/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "The Endless Summer: A Life of Adventure with Dick Metz",
+    "venue": "The Adventurers' Club",
+    "start": "2027-01-14T18:00:00-08:00",
+    "link": "https://www.adventurersclub.org/events/the-endless-summer-a-life-of-adventure-with-dick-metz/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "Beyond the Podium: An Olympic & Paralympic Sports Agent's Global Adventures with Lila Brown",
+    "venue": "The Adventurers' Club",
+    "start": "2027-01-21T18:00:00-08:00",
+    "link": "https://www.adventurersclub.org/events/beyond-the-podium-an-olympic-paralympic-sports-agents-global-adventures-with-lila-brown/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "Faces of the Omo Valley with Sharon Oberto",
+    "venue": "The Adventurers' Club",
+    "start": "2027-02-11T18:00:00-08:00",
+    "link": "https://www.adventurersclub.org/events/faces-of-the-omo-valley-with-sharon-oberto/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "Libraries Beneath the Sand with Jim Dorsey",
+    "venue": "The Adventurers' Club",
+    "start": "2027-02-18T18:00:00-08:00",
+    "link": "https://www.adventurersclub.org/events/libraries-beneath-the-sand-with-jim-dorsey/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "L.A. in a Minute: An Adventure Through the Los Angeles You Never Knew with Evan Lovett",
+    "venue": "The Adventurers' Club",
+    "start": "2027-02-25T18:00:00-08:00",
+    "link": "https://www.adventurersclub.org/events/l-a-in-a-minute-an-adventure-through-the-los-angeles-you-never-knew-with-evan-lovett/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "Achtung: New Guinea! with Wayne White",
+    "venue": "The Adventurers' Club",
+    "start": "2027-03-18T18:00:00-07:00",
+    "link": "https://www.adventurersclub.org/events/achtung-new-guinea-with-wayne-white/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "It Was Never About Winning with Mason Klein",
+    "venue": "The Adventurers' Club",
+    "start": "2027-04-08T18:00:00-07:00",
+    "link": "https://www.adventurersclub.org/events/it-was-never-about-winning-my-journey-to-the-dakar-rally/",
+    "neighborhood": "Lincoln Heights"
+   },
+   {
+    "title": "Hitchhiking the Road of Bones with Casey Handmer",
+    "venue": "The Adventurers' Club",
+    "start": "2027-04-15T18:00:00-07:00",
+    "link": "https://www.adventurersclub.org/events/hitchhiking-the-road-of-bones-with-casey-handmer/",
+    "neighborhood": "Lincoln Heights"
+   }
+  ],
+  "left_out": []
+ }
+}

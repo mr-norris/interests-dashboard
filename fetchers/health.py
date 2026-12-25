@@ -37,7 +37,7 @@ FRESHNESS = [
     ("restaurants", "New restaurants (Eater LA)", 36), ("date_night", "Date night", 36), ("drinks", "Drinks", 36), ("quick_bites", "Quick Bites", 36), ("art", "Art", 36),
     ("comedy", "Comedy venue list", 36), ("comedy_shows", "Comedy calendars", 36), ("venue_pages", "Venue calendars", 36),
     ("jambase", "JamBase", 36), ("live_music", "Live music", 36), ("repertory", "Repertory film", 36),
-    ("nineteen_hz", "19hz.info listing", 36),
+    ("nineteen_hz", "19hz.info listing", 36), ("adventurers_club", "The Adventurers' Club's calendar", 36),
 ]
 
 
@@ -84,6 +84,9 @@ def counts() -> dict[str, tuple[str, int]]:
     hz = (load("nineteen_hz").get("data") or {})
     if hz:
         out["19hz:events"] = ("19hz.info's listing", int(hz.get("events") or 0))  # every event on the page, not only the kept ones
+    ac = (load("adventurers_club").get("data") or {})
+    if ac:
+        out["calendar:adventurers_club"] = ("The Adventurers' Club's calendar", int(ac.get("on_page") or 0))  # every event in the file, closed nights too
     eb = (published_eventbrite().get("data") or {})
     by_venue: dict[str, int] = {}
     for s in eb.get("shows") or []:

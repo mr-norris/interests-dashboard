@@ -1,0 +1,10 @@
+{
+  "_help": "The Adventurers' Club of Los Angeles' Thursday programs (issue #12), read once a day from the club's own calendar file by fetchers/adventurers_club.py and shown under the Talks button in Before/After Dinner. 'calendar': the link to the club's calendar file (https). 'venue': the name on its rows. 'neighborhood': by the names in config/eastside.json, for the neighborhood buttons. 'address': the clubhouse's street address as the calendar writes it; an event somewhere else is left out. 'show': the club's own categories to list (\"Open Night\" is a night anyone may book; add \"Members Night\" to list those too). 'closed': categories that mean the club is shut that night. An event in neither list is left out and named in the job output. A wrong label on one night is fixed in config/show-kinds.json with 'venue' set to the name here. 'checked' is free text.",
+  "calendar": "https://www.adventurersclub.org/events.ics",
+  "venue": "The Adventurers' Club",
+  "neighborhood": "Lincoln Heights",
+  "address": "2433 N. Broadway",
+  "show": ["Open Night"],
+  "closed": ["Club Dark"],
+  "checked": "2026-12-24: 2433 N. Broadway, upstairs; a program every Thursday (the club opens at 6 PM, dinner at 6:30, the program at 8), dinner reservations required, business casual. The calendar file held 11 events through April 15, 2027: nine Open Nights and two closed Thursdays over the holidays. The neighborhood is from the address; the club's site doesn't name one."
+}
