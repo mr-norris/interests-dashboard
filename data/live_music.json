@@ -1,42 +1,28 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-25T06:22:29+00:00",
- "last_attempt_at": "2026-12-25T06:22:29+00:00",
+ "fetched_at": "2026-12-25T08:24:15+00:00",
+ "last_attempt_at": "2026-12-25T08:24:15+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "picks_window_days": 180,
   "nineteen_hz": {
-   "shows": 7,
-   "fetched_at": "2026-12-24T08:23:47+00:00",
+   "shows": 11,
+   "fetched_at": "2026-12-25T08:24:11+00:00",
    "error": null
   },
   "jambase": {
    "shows": 31,
-   "fetched_at": "2026-12-24T08:23:32+00:00",
+   "fetched_at": "2026-12-25T08:23:59+00:00",
    "error": null,
    "usage": {
-    "used": 185,
+    "used": 195,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"
    }
   },
   "shows": [
-   {
-    "title": "Shitshow Bingo",
-    "venue": "Verdugo Bar",
-    "start": "2026-12-24T20:00:00-08:00",
-    "doors": null,
-    "cover": "Free",
-    "performers": [],
-    "link": "https://www.instagram.com/verdugobar",
-    "recurring": true,
-    "tracked": [],
-    "kind": "bingo",
-    "tag": null,
-    "source": "manual"
-   },
    {
     "title": "Friday Night Karaoke w/ GG",
     "venue": "The High Low",
@@ -578,6 +564,20 @@
     "source": "jambase"
    },
    {
+    "title": "Version Control: Dru, Motorist, AboutNothing",
+    "venue": "The Airliner",
+    "start": "2026-12-30T20:00:00-08:00",
+    "doors": null,
+    "cover": "free",
+    "performers": [],
+    "link": "https://ra.co/events/2610316",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "Trivia",
     "venue": "Bigfoot Lodge",
     "start": "2026-12-30T21:00:00-08:00",
@@ -813,6 +813,76 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "Free Dance Party w/ DJ Burgers",
+    "venue": "Zebulon",
+    "start": "2027-01-01T00:15:00-08:00",
+    "doors": null,
+    "cover": "free",
+    "performers": [],
+    "link": "https://dice.fm/event/6b05e68e5628a40001f9b36f",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
+    "venue": "The Regent Theater",
+    "start": "2027-01-01T20:00:00-08:00",
+    "doors": null,
+    "cover": "$13-36",
+    "performers": [],
+    "link": "https://www.ticketmaster.com/event/09006570BFFB88AC",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "Friday Night Karaoke w/ GG",
+    "venue": "The High Low",
+    "start": "2027-01-01T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-01/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "venue page"
+   },
+   {
+    "title": "XII Afterdark: Korex, GEEZUS, OkiTheWizard, Badman Ladi",
+    "venue": "The Airliner",
+    "start": "2027-01-01T21:00:00-08:00",
+    "doors": null,
+    "cover": "free w/rsvp / $11.10-16.65",
+    "performers": [],
+    "link": "https://ra.co/events/2612384",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "Friday club night",
+    "venue": "The Continental Club",
+    "start": "2027-01-01T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Terrace Martin",

@@ -1,21 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-24T08:23:23+00:00",
- "last_attempt_at": "2026-12-24T08:23:23+00:00",
+ "fetched_at": "2026-12-25T08:23:52+00:00",
+ "last_attempt_at": "2026-12-25T08:23:52+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-15",
-    "word": "slippery slope",
-    "pos": "noun",
-    "definition": "A chain of events that, once started, cannot be stopped, especially one in which the final outcome is precarious or undesirable.",
-    "senses": [
-     "A chain of events that, once started, cannot be stopped, especially one in which the final outcome is precarious or undesirable.",
-     "(by extension, logic, philosophy)"
-    ],
-    "link": "https://en.wiktionary.org/wiki/slippery_slope#English"
-   },
    {
     "date": "2026-12-16",
     "word": "Beethovenian",
@@ -117,21 +106,21 @@
      "Of a person or a group: fond of merry company, especially when drinking or feasting together."
     ],
     "link": "https://en.wiktionary.org/wiki/convivial#English"
+   },
+   {
+    "date": "2026-12-25",
+    "word": "Christmas beetle",
+    "pos": "noun",
+    "definition": "(Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time.",
+    "senses": [
+     "(Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time.",
+     "(South Africa, regional) Any of various cicadas (superfamily Cicadoidea) which make a loud buzzing noise and are abundant around Christmas time."
+    ],
+    "link": "https://en.wiktionary.org/wiki/Christmas_beetle#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-23",
-    "word": "me vale",
-    "pos": "locución",
-    "meaning_es": "No me importa.",
-    "gloss_en": "I don't care",
-    "example": "Me vale lo que digan.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/valer",
-    "rae_link": "https://dle.rae.es/valer"
-   },
    {
     "date": "2026-12-24",
     "word": "ponchar",
@@ -219,6 +208,17 @@
     "register": "vulgar",
     "dem_link": "https://dem.colmex.mx/Ver/huev%C3%B3n",
     "rae_link": "https://dle.rae.es/huev%C3%B3n"
+   },
+   {
+    "date": "2027-01-01",
+    "word": "comida corrida",
+    "pos": "locución nominal",
+    "meaning_es": "Menú del día a precio fijo.",
+    "gloss_en": "set lunch menu",
+    "example": "La fonda tiene comida corrida por noventa pesos.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/comida",
+    "rae_link": "https://dle.rae.es/comida"
    }
   ],
   "spanish_list_size": 269,

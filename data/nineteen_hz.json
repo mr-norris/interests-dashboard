@@ -1,11 +1,11 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-24T08:23:47+00:00",
- "last_attempt_at": "2026-12-24T08:23:47+00:00",
+ "fetched_at": "2026-12-25T08:24:11+00:00",
+ "last_attempt_at": "2026-12-25T08:24:11+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 520,
+  "events": 544,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
@@ -27,6 +27,17 @@
     "start": "2026-12-26T20:30:00-08:00",
     "cover": "free",
     "link": "https://ra.co/events/2606372",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Airliner"
+   },
+   {
+    "title": "Version Control: Dru, Motorist, AboutNothing",
+    "venue": "The Airliner",
+    "city": "Los Angeles",
+    "start": "2026-12-30T20:00:00-08:00",
+    "cover": "free",
+    "link": "https://ra.co/events/2610316",
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Airliner"
@@ -141,6 +152,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Regent Theater"
+   },
+   {
+    "title": "XII Afterdark: Korex, GEEZUS, OkiTheWizard, Badman Ladi",
+    "venue": "The Airliner",
+    "city": "Los Angeles",
+    "start": "2027-01-01T21:00:00-08:00",
+    "cover": "free w/rsvp / $11.10-16.65",
+    "link": "https://ra.co/events/2612384",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Airliner"
    },
    {
     "title": "Blade Rave",

@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-24T08:23:32+00:00",
- "last_attempt_at": "2026-12-24T08:23:32+00:00",
+ "fetched_at": "2026-12-25T08:23:59+00:00",
+ "last_attempt_at": "2026-12-25T08:23:59+00:00",
  "error": null,
  "data": {
   "events": [
@@ -1063,10 +1063,9 @@
    }
   ],
   "quota": {
-   "used_before_run": 174,
-   "calls_this_run": 11,
+   "used_before_run": 185,
+   "calls_this_run": 10,
    "calls_by_purpose": {
-    "one-time ID lookups": 1,
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
@@ -1077,7 +1076,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-24T08:23:45+00:00"
+   "checked_at": "2026-12-25T08:24:11+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",

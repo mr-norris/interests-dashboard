@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-24T08:23:48+00:00",
- "last_attempt_at": "2026-12-24T08:23:48+00:00",
+ "fetched_at": "2026-12-25T08:24:15+00:00",
+ "last_attempt_at": "2026-12-25T08:24:15+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -118,6 +118,46 @@
     "since": null
    },
    {
+    "key": "file:adventurers_club",
+    "label": "The Adventurers' Club's calendar",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
+    "key": "reader:The Comedy Store",
+    "label": "The Comedy Store's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12297 bytes, titled 'One moment, please...', s; showing the last good shows",
+    "streak": 1,
+    "since": "2026-12-25T08:24:15+00:00"
+   },
+   {
+    "key": "reader:The Upstairs Comedy Club",
+    "label": "The Upstairs Comedy Club's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13584 bytes, titled 'One moment, please...', s; showing the last good shows",
+    "streak": 1,
+    "since": "2026-12-25T08:24:15+00:00"
+   },
+   {
+    "key": "reader:Permanent Records Roadhouse",
+    "label": "Permanent Records Roadhouse's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html; charset=utf-8, 7219 bytes, titled 'One moment,; showing the last good shows",
+    "streak": 1,
+    "since": "2026-12-25T08:24:15+00:00"
+   },
+   {
+    "key": "reader:The High Low",
+    "label": "The High Low's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='; showing the last good shows",
+    "streak": 1,
+    "since": "2026-12-25T08:24:15+00:00"
+   },
+   {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
@@ -130,74 +170,74 @@
     "label": "Eventbrite: Nico's",
     "status": "warn",
     "detail": "found 1 (usually about 7); its page or feed may have changed",
-    "streak": 1,
+    "streak": 2,
     "since": "2026-12-24T08:23:49+00:00"
    }
   ],
-  "problems": 1,
-  "alerting": 0,
+  "problems": 5,
+  "alerting": 1,
   "history": {
    "comedy:Hollywood Improv": [
-    17,
     13,
     11,
     12,
     16,
     16,
-    75
+    75,
+    74
    ],
    "comedy:The Upstairs Comedy Club": [
-    2,
     1,
     1,
     2,
     2,
     4,
-    16
+    16,
+    3
    ],
    "comedy:Dynasty Typewriter": [
-    9,
     8,
     8,
     7,
     7,
     7,
+    42,
     42
    ],
    "comedy:The Elysian": [
-    17,
     12,
     7,
     3,
     2,
     2,
+    137,
     137
    ],
    "venue:Permanent Records Roadhouse": [
-    18,
     19,
     18,
     29,
     29,
     29,
-    31
+    31,
+    29
    ],
    "jambase:events": [
-    60,
     52,
     43,
     35,
     32,
     31,
+    33,
     33
    ],
    "eventbrite:Lyric Hyperion": [
-    12,
     13,
     12,
     10,
     9,
     9,
+    11,
     11
    ],
    "eventbrite:Laugh Factory": [
@@ -205,17 +245,17 @@
     11,
     11,
     11,
-    11,
+    12,
     12,
     12
    ],
    "eventbrite:Nico's": [
     7,
-    7,
     8,
     7,
     5,
     3,
+    1,
     1
    ],
    "eventbrite:Club Tee Gee": [
@@ -229,7 +269,7 @@
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
     1,
-    1,
+    0,
     0,
     0,
     0,
@@ -237,76 +277,76 @@
     0
    ],
    "comedy:The Comedy Store": [
-    34,
     35,
     28,
     33,
     27,
     33,
-    46
+    46,
+    35
    ],
    "comedy:The Ice House": [
-    9,
     9,
     6,
     5,
     3,
     3,
+    152,
     152
    ],
    "venue:The High Low": [
-    22,
     21,
     20,
     20,
     19,
     19,
+    20,
     20
    ],
    "cinema:New Beverly Cinema": [
-    15,
     15,
     14,
     13,
     13,
     13,
-    13
+    13,
+    11
    ],
    "cinema:American Cinematheque": [
-    34,
     37,
     38,
     34,
     33,
     32,
-    32
+    32,
+    35
    ],
    "cinema:Vidiots": [
-    40,
     42,
     40,
     38,
     38,
     38,
-    106
+    106,
+    102
    ],
    "cinema:Academy Museum": [
-    11,
     11,
     10,
     10,
     8,
     10,
-    10
+    10,
+    9
    ],
    "19hz:events": [
-    492,
     446,
     446,
     449,
     449,
     490,
-    520
+    520,
+    544
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -327,7 +367,11 @@
     3
    ],
    "eventbrite:Lectures on Tap": [
+    3,
     3
+   ],
+   "calendar:adventurers_club": [
+    10
    ]
   }
  }
