@@ -18,6 +18,7 @@ How to read it:
   - **First read:** 11 events, 9 Open Nights kept (January 7 to April 15, 2027), nothing left out. **None is inside the week yet**, so the page shows nothing new until December 31, when the January 7 night comes into the seven nights. Checked in the preview with one stand-in night moved inside the week (not committed): it showed under Talks at 6:00 PM, labeled "Talk", linked to the club's page, under the Lincoln Heights button and not under Silver Lake, and in no other section.
   - **Decided without the owner choosing:** the row shows the calendar's 6 PM (the club opening), not the 8 PM program; the neighborhood is Lincoln Heights, from the address (the club's site names none); the January 7 screening carries the "Talk" label like the rest; Muse is told not to enter the club's nights.
   - **Not covered:** price and sold-out status (not in the file); Members Nights (left out and named in the job output; `show` in the config adds them).
+  - **Issue #12 closed** the same day, at the owner's word.
 
 - **December 24, 2026, the Art button shows exhibitions when there are no openings (owner: "when there are zero openings, it should just default to show Exhibitions. When there are openings we'll default to the openings with the exhibitions button like we currently have"):**
   - **Before:** in a week with no art events (Christmas week had none), pressing Art alone showed "No art listed this week." over a closed "On view now: 25 exhibitions" expander.
