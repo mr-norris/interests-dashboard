@@ -1,28 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-25T08:23:52+00:00",
- "last_attempt_at": "2026-12-25T08:23:52+00:00",
+ "fetched_at": "2026-12-26T05:56:43+00:00",
+ "last_attempt_at": "2026-12-26T05:56:43+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "A Very Jewish Christmas",
-    "start": "2026-12-25T19:30:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Marc Maron",
-     "Frankie Quiñones",
-     "Moshe Kasher",
-     "Taylor Williamson",
-     "Argus Hamilton"
-    ],
-    "link": "https://thecomedystore.com/calendar/show/3447/2026-12-25t193000-0800-a-very-jewish-christmas",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Merry Christmas",
     "start": "2026-12-25T20:00:00-08:00",
@@ -701,7 +684,7 @@
     "performers": [
      "Cristina Mariani"
     ],
-    "link": "https://events.leapevents.com/event/cristina-mariani-2026-december",
+    "link": "https://thecomedystore.com/calendar/show/4611/2026-12-30t200000-0800-cristina-mariani",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -957,6 +940,21 @@
     "source": "venue page"
    },
    {
+    "title": "Headliners of the OR",
+    "start": "2027-01-01T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Esther Povitsky",
+     "Dave Helem",
+     "Josh Potter"
+    ],
+    "link": "https://events.leapevents.com/event/8pm-headliners-2027-january1st-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Tonight at the Improv",
     "start": "2027-01-01T21:30:00-08:00",
     "room": "The Main Room",
@@ -972,47 +970,49 @@
   ],
   "clubs": {
    "The Comedy Store": {
-    "ok": false,
-    "checked": "2026-12-25T08:23:52+00:00",
-    "last_ok": "2026-12-24T08:23:27+00:00",
+    "ok": true,
+    "checked": "2026-12-26T05:56:45+00:00",
+    "last_ok": "2026-12-26T05:56:45+00:00",
     "shows": 35,
-    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 12297 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset"
+    "on_page": 44,
+    "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-25T08:23:53+00:00",
-    "last_ok": "2026-12-25T08:23:53+00:00",
+    "checked": "2026-12-26T05:56:46+00:00",
+    "last_ok": "2026-12-26T05:56:46+00:00",
     "shows": 3,
     "on_page": 152,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-25T08:23:53+00:00",
-    "last_ok": "2026-12-25T08:23:53+00:00",
+    "checked": "2026-12-26T05:56:46+00:00",
+    "last_ok": "2026-12-26T05:56:46+00:00",
     "shows": 18,
     "on_page": 74,
     "error": null
    },
    "The Upstairs Comedy Club": {
-    "ok": false,
-    "checked": "2026-12-25T08:23:54+00:00",
-    "last_ok": "2026-12-24T08:23:28+00:00",
+    "ok": true,
+    "checked": "2026-12-26T05:56:46+00:00",
+    "last_ok": "2026-12-26T05:56:46+00:00",
     "shows": 3,
-    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html, 13584 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset"
+    "on_page": 15,
+    "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-25T08:23:54+00:00",
-    "last_ok": "2026-12-25T08:23:54+00:00",
+    "checked": "2026-12-26T05:56:46+00:00",
+    "last_ok": "2026-12-26T05:56:46+00:00",
     "shows": 7,
     "on_page": 42,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-25T08:23:54+00:00",
-    "last_ok": "2026-12-25T08:23:54+00:00",
+    "checked": "2026-12-26T05:56:46+00:00",
+    "last_ok": "2026-12-26T05:56:46+00:00",
     "shows": 2,
     "on_page": 137,
     "error": null

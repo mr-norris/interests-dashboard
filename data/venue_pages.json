@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-25T08:24:11+00:00",
- "last_attempt_at": "2026-12-25T08:24:11+00:00",
+ "fetched_at": "2026-12-26T05:57:03+00:00",
+ "last_attempt_at": "2026-12-26T05:57:03+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -331,6 +331,17 @@
     "source": "venue page"
    },
    {
+    "title": "Heavy Karaoke w/ Jack",
+    "start": "2027-01-24T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2027-01-24/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Music Trivia",
     "start": "2027-01-28T18:00:00-08:00",
     "doors": null,
@@ -578,16 +589,18 @@
   ],
   "venues": {
    "Permanent Records Roadhouse": {
-    "ok": false,
-    "last_ok": "2026-12-24T08:23:45+00:00",
+    "ok": true,
+    "last_ok": "2026-12-26T05:57:03+00:00",
     "shows": 29,
-    "error": "ValueError: no shows found on the page; its layout may have changed (got HTTP 200, text/html; charset=utf-8, 7219 bytes, titled 'One moment, please...', starts '<!DOCTYPE html> <html lang=\"en\"> <head>"
+    "on_page": 31,
+    "error": null
    },
    "The High Low": {
-    "ok": false,
-    "last_ok": "2026-12-24T08:23:47+00:00",
-    "shows": 20,
-    "error": "ValueError: not the events feed: HTTP 202, text/html, 271 bytes, starts '<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv='"
+    "ok": true,
+    "last_ok": "2026-12-26T05:57:04+00:00",
+    "shows": 21,
+    "on_page": 21,
+    "error": null
    }
   },
   "dice": {

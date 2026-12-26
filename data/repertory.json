@@ -1,7 +1,7 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-25T08:23:54+00:00",
- "last_attempt_at": "2026-12-25T08:23:54+00:00",
+ "fetched_at": "2026-12-26T05:56:46+00:00",
+ "last_attempt_at": "2026-12-26T05:56:46+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -10,7 +10,7 @@
     "title": "Duck Soup / The Cocoanuts",
     "venue": "New Beverly",
     "start": "2026-12-25T14:00:00-08:00",
-    "link": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/",
+    "link": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts-2/",
     "note": null,
     "sold_out": false,
     "cinema": "New Beverly Cinema",
@@ -18,45 +18,6 @@
     "guest": false,
     "directors": [],
     "hood": null
-   },
-   {
-    "title": "Godzilla Minus Zero",
-    "venue": "Vidiots",
-    "start": "2026-12-25T15:45:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5043990/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "The Wizard of Oz",
-    "venue": "Vidiots",
-    "start": "2026-12-25T16:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4918337/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "Die Hard",
-    "venue": "Vidiots",
-    "start": "2026-12-25T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4918338/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
    },
    {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -73,19 +34,6 @@
      "David Fincher"
     ],
     "hood": null
-   },
-   {
-    "title": "Bitter Christmas",
-    "venue": "Vidiots",
-    "start": "2026-12-25T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5043991/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
    },
    {
     "title": "Alice in Wonderland",
@@ -356,7 +304,7 @@
     "start": "2026-12-26T23:59:00-08:00",
     "link": "https://thenewbev.com/program/december-26-the-thing-midnight-show/",
     "note": null,
-    "sold_out": false,
+    "sold_out": true,
     "cinema": "New Beverly Cinema",
     "print": null,
     "guest": false,
@@ -1162,7 +1110,7 @@
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-25T08:23:54+00:00",
+    "last_ok": "2026-12-26T05:56:47+00:00",
     "screenings": 11,
     "on_page": 11,
     "error": null,
@@ -1171,7 +1119,7 @@
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-25T08:23:55+00:00",
+    "last_ok": "2026-12-26T05:56:48+00:00",
     "screenings": 35,
     "on_page": 35,
     "error": null,
@@ -1180,16 +1128,16 @@
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-25T08:23:56+00:00",
-    "screenings": 32,
-    "on_page": 102,
+    "last_ok": "2026-12-26T05:56:48+00:00",
+    "screenings": 28,
+    "on_page": 98,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-25T08:23:58+00:00",
+    "last_ok": "2026-12-26T05:56:50+00:00",
     "screenings": 9,
     "on_page": 9,
     "error": null,

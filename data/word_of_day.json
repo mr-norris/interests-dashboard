@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-25T08:23:52+00:00",
- "last_attempt_at": "2026-12-25T08:23:52+00:00",
+ "fetched_at": "2026-12-26T05:56:43+00:00",
+ "last_attempt_at": "2026-12-26T05:56:43+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-16",
-    "word": "Beethovenian",
-    "pos": "adjective",
-    "definition": "(chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition.",
-    "senses": [
-     "(chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition.",
-     "One who admires the music of Ludwig van Beethoven.",
-     "A musician known for playing Beethoven's works."
-    ],
-    "link": "https://en.wiktionary.org/wiki/Beethovenian#English"
-   },
    {
     "date": "2026-12-17",
     "word": "according to",
@@ -117,6 +105,16 @@
      "(South Africa, regional) Any of various cicadas (superfamily Cicadoidea) which make a loud buzzing noise and are abundant around Christmas time."
     ],
     "link": "https://en.wiktionary.org/wiki/Christmas_beetle#English"
+   },
+   {
+    "date": "2026-12-26",
+    "word": "Christmahanukwanzakah",
+    "pos": "noun",
+    "definition": "(US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival.",
+    "senses": [
+     "(US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival."
+    ],
+    "link": "https://en.wiktionary.org/wiki/Christmahanukwanzakah#English"
    }
   ],
   "english_error": null,
