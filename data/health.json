@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-26T05:57:08+00:00",
- "last_attempt_at": "2026-12-26T05:57:08+00:00",
+ "fetched_at": "2026-12-26T08:23:51+00:00",
+ "last_attempt_at": "2026-12-26T08:23:51+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -9,7 +9,7 @@
     "key": "file:weather",
     "label": "Weather",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    },
@@ -129,7 +129,7 @@
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
    }
@@ -138,82 +138,82 @@
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    11,
     12,
     16,
     16,
     75,
     74,
+    74,
     74
    ],
    "comedy:The Upstairs Comedy Club": [
-    1,
     2,
     2,
     4,
     16,
     3,
+    15,
     15
    ],
    "comedy:Dynasty Typewriter": [
-    8,
     7,
     7,
     7,
+    42,
     42,
     42,
     42
    ],
    "comedy:The Elysian": [
-    7,
     3,
     2,
     2,
+    137,
     137,
     137,
     137
    ],
    "venue:Permanent Records Roadhouse": [
-    18,
     29,
     29,
     29,
     31,
     29,
+    31,
     31
    ],
    "jambase:events": [
-    43,
     35,
     32,
     31,
     33,
     33,
-    33
+    33,
+    37
    ],
    "eventbrite:Lyric Hyperion": [
-    12,
     10,
     9,
     9,
     11,
     11,
-    11
+    11,
+    12
    ],
    "eventbrite:Laugh Factory": [
     11,
     11,
-    11,
     12,
     12,
     12,
-    12
+    12,
+    14
    ],
    "eventbrite:Nico's": [
-    8,
     7,
     5,
     3,
+    1,
     1,
     1,
     1
@@ -233,80 +233,80 @@
     0,
     0,
     0,
-    0,
+    2,
     2
    ],
    "comedy:The Comedy Store": [
-    28,
     33,
     27,
     33,
     46,
     35,
+    44,
     44
    ],
    "comedy:The Ice House": [
-    6,
     5,
     3,
     3,
+    152,
     152,
     152,
     152
    ],
    "venue:The High Low": [
     20,
-    20,
     19,
     19,
     20,
     20,
-    21
+    21,
+    20
    ],
    "cinema:New Beverly Cinema": [
-    14,
     13,
     13,
     13,
     13,
     11,
-    11
+    11,
+    9
    ],
    "cinema:American Cinematheque": [
-    38,
     34,
     33,
     32,
     32,
     35,
-    35
+    35,
+    42
    ],
    "cinema:Vidiots": [
-    40,
     38,
     38,
     38,
     106,
     102,
+    98,
     98
    ],
    "cinema:Academy Museum": [
-    10,
     10,
     8,
     10,
     10,
     9,
-    9
+    9,
+    11
    ],
    "19hz:events": [
-    446,
     449,
     449,
     490,
     520,
     544,
-    544
+    544,
+    532
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -329,9 +329,11 @@
    "eventbrite:Lectures on Tap": [
     3,
     3,
+    3,
     3
    ],
    "calendar:adventurers_club": [
+    10,
     10,
     10
    ]

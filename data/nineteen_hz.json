@@ -1,11 +1,11 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-26T05:57:04+00:00",
- "last_attempt_at": "2026-12-26T05:57:04+00:00",
+ "fetched_at": "2026-12-26T08:23:48+00:00",
+ "last_attempt_at": "2026-12-26T08:23:48+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 544,
+  "events": 532,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
@@ -174,6 +174,18 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
+   },
+   {
+    "title": "First Saturdays w/Moonflower",
+    "venue": "The Stowaway",
+    "city": "Los Angeles",
+    "start": "2027-01-02T22:00:00-08:00",
+    "cover": "Free w RSVP",
+    "link": "https://www.instagram.com/moonflowervibes/",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Stowaway",
+    "recurring": "monthly"
    },
    {
     "title": "Diamonds & Wood: Fat Tony, Zayallcaps, Lucas/Heaven, Sasha Ortiz, Rapmane Shane",

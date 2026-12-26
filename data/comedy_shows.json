@@ -1,22 +1,11 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-26T05:56:43+00:00",
- "last_attempt_at": "2026-12-26T05:56:43+00:00",
+ "fetched_at": "2026-12-26T08:23:27+00:00",
+ "last_attempt_at": "2026-12-26T08:23:27+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
-   {
-    "title": "Merry Christmas",
-    "start": "2026-12-25T20:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://theupstairsla.com/merry-christmas/",
-    "venue": "The Upstairs Comedy Club",
-    "neighborhood": "Downtown LA (Fashion District)",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Best of the Store",
     "start": "2026-12-26T19:00:00-08:00",
@@ -966,54 +955,208 @@
     "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Best of the Store",
+    "start": "2027-01-02T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january2nd-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Old Skool & Asperger Present: A night at the Ice House",
+    "start": "2027-01-02T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/the-old-skool-and-asperger-show-1-2-27-7pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Weekend Headliners: Rachel Wolfson, Chaunte Wayans, Taylor Williamson & More!",
+    "start": "2027-01-02T19:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Weekend-Headliners-01-02-27-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Felicia Folkes",
+    "start": "2027-01-02T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Felicia Folkes"
+    ],
+    "link": "https://events.leapevents.com/event/felicia-folkes-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-02T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/8pm-headliners-2027-january2nd-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Laugh Out Loud LA: Eddie West & Friends",
+    "start": "2027-01-02T21:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Laugh-Out-Loud-LA-01-02-27-9-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "MOB Comics",
+    "start": "2027-01-02T21:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mob-comics-01-02-27-9-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Live from the Belly Room",
+    "start": "2027-01-02T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/lftbr-2027-january2nd-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "House Party",
+    "start": "2027-01-02T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Rocky Roberts",
+     "Jason Yanakis"
+    ],
+    "link": "https://improv.com/hollywood/event/house+party+ft.+rocky+roberts%2c+jason+yanakis+and+more+tba/15113353/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Late Show",
+    "start": "2027-01-02T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Katherine Blanford",
+     "Craig Conant",
+     "Sam Tripoli",
+     "Kat Bird",
+     "Dan Donohue"
+    ],
+    "link": "https://events.leapevents.com/event/late-night-2027-january2nd-10pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-02T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january2nd-1030pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-02T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/at-the-store-2027-january2nd-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TOMORROW! w/ Ron Lynch",
+    "start": "2027-01-02T23:59:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-january-02-2027-755303",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-26T05:56:45+00:00",
-    "last_ok": "2026-12-26T05:56:45+00:00",
-    "shows": 35,
+    "checked": "2026-12-26T08:23:29+00:00",
+    "last_ok": "2026-12-26T08:23:29+00:00",
+    "shows": 42,
     "on_page": 44,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-26T05:56:46+00:00",
-    "last_ok": "2026-12-26T05:56:46+00:00",
-    "shows": 3,
+    "checked": "2026-12-26T08:23:29+00:00",
+    "last_ok": "2026-12-26T08:23:29+00:00",
+    "shows": 7,
     "on_page": 152,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-26T05:56:46+00:00",
-    "last_ok": "2026-12-26T05:56:46+00:00",
-    "shows": 18,
+    "checked": "2026-12-26T08:23:30+00:00",
+    "last_ok": "2026-12-26T08:23:30+00:00",
+    "shows": 19,
     "on_page": 74,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-26T05:56:46+00:00",
-    "last_ok": "2026-12-26T05:56:46+00:00",
-    "shows": 3,
+    "checked": "2026-12-26T08:23:30+00:00",
+    "last_ok": "2026-12-26T08:23:30+00:00",
+    "shows": 2,
     "on_page": 15,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-26T05:56:46+00:00",
-    "last_ok": "2026-12-26T05:56:46+00:00",
+    "checked": "2026-12-26T08:23:30+00:00",
+    "last_ok": "2026-12-26T08:23:30+00:00",
     "shows": 7,
     "on_page": 42,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-26T05:56:46+00:00",
-    "last_ok": "2026-12-26T05:56:46+00:00",
-    "shows": 2,
+    "checked": "2026-12-26T08:23:30+00:00",
+    "last_ok": "2026-12-26T08:23:30+00:00",
+    "shows": 3,
     "on_page": 137,
     "error": null
    }

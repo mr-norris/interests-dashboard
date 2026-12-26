@@ -1,7 +1,7 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-26T05:56:43+00:00",
- "last_attempt_at": "2026-12-26T05:56:43+00:00",
+ "fetched_at": "2026-12-26T08:23:26+00:00",
+ "last_attempt_at": "2026-12-26T08:23:26+00:00",
  "error": null,
  "data": {
   "english": [
@@ -120,17 +120,6 @@
   "english_error": null,
   "spanish": [
    {
-    "date": "2026-12-24",
-    "word": "ponchar",
-    "pos": "verbo",
-    "meaning_es": "Pinchar una llanta.",
-    "gloss_en": "to get a flat",
-    "example": "Se ponchó la llanta en la carretera.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/ponchar",
-    "rae_link": "https://dle.rae.es/ponchar"
-   },
-   {
     "date": "2026-12-25",
     "word": "refri",
     "pos": "sustantivo",
@@ -217,6 +206,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/comida",
     "rae_link": "https://dle.rae.es/comida"
+   },
+   {
+    "date": "2027-01-02",
+    "word": "atole",
+    "pos": "sustantivo",
+    "meaning_es": "Bebida caliente de masa de maíz.",
+    "gloss_en": "atole (hot corn drink)",
+    "example": "Con los tamales, un atole de chocolate.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/atole",
+    "rae_link": "https://dle.rae.es/atole"
    }
   ],
   "spanish_list_size": 269,

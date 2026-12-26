@@ -1,7 +1,7 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-26T05:56:51+00:00",
- "last_attempt_at": "2026-12-26T05:56:51+00:00",
+ "fetched_at": "2026-12-26T08:23:34+00:00",
+ "last_attempt_at": "2026-12-26T08:23:34+00:00",
  "error": null,
  "data": {
   "events": [
@@ -608,6 +608,128 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17021641",
+    "type": "Concert",
+    "title": "Neurosis",
+    "start": "2027-01-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Neurosis"
+    ],
+    "performer_ids": [
+     "jambase:45042"
+    ],
+    "headliner_ids": [
+     "jambase:45042"
+    ],
+    "link": "https://www.jambase.com/show/neurosis-the-wiltern-20270102",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fneurosis-los-angeles-california-01-02-2027%2Fevent%2F09006528A35372AA%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622684",
+    "type": "Concert",
+    "title": "D-Skarados",
+    "start": "2027-01-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "D-Skarados",
+     "Happy Drunk Cartel"
+    ],
+    "performer_ids": [
+     "jambase:6478499",
+     "jambase:17621573"
+    ],
+    "headliner_ids": [
+     "jambase:6478499"
+    ],
+    "link": "https://www.jambase.com/show/d-skarados-regent-theatre-20270102",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fskabashed-ft-dskarados-happy-drunk-cartel-los-angeles-california-01-02-2027%2Fevent%2F09006589A6A89AD3%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17419027",
+    "type": "Concert",
+    "title": "Baby Fischgrund",
+    "start": "2027-01-02T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Scribble",
+    "venue_id": "jambase:11182625",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Baby Fischgrund"
+    ],
+    "performer_ids": [
+     "jambase:17238319"
+    ],
+    "headliner_ids": [
+     "jambase:17238319"
+    ],
+    "link": "https://www.jambase.com/show/baby-fischgrund-scribble-20270102",
+    "ticket_link": "https://link.dice.fm/U1c0018221a8?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17609568",
+    "type": "Concert",
+    "title": "DJOMW",
+    "start": "2027-01-02T22:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Continental Club",
+    "venue_id": "jambase:5908920",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJOMW"
+    ],
+    "performer_ids": [
+     "jambase:17253782"
+    ],
+    "headliner_ids": [
+     "jambase:17253782"
+    ],
+    "link": "https://www.jambase.com/show/djomw-the-continental-club-20270102",
+    "ticket_link": "https://www.eventbrite.com/e/2006441233742?aff=ebdijbjambase&utm_source=jambase",
+    "seller": "EventBrite",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17611790",
     "type": "Concert",
     "title": "Terrace Martin",
@@ -1063,7 +1185,7 @@
    }
   ],
   "quota": {
-   "used_before_run": 195,
+   "used_before_run": 205,
    "calls_this_run": 10,
    "calls_by_purpose": {
     "tracked artists": 4,
@@ -1076,7 +1198,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-26T05:57:03+00:00"
+   "checked_at": "2026-12-26T08:23:46+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",

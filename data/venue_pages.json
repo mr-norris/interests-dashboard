@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-26T05:57:03+00:00",
- "last_attempt_at": "2026-12-26T05:57:03+00:00",
+ "fetched_at": "2026-12-26T08:23:46+00:00",
+ "last_attempt_at": "2026-12-26T08:23:46+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Friday Night Karaoke w/ GG",
-    "start": "2026-12-25T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2026-12-25/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Karaoke Night w/ KJ Yonny",
     "start": "2026-12-26T21:00:00-08:00",
@@ -590,16 +579,16 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-26T05:57:03+00:00",
+    "last_ok": "2026-12-26T08:23:47+00:00",
     "shows": 29,
     "on_page": 31,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-26T05:57:04+00:00",
-    "shows": 21,
-    "on_page": 21,
+    "last_ok": "2026-12-26T08:23:48+00:00",
+    "shows": 20,
+    "on_page": 20,
     "error": null
    }
   },
