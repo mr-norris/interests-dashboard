@@ -1,36 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-26T08:23:48+00:00",
- "last_attempt_at": "2026-12-26T08:23:48+00:00",
+ "fetched_at": "2026-12-27T08:23:56+00:00",
+ "last_attempt_at": "2026-12-27T08:23:56+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 532,
+  "events": 600,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "The Day After Xmas Holiday Party",
-    "venue": "Lodge Room",
-    "city": "Los Angeles",
-    "start": "2026-12-26T20:00:00-08:00",
-    "cover": "$13 pre",
-    "link": "https://lodgeroomhlp.com/shows/utopia-tribe-presents-the-day-after-xmas-holiday-party/",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Lodge Room"
-   },
-   {
-    "title": "Reflections: Holiday Bounce - Force Placement, Glo Phase, Adult Hits, Jeremy Groove, Abbyliciouss, LUPE, Landopolo, Evade Robots, Sir. Roscoe, Big Sam, DJ Shroomie, Dirt Vibes, 323 AM",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2026-12-26T20:30:00-08:00",
-    "cover": "free",
-    "link": "https://ra.co/events/2606372",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
    {
     "title": "Version Control: Dru, Motorist, AboutNothing",
     "venue": "The Airliner",
@@ -265,7 +243,7 @@
     "at_venue": "Zebulon"
    },
    {
-    "title": "Twinsick",
+    "title": "Twinsick w/ Luke Alexander & Jesse Cruz",
     "venue": "Fonda Theatre",
     "city": "Los Angeles",
     "start": "2027-01-15T21:00:00-08:00",
@@ -274,6 +252,28 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Fonda Theatre"
+   },
+   {
+    "title": "Body Wave: Apiento b2b Tavish, Body Wave DJs, AIRS, Benji G",
+    "venue": "Gold Diggers",
+    "city": "Los Angeles",
+    "start": "2027-01-15T22:00:00-08:00",
+    "cover": "free",
+    "link": "https://ra.co/events/2611173",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Gold-Diggers"
+   },
+   {
+    "title": "Abstract: Bennett, Nekter, & Casska",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-01-15T22:00:00-08:00",
+    "cover": "$13 b4 12 / $19-26+",
+    "link": "https://www.eventbrite.com/e/abstract-los-angeles-ft-bennett-nekter-casska-tickets-2007719587332",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
    },
    {
     "title": "Backrooms Rave: Level 003 w/ Melissa Brooks",
@@ -329,6 +329,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "Lodge Room"
+   },
+   {
+    "title": "Baby Jane",
+    "venue": "El Rey Theatre",
+    "city": "Los Angeles",
+    "start": "2027-02-05T20:00:00-08:00",
+    "cover": "$29-82",
+    "link": "https://www.axs.com/events/1599953",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "El Rey Theatre"
    },
    {
     "title": "Paul Oakenfold + The Crystal Method",
@@ -397,6 +408,17 @@
     "at_venue": "Lodge Room"
    },
    {
+    "title": "Britton",
+    "venue": "The Echo",
+    "city": "Los Angeles",
+    "start": "2027-02-13T19:00:00-08:00",
+    "cover": "$35",
+    "link": "https://www.ticketmaster.com/event/0900658FE5CED70A",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Echo"
+   },
+   {
     "title": "Dennett",
     "venue": "El Rey Theatre",
     "city": "Los Angeles",
@@ -406,6 +428,17 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "El Rey Theatre"
+   },
+   {
+    "title": "La Roux",
+    "venue": "The Belasco",
+    "city": "Los Angeles",
+    "start": "2027-02-19T19:00:00-08:00",
+    "cover": "$54+",
+    "link": "https://ticketmaster.evyy.net/c/253158/264167/4272",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Belasco"
    },
    {
     "title": "Two Lanes",
@@ -527,12 +560,21 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Bellwether"
+   },
+   {
+    "title": "Klangkarussell",
+    "venue": "1720",
+    "city": "Los Angeles",
+    "start": "2027-11-06T22:00:00-07:00",
+    "cover": "$42.53",
+    "link": "https://dice.fm/event/2wn7gm-minty-boi-presents-klangkarussell-americas-2027-tour-6th-nov-1720-los-angeles-tickets",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "1720"
    }
   ],
   "near_misses": [],
-  "outside_area": [
-   "Boris: SWXCH Year One w/ Boris, Asphodele, James Axon, Kitty Logic  (Warehouse, 2026-12-26)"
-  ],
+  "outside_area": [],
   "unsure_venues": []
  }
 }

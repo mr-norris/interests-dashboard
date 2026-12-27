@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-26T08:23:51+00:00",
- "last_attempt_at": "2026-12-26T08:23:51+00:00",
+ "fetched_at": "2026-12-27T08:23:58+00:00",
+ "last_attempt_at": "2026-12-27T08:23:58+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -138,81 +138,81 @@
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    12,
     16,
     16,
     75,
     74,
     74,
-    74
+    74,
+    71
    ],
    "comedy:The Upstairs Comedy Club": [
-    2,
     2,
     4,
     16,
     3,
     15,
-    15
+    15,
+    14
    ],
    "comedy:Dynasty Typewriter": [
     7,
     7,
-    7,
     42,
     42,
     42,
-    42
+    42,
+    41
    ],
    "comedy:The Elysian": [
-    3,
     2,
     2,
     137,
     137,
     137,
-    137
+    137,
+    136
    ],
    "venue:Permanent Records Roadhouse": [
     29,
     29,
-    29,
     31,
     29,
+    31,
     31,
     31
    ],
    "jambase:events": [
-    35,
     32,
     31,
     33,
     33,
     33,
-    37
+    37,
+    33
    ],
    "eventbrite:Lyric Hyperion": [
-    10,
     9,
     9,
     11,
     11,
     11,
-    12
-   ],
-   "eventbrite:Laugh Factory": [
-    11,
-    11,
-    12,
-    12,
-    12,
     12,
     14
    ],
+   "eventbrite:Laugh Factory": [
+    11,
+    12,
+    12,
+    12,
+    12,
+    14,
+    12
+   ],
    "eventbrite:Nico's": [
-    7,
     5,
     3,
+    1,
     1,
     1,
     1,
@@ -232,81 +232,81 @@
     0,
     0,
     0,
-    0,
+    2,
     2,
     2
    ],
    "comedy:The Comedy Store": [
-    33,
     27,
     33,
     46,
     35,
     44,
-    44
+    44,
+    35
    ],
    "comedy:The Ice House": [
-    5,
     3,
     3,
     152,
     152,
     152,
-    152
+    152,
+    150
    ],
    "venue:The High Low": [
-    20,
     19,
     19,
     20,
     20,
     21,
+    20,
     20
    ],
    "cinema:New Beverly Cinema": [
     13,
     13,
     13,
-    13,
     11,
     11,
-    9
+    9,
+    6
    ],
    "cinema:American Cinematheque": [
-    34,
     33,
     32,
     32,
     35,
     35,
+    42,
     42
    ],
    "cinema:Vidiots": [
     38,
     38,
-    38,
     106,
     102,
     98,
-    98
+    98,
+    90
    ],
    "cinema:Academy Museum": [
-    10,
     8,
     10,
     10,
     9,
     9,
+    11,
     11
    ],
    "19hz:events": [
-    449,
     449,
     490,
     520,
     544,
     544,
-    532
+    532,
+    600
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -330,9 +330,11 @@
     3,
     3,
     3,
+    3,
     3
    ],
    "calendar:adventurers_club": [
+    10,
     10,
     10,
     10

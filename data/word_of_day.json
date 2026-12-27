@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-26T08:23:26+00:00",
- "last_attempt_at": "2026-12-26T08:23:26+00:00",
+ "fetched_at": "2026-12-27T08:23:22+00:00",
+ "last_attempt_at": "2026-12-27T08:23:22+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-17",
-    "word": "according to",
-    "pos": "adverb",
-    "definition": "Based on what is said or stated by; on the authority of; by the order of.",
-    "senses": [
-     "Based on what is said or stated by; on the authority of; by the order of.",
-     "Depending on.",
-     "In a manner conforming or corresponding to; in accordance with; in proportion to."
-    ],
-    "link": "https://en.wiktionary.org/wiki/according_to#English"
-   },
    {
     "date": "2026-12-18",
     "word": "shaheed",
@@ -115,21 +103,21 @@
      "(US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival."
     ],
     "link": "https://en.wiktionary.org/wiki/Christmahanukwanzakah#English"
+   },
+   {
+    "date": "2026-12-27",
+    "word": "go brrr",
+    "pos": "verb",
+    "definition": "Of a money printer (“notional 'printer' representing a government's ability to issue money”): to operate with a whirring sound, implying the printing of money, or (figurative) the generation of wealth or a valuable resource.",
+    "senses": [
+     "Of a money printer (“notional 'printer' representing a government's ability to issue money”): to operate with a whirring sound, implying the printing of money, or (figurative) the generation of wealth or a valuable resource.",
+     "(by extension)"
+    ],
+    "link": "https://en.wiktionary.org/wiki/go_brrr#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-25",
-    "word": "refri",
-    "pos": "sustantivo",
-    "meaning_es": "Refrigerador.",
-    "gloss_en": "fridge",
-    "example": "Hay agua fría en el refri.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/refrigerador",
-    "rae_link": "https://dle.rae.es/refrigerador"
-   },
    {
     "date": "2026-12-26",
     "word": "tapatío",
@@ -217,6 +205,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/atole",
     "rae_link": "https://dle.rae.es/atole"
+   },
+   {
+    "date": "2027-01-03",
+    "word": "ya estuvo",
+    "pos": "locución",
+    "meaning_es": "Ya está, se acabó; ya quedó listo.",
+    "gloss_en": "that's it; done",
+    "example": "Ya estuvo, ya terminé la tarea.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/estar",
+    "rae_link": "https://dle.rae.es/estar"
    }
   ],
   "spanish_list_size": 269,

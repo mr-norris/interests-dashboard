@@ -1,148 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-26T08:23:34+00:00",
- "last_attempt_at": "2026-12-26T08:23:34+00:00",
+ "fetched_at": "2026-12-27T08:23:32+00:00",
+ "last_attempt_at": "2026-12-27T08:23:32+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17359283",
-    "type": "Concert",
-    "title": "Macy Gray",
-    "start": "2026-12-26T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Macy Gray"
-    ],
-    "performer_ids": [
-     "jambase:41892"
-    ],
-    "headliner_ids": [
-     "jambase:41892"
-    ],
-    "link": "https://www.jambase.com/show/macy-gray-blue-note-los-angeles-20261226-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmacy-gray-blue-note-los-angeles-tickets%2F14420054&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17240287",
-    "type": "Concert",
-    "title": "Noa James",
-    "start": "2026-12-26T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Regent Theater",
-    "venue_id": "jambase:67270",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Noa James",
-     "Blu",
-     "Propaganda",
-     "Trizz",
-     "Cam Gnarly",
-     "TSPOKES",
-     "Dirty Birdy",
-     "Eugene O’Neil"
-    ],
-    "performer_ids": [
-     "jambase:47674",
-     "jambase:253447",
-     "jambase:48332",
-     "jambase:4459502",
-     "jambase:4224916",
-     "jambase:14266372",
-     "jambase:14266329",
-     "jambase:16574195"
-    ],
-    "headliner_ids": [
-     "jambase:47674"
-    ],
-    "link": "https://www.jambase.com/show/noa-james-regent-theatre-20261226",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fa-very-majestic-shownoa-james-friends-los-angeles-california-12-26-2026%2Fevent%2F0900654DDD03DC0A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17486488",
-    "type": "Concert",
-    "title": "The Noir Dalis",
-    "start": "2026-12-26T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Noir Dalis",
-     "Valley Rats",
-     "Axxident"
-    ],
-    "performer_ids": [
-     "jambase:9564729",
-     "jambase:9571639",
-     "jambase:8958951"
-    ],
-    "headliner_ids": [
-     "jambase:9564729"
-    ],
-    "link": "https://www.jambase.com/show/the-noir-dalis-gold-diggers-20261226",
-    "ticket_link": "https://link.dice.fm/a5c19b398991?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17359274",
-    "type": "Concert",
-    "title": "Macy Gray",
-    "start": "2026-12-26T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Macy Gray"
-    ],
-    "performer_ids": [
-     "jambase:41892"
-    ],
-    "headliner_ids": [
-     "jambase:41892"
-    ],
-    "link": "https://www.jambase.com/show/macy-gray-blue-note-los-angeles-20261226",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmacy-gray-blue-note-los-angeles-tickets%2F14420084&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17354801",
     "type": "Concert",
@@ -754,7 +616,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -786,7 +648,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -818,7 +680,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -850,7 +712,7 @@
     "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Terrace Martin"
     ],
@@ -978,7 +840,7 @@
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Nu Genea"
     ],
@@ -1012,7 +874,7 @@
     "link": "https://www.jambase.com/show/ty-segall-scribble-20270220",
     "ticket_link": "https://link.dice.fm/v01a37769f61?utm_source=jambase",
     "seller": "DICE",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Ty Segall"
     ],
@@ -1076,7 +938,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Daniel Donato"
     ],
@@ -1108,7 +970,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -1140,7 +1002,7 @@
     "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
     "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
     "seller": "DICE",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Mike Watt"
     ],
@@ -1185,20 +1047,21 @@
    }
   ],
   "quota": {
-   "used_before_run": 205,
-   "calls_this_run": 10,
+   "used_before_run": 215,
+   "calls_this_run": 17,
    "calls_by_purpose": {
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
-    "venues this week": 2
+    "venues this week": 2,
+    "weekly venue sweep": 7
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-26T08:23:46+00:00"
+   "checked_at": "2026-12-27T08:23:53+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -1234,7 +1097,10 @@
    "Alpine": 1,
    "Sacramento": 1
   },
-  "near_misses": [],
-  "last_venue_sweep": "2026-12-20"
+  "near_misses": [
+   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
+   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
+  ],
+  "last_venue_sweep": "2026-12-27"
  }
 }
