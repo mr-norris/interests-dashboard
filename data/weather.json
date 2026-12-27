@@ -1,25 +1,25 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-27T15:00:36+00:00",
- "last_attempt_at": "2026-12-27T15:00:36+00:00",
+ "fetched_at": "2026-12-27T16:00:38+00:00",
+ "last_attempt_at": "2026-12-27T16:00:38+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-27T07:00:00-08:00",
-   "temperature_f": 47.6,
+   "time": "2026-12-27T08:00:00-08:00",
+   "temperature_f": 50.4,
    "weather_code": 0,
    "is_day": true,
-   "wind_mph": 6.3,
+   "wind_mph": 4.8,
    "wind_dir": "NNE"
   },
   "daily": [
    {
     "date": "2026-12-27",
     "weather_code": 0,
-    "high_f": 73.4,
-    "low_f": 47.3,
+    "high_f": 73.7,
+    "low_f": 46.0,
     "precip_prob": 0
    },
    {
@@ -65,8 +65,8 @@
     "precip_prob": 48
    }
   ],
-  "alerts": [],
-  "alerts_error": null,
+  "alerts": null,
+  "alerts_error": "GET https://api.weather.gov/alerts/active failed: HTTP Error 503: Service Unavailable",
   "forecast_link": "https://forecast.weather.gov/MapClick.php?lat=34.05&lon=-118.24"
  }
 }
