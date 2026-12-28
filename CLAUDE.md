@@ -192,7 +192,7 @@ Every screening in the next week (`window_days` 7), three shown and the rest beh
 - Rows mark film prints (35mm, 70mm, 16mm, nitrate), in-person guests and Q&As, and sold-out shows.
 - Left out: members-only Cinematheque screenings, and its Directors Village, Culver and virtual events.
 - **Brain Dead Studios** (611 N Fairfax Ave, Fairfax; added at the owner's request, who first asked for it in My Picks and chose Movies):
-  - **Two requests a day.** The feed gives every showtime about five weeks ahead (title, time, ticket link, release year) but no film format. The "coming soon" page gives each film's format ("35mm", "DCP"), and the events the feed leaves out.
+  - **Two requests a day** (the owner approved the second once the feed was found). The feed gives every showtime about five weeks ahead (title, time, ticket link, release year) but no film format. The "coming soon" page gives each film's format ("35mm", "DCP"), and the events the feed leaves out.
   - **Events sold on DICE are listed as screenings** (the owner's choice), linking to wherever the cinema sells the ticket: a double feature, a comedy special's screening. No DICE page is read.
   - **The page starts tomorrow**, so today's screenings keep the 35mm and sold-out marks an earlier run gave them. If the page can't be read, the feed's screenings are still listed, without those marks, and the job output says so; if the feed can't be read, the cinema keeps its last good rows like any other.
   - **Sold-out marks are untested:** the reader takes them from the page's ticket data, and no show on the page was sold out when it was built. A show that sells out on the day itself is not marked.
