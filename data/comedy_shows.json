@@ -1,110 +1,13 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-27T08:23:22+00:00",
- "last_attempt_at": "2026-12-27T08:23:22+00:00",
+ "fetched_at": "2026-12-28T08:23:33+00:00",
+ "last_attempt_at": "2026-12-28T08:23:33+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "shows": [
    {
-    "title": "DINA MARTINA",
-    "start": "2026-12-27T15:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/dina-martina-27-dec-98d0e",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Sunday Potluck Hosted by Daniel Moquin",
-    "start": "2026-12-27T18:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Daniel Moquin"
-    ],
-    "link": "https://events.leapevents.com/event/sunday-potluck-2026-december27th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Comedy Spotlight",
-    "start": "2026-12-27T19:00:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Jesus Trejo",
-     "Damon Wayans Jr.",
-     "Chris Millhouse",
-     "Gary Cannon"
-    ],
-    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+jesus+trejo%2c+damon+wayans+jr.%2c+chris+millhouse%2c+gary+cannon+and+more+tba/14384584/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Chris D’Elia & Friends",
-    "start": "2026-12-27T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://tixr.com/e/218548",
-    "venue": "The Upstairs Comedy Club",
-    "neighborhood": "Downtown LA (Fashion District)",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "DINA MARTINA",
-    "start": "2026-12-27T19:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/dina-martina-27-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Sunday Headliners",
-    "start": "2026-12-27T20:00:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Laurie Kilmartin",
-     "Marc Maron",
-     "Jessie “Jetski” Johnson",
-     "Stephen Furey",
-     "Chris Spencer"
-    ],
-    "link": "https://thecomedystore.com/calendar/show/3798/2026-12-27t200000-0800-sunday-headliners",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "The Comedy Spotlight",
-    "start": "2026-12-27T21:15:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Ian Edwards",
-     "Laurie Kilmartin",
-     "Chris Millhouse",
-     "Gary Cannon"
-    ],
-    "link": "https://improv.com/hollywood/event/the+comedy+spotlight+ft.+nikki+glaser%2c+ian+edwards%2c+laurie+kilmartin%2c+chris+millhouse%2c+gary+cannon+and+more+tba/15137603/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Monday Potluck Hosted by Jackson Banks",
+    "title": "Hosted by Jackson Banks",
     "start": "2026-12-28T18:00:00-08:00",
     "room": "Original Room",
     "performers": [
@@ -117,14 +20,11 @@
     "source": "venue page"
    },
    {
-    "title": "Potluck: Friends & Family",
+    "title": "Friends & Family",
     "start": "2026-12-28T19:00:00-08:00",
     "room": "Original Room",
     "performers": [
-     "Jackson Banks",
-     "Rene Lancaster",
-     "Lily Smalheiser",
-     "JD Witherspoon"
+     "Jackson Banks"
     ],
     "link": "https://events.leapevents.com/event/potluck-2026-december28th",
     "venue": "The Comedy Store",
@@ -180,12 +80,12 @@
      "Lizzie Rose",
      "Karen Haber",
      "Daniel Lobell",
-     "Max Kestenbaum",
+     "Amy Ashton",
      "America Hill",
      "Yudhi Sharma",
      "Lina Green"
     ],
-    "link": "https://improv.com/hollywood/event/the+other+show+ft.+adam+barnhardt%2c+lizzie+rose%2c+karen+haber%2c+daniel+lobell%2c+max+kestenbaum%2c+america+hill%2c+yudhi+sharma%2c+lina+green%2c+ryan+clagg/14452124/",
+    "link": "https://improv.com/hollywood/event/the+other+show+ft.+adam+barnhardt%2c+lizzie+rose%2c+karen+haber%2c+daniel+lobell%2c+amy+ashton%2c+america+hill%2c+yudhi+sharma%2c+lina+green%2c+ryan+clagg/14452124/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -378,9 +278,12 @@
     "room": "The Main Room",
     "performers": [
      "Vinny Fasline",
-     "Tony Pape"
+     "Tony Pape",
+     "Danny Jolles",
+     "Kira Soltanovich",
+     "James Davis"
     ],
-    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline%2c+tony+pape+and+more+tba/15127173/",
+    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline%2c+tony+pape%2c+danny+jolles%2c+kira+soltanovich%2c+james+davis+and+more+tba/15127173/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -529,17 +432,6 @@
     "source": "venue page"
    },
    {
-    "title": "Early New Year's Eve in the OR",
-    "start": "2026-12-31T19:00:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/early-nye-2026",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "Horribly Funny",
     "start": "2026-12-31T19:00:00-08:00",
     "room": "Main Room",
@@ -551,6 +443,17 @@
      "Patton Oswalt"
     ],
     "link": "https://events.leapevents.com/event/early-horribly-2026-december31st",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Early New Year's Eve in the OR",
+    "start": "2026-12-31T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/early-nye-2026",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -633,22 +536,22 @@
     "source": "venue page"
    },
    {
-    "title": "Deon Cole",
+    "title": "New Year's Eve in the OR",
     "start": "2026-12-31T22:30:00-08:00",
-    "room": "Belly Room",
+    "room": "Original Room",
     "performers": [],
-    "link": "https://events.leapevents.com/event/deon-cole-2026-december31-late",
+    "link": "https://events.leapevents.com/event/or-late-nye-2026",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
    {
-    "title": "New Year's Eve in the OR",
+    "title": "Deon Cole",
     "start": "2026-12-31T22:30:00-08:00",
-    "room": "Original Room",
+    "room": "Belly Room",
     "performers": [],
-    "link": "https://events.leapevents.com/event/or-late-nye-2026",
+    "link": "https://events.leapevents.com/event/deon-cole-2026-december31-late",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -669,15 +572,26 @@
     "source": "venue page"
    },
    {
-    "title": "Headliners of the OR",
+    "title": "Headliners of the MR",
     "start": "2027-01-01T20:00:00-08:00",
-    "room": "Original Room",
+    "room": "Main Room",
     "performers": [
      "Esther Povitsky",
      "Dave Helem",
      "Josh Potter"
     ],
     "link": "https://events.leapevents.com/event/8pm-headliners-2027-january1st-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-01T21:30:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january1st-930pm-mr",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -886,54 +800,192 @@
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck",
+    "start": "2027-01-04T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mic-2027-january4th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2027-01-04T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/potluck-2027-january4th-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Benson Movie Interruption: Your Choice ft Jonathan Mangum, Bryan Fuller and Martha Kelly!",
+    "start": "2027-01-04T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-04T19:15:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Brian Monarch"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+brian+monarch+and+more+tba/15091873/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Comedian CP",
+    "start": "2027-01-04T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Chris “Comedian CP” Powell"
+    ],
+    "link": "https://events.leapevents.com/event/comedian-cp-2027-jan",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Joke Night",
+    "start": "2027-01-04T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "J.F. Harris",
+     "Mike Falzone"
+    ],
+    "link": "https://improv.com/hollywood/event/new+joke+night+ft.+j.f.+harris%2c+mike+falzone+and+more+tba/15058633/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Store Presents...",
+    "start": "2027-01-04T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "David Spade",
+     "Iliza Shlesinger",
+     "Jay Leno",
+     "Andrew Santino",
+     "Alfred Robles"
+    ],
+    "link": "https://events.leapevents.com/event/presents-2027-january4th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2027-01-04T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-january-04-2027-819217",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "First Draft Hosted by Frazer Smith",
+    "start": "2027-01-04T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://events.leapevents.com/event/pop-ins-2027-january4th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2027-01-04T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://events.leapevents.com/event/dds-2027-january4th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2027-01-04T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/15124343/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-27T08:23:24+00:00",
-    "last_ok": "2026-12-27T08:23:24+00:00",
-    "shows": 35,
-    "on_page": 35,
+    "checked": "2026-12-28T08:23:36+00:00",
+    "last_ok": "2026-12-28T08:23:36+00:00",
+    "shows": 40,
+    "on_page": 70,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-27T08:23:25+00:00",
-    "last_ok": "2026-12-27T08:23:25+00:00",
+    "checked": "2026-12-28T08:23:36+00:00",
+    "last_ok": "2026-12-28T08:23:36+00:00",
     "shows": 4,
     "on_page": 150,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-27T08:23:25+00:00",
-    "last_ok": "2026-12-27T08:23:25+00:00",
-    "shows": 16,
-    "on_page": 71,
+    "checked": "2026-12-28T08:23:37+00:00",
+    "last_ok": "2026-12-28T08:23:37+00:00",
+    "shows": 17,
+    "on_page": 69,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-27T08:23:25+00:00",
-    "last_ok": "2026-12-27T08:23:25+00:00",
-    "shows": 1,
-    "on_page": 14,
+    "checked": "2026-12-28T08:23:37+00:00",
+    "last_ok": "2026-12-28T08:23:37+00:00",
+    "shows": 0,
+    "on_page": 12,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-27T08:23:25+00:00",
-    "last_ok": "2026-12-27T08:23:25+00:00",
-    "shows": 6,
-    "on_page": 41,
+    "checked": "2026-12-28T08:23:37+00:00",
+    "last_ok": "2026-12-28T08:23:37+00:00",
+    "shows": 5,
+    "on_page": 39,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-27T08:23:26+00:00",
-    "last_ok": "2026-12-27T08:23:26+00:00",
-    "shows": 3,
+    "checked": "2026-12-28T08:23:37+00:00",
+    "last_ok": "2026-12-28T08:23:37+00:00",
+    "shows": 4,
     "on_page": 136,
     "error": null
    }

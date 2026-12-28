@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-27T08:23:22+00:00",
- "last_attempt_at": "2026-12-27T08:23:22+00:00",
+ "fetched_at": "2026-12-28T08:23:33+00:00",
+ "last_attempt_at": "2026-12-28T08:23:33+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-18",
-    "word": "shaheed",
-    "pos": "noun",
-    "definition": "(Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise.",
-    "senses": [
-     "(Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise."
-    ],
-    "link": "https://en.wiktionary.org/wiki/shaheed#English"
-   },
    {
     "date": "2026-12-19",
     "word": "tarnish",
@@ -114,21 +104,22 @@
      "(by extension)"
     ],
     "link": "https://en.wiktionary.org/wiki/go_brrr#English"
+   },
+   {
+    "date": "2026-12-28",
+    "word": "overtop",
+    "pos": "adverb",
+    "definition": "(now chiefly Canada, US) Over the top of; over; also, above the head; overhead.",
+    "senses": [
+     "(now chiefly Canada, US) Over the top of; over; also, above the head; overhead.",
+     "(transitive)",
+     "(intransitive, rare) Followed by over: to be higher than or rise above something. [...]"
+    ],
+    "link": "https://en.wiktionary.org/wiki/overtop#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-26",
-    "word": "tapatío",
-    "pos": "sustantivo, adjetivo",
-    "meaning_es": "Persona originaria de Guadalajara.",
-    "gloss_en": "person from Guadalajara",
-    "example": "Los tapatíos defienden la torta ahogada.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/tapat%C3%ADo",
-    "rae_link": "https://dle.rae.es/tapat%C3%ADo"
-   },
    {
     "date": "2026-12-27",
     "word": "pendejo",
@@ -216,6 +207,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/estar",
     "rae_link": "https://dle.rae.es/estar"
+   },
+   {
+    "date": "2027-01-04",
+    "word": "chiflado",
+    "pos": "adjetivo",
+    "meaning_es": "Consentido, mimado.",
+    "gloss_en": "spoiled",
+    "example": "Ese perro está bien chiflado.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/chiflado",
+    "rae_link": "https://dle.rae.es/chiflado"
    }
   ],
   "spanish_list_size": 269,

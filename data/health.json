@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-27T08:23:58+00:00",
- "last_attempt_at": "2026-12-27T08:23:58+00:00",
+ "fetched_at": "2026-12-28T08:26:38+00:00",
+ "last_attempt_at": "2026-12-28T08:26:38+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -17,7 +17,7 @@
     "key": "file:word_of_day",
     "label": "Word of the day",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.1 hours ago",
     "streak": 0,
     "since": null
    },
@@ -65,7 +65,7 @@
     "key": "file:comedy",
     "label": "Comedy venue list",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.1 hours ago",
     "streak": 0,
     "since": null
    },
@@ -73,7 +73,7 @@
     "key": "file:comedy_shows",
     "label": "Comedy calendars",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.1 hours ago",
     "streak": 0,
     "since": null
    },
@@ -88,10 +88,10 @@
    {
     "key": "file:jambase",
     "label": "JamBase",
-    "status": "ok",
-    "detail": "updated 0.0 hours ago",
-    "streak": 0,
-    "since": null
+    "status": "fail",
+    "detail": "last update failed: RuntimeError: GET https://musicbrainz.org/ws/2/artist/ failed: HTTP Error 503: Service Temporarily Unavailable",
+    "streak": 1,
+    "since": "2026-12-28T08:26:38+00:00"
    },
    {
     "key": "file:live_music",
@@ -105,7 +105,7 @@
     "key": "file:repertory",
     "label": "Repertory film",
     "status": "ok",
-    "detail": "updated 0.0 hours ago",
+    "detail": "updated 0.1 hours ago",
     "streak": 0,
     "since": null
    },
@@ -134,84 +134,84 @@
     "since": null
    }
   ],
-  "problems": 0,
+  "problems": 1,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    16,
     16,
     75,
     74,
     74,
     74,
-    71
+    71,
+    69
    ],
    "comedy:The Upstairs Comedy Club": [
-    2,
     4,
     16,
     3,
     15,
     15,
-    14
+    14,
+    12
    ],
    "comedy:Dynasty Typewriter": [
     7,
-    7,
     42,
     42,
     42,
     42,
-    41
+    41,
+    39
    ],
    "comedy:The Elysian": [
     2,
-    2,
     137,
     137,
     137,
     137,
+    136,
     136
    ],
    "venue:Permanent Records Roadhouse": [
     29,
-    29,
     31,
     29,
+    31,
     31,
     31,
     31
    ],
    "jambase:events": [
-    32,
     31,
     33,
     33,
     33,
     37,
+    33,
     33
    ],
    "eventbrite:Lyric Hyperion": [
-    9,
     9,
     11,
     11,
     11,
     12,
-    14
+    14,
+    17
    ],
    "eventbrite:Laugh Factory": [
-    11,
     12,
     12,
     12,
     12,
     14,
-    12
+    12,
+    11
    ],
    "eventbrite:Nico's": [
-    5,
     3,
+    1,
     1,
     1,
     1,
@@ -231,82 +231,82 @@
     0,
     0,
     0,
-    0,
+    2,
     2,
     2,
     2
    ],
    "comedy:The Comedy Store": [
-    27,
     33,
     46,
     35,
     44,
     44,
-    35
+    35,
+    70
    ],
    "comedy:The Ice House": [
     3,
-    3,
     152,
     152,
     152,
     152,
+    150,
     150
    ],
    "venue:The High Low": [
-    19,
     19,
     20,
     20,
     21,
     20,
-    20
+    20,
+    19
    ],
    "cinema:New Beverly Cinema": [
-    13,
     13,
     13,
     11,
     11,
     9,
-    6
+    6,
+    4
    ],
    "cinema:American Cinematheque": [
-    33,
     32,
     32,
     35,
     35,
     42,
-    42
+    42,
+    37
    ],
    "cinema:Vidiots": [
-    38,
     38,
     106,
     102,
     98,
     98,
-    90
+    90,
+    84
    ],
    "cinema:Academy Museum": [
-    8,
     10,
     10,
     9,
     9,
     11,
-    11
+    11,
+    10
    ],
    "19hz:events": [
-    449,
     490,
     520,
     544,
     544,
     532,
-    600
+    600,
+    611
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -331,13 +331,18 @@
     3,
     3,
     3,
-    3
+    3,
+    4
    ],
    "calendar:adventurers_club": [
     10,
     10,
     10,
+    10,
     10
+   ],
+   "cinema:Brain Dead Studios": [
+    62
    ]
   }
  }

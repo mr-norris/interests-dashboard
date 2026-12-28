@@ -1,10 +1,10 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-28T06:34:56+00:00",
- "last_attempt_at": "2026-12-28T06:34:56+00:00",
+ "fetched_at": "2026-12-28T08:23:45+00:00",
+ "last_attempt_at": "2026-12-28T08:23:45+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-21",
+  "week": "2026-12-28",
   "neighborhoods": [
    {
     "label": "Silver Lake",
@@ -82,50 +82,50 @@
   ],
   "picks": [
    {
-    "name": "Rasarumah",
-    "neighborhood": "Historic Filipinotown",
-    "area": "Beverly Blvd, western edge",
-    "price": "$$$",
+    "name": "Sōgo Roll Bar",
+    "neighborhood": "Highland Park",
+    "area": null,
+    "price": "$$",
     "tag": "new",
-    "cuisine": "Malaysian (Chinese-Malaysian)",
-    "note": "38-seat retro tiki-tinged room from chef Johnny Lee (ex-Pearl River Deli) with bold sambals, curries, shareable plates and rum drinks; Michelin-listed.",
-    "website": "https://rasarumah.com/",
-    "booking": "https://www.opentable.com/r/rasarumah-los-angeles",
+    "cuisine": "Japanese hand rolls",
+    "note": "Side-by-side bar seats to watch each hand roll get made, with sake flights and a relaxed patio.",
+    "website": "https://sogorollbar.com",
+    "booking": "https://sogorollbar.com/reservations",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Rasarumah%2C%203107%20Beverly%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=S%C5%8Dgo%20Roll%20Bar%2C%205535%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Bar Sawa",
-    "neighborhood": "Downtown LA",
-    "area": "Little Tokyo",
-    "price": "$$$$",
+    "name": "Dunsmoor",
+    "neighborhood": "Glassell Park",
+    "area": null,
+    "price": "$$$",
     "tag": "proven",
-    "cuisine": "Sushi omakase and cocktails",
-    "note": "Sushi Kaneyoshi's sister bar: an unmarked, eight-seat basement counter pairing Edomae nigiri with serious cocktails, and much easier to book than Kaneyoshi.",
-    "website": "https://restaurants.kaneyoshi.us/sawa.html",
-    "booking": "https://www.sevenrooms.com/explore/barsawa/reservations/create/search/?venues=barsawa,sushikaneyoshi,maisonkanatha,restaurantki",
+    "cuisine": "Wood-fired Southern American",
+    "note": "An ambitious, hearth-centered dinner that feels like a special-occasion splurge.",
+    "website": "https://www.dunsmoor.la/",
+    "booking": "https://www.opentable.com/r/dunsmoor-los-angeles",
     "reservations": null,
     "phone": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Bar%20Sawa%2C%20111%20S%20San%20Pedro%20St%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Dunsmoor%2C%203501%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Red Lion Tavern",
+    "name": "Greekman's",
     "neighborhood": "Silver Lake",
     "area": null,
     "price": "$$",
     "tag": "proven",
-    "cuisine": "German tavern",
-    "note": "A dark, wood-paneled beer hall with an upstairs patio and full German plates, for a casual, offbeat date.",
-    "website": "https://www.redliontavern.net",
-    "booking": null,
-    "reservations": "phone",
-    "phone": "(323) 662-5337",
-    "map": "https://www.google.com/maps/search/?api=1&query=Red%20Lion%20Tavern%2C%202366%20Glendale%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "cuisine": "Greek",
+    "note": "A vine-covered patio and a small speakeasy-style bar, with shared Greek plates and grilled fish.",
+    "website": "https://www.greekmansla.com",
+    "booking": "https://resy.com/cities/los-angeles-ca/venues/greekmans",
+    "reservations": null,
+    "phone": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=Greekman%27s%2C%202619%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 113,
-  "left_this_cycle": 98,
+  "left_this_cycle": 95,
   "cycle_used": [
    "Briciola",
    "Wife and the Somm",
@@ -141,7 +141,10 @@
    "Manuela",
    "Rasarumah",
    "Bar Sawa",
-   "Red Lion Tavern"
+   "Red Lion Tavern",
+   "Sōgo Roll Bar",
+   "Dunsmoor",
+   "Greekman's"
   ],
   "history": [
    {
@@ -182,6 +185,14 @@
      "Rasarumah",
      "Bar Sawa",
      "Red Lion Tavern"
+    ]
+   },
+   {
+    "week": "2026-12-28",
+    "picks": [
+     "Sōgo Roll Bar",
+     "Dunsmoor",
+     "Greekman's"
     ]
    }
   ],

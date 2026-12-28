@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -832,6 +832,24 @@
    "jambase_name": "Kyuss",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-18"
+  },
+  "Marcus King||": {
+   "name": "Marcus King",
+   "mbid": "955bc3c8-36d4-47e8-9648-f6728c613583",
+   "mb_name": "Marcus King",
+   "jambase": "jambase:2614403",
+   "jambase_name": "Marcus King",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-28"
+  },
+  "The Marcus King Band||": {
+   "name": "The Marcus King Band",
+   "mbid": "15f8b799-4c43-4f39-8ceb-9cdce7051b51",
+   "mb_name": "The Marcus King Band",
+   "jambase": "jambase:50290",
+   "jambase_name": "The Marcus King Band",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-28"
   }
  },
  "venues": {

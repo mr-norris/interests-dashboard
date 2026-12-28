@@ -1,8 +1,8 @@
 {
  "source": "jambase",
  "fetched_at": "2026-12-27T08:23:32+00:00",
- "last_attempt_at": "2026-12-27T08:23:32+00:00",
- "error": null,
+ "last_attempt_at": "2026-12-28T08:23:45+00:00",
+ "error": "RuntimeError: GET https://musicbrainz.org/ws/2/artist/ failed: HTTP Error 503: Service Temporarily Unavailable",
  "data": {
   "events": [
    {

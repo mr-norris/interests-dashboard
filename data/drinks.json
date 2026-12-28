@@ -1,51 +1,49 @@
 {
  "source": "drinks",
- "fetched_at": "2026-12-28T06:34:56+00:00",
- "last_attempt_at": "2026-12-28T06:34:56+00:00",
+ "fetched_at": "2026-12-28T08:23:45+00:00",
+ "last_attempt_at": "2026-12-28T08:23:45+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-21",
+  "week": "2026-12-28",
   "picks": [
    {
-    "name": "The Grant",
-    "neighborhood": "Glassell Park",
+    "name": "The 1917 at San Antonio Winery",
+    "neighborhood": "Lincoln Heights",
     "area": null,
     "types": [
-     "cocktails",
+     "wine"
+    ],
+    "price": null,
+    "note": "Wine bar and bistro inside the city's oldest working winery.",
+    "website": null,
+    "booking": "https://www.exploretock.com/sanantoniowinerylosangeles",
+    "map": "https://www.google.com/maps/search/?api=1&query=The%201917%20at%20San%20Antonio%20Winery%2C%20737%20Lamar%20St%2C%20Los%20Angeles%2C%20CA"
+   },
+   {
+    "name": "Zebulon",
+    "neighborhood": "Frogtown",
+    "area": null,
+    "types": [
      "bars"
     ],
     "price": null,
-    "note": "Neighborhood cocktail bar beside Solarc and Dunsmoor.",
-    "website": "https://www.thegrantbarla.com/",
+    "note": "Music venue with a front cafe-bar and patio open on show nights.",
+    "website": "https://zebulon.la/",
     "booking": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Grant%2C%203515%20N%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Zebulon%2C%202478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Kippered",
+    "name": "Homage Brewing",
     "neighborhood": "Downtown LA",
-    "area": null,
+    "area": "Chinatown",
     "types": [
-     "wine"
+     "beer"
     ],
     "price": null,
-    "note": "Historic Core wine and tinned-fish bar from the DTLA Cheese team.",
-    "website": "https://www.dtlacheese.com/about-4",
+    "note": "Chinatown taproom for the brewery's saisons, lagers and hoppy beers, with natural wine too.",
+    "website": "https://www.homagebrewing.com/",
     "booking": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Kippered%2C%20361%20S%20Broadway%2C%20Los%20Angeles%2C%20CA"
-   },
-   {
-    "name": "The Hermosillo",
-    "neighborhood": "Highland Park",
-    "area": null,
-    "types": [
-     "beer",
-     "wine"
-    ],
-    "price": null,
-    "note": "Taproom for Highland Park Brewery with wine, bar food and a patio.",
-    "website": null,
-    "booking": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hermosillo%2C%205125%20York%20Blvd%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Homage%20Brewing%2C%201219%20N%20Main%20St%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 77,
@@ -55,7 +53,7 @@
    "beer": 19,
    "bars": 21
   },
-  "left_this_cycle": 68,
+  "left_this_cycle": 65,
   "cycle_used": [
    "Walt's Bar",
    "Bar Stella",
@@ -65,7 +63,10 @@
    "Johnny's Cocktails & Hi-Fi",
    "The Grant",
    "Kippered",
-   "The Hermosillo"
+   "The Hermosillo",
+   "The 1917 at San Antonio Winery",
+   "Zebulon",
+   "Homage Brewing"
   ],
   "history": [
    {
@@ -90,6 +91,14 @@
      "The Grant",
      "Kippered",
      "The Hermosillo"
+    ]
+   },
+   {
+    "week": "2026-12-28",
+    "picks": [
+     "The 1917 at San Antonio Winery",
+     "Zebulon",
+     "Homage Brewing"
     ]
    }
   ]

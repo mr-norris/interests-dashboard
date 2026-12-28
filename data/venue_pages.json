@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-27T08:23:53+00:00",
- "last_attempt_at": "2026-12-27T08:23:53+00:00",
+ "fetched_at": "2026-12-28T08:26:34+00:00",
+ "last_attempt_at": "2026-12-28T08:26:34+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Heavy Karaoke w/ Jack",
-    "start": "2026-12-27T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2026-12-27/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Music Mondays: Chord Four",
     "start": "2026-12-28T20:00:00-08:00",
@@ -579,16 +568,16 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-27T08:23:54+00:00",
+    "last_ok": "2026-12-28T08:26:34+00:00",
     "shows": 29,
     "on_page": 31,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-27T08:23:56+00:00",
-    "shows": 20,
-    "on_page": 20,
+    "last_ok": "2026-12-28T08:26:36+00:00",
+    "shows": 19,
+    "on_page": 19,
     "error": null
    }
   },

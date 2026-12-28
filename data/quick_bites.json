@@ -1,49 +1,50 @@
 {
  "source": "quick_bites",
- "fetched_at": "2026-12-28T06:34:56+00:00",
- "last_attempt_at": "2026-12-28T06:34:56+00:00",
+ "fetched_at": "2026-12-28T08:23:45+00:00",
+ "last_attempt_at": "2026-12-28T08:23:45+00:00",
  "error": null,
  "data": {
-  "week": "2026-12-21",
+  "week": "2026-12-28",
   "picks": [
    {
-    "name": "Spoke Bicycle Cafe",
-    "neighborhood": "Frogtown",
+    "name": "Lemon Poppy Kitchen",
+    "neighborhood": "Glassell Park",
     "area": null,
     "types": [
      "other"
     ],
-    "cuisine": "Cafe",
+    "cuisine": "Breakfast and lunch",
     "price": "$$",
-    "note": "Bike-path cafe: sandwiches, bowls and beer; closes 6 PM (8 PM Sundays).",
-    "website": "https://www.spokebicyclecafe.com/",
-    "map": "https://www.google.com/maps/search/?api=1&query=Spoke%20Bicycle%20Cafe%2C%203050%20N%20Coolidge%20Ave%2C%20Los%20Angeles%2C%20CA"
+    "note": "Daytime cafe for breakfast plates and sandwiches; daily 8 AM-4 PM.",
+    "website": "https://lemonpoppykitchen.com/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Lemon%20Poppy%20Kitchen%2C%203324%20Verdugo%20Rd%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Taquería Frontera",
-    "neighborhood": "Cypress Park",
-    "area": null,
+    "name": "Tacos Tumbras a Tomas",
+    "neighborhood": "Downtown LA",
+    "area": "Historic Core",
     "types": [
      "tacos"
     ],
-    "cuisine": "Tacos and burritos",
+    "cuisine": "Tacos",
     "price": "$",
-    "note": "Carne asada tacos, queso tacos and burritos, mostly under $12.",
+    "note": "Grand Central Market stall for big carnitas and asada tacos; to 9 PM.",
     "website": null,
-    "map": "https://www.google.com/maps/search/?api=1&query=Taquer%C3%ADa%20Frontera%2C%20700%20Cypress%20Ave%2C%20Los%20Angeles%2C%20CA"
+    "map": "https://www.google.com/maps/search/?api=1&query=Tacos%20Tumbras%20a%20Tomas%2C%20317%20S%20Broadway%2C%20Los%20Angeles%2C%20CA"
    },
    {
-    "name": "Prime Pizza",
-    "neighborhood": "Downtown LA",
-    "area": "Little Tokyo",
+    "name": "The Oinkster",
+    "neighborhood": "Eagle Rock",
+    "area": null,
     "types": [
-     "pizza"
+     "burgers",
+     "sandwiches"
     ],
-    "cuisine": "New York-style pizza",
-    "price": "$",
-    "note": "New York-style slices and pies; local chain; to midnight Fri-Sat.",
-    "website": "https://primepizza.com/",
-    "map": "https://www.google.com/maps/search/?api=1&query=Prime%20Pizza%2C%20141%20S%20Central%20Ave%2C%20Los%20Angeles%2C%20CA"
+    "cuisine": "Burgers and pastrami",
+    "price": "$$",
+    "note": "Counter-service burgers and pastrami; daily 11 AM-9 PM.",
+    "website": "https://theoinkster.com/",
+    "map": "https://www.google.com/maps/search/?api=1&query=The%20Oinkster%2C%202005%20Colorado%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
   "pool_size": 67,
@@ -55,7 +56,7 @@
    "noodles": 10,
    "other": 16
   },
-  "left_this_cycle": 58,
+  "left_this_cycle": 55,
   "cycle_used": [
    "Tacos Delta",
    "Viet on Fletcher",
@@ -65,7 +66,10 @@
    "Bodega Park",
    "Spoke Bicycle Cafe",
    "Taquería Frontera",
-   "Prime Pizza"
+   "Prime Pizza",
+   "Lemon Poppy Kitchen",
+   "Tacos Tumbras a Tomas",
+   "The Oinkster"
   ],
   "history": [
    {
@@ -90,6 +94,14 @@
      "Spoke Bicycle Cafe",
      "Taquería Frontera",
      "Prime Pizza"
+    ]
+   },
+   {
+    "week": "2026-12-28",
+    "picks": [
+     "Lemon Poppy Kitchen",
+     "Tacos Tumbras a Tomas",
+     "The Oinkster"
     ]
    }
   ]
