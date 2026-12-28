@@ -928,14 +928,45 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
 // The next week at five repertory cinemas (data/repertory.json, read daily from each cinema's schedule): film prints
 // and guests (Q&A, introductions) marked, three shown and the rest behind an expander. The data also names the owner's
 // directors, but the page doesn't show them (owner, November 30, 2026).
+//
+// Theater drop-down (owner, December 27, 2026): "All theaters", then each theater with a screening this week, in
+// alphabetical order. One at a time; it works together with the neighborhood buttons and, like them, is never
+// stored, so every visit starts with all theaters. A theater is a row's venue without its room ("Academy Museum ·
+// Ted Mann" is the Academy Museum); the Cinematheque's three theaters are listed apart.
+let repTheater = "";
+const theaterOf = (s) => String(s.venue || "").split(" · ")[0];
+function theaterMenu(root, theaters) {
+  let bar = document.getElementById("repertory-filters");
+  if (theaters.length < 2) { if (bar) bar.remove(); return; }
+  if (!bar) {
+    bar = el("div", "rep-filter");
+    bar.id = "repertory-filters";
+    const menu = document.createElement("select");
+    menu.setAttribute("aria-label", "Show one theater's screenings");
+    menu.addEventListener("change", () => { repTheater = menu.value; hoodRedraws.repertory(); });
+    bar.append(menu);
+    root.before(bar);
+  }
+  const menu = bar.querySelector("select");
+  menu.replaceChildren(...[["", "All theaters"], ...theaters.map((t) => [t, t])].map(([value, label]) => {
+    const o = el("option", null, label);
+    o.value = value;
+    return o;
+  }));
+  menu.value = repTheater;
+}
 function renderRepertory(file) {
   const root = document.getElementById("repertory-body");
   const d = (file && file.data) || {};
   hoodRedraws.repertory = () => renderRepertory(file);
   const now = Date.now() - 36e5;
   const end = Date.now() + (d.window_days || 7) * 864e5;
-  const list = (d.screenings || [])
-    .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
+  const week = (d.screenings || []).filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; });
+  const theaters = [...new Set(week.map(theaterOf))].filter(Boolean).sort((a, b) => a.localeCompare(b));
+  if (!theaters.includes(repTheater)) repTheater = "";
+  theaterMenu(root, theaters);
+  const list = week
+    .filter((s) => !repTheater || theaterOf(s) === repTheater)
     .filter((s) => inHoods(s.hood !== undefined ? s.hood : ((d.cinemas || {})[s.cinema] || {}).hood))
     .map((s) => ({
       ...s,
@@ -948,7 +979,8 @@ function renderRepertory(file) {
     appendShort(box, list, false, (n) => `${n} more this week`, true); // no star or director names (owner, November 30, 2026)
     parts.push(box);
   } else {
-    parts.push(el("p", "note", hoodFilter.size ? `No screenings in ${hoodPhrase()} this week.` : "No screenings listed for the next week yet."));
+    const at = repTheater ? ` at ${repTheater}` : "";
+    parts.push(el("p", "note", hoodFilter.size || at ? `No screenings${at}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""} this week.` : "No screenings listed for the next week yet."));
   }
   const cinemas = Object.entries(d.cinemas || {});
   for (const [name, c] of cinemas) {
