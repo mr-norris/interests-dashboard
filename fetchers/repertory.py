@@ -1,4 +1,4 @@
-"""Repertory film (issue #15): the next week of screenings at four LA repertory cinemas.
+"""Repertory film (issue #15): the next week of screenings at five LA repertory cinemas.
 
 The owner approved reading each cinema's schedule on November 30, 2026, after a check of each site:
   - New Beverly Cinema     thenewbev.com/schedule/ (plain HTML)       robots allows all; no terms found
@@ -10,7 +10,12 @@ The owner approved reading each cinema's schedule on November 30, 2026, after a 
   - Academy Museum         its calendar page, then each screening's     robots allows all, but its terms call "any robot,
                            page for showtimes (schema.org data)         spider or other automated device or process"
                                                                         unauthorized; the owner chose to read it anyway
-Requests a day: New Beverly 1, Vidiots 1, Cinematheque 2, Academy Museum 1 plus one per screening (about 12).
+  - Brain Dead Studios     the same ticketing system's listings feed,   no robots.txt and no terms of its own; the Brain
+                           then its "coming soon" page for each film's   Dead shop's terms bar copying the site in general
+                           format and the events the feed leaves out     words and say nothing on automated access.
+                                                                        Approved by the owner on December 27, 2026
+Requests a day: New Beverly 1, Vidiots 1, Cinematheque 2, Academy Museum 1 plus one per screening (about 12),
+Brain Dead Studios 2.
 
 Each screening is marked where it applies: a film print (35mm, 70mm, 16mm, nitrate), a guest (Q&A, introduction,
 "with" a filmmaker or actor) and the owner's directors (config/film-directors.json, matched on film titles, with a
@@ -151,8 +156,8 @@ def new_beverly(cfg: dict, start: date, end: date) -> list[dict]:
     return out
 
 
-def vidiots(cfg: dict, start: date, end: date) -> list[dict]:
-    d = get_json("https://vidiotsfoundation.org/wp-json/nj/v1/showtime/listings", timeout=30)
+def listings(d: dict, venue: str, fallback: str) -> list[dict]:
+    """Screenings from the listings feed that Vidiots' and Brain Dead Studios' ticketing system publishes."""
     movies = {m["movie_id"]: m for m in d.get("movies", [])}
     out = []
     for st in d.get("showtimes", []):
@@ -165,10 +170,88 @@ def vidiots(cfg: dict, start: date, end: date) -> list[dict]:
         if not name:
             continue
         year = int(m["release_year"]) if str(m.get("release_year") or "").isdigit() else None
-        out.append({"title": name, "venue": "Vidiots", "start": t.isoformat(), "link": st.get("purchase_url") or cfg["link"],
+        out.append({"title": name, "venue": venue, "start": t.isoformat(), "link": html.unescape(st.get("purchase_url") or "") or fallback,
                     "note": clean(st.get("qualifier") or "") or None, "sold_out": False, "year": year, "decade": None,
                     "text": f"{name} {st.get('qualifier') or ''}"})
     return out
+
+
+def vidiots(cfg: dict, start: date, end: date) -> list[dict]:
+    return listings(get_json("https://vidiotsfoundation.org/wp-json/nj/v1/showtime/listings", timeout=30), "Vidiots", cfg["link"])
+
+
+def coming_soon(page: str) -> list[dict]:
+    """Every showtime on Brain Dead Studios' "coming soon" page: title, start, ticket link, the film's format
+    ("35mm", "DCP") and whether it is sold out. One block per film or event, each with its showtime buttons."""
+    sold = set()
+    for blob in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S):
+        try:
+            nodes = json.loads(blob)
+        except json.JSONDecodeError:
+            continue
+        for n in (nodes.get("@graph", [nodes]) if isinstance(nodes, dict) else []):
+            offers = n.get("offers") if isinstance(n, dict) else None
+            if offers and "SoldOut" in str(offers) and "InStock" not in str(offers):
+                sold.add(html.unescape(str(n.get("url") or "")))
+    out = []
+    for block in re.split(r'<h2 class="show-title">', page)[1:]:
+        title = re.search(r'<a class="title"[^>]*>(.*?)</a>', block, re.S)
+        fmt = re.search(r'Format:\s*</span>\s*([^<]+)', block)
+        if not title:
+            continue
+        for stamp, link, label in re.findall(r'<li data-date="(\d+)"\s*>\s*<a href="([^"]+)"[^>]*class="showtime"[^>]*>([^<]+)</a>', block):
+            hm = clock(label)
+            if not hm:
+                continue
+            day = datetime.fromtimestamp(int(stamp), LA).date()
+            link = html.unescape(link)
+            out.append({"title": clean(title.group(1)), "start": datetime(day.year, day.month, day.day, *hm, tzinfo=LA).isoformat(),
+                        "link": link, "format": clean(fmt.group(1)) if fmt else None,
+                        "sold_out": link in sold or bool(re.search(r"(?i)sold out", label))})
+    return out
+
+
+def with_page(rows: list[dict], shown: list[dict], venue: str, earlier: dict | None = None) -> list[dict]:
+    """The feed's screenings, each with its format and sold-out mark from the page, plus the page's showtimes the
+    feed leaves out (events the cinema sells elsewhere). A showtime is matched by its ticket link, or by its title
+    and start when the two give the link differently. The page starts tomorrow, so today's screenings take the
+    marks an earlier run kept for them ('earlier': ticket link to that screening's row)."""
+    def key(x: dict) -> tuple:
+        return words(x["title"]), x["start"]
+    by_link, by_key = {p["link"]: p for p in shown}, {key(p): p for p in shown}
+    out = []
+    for r in rows:
+        p = by_link.get(r["link"]) or by_key.get(key(r))
+        if p is None:
+            was = (earlier or {}).get(r["link"]) or {}
+            p = {"format": was.get("print"), "sold_out": was.get("sold_out")}
+        out.append({**r, "sold_out": bool(p.get("sold_out")), "text": f"{r['text']} {p.get('format') or ''}"})
+    have, have_keys = {r["link"] for r in rows}, {key(r) for r in rows}
+    for p in shown:
+        if p["link"] not in have and key(p) not in have_keys:
+            out.append({"title": p["title"], "venue": venue, "start": p["start"], "link": p["link"], "note": None,
+                        "sold_out": p["sold_out"], "year": None, "decade": None, "text": f"{p['title']} {p['format'] or ''}"})
+    return out
+
+
+def brain_dead(cfg: dict, start: date, end: date) -> list[dict]:
+    rows = listings(get_json("https://studios.wearebraindead.com/wp-json/nj/v1/showtime/listings", timeout=30),
+                    "Brain Dead Studios", cfg["link"])
+    try:
+        shown = coming_soon(get("https://studios.wearebraindead.com/coming-soon/"))
+        if not shown:
+            raise ValueError("no showtimes found on the page; its layout may have changed")
+    except Exception as e:  # noqa: BLE001
+        # The feed alone still lists the films; only the format marks, sold-out marks and extra events are lost.
+        print(f"[repertory] Brain Dead Studios: its coming-soon page couldn't be read ({type(e).__name__}: {e}); "
+              "listing the feed's screenings without film formats", file=sys.stderr)
+        shown = []
+    try:
+        kept = (json.loads((DATA_DIR / "repertory.json").read_text()).get("data") or {}).get("screenings") or []
+    except (FileNotFoundError, json.JSONDecodeError):
+        kept = []
+    earlier = {s["link"]: s for s in kept if s.get("cinema") == "Brain Dead Studios" and s.get("link")}
+    return with_page(rows, shown, "Brain Dead Studios", earlier)
 
 
 def cinematheque(cfg: dict, start: date, end: date) -> list[dict]:
@@ -261,7 +344,8 @@ def academy_museum(cfg: dict, start: date, end: date) -> list[dict]:
     return out
 
 
-READERS = {"New Beverly Cinema": new_beverly, "American Cinematheque": cinematheque, "Vidiots": vidiots, "Academy Museum": academy_museum}
+READERS = {"New Beverly Cinema": new_beverly, "American Cinematheque": cinematheque, "Vidiots": vidiots, "Academy Museum": academy_museum,
+           "Brain Dead Studios": brain_dead}
 
 
 def fetch() -> dict:

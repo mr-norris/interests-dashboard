@@ -65,8 +65,9 @@ jobs:
         working-directory: fetchers
         run: python comedy_shows.py
 
-      # Repertory film: the next week at New Beverly, the American Cinematheque, Vidiots and the Academy Museum,
-      # read from each cinema's own schedule (approved by the owner, November 30, 2026). Each cinema fails on its own.
+      # Repertory film: the next week at New Beverly, the American Cinematheque, Vidiots, the Academy Museum and
+      # Brain Dead Studios, read from each cinema's own schedule (approved by the owner, November 30, 2026; Brain
+      # Dead Studios, December 27, 2026). Each cinema fails on its own.
       - name: Repertory film
         continue-on-error: true
         timeout-minutes: 5

@@ -35,7 +35,7 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
 | Row 1, right | **Before/After Dinner** | Evening drop-in options for the next seven nights (code calls it `tonight`) |
 | Row 2, left (under Restaurants) | **Quick Bites** | Three casual Eastside counter spots a week, with a food search box (code and data call it `quick_bites`) |
 | Row 2, right (under Before/After Dinner) | **Drinks** | Three Eastside bar picks a week, with four type buttons (code and data call it `drinks`) |
-| Row 3, left | **Movies** | The next week at four repertory cinemas (code calls it `repertory`) |
+| Row 3, left | **Movies** | The next week at five repertory cinemas (code calls it `repertory`) |
 | Row 3, right | **Comedy** | The next week of comedy |
 | Row 4, left | **My Picks** | Shows by tracked artists in the next six months, plus art shows by the owner's watched artists (the "Live music" section below covers this and the next) |
 | Row 4, right | **Live Music** | Other concerts at the owner's venues this week (headed "Who else is playing this week" until December 8, 2026) |
@@ -187,9 +187,17 @@ Every screening in the next week (`window_days` 7), three shown and the rest beh
 | Vidiots | Its ticketing system's public listings feed | nothing on automated access | 1 |
 | American Cinematheque (Aero, Egyptian, Los Feliz 3) | The feed its own calendar page loads | **forbid crawling and scraping; the owner chose to read it anyway** | 2 |
 | Academy Museum | Its calendar page, then each screening's page | **call automated access unauthorized; the owner chose to read it anyway** | about 13 |
+| Brain Dead Studios | Its ticketing system's public listings feed (the system Vidiots uses), then its "coming soon" page | no robots.txt and no terms of its own; the Brain Dead shop's terms bar copying the site in general words and say nothing on automated access | 2 |
 
 - Rows mark film prints (35mm, 70mm, 16mm, nitrate), in-person guests and Q&As, and sold-out shows.
 - Left out: members-only Cinematheque screenings, and its Directors Village, Culver and virtual events.
+- **Brain Dead Studios** (611 N Fairfax Ave, Fairfax; added at the owner's request, who first asked for it in My Picks and chose Movies):
+  - **Two requests a day.** The feed gives every showtime about five weeks ahead (title, time, ticket link, release year) but no film format. The "coming soon" page gives each film's format ("35mm", "DCP"), and the events the feed leaves out.
+  - **Events sold on DICE are listed as screenings** (the owner's choice), linking to wherever the cinema sells the ticket: a double feature, a comedy special's screening. No DICE page is read.
+  - **The page starts tomorrow**, so today's screenings keep the 35mm and sold-out marks an earlier run gave them. If the page can't be read, the feed's screenings are still listed, without those marks, and the job output says so; if the feed can't be read, the cinema keeps its last good rows like any other.
+  - **Sold-out marks are untested:** the reader takes them from the page's ticket data, and no show on the page was sold out when it was built. A show that sells out on the day itself is not marked.
+  - Fairfax has no neighborhood button, so its screenings drop out under any button, as the New Beverly's do.
+  - The rules are `listings`, `coming_soon` and `with_page` in `repertory.py`, covered by `tests/test_repertory_brain_dead.py`. If the site ever refuses the job, rule 4 applies.
 - `config/film-directors.json` holds five directors (Herzog, Morris, Osorno, Tarantino, Fincher) and their films. The job still records matches as `directors` in the data, but the page no longer shows the star or names. Titles other films share carry `year` and `needs_year`.
 
 ### Comedy (`comedy_shows.py`, `comedy.py`, `eventbrite_shows.py`, `config/comedy-venues.json`)
@@ -357,7 +365,7 @@ Muse is another agent the owner runs outside this project. It watches Instagram 
 - **The Adventurers' Club (issue #12, closed):** built as a talks source (see "Before/After Dinner"). The issue was first written as a roundup of outdoor outings (Sierra Club, REI and the like); the owner named this club instead, so none of that was built. Worth watching in the first weeks: the first night to reach the page (January 7, 2027, which shows from December 31), and whether the club ever uses a category other than Open Night and Club Dark (the job output names any).
 - **A Desert page (issue #65):** a second page covering the desert (Joshua Tree, Yucca Valley, Pioneertown, Twentynine Palms, Palm Springs and nearby). Only the issue exists; the owner will add the details. Nothing is defined or built.
 - **Other open issues:** #18 calendar and Partiful (needs private hosting), #11 films, #10 hike of the week, #3 videos.
-- **Code:** `assets/app.js` is one file of about 1,570 lines, past the point where it should be split (roughly 1,500, or when the site gets a second page); the split is not done yet. `assets/sports.js` relies on helpers in `app.js`, so a second page that shows Sports is the moment to split. Tests cover only the show-kind rule, the 19hz reader and its merge check, the billed-artist rule, the weekly cleanup, the pull-request summary, the art neighborhood rule, watched artists' art picks, the neighborhood filter's naming rule, the Drinks list check and weekly pick, the Quick Bites list check, the venue JamBase ID check, the check for an artist listed twice, the easter egg's link check, the closing-story match with its issue text, the shared page request, the home screen app's files, The Upstairs' date lines, what the health check counts for page readers, the talk series (the list check, what counts as a talk, where a talk is), and The Adventurers' Club's calendar (reading the file, which nights are kept, its rows in the merged list).
+- **Code:** `assets/app.js` is one file of about 1,570 lines, past the point where it should be split (roughly 1,500, or when the site gets a second page); the split is not done yet. `assets/sports.js` relies on helpers in `app.js`, so a second page that shows Sports is the moment to split. Tests cover only the show-kind rule, the 19hz reader and its merge check, the billed-artist rule, the weekly cleanup, the pull-request summary, the art neighborhood rule, watched artists' art picks, the neighborhood filter's naming rule, the Drinks list check and weekly pick, the Quick Bites list check, the venue JamBase ID check, the check for an artist listed twice, the easter egg's link check, the closing-story match with its issue text, the shared page request, the home screen app's files, The Upstairs' date lines, what the health check counts for page readers, the talk series (the list check, what counts as a talk, where a talk is), The Adventurers' Club's calendar (reading the file, which nights are kept, its rows in the merged list), and Brain Dead Studios' screenings (the feed, the page's formats and extra events, the two joined).
 
 ## Working agreements
 

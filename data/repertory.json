@@ -137,6 +137,21 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "The Social Network",
+    "venue": "Brain Dead Studios",
+    "start": "2026-12-27T17:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1472246/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "David Fincher"
+    ],
+    "hood": null
+   },
+   {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "venue": "New Beverly",
     "start": "2026-12-27T18:30:00-08:00",
@@ -229,6 +244,19 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Chungking Express",
+    "venue": "Brain Dead Studios",
+    "start": "2026-12-27T20:15:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1472250/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "\"The Critic\" / FRANK",
@@ -351,6 +379,21 @@
     "hood": null
    },
    {
+    "title": "Zodiac",
+    "venue": "Brain Dead Studios",
+    "start": "2026-12-28T19:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1472260/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "David Fincher"
+    ],
+    "hood": null
+   },
+   {
     "title": "Slave of the Cannibal God",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-28T22:00:00-08:00",
@@ -443,6 +486,19 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Phantom Thread",
+    "venue": "Brain Dead Studios",
+    "start": "2026-12-29T19:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1472261/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "Jo Jo Dancer, Your Life Is Calling",
@@ -575,6 +631,21 @@
     "print": null,
     "guest": false,
     "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Fight Club",
+    "venue": "Brain Dead Studios",
+    "start": "2026-12-30T19:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1472263/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "David Fincher"
+    ],
     "hood": null
    },
    {
@@ -750,6 +821,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "Best in Show",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-01T18:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500004/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Sorcerer",
     "venue": "Egyptian Theatre (Cinematheque)",
     "start": "2027-01-01T19:00:00-08:00",
@@ -784,6 +868,19 @@
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": "70mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Rumble Fish",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-01T21:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1515588/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
     "guest": false,
     "directors": [],
     "hood": null
@@ -854,6 +951,19 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "The SpongeBob SquarePants Movie",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-02T13:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500026/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "The Philadelphia Story",
     "venue": "Vidiots",
     "start": "2027-01-02T14:00:00-08:00",
@@ -906,6 +1016,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "Johnny Mnemonic: In Black & White",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-02T16:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500028/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Minotaur",
     "venue": "Vidiots",
     "start": "2027-01-02T17:30:00-08:00",
@@ -928,6 +1051,19 @@
     "cinema": "American Cinematheque",
     "print": null,
     "guest": true,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Neon Genesis Evangelion: The End of Evangelion",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-02T18:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1515602/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
     "directors": [],
     "hood": null
    },
@@ -997,6 +1133,19 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "Junk Head",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-02T21:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1515619/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "The Fog",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2027-01-02T22:00:00-08:00",
@@ -1047,6 +1196,21 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Fitzcarraldo",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-03T13:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500049/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [
+     "Werner Herzog"
+    ],
+    "hood": null
    },
    {
     "title": "Mystic River",
@@ -1127,6 +1291,19 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "Perfect Days",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-03T17:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500050/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "The Umbrellas of Cherbourg / the Young Girls of Rochefort",
     "venue": "Egyptian Theatre (Cinematheque)",
     "start": "2027-01-03T18:00:00-08:00",
@@ -1205,6 +1382,19 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "Paris, Texas",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-03T20:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1518546/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Elena",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2027-01-03T22:15:00-08:00",
@@ -1253,6 +1443,15 @@
     "on_page": 11,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
+    "hood": null
+   },
+   "Brain Dead Studios": {
+    "ok": true,
+    "last_ok": "2026-12-28T01:29:08+00:00",
+    "screenings": 14,
+    "on_page": 64,
+    "error": null,
+    "link": "https://studios.wearebraindead.com/coming-soon/",
     "hood": null
    }
   }

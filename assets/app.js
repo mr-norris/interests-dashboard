@@ -925,7 +925,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
 
 // ---------- Movies (repertory film) ----------
 
-// The next week at four repertory cinemas (data/repertory.json, read daily from each cinema's schedule): film prints
+// The next week at five repertory cinemas (data/repertory.json, read daily from each cinema's schedule): film prints
 // and guests (Q&A, introductions) marked, three shown and the rest behind an expander. The data also names the owner's
 // directors, but the page doesn't show them (owner, November 30, 2026).
 function renderRepertory(file) {
