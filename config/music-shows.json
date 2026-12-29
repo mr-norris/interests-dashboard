@@ -417,6 +417,33 @@
       ],
       "link": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet",
       "note": "Checked on the ticket page 2026-12-18."
+    },
+    {
+      "title": "Martin Luther King Jr. Day Concert",
+      "venue": "Skirball Cultural Center",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "doors": "18:00",
+      "cover": "Free",
+      "performers": [
+        "Inner City Youth Orchestra of Los Angeles"
+      ],
+      "link": "https://www.skirball.org/programs/martin-luther-king-jr-day-concert-0",
+      "note": "Orchestra with choir, in Herscher Hall; free with a reservation. Added by the owner (issue #17). Checked on the Skirball's site 2026-12-29."
+    },
+    {
+      "title": "Late Night! The Comic Book Revolution",
+      "venue": "Skirball Cultural Center",
+      "date": "2027-01-29",
+      "time": "18:30",
+      "kind": "event",
+      "cover": "$20",
+      "performers": [
+        "Daedelus",
+        "Comics O'Clock"
+      ],
+      "link": "https://www.skirball.org/programs/late-night-comic-book-revolution",
+      "note": "A mixed late night, 6:30 to 10 PM, not a concert: comics readings and comedy from Comics O'Clock (7 and 8:30 PM), a set by the electronic musician Daedelus with live drawing (no set time given), art making and a comics fair. $20; $15 seniors, students and children; free to members. Added by the owner as an event (issue #17). Checked on the Skirball's site 2026-12-29."
     }
   ]
 }

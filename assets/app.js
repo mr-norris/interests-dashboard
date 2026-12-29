@@ -441,10 +441,12 @@ function allShows(d, ebFile) {
 //     (Misc.) but not Live music. Bingo wasn't part of that request, so it still shows in Live music.
 //   - Misc. in Before/After Dinner: karaoke, trivia, bingo, other events, and venue-calendar rows not confirmed
 //     as music (`unconfirmed`, from live_music.py's JamBase cross-check).
+//   - An event (a mixed night such as a museum's late night; issue #17) is not a concert either: Before/After
+//     Dinner (Misc.) at a pop-in venue, but not Live music. A tracked act's event still shows in My Picks.
 //   - A talk (a lecture, artist talk, reading, panel or conversation; issue #56) is not a concert either: it
 //     shows in Before/After Dinner under Talks, at any venue, and never in Live music.
 const KIND_LABELS = { comedy: "Comedy", wrestling: "Wrestling", trivia: "Trivia", karaoke: "Karaoke", talk: "Talk" };
-const NOT_CONCERTS = new Set(["comedy", "karaoke", "trivia", "talk"]);
+const NOT_CONCERTS = new Set(["comedy", "karaoke", "trivia", "talk", "event"]);
 const MISC_KINDS = new Set(["karaoke", "trivia", "bingo", "event"]);
 function isComedy(s) {
   return s.kind === "comedy";
@@ -510,7 +512,7 @@ function renderMusic(file, ebFile, artFile) {
   const picksDays = d.picks_window_days || 180;
   const picksEnd = Date.now() + picksDays * 864e5;
   const yours = future.filter((s) => starred(s) && new Date(s.start).getTime() <= picksEnd).concat(art).sort((a, b) => new Date(a.start) - new Date(b.start));
-  // Concerts only: karaoke, trivia and comedy are listed elsewhere (see NOT_CONCERTS above).
+  // Concerts only: karaoke, trivia, comedy, talks and events are listed elsewhere (see NOT_CONCERTS above).
   const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
 
   // A failed update says so at the top of each list, above its last good data.
