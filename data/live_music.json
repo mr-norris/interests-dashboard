@@ -1,13 +1,13 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-29T21:51:45+00:00",
- "last_attempt_at": "2026-12-29T21:51:45+00:00",
+ "fetched_at": "2026-12-29T22:15:54+00:00",
+ "last_attempt_at": "2026-12-29T22:15:54+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "picks_window_days": 180,
   "nineteen_hz": {
-   "shows": 12,
+   "shows": 11,
    "fetched_at": "2026-12-29T08:25:17+00:00",
    "error": null
   },
@@ -623,20 +623,6 @@
     "tag": null,
     "status": null,
     "source": "jambase"
-   },
-   {
-    "title": "First Saturdays w/Moonflower",
-    "venue": "The Stowaway",
-    "start": "2027-01-02T22:00:00-08:00",
-    "doors": null,
-    "cover": "Free w RSVP",
-    "performers": [],
-    "link": "https://www.instagram.com/moonflowervibes/",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
    },
    {
     "title": "Recession Indicator",
@@ -1476,14 +1462,6 @@
     "name": "The Short Stop",
     "neighborhood": "Echo Park",
     "hood": "Echo Park",
-    "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
-    "pop_in": true,
-    "tag": null
-   },
-   {
-    "name": "The Stowaway",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
     "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
     "pop_in": true,
     "tag": null
