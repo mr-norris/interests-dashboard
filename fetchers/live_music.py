@@ -331,12 +331,15 @@ def fetch() -> dict:
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out if x.get("source") == "manual"}
 
     # JamBase: tracked artists however far ahead; other shows at the owner's venues only inside the window.
+    current = set(names.values())  # the artists on the list now
     jb_count = 0
     for e in jb_events:
         day = e["start"][:10]
         # jambase.py has already decided whose show this is (by JamBase's artist IDs and by billed names); the
-        # names are checked here too, so an artist added to the list since its last run is found at once.
-        tracked = sorted(set(e.get("tracked") or []) | set(billed_artists(e.get("title", ""), e.get("performers", []), artists)[0]))
+        # names are checked here too, so an artist added to the list since its last run is found at once, and
+        # one taken off the list drops out at once (its show stays only as a night at one of the owner's venues).
+        tracked = sorted({t for t in e.get("tracked") or [] if t in current}
+                         | set(billed_artists(e.get("title", ""), e.get("performers", []), artists)[0]))
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue
         if (day, words(e.get("venue") or "")) in manual_keys or (e.get("venue") in page_venues):
@@ -378,7 +381,6 @@ def fetch() -> dict:
     #   - Nights from the listing's Recurring table (issue #51) arrive already dated, inside the window, and
     #     go through the same checks.
     hz_shows, hz_file = load_19hz()
-    current = set(names.values())
     config_name = {venue_key(v["name"]): v["name"] for v in venues}
     taken = {(x["start"][:10], t) for x in out for t in x.get("tracked") or []}
     manual_nights = {(x["start"][:10], venue_key(x["venue"])) for x in out if x["source"] == "manual"}
