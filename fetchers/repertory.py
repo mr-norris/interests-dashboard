@@ -1,4 +1,4 @@
-"""Repertory film (issue #15): the next week of screenings at five LA repertory cinemas.
+"""Repertory film (issue #15): the next week of screenings at seven LA cinemas.
 
 The owner approved reading each cinema's schedule on November 30, 2026, after a check of each site:
   - New Beverly Cinema     thenewbev.com/schedule/ (plain HTML)       robots allows all; no terms found
@@ -14,8 +14,15 @@ The owner approved reading each cinema's schedule on November 30, 2026, after a 
                            then its "coming soon" page for each film's   Dead shop's terms bar copying the site in general
                            format and the events the feed leaves out     words and say nothing on automated access.
                                                                         Approved by the owner on December 27, 2026
+  - Vista Theater          its ticketing system's show times page       robots allows it (only the purchase pages are
+                           (Veezi; schema.org data and sold-out marks)  off limits, and they aren't read); no terms found.
+                                                                        Asked for by the owner on December 29, 2026
+  - Alex Theatre           its cinema site's sitemap, then each film's  robots allows them (its /checkout and /graphql are
+                           page for showtimes (schema.org data)         off limits and aren't read); the theater's terms
+                                                                        say nothing on automated access. Asked for by the
+                                                                        owner on December 29, 2026
 Requests a day: New Beverly 1, Vidiots 1, Cinematheque 2, Academy Museum 1 plus one per screening (about 12),
-Brain Dead Studios 2.
+Brain Dead Studios 2, Vista 1, Alex 1 plus one per film on its site (2 when built).
 
 Each screening is marked where it applies: a film print (35mm, 70mm, 16mm, nitrate), a guest (Q&A, introduction,
 "with" a filmmaker or actor) and the owner's directors (config/film-directors.json, matched on film titles, with a
@@ -41,8 +48,9 @@ from common import DATA_DIR, USER_AGENT, eastside_hood, eastside_names, get_json
 LA = ZoneInfo("America/Los_Angeles")
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 PRINT = re.compile(r"(?i)\b(16mm|35mm|70mm|nitrate)\b")
-GUEST = re.compile(r"(?i)\bQ\s*&\s*A\b|\bin person\b|\bin conversation\b|\bintroduc(?:tion|ed)\b|\bconversation with\b|\bguests?\b")
+GUEST = re.compile(r"(?i)\bQ\s*&\s*A\b|\bin person\b|\bin conversation\b|\bintroduc(?:tion|ed)\b|\bconversation w(?:ith\b|/)|\bguests?\b")
 MAX_DETAIL_PAGES = 25  # Academy Museum: one page per screening this week
+MAX_FILM_PAGES = 10  # Alex Theatre: one page per film on its site
 
 
 def get(url: str) -> str:
@@ -344,8 +352,91 @@ def academy_museum(cfg: dict, start: date, end: date) -> list[dict]:
     return out
 
 
+def ld_blocks(page: str) -> list:
+    """Every readable schema.org block on a page, as written (an object or a list)."""
+    out = []
+    for blob in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S):
+        try:
+            out.append(json.loads(blob))
+        except json.JSONDecodeError:
+            continue
+    return out
+
+
+def show_times(page: str, venue: str, fallback: str) -> list[dict]:
+    """Screenings from the Vista's show times page on its ticketing system (Veezi). The page's schema.org list gives
+    each one's title, start and ticket link; its visible list adds the sold-out marks and a line naming the small
+    Video Archives room and its format ("Video Archives 16mm Screening"), which goes in the venue as a room."""
+    seen = {}
+    for block in re.split(r'<div\s+class="film\b', page)[1:]:
+        title = re.search(r'<h3 class="title">(.*?)</h3>', block, re.S)
+        line = re.search(r'<span class="censor">[^<]*</span>([^<]*)</p>', block)
+        if not title:
+            continue
+        for part in re.split(r'<h4 class="date">', block)[1:]:
+            day = re.match(r"\s*[A-Za-z]+ (\d{1,2}), ([A-Za-z]{3})", part)
+            for li in re.findall(r"<li>(.*?)</li>", part, re.S):
+                hm = clock((re.search(r"<time>([^<]+)</time>", li) or [None, ""])[1])
+                if day and hm and day.group(2).lower() in MONTHS:
+                    seen[(words(clean(title.group(1))), MONTHS[day.group(2).lower()], int(day.group(1)), *hm)] = (
+                        clean(line.group(1)) if line else "", bool(re.search(r"(?i)sold[ -]out", li)))
+    out = []
+    for e in (x for b in ld_blocks(page) if isinstance(b, list) for x in b):
+        name = clean(e.get("name") or "")
+        try:
+            t = datetime.fromisoformat(e["startDate"]).astimezone(LA)
+        except (KeyError, ValueError):
+            continue
+        if not name:
+            continue
+        line, sold = seen.get((words(name), t.month, t.day, t.hour, t.minute), ("", False))
+        room = re.match(r"(?i)video archives\b(.*?)(?:screening)?$", line)
+        # A film print has its own mark on the row; "VHS" and "DVD" are said as a note.
+        tapes = [f for f in re.split(r"\s+and\s+|\s*,\s*", room.group(1).strip()) if f and not PRINT.search(f)] if room else []
+        title = re.sub(r"(?i)\s*(?:\((?:16|35|70)mm\)|\b(?:16|35|70)mm)$", "", name) or name
+        out.append({"title": title, "venue": venue + (" · Video Archives" if room else ""), "start": t.isoformat(),
+                    "link": fallback if sold else (e.get("url") or fallback), "note": " and ".join(tapes) or None,
+                    "sold_out": sold, "year": None, "decade": None, "text": f"{name} {line}"})
+    return out
+
+
+def vista(cfg: dict, start: date, end: date) -> list[dict]:
+    return show_times(get(cfg["link"]), "Vista Theater", cfg["link"])
+
+
+def film_page(page: str, venue: str, fallback: str) -> list[dict]:
+    """Screenings from one film's page on the Alex Theatre's cinema site. A film announced with no showtimes yet
+    gives none; a page without the site's own schema.org data isn't a film page, and is an error."""
+    nodes = [n for b in ld_blocks(page) if isinstance(b, dict) for n in b.get("@graph", [b])]
+    if not any(n.get("@type") == "MovieTheater" for n in nodes):
+        raise ValueError("a film's page has no theater data; its layout may have changed")
+    out = []
+    for n in nodes:
+        if n.get("@type") != "ScreeningEvent" or not n.get("startDate") or not n.get("name"):
+            continue
+        name = clean(n["name"])
+        out.append({"title": name, "venue": venue, "start": datetime.fromisoformat(n["startDate"]).astimezone(LA).isoformat(),
+                    "link": n.get("url") or fallback, "note": None, "sold_out": "SoldOut" in str(n.get("offers") or ""),
+                    "year": None, "decade": None, "text": name})
+    return out
+
+
+def alex(cfg: dict, start: date, end: date) -> list[dict]:
+    site = get("https://cinema.thealex.com/sitemap.xml")
+    if "<urlset" not in site:
+        raise ValueError("its sitemap couldn't be read as one; the site may have changed")
+    films = re.findall(r"<loc>\s*(https://cinema\.thealex\.com/movie/[^<\s]+)", site)
+    if len(films) > MAX_FILM_PAGES:
+        print(f"[repertory] Alex Theatre: {len(films)} films on its site; reading the first {MAX_FILM_PAGES}", file=sys.stderr)
+    return [row for url in films[:MAX_FILM_PAGES] for row in film_page(get(url), "Alex Theatre", html.unescape(url))]
+
+
+# Mostly a stage: weeks with no film are normal there, so an empty schedule isn't an error and the health check
+# doesn't watch its count. Its reader raises by itself when the site stops looking as expected.
+MAY_BE_EMPTY = {"Alex Theatre"}
+
 READERS = {"New Beverly Cinema": new_beverly, "American Cinematheque": cinematheque, "Vidiots": vidiots, "Academy Museum": academy_museum,
-           "Brain Dead Studios": brain_dead}
+           "Brain Dead Studios": brain_dead, "Vista Theater": vista, "Alex Theatre": alex}
 
 
 def fetch() -> dict:
@@ -366,7 +457,7 @@ def fetch() -> dict:
             raise SystemExit(f"config/repertory.json: no reader for {name}")
         try:
             found = reader(c, today, end)
-            if not found:
+            if not found and name not in MAY_BE_EMPTY:
                 raise ValueError("no screenings found; the schedule's layout may have changed")
             kept = []
             for s in found:
@@ -379,7 +470,7 @@ def fetch() -> dict:
                              "directors": directors_for(text_for_directors, s.get("year"), s.get("decade"), directors)})
             # 'on_page': every screening read (what the health check watches; see comedy_shows.py).
             cinemas[name] = {"ok": True, "last_ok": now_iso(), "screenings": len(kept), "on_page": len(found),
-                             "error": None, "link": c["link"]}
+                             "error": None, "link": c["link"], **({"may_be_empty": True} if name in MAY_BE_EMPTY else {})}
             screenings += kept
             print(f"[repertory] {name}: {len(kept)} screenings in the next {window} days", file=sys.stderr)
         except Exception as e:  # noqa: BLE001

@@ -7,6 +7,35 @@
   "window_days": 7,
   "screenings": [
    {
+    "title": "The Gold Rush",
+    "venue": "Vista Theater · Video Archives",
+    "start": "2026-12-29T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": "DVD",
+    "sold_out": true,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2026-12-29T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4514?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Ocean's Eleven (1960)",
     "venue": "Vidiots",
     "start": "2026-12-29T16:00:00-08:00",
@@ -101,6 +130,22 @@
     "hood": null
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2026-12-29T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4517?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Jo Jo Dancer, Your Life Is Calling",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-29T22:00:00-08:00",
@@ -121,6 +166,48 @@
     "note": null,
     "sold_out": false,
     "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Night has A Thousand Eyes/Strange Illusion",
+    "venue": "Vista Theater · Video Archives",
+    "start": "2026-12-30T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": "VHS and DVD",
+    "sold_out": true,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2026-12-30T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4515?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Dune: Part Three",
+    "venue": "Alex Theatre",
+    "start": "2026-12-30T16:05:00-08:00",
+    "link": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734619/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Alex Theatre",
     "print": null,
     "guest": false,
     "directors": [],
@@ -177,6 +264,19 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Dune: Part Three",
+    "venue": "Alex Theatre",
+    "start": "2026-12-30T19:00:00-08:00",
+    "link": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734620/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Alex Theatre",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -249,6 +349,22 @@
     "hood": null
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2026-12-30T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4518?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Punch Drunk Love",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-30T22:00:00-08:00",
@@ -314,6 +430,22 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2026-12-31T14:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4519?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "200 Cigarettes",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2026-12-31T16:00:00-08:00",
@@ -324,6 +456,35 @@
     "print": "35mm",
     "guest": false,
     "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Dune: Part Three",
+    "venue": "Alex Theatre",
+    "start": "2026-12-31T16:05:00-08:00",
+    "link": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734622/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Alex Theatre",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2026-12-31T18:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4520?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
     "hood": "Los Feliz"
    },
    {
@@ -338,6 +499,19 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "Dune: Part Three",
+    "venue": "Alex Theatre",
+    "start": "2026-12-31T19:00:00-08:00",
+    "link": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734623/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Alex Theatre",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -408,6 +582,22 @@
     "hood": null
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-01T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4521?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Bridget Jones's Diary",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2027-01-01T16:00:00-08:00",
@@ -473,6 +663,22 @@
     "hood": null
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-01T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4524?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Rumble Fish",
     "venue": "Brain Dead Studios",
     "start": "2027-01-01T21:00:00-08:00",
@@ -499,6 +705,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "Coffy",
+    "venue": "Vista Theater",
+    "start": "2027-01-01T23:59:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4493?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Insider",
     "venue": "Egyptian Theatre (Cinematheque)",
     "start": "2027-01-02T10:00:00-08:00",
@@ -510,6 +729,19 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "The Flying Deuces",
+    "venue": "Vista Theater",
+    "start": "2027-01-02T10:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4495?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    },
    {
     "title": "Kubo and the Two Strings in Dolby Vision",
@@ -588,6 +820,22 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-02T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4522?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Nuisance Bear",
@@ -707,6 +955,22 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-02T19:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4525?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Apartment in 4K",
     "venue": "Academy Museum · David Geffen",
     "start": "2027-01-02T19:30:00-08:00",
@@ -718,6 +982,21 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "Pulp Fiction",
+    "venue": "Vista Theater · Video Archives",
+    "start": "2027-01-02T20:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4527?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "16mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Vidiots Hornyfest: Magic Mike XXL and My Year of Dicks",
@@ -766,6 +1045,32 @@
     "note": null,
     "sold_out": false,
     "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Coffy",
+    "venue": "Vista Theater",
+    "start": "2027-01-02T23:59:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4494?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "The Flying Deuces",
+    "venue": "Vista Theater",
+    "start": "2027-01-03T10:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4496?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
     "print": null,
     "guest": false,
     "directors": [],
@@ -863,6 +1168,22 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-03T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4523?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Vertigo",
@@ -982,6 +1303,22 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-03T19:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4526?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Minotaur",
     "venue": "Vidiots",
     "start": "2027-01-03T19:30:00-08:00",
@@ -1099,6 +1436,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "A Bridge Too Far",
+    "venue": "Vista Theater · Video Archives",
+    "start": "2027-01-05T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4532?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": "DVD",
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Rehearsals for a Revolution",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2027-01-05T19:00:00-08:00",
@@ -1195,6 +1545,25 @@
     "on_page": 61,
     "error": null,
     "link": "https://studios.wearebraindead.com/coming-soon/",
+    "hood": null
+   },
+   "Vista Theater": {
+    "ok": true,
+    "last_ok": "2026-12-29T20:24:52+00:00",
+    "screenings": 20,
+    "on_page": 84,
+    "error": null,
+    "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "hood": "Los Feliz"
+   },
+   "Alex Theatre": {
+    "ok": true,
+    "last_ok": "2026-12-29T20:24:53+00:00",
+    "screenings": 4,
+    "on_page": 4,
+    "error": null,
+    "link": "https://cinema.thealex.com/",
+    "may_be_empty": true,
     "hood": null
    }
   }

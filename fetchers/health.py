@@ -77,6 +77,8 @@ def counts() -> dict[str, tuple[str, int]]:
         out[f"venue:{venue}"] = (f"{venue}'s calendar", seen(v, "shows"))
     rp = (load("repertory").get("data") or {})
     for cinema, c in (rp.get("cinemas") or {}).items():
+        if c.get("may_be_empty"):
+            continue  # mostly a stage (the Alex): weeks with no film are normal; a failed read is still reported
         out[f"cinema:{cinema}"] = (f"{cinema}'s schedule", seen(c, "screenings"))
     jb = (load("jambase").get("data") or {})
     if jb:
