@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-29T22:31:30+00:00",
- "last_attempt_at": "2026-12-29T22:31:30+00:00",
+ "fetched_at": "2026-12-29T22:49:56+00:00",
+ "last_attempt_at": "2026-12-29T22:49:56+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -920,7 +920,8 @@
     "seller": "DICE",
     "recurring": false,
     "tracked": [
-     "Dave Harrington"
+     "Dave Harrington",
+     "Jay Bellerose"
     ],
     "kind": "music",
     "tag": null,
