@@ -10,6 +10,21 @@ How to read it:
 
 ## Changes since the split
 
+- **December 29, 2026, the rest of 19hz.info's recurring nights looked at, none added, and The Stowaway removed (issue #51; the owner's choices):**
+  - **The Recurring table** was read once more by hand: the same 24 rows as on December 9.
+  - **The Stowaway is closed.** Two listings mark it closed (one of them "permanently"), and search results showed a broker's post that the space at 416 S Spring St was sold to a new operator, beside farewell posts; none of those pages was opened. 19hz still lists its First Saturdays night, which was on the page for January 2. The owner chose to remove the venue from `config/music-venues.json` (43 venues now). Its saved JamBase match stays in `data/jambase_ids.json`, unused.
+  - **The other rooms, checked by web search only** (the "10 other venues" were nine rooms: 19hz's "Station1640" and "Jungle Hollywood" are one club):
+    - Eagle LA, 4219 Santa Monica Blvd, Silver Lake: Cub Scout, first Fridays, 9 PM to 2 AM, $7, a bear night at a leather bar; running by 2026 listings.
+    - Cities, 4512 E Cesar E Chavez Ave, East LA: The Breakfast Klub, Wednesdays, 10 PM to 2 AM, free, 80s new wave and darkwave since 2003; listed through fall 2026.
+    - Audio Graph Beer, 1203 S Olive St, South Park, Downtown LA: a Thursday night listed 9 PM to midnight, while the brewery's own site says it closes at 10 PM on Thursdays; not confirmed.
+    - Jungle Hollywood, 1640 N Cahuenga Blvd: Clinic on Wednesdays (19hz also lists each one as a dated row; the club had seven dated nights on the page). **Its Thursday drum and bass night is a stale row:** the club's own listing gave its final night as November 12, 2026, and 19hz still shows it weekly.
+    - Keys, West Hollywood: a Tuesday house night, 11 PM, free with RSVP before 11:15, then $70 and up.
+    - Long Beach: Hawk Bar, 468 W Anaheim St (second Fridays, free; a listing showed December and January dates) and DiPiazza's, 5205 E Pacific Coast Hwy (third Fridays, $10; not confirmed).
+    - Not offered as venues: a Saturday morning dance session at a Culver City lodge, and a Sunday gathering on Alamitos Beach.
+  - **The owner added none of them.** He also answered that any added venue should be a pop-in venue, which applies to nothing for now.
+  - **Checked:** with The Stowaway off the list, a local run of `live_music.py` dropped its January 2 row at once (the saved 19hz row is ignored once its venue is gone), so the rebuild after the push removes it without waiting for the nightly run.
+  - **Research:** one request to 19hz.info's listing and eight Firecrawl searches; no map lookups.
+
 - **December 29, 2026, museum music checked for 2027 (issue #17; the owner's choices):**
   - **What the museums' own pages showed.** The Broad: all four "A venue in the ether" nights stand (January 7, February 4, March 4, April 1; 6 to 8 PM, free). The Skirball: a Martin Luther King Jr. Day Concert on January 16 (7 PM, doors 6, free with a reservation, the Inner City Youth Orchestra of Los Angeles with a choir), and "Late Night! The Comic Book Revolution" on January 29 (6:30 to 10 PM, $20), a mixed night. The Natural History Museum's First Fridays page still showed only the 2026 season; Exposition Park's calendar lists March 5, May 7 and July 2, 2027, which don't match 2026's monthly February-to-May pattern and aren't on the museum's page, so they were not entered. LACMA's music page had no dated events and no 2027 start dates. **The Getty's series page says Sounds of L.A. returns in 2028, when the Getty Center reopens to the public**, so nothing is expected there in 2027 (nothing else about the closure was read). The Hammer's listings were read only through January 16 and had no live concert.
   - **The choices.** Add the Skirball concert. Keep The Broad's February 4 night as music: it had been left out on December 1 as not clearly a concert, the other agent entered it on December 16, and the owner chose to keep it (offered beside removing it or moving it to Misc.). Add the Skirball's late night under Misc.
