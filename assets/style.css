@@ -1,4 +1,4 @@
-/* Layout: a compact wrapping grid of tiles at the top (2 across on a phone, 5 on a desktop),
+/* Layout: a compact wrapping grid of tiles at the top (not shown on a phone),
    then full-width sections below. System fonts only, so the page makes no outside requests. */
 :root {
   --bg: #f5f6f8;
@@ -64,6 +64,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
 @media (min-width: 1000px) { .tiles { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
 @media (max-width: 999px) { .tile[open] { grid-column: 1 / -1; } }
+/* A phone already has a weather app, so neither tile shows there (owner, December 29, 2026). */
+@media (max-width: 699px) { .tiles { display: none; } }
 
 .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
 .tile summary { list-style: none; cursor: pointer; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
@@ -302,6 +304,7 @@ details.schedule[open] summary::after { content: "–"; }
 /* Neighborhood filter: one row of buttons that wraps, with a plain "Clear" after them while any is pressed. */
 /* main's 28px gap is pulled in above and below: 16px under the tiles, 24px over the sections it narrows. */
 .hood-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -12px 0 -4px; }
+@media (max-width: 699px) { .hood-filters { margin-top: 0; } } /* no tiles above it on a phone */
 .hood-filters[hidden] { display: none; }
 .hood-clear { font: inherit; font-size: 0.8125rem; color: var(--muted); background: none; border: 0; padding: 6px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .hood-clear:hover { color: var(--fg); }

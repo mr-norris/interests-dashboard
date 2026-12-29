@@ -1,6 +1,6 @@
 # Interests Dashboard
 
-A personal dashboard page: compact conditions tiles at the top, then sections for the things I follow. What's on the page, how it runs and the rules are in [CLAUDE.md](CLAUDE.md); the research and the decisions behind them are in [HISTORY.md](HISTORY.md).
+A personal dashboard page: compact conditions tiles at the top (not on a phone), then sections for the things I follow. What's on the page, how it runs and the rules are in [CLAUDE.md](CLAUDE.md); the research and the decisions behind them are in [HISTORY.md](HISTORY.md).
 
 ## How it works
 

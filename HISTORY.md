@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 29, 2026, the weather and word tiles no longer show on a phone (the owner's request):** he pointed out that a phone already has a weather app. Hiding the weather alone would have left the word tile in the same row and saved almost no space, so he chose to hide both. The page now starts with the neighborhood buttons below 700 px, and their space above was evened out to match; wider windows are unchanged. Weather alerts are therefore not on the phone page either.
 - **December 29, 2026, the Vista and the Alex Theatre are in Movies and its drop-down (the owner's request):** seven cinemas now.
   - **Vista Theater:** its site (robots.txt allows everything, no terms page) sells through Veezi, whose public show times page carries every showing as structured data: 84 showings to February 11 when read, 20 in the coming week. Veezi's robots.txt bars the purchase pages only. That one page was chosen over the Vista's own schedule page because it has full dates, sold-out marks and the Video Archives line. No Veezi terms were found (the address tried gave a 404).
   - **Video Archives:** 22 of the 84 were in the Vista's 20-seat Video Archives Cinema Club (Quentin Tarantino's DVDs, VHS tapes and 16mm prints), sold on the same page to anyone; they are kept and named as a room. That, and Los Feliz as the neighborhood, were Claude's calls, reported to the owner.

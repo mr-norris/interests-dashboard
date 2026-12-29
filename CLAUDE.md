@@ -29,7 +29,7 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
 
 | Position | Heading on the page | What it is |
 |---|---|---|
-| Top row, two compact tiles | Downtown LA weather; Word of the day | Glanceable; each expands for detail |
+| Top row, two compact tiles | Downtown LA weather; Word of the day | Glanceable; each expands for detail. **Not shown on a phone** (below 700 px; the owner's choice) |
 | Under the tiles | Neighborhood buttons (no heading) | One button per Eastside neighborhood; narrows the four sections below it (see "Neighborhood filter") |
 | Row 1, left | **Restaurants** | Three Eastside date-night picks a week (code and data call it `date_night`) |
 | Row 1, right | **Before/After Dinner** | Evening drop-in options for the next seven nights (code calls it `tonight`) |
@@ -104,9 +104,11 @@ Top to bottom (the owner set this layout; below 700 px wide each row stacks, lef
 
 ## Tiles
 
+**Neither tile shows below 700 px wide** (the owner's choice: a phone already has a weather app), so on a phone, and in the home screen app, the page starts with the neighborhood buttons. A phone turned sideways can be wider than that and shows them. Only the styles hide them (`.tiles` in `assets/style.css`); the jobs, data and health check are the same.
+
 ### Downtown LA weather (`weather.py`, `config/weather.json`, hourly)
 
-- Collapsed: current temperature, conditions label with a small inline icon, today's high and low, and any active alert (never hidden); the reading's time shows only when it is over three hours old. Expanded (`<details>`): seven days with conditions, high and low, chance of rain. Expanding fetches nothing.
+- Collapsed: current temperature, conditions label with a small inline icon, today's high and low, and any active alert (never hidden while the tile shows); the reading's time shows only when it is over three hours old. Expanded (`<details>`): seven days with conditions, high and low, chance of rain. Expanding fetches nothing.
 - Sources: Open-Meteo forecast API (free, no key; credit required, CC BY 4.0) and National Weather Service alerts (`api.weather.gov`, needs a descriptive `User-Agent`).
 - Fixed public point for Downtown LA (about 34.05, -118.24), never the owner's location. Labeled "Downtown LA". Fahrenheit and mph, Los Angeles time. Flag a reading older than three hours.
 
