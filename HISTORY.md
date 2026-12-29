@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 29, 2026, Papa M, Mick Turner and Dirty Three are tracked artists (the owner's requests):** MusicBrainz has one of each, so nothing needed pinning. Papa M is David Pajo's project; a show billed only as David Pajo or Aerial M isn't counted. Mick Turner is the guitarist of Dirty Three; the band was offered and added on its own, with "The Dirty Three" as another name. The list is 106 entries. If JamBase knows all three, that makes 102 artists to look up, one past four batches of 25, so a normal day takes one more JamBase call (about 11, roughly 365 a month against the 600 stop). Their shows, if there are any in the area, arrive with the next daily run.
 - **December 29, 2026, the rest of 19hz.info's recurring nights looked at, none added, and The Stowaway removed (issue #51; the owner's choices):**
   - **The Recurring table** was read once more by hand: the same 24 rows as on December 9.
   - **The Stowaway is closed.** Two listings mark it closed (one of them "permanently"), and search results showed a broker's post that the space at 416 S Spring St was sold to a new operator, beside farewell posts; none of those pages was opened. 19hz still lists its First Saturdays night, which was on the page for January 2. The owner chose to remove the venue from `config/music-venues.json` (43 venues now). Its saved JamBase match stays in `data/jambase_ids.json`, unused.
