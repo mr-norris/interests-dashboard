@@ -499,11 +499,13 @@ function dateMenu(key, root, d, redraw) {
 // place stays chosen while the dates change, even with nothing on then. Returns the place chosen, or "".
 const placeChoice = {}; // section → the place chosen in its drop-down
 const placeOf = (s) => String(s.venue || "").split(" · ")[0];
+// Comedy and Live Music show a venue without its leading "The" (owner, December 29, 2026), in the menu and on the rows.
+// Display only: the data, the neighborhood lookup and the menu's own values keep the full name.
+const noThe = (name) => String(name || "").replace(/^The /, "");
 function placeMenu(key, root, list, { all, label }, redraw) {
-  const plainName = (name) => name.replace(/^The /, "");
   const names = new Set(list.map(placeOf));
   if (placeChoice[key]) names.add(placeChoice[key]);
-  const places = [...names].filter(Boolean).sort((a, b) => plainName(a).localeCompare(plainName(b)));
+  const places = [...names].filter(Boolean).sort((a, b) => noThe(a).localeCompare(noThe(b)));
   const bar = filterBar(key, root);
   let menu = bar.querySelector("select.place-menu");
   if (places.length < 2 && !placeChoice[key]) {
@@ -523,7 +525,7 @@ function placeMenu(key, root, list, { all, label }, redraw) {
     const row = root.closest(".split"); // the redraw closes this list's expander, so let go of the spacing it pinned
     if (row && !row.querySelector("details.schedule[open]")) unpin(row);
   };
-  menu.replaceChildren(...[["", all], ...places.map((t) => [t, t])].map(([value, text]) => {
+  menu.replaceChildren(...[["", all], ...places.map((t) => [t, noThe(t)])].map(([value, text]) => {
     const o = el("option", null, text);
     o.value = value;
     return o;
@@ -641,12 +643,12 @@ function renderMusic(file, ebFile, artFile) {
     dateMenu("music", whatsOn, d, drawWhatsOn);
     const week = concerts.filter((s) => inDates(s.start, now, d.window_days));
     const venue = placeMenu("music", whatsOn, week, { all: "All venues", label: "Show one venue's concerts" }, drawWhatsOn);
-    const soon = week.filter((s) => (!venue || placeOf(s) === venue) && inHoods(showHood(s)));
+    const soon = week.filter((s) => (!venue || placeOf(s) === venue) && inHoods(showHood(s))).map((s) => ({ ...s, venue: noThe(s.venue) }));
     whatsOn.replaceChildren(...[failureNote(file)].filter(Boolean));
     if (soon.length) {
       appendShort(whatsOn, soon, false, (n) => `${n} more ${datePhrase()}`);
     } else {
-      const at = venue ? ` at ${venue}` : "";
+      const at = venue ? ` at ${noThe(venue)}` : "";
       whatsOn.append(el("p", "note", hoodFilter.size || at || dateChoice !== "week" ? `Nothing listed${at}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""} ${datePhrase()}.` : "Nothing listed for the next week yet."));
     }
   };
@@ -1026,7 +1028,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
     .filter((s) => inHoods(showHood(s)))
     .sort((x, y) => new Date(x.start) - new Date(y.start))
     // The section is all comedy, so no "Comedy" label; the room goes after the club's name.
-    .map((s) => ({ ...s, kind: null, venue: [s.venue, s.room].filter(Boolean).join(" · ") }));
+    .map((s) => ({ ...s, kind: null, venue: [noThe(s.venue), s.room].filter(Boolean).join(" · ") }));
 
   const parts = [];
   if (all.length) {
@@ -1034,7 +1036,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
     appendShort(box, all, false, (n) => `${n} more ${datePhrase()}`, true);
     parts.push(box);
   } else {
-    const at = club ? ` at ${club}` : "";
+    const at = club ? ` at ${noThe(club)}` : "";
     parts.push(el("p", "note", hoodFilter.size || at || dateChoice !== "week" ? `No comedy${at}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""} ${datePhrase()}.` : "No comedy listed for the next week yet."));
   }
 
@@ -1042,7 +1044,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
   for (const [name, c] of Object.entries(read.clubs || {})) {
     if (!c.ok) {
       const since = c.last_ok ? `last read ${fmtStamp.format(new Date(c.last_ok))}` : "not read yet";
-      parts.push(el("p", "note", `Couldn't read ${name}'s calendar (${since}).`));
+      parts.push(el("p", "note", `Couldn't read ${noThe(name)}'s calendar (${since}).`));
     }
   }
 
