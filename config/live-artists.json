@@ -107,6 +107,7 @@
     { "name": "Roger Waters", "note": "The Pink Floyd bassist, singer and songwriter. Added by the owner on 2026-12-29. Only one artist by this name in MusicBrainz. A Pink Floyd or Roger Waters tribute does not count." },
     { "name": "Papa M", "note": "David Pajo's solo project (he was in Slint and Tortoise). Added by the owner on 2026-12-29. Only one artist by this name in MusicBrainz. Shows billed only as David Pajo, or as Aerial M, an earlier name, are not counted." },
     { "name": "Mick Turner", "note": "The Australian guitarist of Dirty Three, for his own shows. Added by the owner on 2026-12-29. Only one artist by this name in MusicBrainz. Dirty Three is tracked on its own." },
-    { "name": "Dirty Three", "also": ["The Dirty Three"], "note": "The Australian instrumental trio of Warren Ellis, Mick Turner and Jim White. Added by the owner on 2026-12-29, with Mick Turner. Only one artist by this name in MusicBrainz." }
+    { "name": "Dirty Three", "also": ["The Dirty Three"], "note": "The Australian instrumental trio of Warren Ellis, Mick Turner and Jim White. Added by the owner on 2026-12-29, with Mick Turner. Only one artist by this name in MusicBrainz." },
+    { "name": "Jay Bellerose", "note": "The US drummer and percussionist. Added by the owner on 2026-12-29. Only one artist by this name in MusicBrainz. Mostly plays in other people's bands, so a show counts only when the listing names him." }
   ]
 }
