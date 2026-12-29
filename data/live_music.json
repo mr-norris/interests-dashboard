@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-28T08:26:38+00:00",
- "last_attempt_at": "2026-12-28T08:26:38+00:00",
+ "fetched_at": "2026-12-29T05:12:45+00:00",
+ "last_attempt_at": "2026-12-29T05:12:45+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -12,7 +12,7 @@
    "error": null
   },
   "jambase": {
-   "shows": 24,
+   "shows": 19,
    "fetched_at": "2026-12-27T08:23:32+00:00",
    "error": "RuntimeError: GET https://musicbrainz.org/ws/2/artist/ failed: HTTP Error 503: Service Temporarily Unavailable",
    "usage": {
@@ -781,101 +781,6 @@
     "kind": "karaoke",
     "tag": null,
     "source": "manual"
-   },
-   {
-    "title": "Terrace Martin",
-    "venue": "Blue Note Los Angeles",
-    "start": "2027-01-16T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [
-     "Terrace Martin"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Terrace Martin",
-    "venue": "Blue Note Los Angeles",
-    "start": "2027-01-16T21:30:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [
-     "Terrace Martin"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Terrace Martin",
-    "venue": "Blue Note Los Angeles",
-    "start": "2027-01-17T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [
-     "Terrace Martin"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Terrace Martin",
-    "venue": "Blue Note Los Angeles",
-    "start": "2027-01-17T21:30:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [
-     "Terrace Martin"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "E-40",
-    "venue": "The Canyon Agoura Hills, Agoura Hills",
-    "start": "2027-01-23T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://www.axs.com/events/1567533/e-40-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
-    "recurring": false,
-    "tracked": [
-     "E-40"
-    ],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
    },
    {
     "title": "Dwight Yoakam",
