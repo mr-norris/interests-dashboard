@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-28T08:26:38+00:00",
- "last_attempt_at": "2026-12-28T08:26:38+00:00",
+ "fetched_at": "2026-12-29T08:25:20+00:00",
+ "last_attempt_at": "2026-12-29T08:25:20+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -17,7 +17,7 @@
     "key": "file:word_of_day",
     "label": "Word of the day",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.0 hours ago",
     "streak": 0,
     "since": null
    },
@@ -65,7 +65,7 @@
     "key": "file:comedy",
     "label": "Comedy venue list",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.0 hours ago",
     "streak": 0,
     "since": null
    },
@@ -73,7 +73,7 @@
     "key": "file:comedy_shows",
     "label": "Comedy calendars",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.0 hours ago",
     "streak": 0,
     "since": null
    },
@@ -88,10 +88,10 @@
    {
     "key": "file:jambase",
     "label": "JamBase",
-    "status": "fail",
-    "detail": "last update failed: RuntimeError: GET https://musicbrainz.org/ws/2/artist/ failed: HTTP Error 503: Service Temporarily Unavailable",
-    "streak": 1,
-    "since": "2026-12-28T08:26:38+00:00"
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
    },
    {
     "key": "file:live_music",
@@ -105,7 +105,7 @@
     "key": "file:repertory",
     "label": "Repertory film",
     "status": "ok",
-    "detail": "updated 0.1 hours ago",
+    "detail": "updated 0.0 hours ago",
     "streak": 0,
     "since": null
    },
@@ -132,85 +132,93 @@
     "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
+   },
+   {
+    "key": "drop:cinema:New Beverly Cinema",
+    "label": "New Beverly Cinema's schedule",
+    "status": "warn",
+    "detail": "found 3 (usually about 11); its page or feed may have changed",
+    "streak": 1,
+    "since": "2026-12-29T08:25:20+00:00"
    }
   ],
   "problems": 1,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    16,
     75,
     74,
     74,
     74,
     71,
-    69
+    69,
+    70
    ],
    "comedy:The Upstairs Comedy Club": [
-    4,
     16,
     3,
     15,
     15,
     14,
+    12,
     12
    ],
    "comedy:Dynasty Typewriter": [
-    7,
     42,
     42,
     42,
     42,
     41,
+    39,
     39
    ],
    "comedy:The Elysian": [
-    2,
     137,
     137,
     137,
     137,
     136,
-    136
+    136,
+    134
    ],
    "venue:Permanent Records Roadhouse": [
-    29,
     31,
     29,
+    31,
     31,
     31,
     31,
     31
    ],
    "jambase:events": [
-    31,
     33,
     33,
     33,
     37,
     33,
-    33
+    33,
+    30
    ],
    "eventbrite:Lyric Hyperion": [
-    9,
     11,
     11,
     11,
     12,
     14,
-    17
+    17,
+    14
    ],
    "eventbrite:Laugh Factory": [
     12,
     12,
     12,
-    12,
     14,
     12,
-    11
+    11,
+    10
    ],
    "eventbrite:Nico's": [
-    3,
+    1,
     1,
     1,
     1,
@@ -230,83 +238,83 @@
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
     0,
     0,
-    0,
+    2,
     2,
     2,
     2,
     2
    ],
    "comedy:The Comedy Store": [
-    33,
     46,
     35,
     44,
     44,
     35,
-    70
+    70,
+    64
    ],
    "comedy:The Ice House": [
-    3,
     152,
     152,
     152,
     152,
     150,
-    150
+    150,
+    153
    ],
    "venue:The High Low": [
-    19,
     20,
     20,
     21,
     20,
     20,
-    19
+    19,
+    18
    ],
    "cinema:New Beverly Cinema": [
-    13,
     13,
     11,
     11,
     9,
     6,
-    4
+    4,
+    3
    ],
    "cinema:American Cinematheque": [
     32,
-    32,
     35,
     35,
     42,
     42,
-    37
+    37,
+    38
    ],
    "cinema:Vidiots": [
-    38,
     106,
     102,
     98,
     98,
     90,
-    84
+    84,
+    80
    ],
    "cinema:Academy Museum": [
     10,
+    9,
+    9,
+    11,
+    11,
     10,
-    9,
-    9,
-    11,
-    11,
-    10
+    8
    ],
    "19hz:events": [
-    490,
     520,
     544,
     544,
     532,
     600,
-    611
+    611,
+    609
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -332,6 +340,7 @@
     3,
     3,
     3,
+    4,
     4
    ],
    "calendar:adventurers_club": [
@@ -339,10 +348,12 @@
     10,
     10,
     10,
+    10,
     10
    ],
    "cinema:Brain Dead Studios": [
-    62
+    62,
+    61
    ]
   }
  }

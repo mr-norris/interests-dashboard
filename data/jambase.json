@@ -1,284 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-27T08:23:32+00:00",
- "last_attempt_at": "2026-12-28T08:23:45+00:00",
- "error": "RuntimeError: GET https://musicbrainz.org/ws/2/artist/ failed: HTTP Error 503: Service Temporarily Unavailable",
+ "fetched_at": "2026-12-29T08:23:42+00:00",
+ "last_attempt_at": "2026-12-29T08:23:42+00:00",
+ "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17354801",
-    "type": "Concert",
-    "title": "Cory Henry",
-    "start": "2026-12-27T11:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Cory Henry"
-    ],
-    "performer_ids": [
-     "jambase:297931"
-    ],
-    "headliner_ids": [
-     "jambase:297931"
-    ],
-    "link": "https://www.jambase.com/show/cory-henry-blue-note-los-angeles-20261227-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fcory-henry-presents-the-gospel-blue-note-los-angeles-tickets%2F14416454&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17354798",
-    "type": "Concert",
-    "title": "Cory Henry",
-    "start": "2026-12-27T13:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Cory Henry"
-    ],
-    "performer_ids": [
-     "jambase:297931"
-    ],
-    "headliner_ids": [
-     "jambase:297931"
-    ],
-    "link": "https://www.jambase.com/show/cory-henry-blue-note-los-angeles-20261227",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fcory-henry-presents-the-gospel-blue-note-los-angeles-tickets%2F14416464&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17359280",
-    "type": "Concert",
-    "title": "Macy Gray",
-    "start": "2026-12-27T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Macy Gray"
-    ],
-    "performer_ids": [
-     "jambase:41892"
-    ],
-    "headliner_ids": [
-     "jambase:41892"
-    ],
-    "link": "https://www.jambase.com/show/macy-gray-blue-note-los-angeles-20261227-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmacy-gray-blue-note-los-angeles-tickets%2F14420074&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17169119",
-    "type": "Concert",
-    "title": "Friends in Real Life",
-    "start": "2026-12-27T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Friends in Real Life",
-     "Moon Bandits"
-    ],
-    "performer_ids": [
-     "jambase:14229643",
-     "jambase:11943307"
-    ],
-    "headliner_ids": [
-     "jambase:14229643"
-    ],
-    "link": "https://www.jambase.com/show/friends-in-real-life-zebulon-20261227",
-    "ticket_link": "https://link.dice.fm/Qc27ca704649?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17545909",
-    "type": "Concert",
-    "title": "Outside Dog",
-    "start": "2026-12-27T19:45:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Outside Dog"
-    ],
-    "performer_ids": [
-     "jambase:16145095"
-    ],
-    "headliner_ids": [
-     "jambase:16145095"
-    ],
-    "link": "https://www.jambase.com/show/outside-dog-gold-diggers-20261227",
-    "ticket_link": "https://app.opendate.io/e/outside-dog-december-27-2026-807606?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17359277",
-    "type": "Concert",
-    "title": "Macy Gray",
-    "start": "2026-12-27T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Macy Gray"
-    ],
-    "performer_ids": [
-     "jambase:41892"
-    ],
-    "headliner_ids": [
-     "jambase:41892"
-    ],
-    "link": "https://www.jambase.com/show/macy-gray-blue-note-los-angeles-20261227",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmacy-gray-blue-note-los-angeles-tickets%2F14420064&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17673617",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-28T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261228",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-beyondoom-bey-rhymes-blue-note-los-angeles-tickets%2F15136633&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17412291",
-    "type": "Concert",
-    "title": "The Heaven",
-    "start": "2026-12-28T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "The Heaven",
-     "little truck"
-    ],
-    "performer_ids": [
-     "jambase:13753424",
-     "jambase:17410212"
-    ],
-    "headliner_ids": [
-     "jambase:13753424"
-    ],
-    "link": "https://www.jambase.com/show/the-heaven-zebulon-20261228",
-    "ticket_link": "https://link.dice.fm/H8655c405e09?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17673628",
-    "type": "Concert",
-    "title": "Yasiin Bey (Mos Def)",
-    "start": "2026-12-28T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Yasiin Bey (Mos Def)"
-    ],
-    "performer_ids": [
-     "jambase:216795"
-    ],
-    "headliner_ids": [
-     "jambase:216795"
-    ],
-    "link": "https://www.jambase.com/show/yasiin-bey-mos-def-blue-note-los-angeles-20261228-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fyasiin-bey-beyye-bey-rhymes-blue-note-los-angeles-tickets%2F15136643&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17472231",
     "type": "Concert",
@@ -470,6 +196,98 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17687887",
+    "type": "Concert",
+    "title": "Travesura",
+    "start": "2027-01-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Travesura",
+     "Blaine Todd"
+    ],
+    "performer_ids": [
+     "jambase:3390537",
+     "jambase:5658121"
+    ],
+    "headliner_ids": [
+     "jambase:3390537"
+    ],
+    "link": "https://www.jambase.com/show/travesura-gold-diggers-20270101",
+    "ticket_link": "https://app.opendate.io/e/travesura-w-blaine-todd-january-01-2027-821788?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17686735",
+    "type": "Concert",
+    "title": "Talib Kweli",
+    "start": "2027-01-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talib Kweli"
+    ],
+    "performer_ids": [
+     "jambase:41796"
+    ],
+    "headliner_ids": [
+     "jambase:41796"
+    ],
+    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270101",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139563&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17686738",
+    "type": "Concert",
+    "title": "Talib Kweli",
+    "start": "2027-01-01T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talib Kweli"
+    ],
+    "performer_ids": [
+     "jambase:41796"
+    ],
+    "headliner_ids": [
+     "jambase:41796"
+    ],
+    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270101-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139573&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17021641",
     "type": "Concert",
     "title": "Neurosis",
@@ -532,6 +350,38 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17686827",
+    "type": "Concert",
+    "title": "Theo Croker",
+    "start": "2027-01-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Theo Croker",
+     "Elijah Fox"
+    ],
+    "performer_ids": [
+     "jambase:3374797",
+     "jambase:8332012"
+    ],
+    "headliner_ids": [
+     "jambase:3374797"
+    ],
+    "link": "https://www.jambase.com/show/theo-croker-blue-note-los-angeles-20270102",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftheo-croker-x-elijah-fox-blue-note-los-angeles-tickets%2F15142643&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17419027",
     "type": "Concert",
     "title": "Baby Fischgrund",
@@ -556,6 +406,38 @@
     "link": "https://www.jambase.com/show/baby-fischgrund-scribble-20270102",
     "ticket_link": "https://link.dice.fm/U1c0018221a8?utm_source=jambase",
     "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17686831",
+    "type": "Concert",
+    "title": "Theo Croker",
+    "start": "2027-01-02T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Theo Croker",
+     "Elijah Fox"
+    ],
+    "performer_ids": [
+     "jambase:3374797",
+     "jambase:8332012"
+    ],
+    "headliner_ids": [
+     "jambase:3374797"
+    ],
+    "link": "https://www.jambase.com/show/theo-croker-blue-note-los-angeles-20270102-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftheo-croker-x-elijah-fox-blue-note-los-angeles-tickets%2F15142653&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -592,10 +474,40 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17611790",
+    "id": "jambase:17688570",
     "type": "Concert",
-    "title": "Terrace Martin",
-    "start": "2027-01-16T19:00:00-08:00",
+    "title": "Dynasty Handbag",
+    "start": "2027-01-03T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dynasty Handbag"
+    ],
+    "performer_ids": [
+     "jambase:5676638"
+    ],
+    "headliner_ids": [
+     "jambase:5676638"
+    ],
+    "link": "https://www.jambase.com/show/dynasty-handbag-zebulon-20270103",
+    "ticket_link": "https://link.dice.fm/Ifda9689d3e7?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17669404",
+    "type": "Concert",
+    "title": "Azar Lawrence",
+    "start": "2027-01-04T19:00:00-08:00",
     "doors": null,
     "tz": "America/Los_Angeles",
     "status": "scheduled",
@@ -605,29 +517,27 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Terrace Martin"
+     "Azar Lawrence"
     ],
     "performer_ids": [
-     "jambase:3930196"
+     "jambase:47049"
     ],
     "headliner_ids": [
-     "jambase:3930196"
+     "jambase:47049"
     ],
-    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://www.jambase.com/show/azar-lawrence-blue-note-los-angeles-20270104",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fazar-lawrence-salutes-john-coltrane-blue-note-los-angeles-tickets%2F15127423&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
-    "tracked": [
-     "Terrace Martin"
-    ],
+    "why": "venue",
+    "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
    },
    {
-    "id": "jambase:17611793",
+    "id": "jambase:17669407",
     "type": "Concert",
-    "title": "Terrace Martin",
-    "start": "2027-01-16T21:30:00-08:00",
+    "title": "Azar Lawrence",
+    "start": "2027-01-04T21:30:00-08:00",
     "doors": null,
     "tz": "America/Los_Angeles",
     "status": "scheduled",
@@ -637,29 +547,27 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Terrace Martin"
+     "Azar Lawrence"
     ],
     "performer_ids": [
-     "jambase:3930196"
+     "jambase:47049"
     ],
     "headliner_ids": [
-     "jambase:3930196"
+     "jambase:47049"
     ],
-    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://www.jambase.com/show/azar-lawrence-blue-note-los-angeles-20270104-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fazar-lawrence-salutes-john-coltrane-blue-note-los-angeles-tickets%2F15127433&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
-    "tracked": [
-     "Terrace Martin"
-    ],
+    "why": "venue",
+    "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
    },
    {
-    "id": "jambase:17611796",
+    "id": "jambase:17612010",
     "type": "Concert",
-    "title": "Terrace Martin",
-    "start": "2027-01-17T19:00:00-08:00",
+    "title": "Kota the Friend",
+    "start": "2027-01-05T19:00:00-08:00",
     "doors": null,
     "tz": "America/Los_Angeles",
     "status": "scheduled",
@@ -669,29 +577,27 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Terrace Martin"
+     "Kota the Friend"
     ],
     "performer_ids": [
-     "jambase:3930196"
+     "jambase:4409753"
     ],
     "headliner_ids": [
-     "jambase:3930196"
+     "jambase:4409753"
     ],
-    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://www.jambase.com/show/kota-the-friend-blue-note-los-angeles-20270105",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fkota-the-friend-friends-blue-note-los-angeles-tickets%2F15111063&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
-    "tracked": [
-     "Terrace Martin"
-    ],
+    "why": "venue",
+    "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
    },
    {
-    "id": "jambase:17611799",
+    "id": "jambase:17612020",
     "type": "Concert",
-    "title": "Terrace Martin",
-    "start": "2027-01-17T21:30:00-08:00",
+    "title": "Kota the Friend",
+    "start": "2027-01-05T21:30:00-08:00",
     "doors": null,
     "tz": "America/Los_Angeles",
     "status": "scheduled",
@@ -701,54 +607,56 @@
     "region": "CA",
     "country": "US",
     "performers": [
-     "Terrace Martin"
+     "Kota the Friend"
     ],
     "performer_ids": [
-     "jambase:3930196"
+     "jambase:4409753"
     ],
     "headliner_ids": [
-     "jambase:3930196"
+     "jambase:4409753"
     ],
-    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
+    "link": "https://www.jambase.com/show/kota-the-friend-blue-note-los-angeles-20270105-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fkota-the-friend-friends-blue-note-los-angeles-tickets%2F15111073&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
-    "tracked": [
-     "Terrace Martin"
-    ],
+    "why": "venue",
+    "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
    },
    {
-    "id": "jambase:16911187",
+    "id": "jambase:17687818",
     "type": "Concert",
-    "title": "E-40",
-    "start": "2027-01-23T21:00:00-08:00",
+    "title": "Dave Harrington",
+    "start": "2027-01-20T19:00:00-08:00",
     "doors": null,
     "tz": "America/Los_Angeles",
     "status": "scheduled",
-    "venue": "The Canyon Agoura Hills",
-    "venue_id": "jambase:2301327",
-    "city": "Agoura Hills",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
     "region": "CA",
     "country": "US",
     "performers": [
-     "E-40"
+     "Dave Harrington",
+     "Jay Bellerose",
+     "Billy Mohler"
     ],
     "performer_ids": [
-     "jambase:45806"
+     "jambase:2002193",
+     "jambase:11642608",
+     "jambase:9934315"
     ],
     "headliner_ids": [
-     "jambase:45806"
+     "jambase:2002193"
     ],
-    "link": "https://www.jambase.com/show/e-40-the-canyon-agoura-hills-20270123",
-    "ticket_link": "https://www.axs.com/events/1567533/e-40-tickets?cid=usaffjambase&utm_source=jambase",
-    "seller": "AXS",
+    "link": "https://www.jambase.com/show/dave-harrington-zebulon-20270120",
+    "ticket_link": "https://link.dice.fm/Sbc84b123011?utm_source=jambase",
+    "seller": "DICE",
     "why": "artist",
     "tracked": [
-     "E-40"
+     "Dave Harrington"
     ],
-    "at_followed_venue": false,
+    "at_followed_venue": true,
     "anywhere": false
    },
    {
@@ -840,7 +748,7 @@
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Nu Genea"
     ],
@@ -874,7 +782,7 @@
     "link": "https://www.jambase.com/show/ty-segall-scribble-20270220",
     "ticket_link": "https://link.dice.fm/v01a37769f61?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Ty Segall"
     ],
@@ -938,7 +846,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Daniel Donato"
     ],
@@ -970,7 +878,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -1002,7 +910,7 @@
     "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
     "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Mike Watt"
     ],
@@ -1047,25 +955,26 @@
    }
   ],
   "quota": {
-   "used_before_run": 215,
-   "calls_this_run": 17,
+   "used_before_run": 234,
+   "calls_this_run": 21,
    "calls_by_purpose": {
+    "one-time ID lookups": 11,
     "tracked artists": 4,
     "artists anywhere": 1,
     "title searches": 3,
-    "venues this week": 2,
-    "weekly venue sweep": 7
+    "venues this week": 2
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-27T08:23:53+00:00"
+   "checked_at": "2026-12-29T08:25:15+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
-   "Johnny Blue Skies"
+   "Johnny Blue Skies",
+   "Robert Plant's Saving Grace"
   ],
   "unresolved_venues": [
    "Nico's",
@@ -1074,7 +983,7 @@
    "Verdugo Bar"
   ],
   "dropped_cities": {
-   "San Francisco": 18,
+   "San Francisco": 19,
    "Stockton": 1,
    "Fresno": 2,
    "Bakersfield": 2,
@@ -1085,10 +994,10 @@
    "Solana Beach": 1,
    "Napa": 1,
    "Pioneertown": 3,
+   "Oakland": 3,
    "Roseville": 1,
    "Santa Cruz": 1,
    "San Diego": 2,
-   "Oakland": 3,
    "Highland": 1,
    "Santa Rosa": 1,
    "Lincoln": 1,
@@ -1097,10 +1006,7 @@
    "Alpine": 1,
    "Sacramento": 1
   },
-  "near_misses": [
-   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
-   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
-  ],
+  "near_misses": [],
   "last_venue_sweep": "2026-12-27"
  }
 }

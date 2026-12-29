@@ -386,7 +386,7 @@
    "jambase": null,
    "status": "not on JamBase",
    "candidates": [],
-   "checked": "2026-11-29"
+   "checked": "2026-12-29"
   },
   "Soulwax|Belgian|": {
    "name": "Soulwax",
@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -850,6 +850,60 @@
    "jambase_name": "The Marcus King Band",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-28"
+  },
+  "Gorillaz||": {
+   "name": "Gorillaz",
+   "mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+   "mb_name": "Gorillaz",
+   "jambase": "jambase:236693",
+   "jambase_name": "Gorillaz",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-29"
+  },
+  "Misfits||936addc3-91aa-49de-8ec0-0dc186de151f": {
+   "name": "Misfits",
+   "mbid": "936addc3-91aa-49de-8ec0-0dc186de151f",
+   "mb_name": "Misfits",
+   "jambase": "jambase:43396",
+   "jambase_name": "Misfits",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-29"
+  },
+  "Portishead||": {
+   "name": "Portishead",
+   "mbid": "8f6bd1e4-fbe1-4f50-aa9b-94c450ec0f11",
+   "mb_name": "Portishead",
+   "jambase": "jambase:243879",
+   "jambase_name": "Portishead",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-29"
+  },
+  "Beak>||bda0beab-8c08-4a34-9af0-97a1b647ad9b": {
+   "name": "Beak>",
+   "mbid": "bda0beab-8c08-4a34-9af0-97a1b647ad9b",
+   "mb_name": "BEAK>",
+   "jambase": "jambase:274191",
+   "jambase_name": "Beak>",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-29"
+  },
+  "Robert Plant||": {
+   "name": "Robert Plant",
+   "mbid": "bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+   "mb_name": "Robert Plant",
+   "jambase": "jambase:541815",
+   "jambase_name": "Robert Plant",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-29"
+  },
+  "Robert Plant's Saving Grace||dd1bcd41-c876-4c77-baf0-7ee11e230cdd": {
+   "name": "Robert Plant's Saving Grace",
+   "mbid": "dd1bcd41-c876-4c77-baf0-7ee11e230cdd",
+   "mb_name": "Saving Grace",
+   "jambase": null,
+   "status": "not on JamBase",
+   "candidates": [],
+   "checked": "2026-12-29"
   }
  },
  "venues": {
@@ -870,7 +924,7 @@
   "Nico's": {
    "jambase": null,
    "status": "not on JamBase",
-   "checked": "2026-11-29",
+   "checked": "2026-12-29",
    "candidates": []
   },
   "Club Tee Gee": {
@@ -890,7 +944,7 @@
   "Solarc Brewing": {
    "jambase": null,
    "status": "not on JamBase",
-   "checked": "2026-11-29",
+   "checked": "2026-12-29",
    "candidates": []
   },
   "Old Towne Pub": {
@@ -966,7 +1020,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -1049,7 +1103,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -1061,7 +1115,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -1143,7 +1197,7 @@
   "Scribble": {
    "jambase": "jambase:11182625",
    "status": "set in config",
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   },
   "Healing Force of the Universe": {
    "jambase": "jambase:11600953",
