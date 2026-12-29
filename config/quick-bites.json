@@ -1143,6 +1143,93 @@
       "note": "Seasonal banchan and gimbap; daytime.",
       "website": "https://perillala.com/",
       "checked": "Added by the owner on 2026-12-29 from an agent-researched shortlist (issue #35), not re-checked entry by entry. Checked 2026-12-29: open at this address on a map listing (77 reviews). Building E. The map showed it closed several days in the week of December 29; its usual days were not confirmed."
+    },
+    {
+      "name": "Folliero's",
+      "address": "5566 N Figueroa St",
+      "neighborhood": "Highland Park",
+      "type": "pizza",
+      "cuisine": "Pizza and red-sauce Italian",
+      "price": "$",
+      "note": "Family-run thin-crust pizza and pastas since 1968.",
+      "website": "https://follierospizza.com/",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). Its online menu (read 2026-12-29) has large pies at $16-23, pastas at $8.50-11.50 and sandwiches at $8.50-12.50. An LA Taco piece (Apr 2008) describes an old-school pizza parlour with families eating in. Not confirmed: counter or table service, and reservations; hours (weekdays 11:30 AM-8:30 PM, weekends from noon) come from an undated listing. Own site answers on https."
+    },
+    {
+      "name": "Hail Mary Pizza",
+      "address": "3219 Glendale Blvd",
+      "neighborhood": "Atwater Village",
+      "type": "pizza",
+      "cuisine": "Sourdough pizza",
+      "price": "$$",
+      "note": "Order-at-the-counter sourdough pies; opens mid-afternoon, no weekday lunch.",
+      "website": "https://www.hailmarypizzala.com/",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). The Infatuation (Jan 2022): 'You order at the counter'; not re-confirmed for 2026. Its online menu has pies at about $20-25 (a 14-inch feeds two) and no slices. No booking link found; one blog says no reservations. Hours conflict between listings (about 4-9 PM Mon-Thu, earlier Fri-Sun). Own site answers on https."
+    },
+    {
+      "name": "Señor Fish",
+      "address": "4803 Eagle Rock Blvd",
+      "neighborhood": "Eagle Rock",
+      "type": "tacos",
+      "cuisine": "Fish tacos",
+      "price": "$",
+      "note": "Fish and scallop tacos and burritos, with a patio.",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). Time Out (2013): order, then carry your food to the patio; an undated review describes a walk-up window. Not re-confirmed for 2026. Its online ordering page (read 2026-12-29) has a fish taco at $6, burritos at $13-15 and plates at $16-18. Open to about 9 PM. No website link: its own site was not confirmed."
+    },
+    {
+      "name": "Pho 87",
+      "address": "1019 N Broadway",
+      "neighborhood": "Downtown LA",
+      "area": "Chinatown",
+      "type": "noodles",
+      "cuisine": "Pho",
+      "price": "$$",
+      "note": "Steak pho at the edge of Chinatown; reported cash only.",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). Time Out (Nov 2022) lists it at its lowest price tier; reviewers in late 2025 cite pho at $17 and a large bun bo hue at $19. The Infatuation (Feb 2024): a quick, affordable work lunch. Cash only per LAist (2018) and a listing, with an ATM inside; nothing found saying cards. Not confirmed: table service (likely), and hours (one source 10 AM-9 PM, another 11 AM-7:45 PM, closed Tuesdays). No website found."
+    },
+    {
+      "name": "Kim Chuy",
+      "address": "727 N Broadway #103",
+      "neighborhood": "Downtown LA",
+      "area": "Chinatown",
+      "type": "noodles",
+      "cuisine": "Chiu Chow noodle soups",
+      "price": "$",
+      "note": "Chiu Chow noodle soups and leek cakes in Far East Plaza since 1982.",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). Thinly sourced. The Infatuation (Sep 2020): a casual, old-fashioned dining room, filed under Cheap Eats; Time Out has it in its lowest price tier. Not confirmed: current prices, hours (8 AM-8 PM daily in an old listing only), and counter or table service. No website link: its own site fails the https check."
+    },
+    {
+      "name": "Jade Wok",
+      "address": "625 W College St #109",
+      "neighborhood": "Downtown LA",
+      "area": "Chinatown",
+      "type": "other",
+      "cuisine": "Chinese",
+      "price": "$",
+      "note": "Known for its house special tofu; closed Mondays.",
+      "website": "https://www.jadewokchinese.com/",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). The Infatuation (Jan 2022): a small restaurant with a modest dining room, filed under Cheap Eats. Its online ordering page (read 2026-12-29) has the house tofu and sesame chicken at $15.34 and string beans at $12.94; prices in the dining room may be lower. Its own site gives Tue-Sun 10 AM-8:30 PM and no reservations. Not confirmed: counter or table service. The site answered a link check on 2026-12-29 with 'too many requests' (429), which was not retried."
+    },
+    {
+      "name": "Viet Noodle Bar",
+      "address": "3133 Glendale Blvd",
+      "neighborhood": "Atwater Village",
+      "type": "noodles",
+      "cuisine": "Vietnamese noodles",
+      "price": "$$",
+      "note": "Hanoi-style pho and turmeric fish noodles; a bowl runs about $20-24.",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). The borderline one: the owner added it knowing a bowl runs $20-24 (its online ordering page, 2026: chicken pho $21.75, beef pho $23.75, turmeric fish noodle $19.50). The Infatuation (Jul 2021): a bare-bones spot for lunch and casual dinners. A 2025 diner reports a gratuity added for a table of four, so probably table service; not confirmed. Hours about 11 AM-3 PM and 4-8 PM per one listing. Some sources give the address as 3133 1/2. No website link: its own site did not load."
+    },
+    {
+      "name": "Bub and Grandma's",
+      "address": "3507 Eagle Rock Blvd",
+      "neighborhood": "Glassell Park",
+      "type": "sandwiches",
+      "cuisine": "Sandwiches and bakery",
+      "price": "$$",
+      "note": "Sandwiches on the bakery's own bread, 8 AM-3 PM daily; dinner Sat-Sun.",
+      "website": "https://bubandgrandmas.com/",
+      "checked": "Added by the owner on 2026-12-29 (issue #66: set aside from the issue #35 shortlist as a possible sit-down restaurant, then checked for how it serves). Open at this address on a map listing on 2026-12-29 (the issue #35 check). Its own site (updated Dec 7, 2026): 8 AM-3 PM daily, and dinner ('BG Nites') Sat-Sun 5-10 PM, with jazz on Sundays. Its menu dated Nov 17, 2026 has sandwiches at $15-22 and breakfast sandwiches at $12-14, and mentions servers and a gratuity for six or more; The Infatuation (Sep 2022) described ordering at the counter and a takeout window. No reservations found. The bakery's restaurant, not its Highland Park pizza shop (listed separately)."
     }
   ]
 }
