@@ -9,7 +9,8 @@ show on the same date at the same venue. Club nights from 19hz.info (data/ninete
 fetchers/nineteen_hz.py) are added: a tracked artist's when no other source already has that artist that day,
 and a night at one of the owner's venues when no other source lists the same bill there that night. The
 Adventurers' Club's Thursday programs (data/adventurers_club.json, written by fetchers/adventurers_club.py) are
-added as talks inside the window.
+added as talks inside the window, and so are Skylight Books' in-store author events (data/skylight_books.json,
+written by fetchers/skylight_books.py).
 
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name or 'also' names billed as their own act in the title
@@ -167,19 +168,22 @@ def load_19hz() -> tuple[list[dict], dict]:
     return (f.get("data") or {}).get("shows", []), f
 
 
-def load_club() -> list[dict]:
-    """The Adventurers' Club's coming nights (adventurers_club.py), or none when that file isn't there yet."""
+def load_club(name: str = "adventurers_club") -> list[dict]:
+    """The Adventurers' Club's coming nights (adventurers_club.py), or none when that file isn't there yet.
+    Skylight Books' talks (skylight_books.py, "skylight_books") are kept in the same shape."""
     try:
-        f = json.loads((DATA_DIR / "adventurers_club.json").read_text())
+        f = json.loads((DATA_DIR / f"{name}.json").read_text())
     except (FileNotFoundError, json.JSONDecodeError):
         return []
     return (f.get("data") or {}).get("shows", [])
 
 
-def club_rows(nights: list[dict], first: str, last: str, manual_nights: set, rules, hood_names: dict) -> list[dict]:
+def club_rows(nights: list[dict], first: str, last: str, manual_nights: set, rules, hood_names: dict,
+              source: str = "adventurers club") -> list[dict]:
     """The Adventurers' Club's nights from 'first' to 'last' (dates) as rows for the merged list (issue #12).
     Each is a talk unless config/show-kinds.json says otherwise, and carries its own neighborhood, because the
-    club isn't a venue in config/music-venues.json. A hand-entered show there that night wins."""
+    club isn't a venue in config/music-venues.json. A hand-entered show there that night wins. Skylight Books'
+    talks (issue #56) become rows the same way, with their own 'source' and, when the RSVP is free, a cover."""
     rows = []
     for s in nights:
         day = s["start"][:10]
@@ -190,14 +194,14 @@ def club_rows(nights: list[dict], first: str, last: str, manual_nights: set, rul
             "venue": s["venue"],
             "start": s["start"],
             "doors": None,
-            "cover": None,
+            "cover": s.get("cover"),
             "performers": [],
             "link": s.get("link"),
             "recurring": False,
             "tracked": [],
             "kind": classify_show(rules, s["title"], s["venue"], "talk"),
             "tag": None,
-            "source": "adventurers club",
+            "source": source,
             **({"hood": eastside_hood(s["neighborhood"], hood_names)} if s.get("neighborhood") else {}),
         })
     return rows
@@ -453,6 +457,9 @@ def fetch() -> dict:
     # The Adventurers' Club's Thursday programs (adventurers_club.py, issue #12): talks, shown inside the window.
     club = club_rows(load_club(), today.isoformat(), soon.isoformat(), manual_nights, rules, hood_names)
     out += club
+    # Skylight Books' in-store author events (skylight_books.py, issue #56): talks too, and in the same shape.
+    out += club_rows(load_club("skylight_books"), today.isoformat(), soon.isoformat(), manual_nights, rules, hood_names,
+                     source="skylight books")
 
     if near_misses:
         print("[live_music] a tracked name appears but not as its own billed act (not counted; add an 'also' name to "

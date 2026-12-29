@@ -1,0 +1,102 @@
+{
+ "source": "skylight_books",
+ "fetched_at": "2026-12-29T22:30:02+00:00",
+ "last_attempt_at": "2026-12-29T22:30:02+00:00",
+ "error": null,
+ "data": {
+  "venue": "Skylight Books",
+  "neighborhood": "Los Feliz",
+  "on_page": 12,
+  "shows": [
+   {
+    "title": "Hernandez Brothers",
+    "venue": "Skylight Books",
+    "start": "2027-01-12T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-hernandez-brothers",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Thomas Page McBee",
+    "venue": "Skylight Books",
+    "start": "2027-01-13T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-mcbee",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Frankie Caracciolo",
+    "venue": "Skylight Books",
+    "start": "2027-01-14T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-caracciolo",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Andy Callahan",
+    "venue": "Skylight Books",
+    "start": "2027-01-18T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-callahan",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Alexis Linklater",
+    "venue": "Skylight Books",
+    "start": "2027-01-19T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-linklater",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Kim Purcell",
+    "venue": "Skylight Books",
+    "start": "2027-01-20T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-purcell",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Genevieve Hudson",
+    "venue": "Skylight Books",
+    "start": "2027-01-22T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-genevieve-hudson",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Santi Elijah Holley",
+    "venue": "Skylight Books",
+    "start": "2027-01-27T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-elijah-holley",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Catherine Foulkrod",
+    "venue": "Skylight Books",
+    "start": "2027-01-28T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-foulkrod",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Adam Cesare",
+    "venue": "Skylight Books",
+    "start": "2027-01-29T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-cesare",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   },
+   {
+    "title": "Eva Recinos",
+    "venue": "Skylight Books",
+    "start": "2027-02-04T19:00:00-08:00",
+    "link": "https://events.humanitix.com/rsvp-recinos",
+    "neighborhood": "Los Feliz",
+    "cover": "Free"
+   }
+  ],
+  "left_out": []
+ }
+}

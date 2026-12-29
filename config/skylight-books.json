@@ -1,0 +1,8 @@
+{
+  "_help": "Skylight Books' in-store author events (issue #56), read once a day from the store's RSVP listing on Humanitix by fetchers/skylight_books.py and shown under the Talks button in Before/After Dinner. 'listing': the link to the store's listing page on Humanitix (https). 'venue': the name on its rows, and the name the listing's RSVP titles use (\"RSVP for <who> at Skylight Books\"). 'neighborhood': by the names in config/eastside.json, for the neighborhood buttons. 'address': the start of the store's street address as the listing writes it; an event somewhere else is left out. A listing named another way, cancelled, online or elsewhere is left out and named in the job output. A wrong label on one night is fixed in config/show-kinds.json with 'venue' set to the name here. 'checked' is free text.",
+  "listing": "https://events.humanitix.com/host/skylight-books",
+  "venue": "Skylight Books",
+  "neighborhood": "Los Feliz",
+  "address": "1818 N Vermont Ave",
+  "checked": "2026-12-29: 1818 N Vermont Ave, Los Feliz. The store's own events page answers automated requests with a bot check, so it isn't read. Its Humanitix listing held 12 events: 11 from January 12 to February 4, 2027, all at 7 PM with a free RSVP, and one left over from September 2026. Humanitix's terms bar automated access without written permission; the owner chose to read the listing anyway."
+}

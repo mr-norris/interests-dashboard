@@ -26,6 +26,7 @@ A personal dashboard page: compact conditions tiles at the top (not on a phone),
 | Live music: club nights and DJ sets that JamBase misses, by your favorites and at your venues | `nineteen_hz.py` (19hz.info's Southern California listing, one request; keeps shows billing an artist on your list and nights at a venue on your list, including the weekly and monthly nights in its Recurring table) | `config/live-artists.json`, `config/music-venues.json`, `config/la-county.json` | Daily |
 | Live music: Permanent Records Roadhouse's and The High Low's own calendars (trivia, karaoke, comedy, free nights), and Largo at the Coronet's ticket listing (comedy unless JamBase lists a concert that night) | `venue_pages.py` (used instead of JamBase for those venues; also reads a show's DICE page once to learn whether it's comedy or music, and each Largo show's ticket page once for its time) | `config/music-venues.json` (`default_kind`) | Daily |
 | Talks: The Adventurers' Club's Thursday programs (Open Nights) | `adventurers_club.py` (the club's own calendar file, one request), then `live_music.py` | `config/adventurers-club.json` | Daily |
+| Talks: Skylight Books' in-store author events | `skylight_books.py` (the store's RSVP listing on Humanitix, one request), then `live_music.py` | `config/skylight-books.json` | Daily |
 | Live music and Comedy: small venues on Eventbrite, and Game Changer Wrestling's LA shows. Talks: Lectures on Tap and the Philosophical Research Society | `eventbrite_shows.py` (Eventbrite) | `config/music-venues.json` (`eventbrite`), `config/live-artists.json` (`eventbrite_organizers`), `config/talks.json` | Every deploy (never committed; see below) |
 | Eater LA headlines (not shown as a section; Restaurants uses them for "not on your list yet"). A closing story that names a place on the Restaurants, Drinks or Quick Bites lists opens a `place-check` issue asking for a re-check | `restaurants.py` (Eater LA feed), `place_flags.py` (opens the issues; no outside calls) | `config/restaurants.json`, `config/eastside.json`, the three lists | Daily |
 | Data check line at the top of the page | `health.py` (no outside calls) | — | Daily, last |
@@ -55,7 +56,7 @@ Two sources need a key. Each key is a GitHub Actions secret, never a file in the
 ## Running it locally
 
 ```bash
-cd fetchers && for f in weather word_of_day comedy comedy_shows art restaurants date_night drinks quick_bites jambase venue_pages nineteen_hz adventurers_club live_music repertory eventbrite_shows health; do python3 $f.py; done && cd ..
+cd fetchers && for f in weather word_of_day comedy comedy_shows art restaurants date_night drinks quick_bites jambase venue_pages nineteen_hz adventurers_club skylight_books live_music repertory eventbrite_shows health; do python3 $f.py; done && cd ..
 ```
 
 ```bash

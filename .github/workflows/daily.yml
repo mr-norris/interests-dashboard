@@ -142,7 +142,15 @@ jobs:
         working-directory: fetchers
         run: python adventurers_club.py
 
-      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase, venue-page, 19hz and club shows above.
+      # Skylight Books' in-store author events, from the store's RSVP listing on Humanitix (issue #56). One
+      # request; they show as talks under Before/After Dinner. The store's own site is not read.
+      - name: Skylight Books
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: fetchers
+        run: python skylight_books.py
+
+      # Venue links, hand-entered (or Muse-found) music nights, and the JamBase, venue-page, 19hz, club and bookstore shows above.
       - name: Live music
         continue-on-error: true
         working-directory: fetchers
