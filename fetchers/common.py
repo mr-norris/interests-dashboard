@@ -101,6 +101,22 @@ def eastside_hood(raw, names: dict) -> str | None:
     return None
 
 
+MAX_AHEAD_DAYS = 60
+
+
+def ahead_days(cfg: dict, window: int, name: str) -> int:
+    """How far ahead a section's job keeps what it finds, for the page's date menu: 'ahead_days' in the section's
+    config file, a whole number of days from its 'window_days' (what the page lists before a date is chosen) to
+    MAX_AHEAD_DAYS. Without it the job keeps only the window, as it did before the menu."""
+    if not isinstance(cfg, dict) or "ahead_days" not in cfg:
+        return window
+    days = cfg["ahead_days"]
+    if not isinstance(days, int) or isinstance(days, bool) or not window <= days <= MAX_AHEAD_DAYS:
+        raise SystemExit(f"config/{name}: 'ahead_days' should be a whole number of days from {window} "
+                         f"('window_days') to {MAX_AHEAD_DAYS}; 30 is about a month")
+    return days
+
+
 def load_config(name: str) -> Any:
     path = CONFIG_DIR / name
     try:

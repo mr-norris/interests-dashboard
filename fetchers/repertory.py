@@ -1,4 +1,5 @@
-"""Repertory film (issue #15): the next week of screenings at seven LA cinemas.
+"""Repertory film (issue #15): the next month of screenings at seven LA cinemas ('ahead_days' in the config
+file; the page lists a week until a date is chosen in its date menu).
 
 The owner approved reading each cinema's schedule on November 30, 2026, after a check of each site:
   - New Beverly Cinema     thenewbev.com/schedule/ (plain HTML)       robots allows all; no terms found
@@ -21,8 +22,9 @@ The owner approved reading each cinema's schedule on November 30, 2026, after a 
                            page for showtimes (schema.org data)         off limits and aren't read); the theater's terms
                                                                         say nothing on automated access. Asked for by the
                                                                         owner on December 29, 2026
-Requests a day: New Beverly 1, Vidiots 1, Cinematheque 2, Academy Museum 1 plus one per screening (about 12),
-Brain Dead Studios 2, Vista 1, Alex 1 plus one per film on its site (2 when built).
+Requests a day: New Beverly 1, Vidiots 1, Cinematheque 2, Academy Museum 1 plus one per screening in the next
+week and one, once, for each screening first listed further out (about 10; up to 25 on a first run), Brain Dead
+Studios 2, Vista 1, Alex 1 plus one per film on its site (2 when built).
 
 Each screening is marked where it applies: a film print (35mm, 70mm, 16mm, nitrate), a guest (Q&A, introduction,
 "with" a filmmaker or actor) and the owner's directors (config/film-directors.json, matched on film titles, with a
@@ -43,13 +45,13 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, USER_AGENT, eastside_hood, eastside_names, get_json, load_config, now_iso, run
+from common import DATA_DIR, USER_AGENT, ahead_days, eastside_hood, eastside_names, get_json, load_config, now_iso, run
 
 LA = ZoneInfo("America/Los_Angeles")
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 PRINT = re.compile(r"(?i)\b(16mm|35mm|70mm|nitrate)\b")
 GUEST = re.compile(r"(?i)\bQ\s*&\s*A\b|\bin person\b|\bin conversation\b|\bintroduc(?:tion|ed)\b|\bconversation w(?:ith\b|/)|\bguests?\b")
-MAX_DETAIL_PAGES = 25  # Academy Museum: one page per screening this week
+MAX_DETAIL_PAGES = 25  # Academy Museum: the most screening pages one run asks for (see academy_to_read)
 MAX_FILM_PAGES = 10  # Alex Theatre: one page per film on its site
 
 
@@ -306,9 +308,14 @@ def cinematheque(cfg: dict, start: date, end: date) -> list[dict]:
     return out
 
 
-def academy_museum(cfg: dict, start: date, end: date) -> list[dict]:
-    s = get("https://www.academymuseum.org/calendar")
-    blob = "".join(json.loads('"' + c + '"') for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', s, re.S))
+ACADEMY_NIGHTLY_DAYS = 7  # a program this close is read every night, for its sold-out mark; one further out, once
+academy_read: dict[str, str] = {}  # program → the day its page was read; set by academy_museum(), kept in the data
+
+
+def academy_programs(calendar: str, start: date, end: date) -> dict[str, tuple[date, str]]:
+    """The screening programs on the museum's calendar page from `start` to `end`: each one's first day and its
+    title as the page sets it (film titles in italics)."""
+    blob = "".join(json.loads('"' + c + '"') for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', calendar, re.S))
     programs = {}
     for seg in blob.split('"__typename":"ProgramEvent"')[1:]:
         slug = re.search(r'"slug":"([^"]+)"', seg)
@@ -321,35 +328,73 @@ def academy_museum(cfg: dict, start: date, end: date) -> list[dict]:
         first, last = date.fromisoformat(a.group(1)), date.fromisoformat(e.group(1)) if e else date.fromisoformat(a.group(1))
         if last < start or first > end:
             continue
-        programs[slug.group(1)] = title_html.group(1) if title_html else ""
+        programs[slug.group(1)] = (max(first, start), title_html.group(1) if title_html else "")
     if not programs and '"__typename":"ProgramEvent"' not in blob:
         raise ValueError("no programs found on the calendar page; its layout may have changed")
+    return programs
+
+
+def academy_to_read(programs: dict[str, tuple[date, str]], read: dict[str, str], today: date, limit: int) -> list[str]:
+    """Which programs' own pages to ask for tonight (the page reads were kept low when the job began keeping a
+    month, the owner's choice, December 29, 2026): every program in the next ACADEMY_NIGHTLY_DAYS, as before, so
+    its sold-out mark is current; a program further out only the first time it is seen, soonest first. At most
+    `limit` pages; what doesn't fit waits for the next run."""
+    near = today + timedelta(days=ACADEMY_NIGHTLY_DAYS)
+    by_day = sorted(programs, key=lambda slug: (programs[slug][0], slug))
+    nightly = [slug for slug in by_day if programs[slug][0] <= near]
+    first_time = [slug for slug in by_day if programs[slug][0] > near and slug not in read]
+    return (nightly + first_time)[:limit]
+
+
+def academy_page_rows(page: str, url: str, title_html: str) -> list[dict]:
+    """One program page's screenings, from its schema.org data: title, room, time, sold-out mark."""
+    pblob = "".join(json.loads('"' + c + '"') for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S)) + page
+    i = pblob.find('{"@context":"https://schema.org"')
+    if i < 0:
+        return []
+    try:
+        ld, _ = json.JSONDecoder().raw_decode(pblob[i:])
+    except json.JSONDecodeError:
+        return []
+    # A guest is named after "with" outside the film titles, which the calendar sets in italics.
+    guest = bool(re.search(r"\bwith\s+(?!<i>|<em>)[A-Z]", title_html)) or "Live Orchestra" in title_html
     out = []
-    for slug, title_html in list(programs.items())[:MAX_DETAIL_PAGES]:
-        url = f"https://www.academymuseum.org/programs/detail/{slug}"
-        page = get(url)
-        pblob = "".join(json.loads('"' + c + '"') for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S)) + page
-        i = pblob.find('{"@context":"https://schema.org"')
-        if i < 0:
+    for n in ld.get("@graph", [ld]):
+        if n.get("@type") not in ("ScreeningEvent", "Event") or not n.get("startDate"):
             continue
-        try:
-            ld, _ = json.JSONDecoder().raw_decode(pblob[i:])
-        except json.JSONDecodeError:
-            continue
-        nodes = ld.get("@graph", [ld])
-        # A guest is named after "with" outside the film titles, which the calendar sets in italics.
-        guest = bool(re.search(r"\bwith\s+(?!<i>|<em>)[A-Z]", title_html)) or "Live Orchestra" in title_html
-        for n in nodes:
-            if n.get("@type") not in ("ScreeningEvent", "Event") or not n.get("startDate"):
-                continue
-            t = datetime.fromisoformat(n["startDate"]).astimezone(LA)
-            name = clean(n.get("name") or title_html)
-            room = ((n.get("location") or {}).get("name") or "").strip()
-            out.append({"title": name, "venue": "Academy Museum" + (f" · {room.replace(' Theater', '')}" if room else ""),
-                        "start": t.isoformat(), "link": url, "note": None,
-                        "sold_out": "SoldOut" in str(n.get("offers") or ""), "year": None, "decade": None,
-                        "text": name + (" in person" if guest and "with" in name else "")})
+        t = datetime.fromisoformat(n["startDate"]).astimezone(LA)
+        name = clean(n.get("name") or title_html)
+        room = ((n.get("location") or {}).get("name") or "").strip()
+        out.append({"title": name, "venue": "Academy Museum" + (f" · {room.replace(' Theater', '')}" if room else ""),
+                    "start": t.isoformat(), "link": url, "note": None,
+                    "sold_out": "SoldOut" in str(n.get("offers") or ""), "year": None, "decade": None,
+                    "text": name + (" in person" if guest and "with" in name else "")})
     return out
+
+
+def academy_museum(cfg: dict, start: date, end: date) -> list[dict]:
+    global academy_read
+    programs = academy_programs(get("https://www.academymuseum.org/calendar"), start, end)
+    try:
+        prev = json.loads((DATA_DIR / "repertory.json").read_text()).get("data") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        prev = {}
+    read = {slug: day for slug, day in (prev.get("academy_pages") or {}).items() if slug in programs}
+    page_of = lambda slug: f"https://www.academymuseum.org/programs/detail/{slug}"  # noqa: E731
+    asking = academy_to_read(programs, read, start, MAX_DETAIL_PAGES)
+    out = []
+    for slug in asking:
+        out += academy_page_rows(get(page_of(slug)), page_of(slug), programs[slug][1])
+        read[slug] = start.isoformat()
+    # A program read on an earlier night and not asked for tonight keeps the screenings that read found.
+    reused = {page_of(slug) for slug in programs if slug in read and slug not in asking}
+    kept = [{**s, "_kept": True} for s in prev.get("screenings") or []
+            if s.get("cinema") == "Academy Museum" and s.get("link") in reused]
+    waiting = [slug for slug in programs if slug not in read]
+    print(f"[repertory] Academy Museum: {len(programs)} programs on the calendar, {len(asking)} pages read, "
+          f"{len(reused)} kept from an earlier read" + (f", {len(waiting)} waiting for the next run" if waiting else ""), file=sys.stderr)
+    academy_read = read
+    return out + kept
 
 
 def ld_blocks(page: str) -> list:
@@ -442,8 +487,9 @@ READERS = {"New Beverly Cinema": new_beverly, "American Cinematheque": cinemathe
 def fetch() -> dict:
     cfg = load_config("repertory.json")
     window = int(cfg.get("window_days") or 7)
+    ahead = ahead_days(cfg, window, "repertory.json")  # the page lists `window` days; its date menu reaches `ahead`
     today = datetime.now(LA).date()
-    end = today + timedelta(days=window)
+    end = today + timedelta(days=ahead)
     directors = load_directors()
     try:
         prev = json.loads((DATA_DIR / "repertory.json").read_text()).get("data") or {}
@@ -463,6 +509,9 @@ def fetch() -> dict:
             for s in found:
                 if not today.isoformat() <= s["start"][:10] <= end.isoformat():
                     continue
+                if s.pop("_kept", False):
+                    kept.append(s)  # read and marked on an earlier night (the Academy Museum's further-off programs)
+                    continue
                 m = marks(s.pop("text") if "text" in s else s["title"])
                 text_for_directors = " ".join(x for x in (s["title"], s.get("note") or "") if x)
                 kept.append({**{k: v for k, v in s.items() if k not in ("year", "decade")}, "cinema": name,
@@ -472,7 +521,7 @@ def fetch() -> dict:
             cinemas[name] = {"ok": True, "last_ok": now_iso(), "screenings": len(kept), "on_page": len(found),
                              "error": None, "link": c["link"], **({"may_be_empty": True} if name in MAY_BE_EMPTY else {})}
             screenings += kept
-            print(f"[repertory] {name}: {len(kept)} screenings in the next {window} days", file=sys.stderr)
+            print(f"[repertory] {name}: {len(kept)} screenings in the next {ahead} days", file=sys.stderr)
         except Exception as e:  # noqa: BLE001
             kept = [s for s in prev.get("screenings", []) if s.get("cinema") == name and s["start"][:10] >= today.isoformat()]
             cinemas[name] = {"ok": False, "last_ok": (prev.get("cinemas", {}).get(name) or {}).get("last_ok"),
@@ -482,7 +531,8 @@ def fetch() -> dict:
     if not any(v["ok"] for v in cinemas.values()) and not screenings:
         raise RuntimeError("no cinema's schedule could be read")
     screenings.sort(key=lambda s: s["start"])
-    return add_hoods({"window_days": window, "screenings": screenings, "cinemas": cinemas}, cfg, eastside_names())
+    return add_hoods({"window_days": window, "ahead_days": ahead, "screenings": screenings, "cinemas": cinemas,
+                      "academy_pages": academy_read or prev.get("academy_pages") or {}}, cfg, eastside_names())
 
 
 def add_hoods(data: dict, cfg: dict, hoods: dict) -> dict:

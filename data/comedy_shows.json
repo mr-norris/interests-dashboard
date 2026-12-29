@@ -1,23 +1,23 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-29T08:23:34+00:00",
- "last_attempt_at": "2026-12-29T08:23:34+00:00",
+ "fetched_at": "2026-12-29T23:37:30+00:00",
+ "last_attempt_at": "2026-12-29T23:37:30+00:00",
  "error": null,
  "data": {
   "window_days": 7,
+  "ahead_days": 30,
   "shows": [
    {
-    "title": "Lab Work",
+    "title": "Lab Work hosted by Andy Benedetti",
     "start": "2026-12-29T17:15:00-08:00",
     "room": "The Lab",
     "performers": [
      "Faith Ladzinski",
-     "Andy Benedetti",
      "Chad Optiz",
      "Kelly Farmer",
      "Tom Johnson"
     ],
-    "link": "https://improv.com/hollywood/event/lab+work+ft.+faith+ladzinski%2c+andy+benedetti%2c+chad+optiz%2c+kelly+farmer%2c+tom+johnson/14427094/",
+    "link": "https://improv.com/hollywood/event/lab+work+hosted+by+andy+benedetti+ft.+faith+ladzinski%2c+chad+optiz%2c+kelly+farmer%2c+tom+johnson/14427094/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -56,7 +56,7 @@
      "Handren Seavey",
      "Rick Ingraham"
     ],
-    "link": "https://events.leapevents.com/event/argus-tonight-2026-december",
+    "link": "https://thecomedystore.com/calendar/show/4657/2026-12-29t193000-0800-argus-hamiltons-comedy-store-tonight-show",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -88,9 +88,9 @@
      "David Spade",
      "Jay Leno",
      "Brian Monarch",
-     "Julia Jasunas and more TBD"
+     "Leah Knauer and more TBD"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+sebastian+maniscalco%2c+nikki+glaser%2c+david+spade%2c+jay+leno%2c+brian+monarch%2c+julia+jasunas+and+more+tbd/14390474/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+sebastian+maniscalco%2c+nikki+glaser%2c+david+spade%2c+jay+leno%2c+brian+monarch%2c+leah+knauer+and+more+tbd/14390474/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -117,7 +117,7 @@
     "start": "2026-12-29T21:00:00-08:00",
     "room": "Main Room",
     "performers": [],
-    "link": "https://thecomedystore.com/calendar/show/4689/2026-12-29t210000-0800-sammy-obeid",
+    "link": "https://events.leapevents.com/event/sammy-obeid-2026-9pm",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -142,12 +142,11 @@
     "room": "The Main Room",
     "performers": [
      "Vinny Fasline",
-     "Tony Pape",
      "Danny Jolles",
      "Kira Soltanovich",
      "James Davis"
     ],
-    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline%2c+tony+pape%2c+danny+jolles%2c+kira+soltanovich%2c+james+davis+and+more+tba/15127173/",
+    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline%2c+danny+jolles%2c+kira+soltanovich%2c+james+davis+and+more+tba/15127173/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -158,7 +157,7 @@
     "start": "2026-12-29T23:30:00-08:00",
     "room": "Original Room",
     "performers": [],
-    "link": "https://events.leapevents.com/event/late-2026-december29th",
+    "link": "https://thecomedystore.com/calendar/show/3661/2026-12-29t233000-0800-late-night-at-the-store",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -185,7 +184,7 @@
      "Ray Lau",
      "Nicky Paris"
     ],
-    "link": "https://events.leapevents.com/event/sweiser-2026-december",
+    "link": "https://thecomedystore.com/calendar/show/4879/2026-12-30t193000-0800-the-sweiser-show-with-sammy-weiser",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -557,6 +556,17 @@
     "source": "venue page"
    },
    {
+    "title": "The Upstairs Comedy Showcase",
+    "start": "2027-01-02T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/220289",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Laugh Out Loud LA: Eddie West & Friends",
     "start": "2027-01-02T21:00:00-08:00",
     "room": "Legendary Room",
@@ -586,20 +596,6 @@
     "link": "https://events.leapevents.com/event/lftbr-2027-january2nd-930pm",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "House Party",
-    "start": "2027-01-02T21:30:00-08:00",
-    "room": "The Lab",
-    "performers": [
-     "Rocky Roberts",
-     "Jason Yanakis"
-    ],
-    "link": "https://improv.com/hollywood/event/house+party+ft.+rocky+roberts%2c+jason+yanakis+and+more+tba/15113353/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -851,6 +847,19 @@
     "source": "venue page"
    },
    {
+    "title": "Lab Work hosted by Andy Benedetti",
+    "start": "2027-01-05T17:15:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Andy Benedetti"
+    ],
+    "link": "https://improv.com/hollywood/event/lab+work+hosted+by+andy+benedetti+ft.+andy+benedetti/15122773/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "What's the Story with Grant O'Brien",
     "start": "2027-01-05T19:00:00-08:00",
     "room": null,
@@ -903,7 +912,9 @@
     "performers": [
      "Ian Edwards",
      "David Spade",
-     "Nikki Glaser"
+     "Nikki Glaser",
+     "Sebastian Maniscalco",
+     "Nick Kroll"
     ],
     "link": "https://events.leapevents.com/event/mello-comedic-2027-january",
     "venue": "The Comedy Store",
@@ -965,6 +976,17 @@
     "source": "venue page"
    },
    {
+    "title": "Who Wants $2.69 with Martin Urbano?",
+    "start": "2027-01-05T21:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/who-wants-2-69-with-martin-urbano-january-05-2027-823360",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Mark Hayes and Friends",
     "start": "2027-01-05T21:45:00-08:00",
     "room": "The Main Room",
@@ -991,55 +1013,2833 @@
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Dom Solesky",
+    "start": "2027-01-06T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/dom-solesky-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Spotlight: Nikki Glaser & Alfred Robles",
+    "start": "2027-01-06T19:45:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/the-comedy-spotlight-01-06-27-7-45-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Legends",
+    "start": "2027-01-06T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Jay Leno",
+     "Greg Baldwin",
+     "Nikki Glaser",
+     "David Spade",
+     "Bill Bellamy"
+    ],
+    "link": "https://events.leapevents.com/event/legends-2027-january",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Spotlight: Nikki Glaser & Alfred Robles",
+    "start": "2027-01-06T20:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/The-Comedy-Spotlight-01-06-27-8-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-06T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january6th-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2027-01-06T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/set-mic-2027-january6th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-06T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january6th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "FRANK FEST! w/ Every Place I Cry, Wolves of Glendale, and NJOY!",
+    "start": "2027-01-07T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/frank-fest-w-every-place-i-cry-wolves-of-glendale-and-njoy-07-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Female Dads",
+    "start": "2027-01-07T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Jessica Keenan",
+     "Heather Pasternak"
+    ],
+    "link": "https://events.leapevents.com/event/female-dads-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Download Comedy Show",
+    "start": "2027-01-07T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Beth Stelling",
+     "Brandi Denise",
+     "Madison Sinclair",
+     "Quincy Yeoman",
+     "Kate Lav",
+     "OJ Stellar",
+     "and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/the+download+comedy+show+ft.+beth+stelling%2c+brandi+denise%2c+madison+sinclair%2c+quincy+yeoman%2c+kate+lav%2c+oj+stellar%2c+and+more+tba/14414764/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Nacho Redondo: Terapia de Grupo (En Español)",
+    "start": "2027-01-07T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4502/2027-01-07t200000-0800-nacho-redondo-terapia-de-grupo-en-espanol",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Good Influence",
+    "start": "2027-01-07T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/good-influence-january-07-2027-814065",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Originals",
+    "start": "2027-01-07T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/originals-2027-january7th-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Shane Bianchi & Da Herm: Watch The Throne",
+    "start": "2027-01-07T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Shane Bianchi"
+    ],
+    "link": "https://events.leapevents.com/event/shane-bianchi-da-herm-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-07T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january7th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Jack Jr.",
+    "start": "2027-01-08T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/jack-jr-2027-january",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ope! Hello! Show",
+    "start": "2027-01-08T19:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-ope-hello-show-january-08-2027-819239",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Chaps Comedy",
+    "start": "2027-01-08T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Curtis Cook",
+     "Joey Cerone",
+     "Sarah Cortina",
+     "Gigi Debussy",
+     "Nina Lane",
+     "Toby Kamish",
+     "Leila Hilf",
+     "Courtney O'Donnell"
+    ],
+    "link": "https://improv.com/hollywood/event/chaps+comedy+ft.+curtis+cook%2c+joey+cerone%2c+sarah+cortina%2c+gigi+debussy%2c+nina+lane%2c+toby+kamish%2c+leila+hilf%2c+courtney+o%27donnell%2c+eric+mcdowell+and+more+tba/15054013/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-08T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Nikki Glaser",
+     "Brian Monarch and Very Special Guests"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+brian+monarch+and+very+special+guests/15054813/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE ULTIMATE IMPROV SHOW W/PATTON OSWALT",
+    "start": "2027-01-08T19:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/the-ultimate-improv-show-08-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Robot Karaoke",
+    "start": "2027-01-08T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/robot-karaoke-january-08-2027-806147",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store XL",
+    "start": "2027-01-08T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january8th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Birthday Experience",
+    "start": "2027-01-08T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-birthday-experience-january-08-2027-816028",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Robot Karaoke: Sing Against The Machine",
+    "start": "2027-01-08T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/robot-karaoke-sing-against-the-machine-january-08-2027-806148",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-08T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january8th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Funkin Funny Fridays",
+    "start": "2027-01-08T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "George Perez"
+    ],
+    "link": "https://events.leapevents.com/event/funkin-funny-fridays-2027-january8th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Laugh Bombs",
+    "start": "2027-01-08T21:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/laugh-bombs-01-08-27-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Low and Inside",
+    "start": "2027-01-08T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Radu Bondar",
+     "Aaron Brooks"
+    ],
+    "link": "https://improv.com/hollywood/event/low+and+inside+ft.+radu+bondar%2c+aaron+brooks+and+more+tba/15073463/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-08T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january8th-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE GRACE BAHLER EXPERIENCE: AEROBICS CLASS",
+    "start": "2027-01-09T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-grace-bahler-experience-aerobics-class-january-09-2027-806150",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store",
+    "start": "2027-01-09T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january9th-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New World Disorder w/ Francesca Fiorentini",
+    "start": "2027-01-09T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/new-world-disorder-1-9-27-7pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Steve Furey & Cronies",
+    "start": "2027-01-09T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Stephen Furey",
+     "Shapel Lacey",
+     "Frankie Quiñones",
+     "Dvontre Coleman",
+     "Kelly Ryan"
+    ],
+    "link": "https://events.leapevents.com/event/confidential-2026-decembermfuxbw8-2027-january9th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ice House Presents: Frankie Quiñones, Bresha Webb, Francisco Ramos & More!",
+    "start": "2027-01-09T19:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/IHP-01-09-27-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Happy Wife Happy Life LIVE!",
+    "start": "2027-01-09T19:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/happy-wife-happy-life-live-09-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-09T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/8pm-headliners-2027-january9th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "INSIDE VOICES - a Silent WIP with Chad and Ithamar",
+    "start": "2027-01-09T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/inside-voices-a-silent-wip-with-chad-and-ithamar-january-09-2027-817521",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Coury Comedy Birthday Show",
+    "start": "2027-01-09T21:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/coury-comedy-and-friends-1-9-27-9pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Video Dim Sum 51: Matcha 5-ever",
+    "start": "2027-01-09T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/video-dim-sum-51-matcha-5-ever-january-09-2027-801748",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Live from the Belly Room",
+    "start": "2027-01-09T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/lftbr-2027-january9th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Heated Rivalry: The Musical Parody!",
+    "start": "2027-01-09T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/heated-rivalry-the-musical-parody-january-09-2027-806724",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Undiscovered Genius",
+    "start": "2027-01-09T21:45:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Josh Edelman"
+    ],
+    "link": "https://improv.com/hollywood/event/undiscovered+genius+ft.+josh+edelman+and+more+tba/15118313/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Late Show",
+    "start": "2027-01-09T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-night-2027-january9th-10pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Happy Wife Happy Life LIVE!",
+    "start": "2027-01-09T22:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/happy-wife-happy-life-live-09-jan-84915",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-09T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january9th-1030pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-09T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/at-the-store-2027-january9th-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TOMORROW! w/ Ron Lynch",
+    "start": "2027-01-09T23:59:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-january-09-2027-806142",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Labyrinth: A Very Special David Bowie 80th Birthday Screening",
+    "start": "2027-01-10T14:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/labyrinth-a-very-special-david-bowie-80th-birthday-screening-10-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Potluck",
+    "start": "2027-01-10T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/sunday-potluck-2027-january10th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Playing Me",
+    "start": "2027-01-10T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/playing-me-january-10-2027-806152",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "2 CATS ON A DATE",
+    "start": "2027-01-10T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/2-cats-on-a-date-10-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Nacho Redondo: Terapia de Grupo (En Español)",
+    "start": "2027-01-10T19:30:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://thecomedystore.com/calendar/show/4682/2027-01-10t193000-0800-nacho-redondo-terapia-de-grupo-en-espanol",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
+    "start": "2027-01-10T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-january-10-2027-814118",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Headliners",
+    "start": "2027-01-10T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january10th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Inessa Mel split an hour",
+    "start": "2027-01-10T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/inessa-mel-split-an-hour-january-10-2027-812241",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Better Late Than Never",
+    "start": "2027-01-10T21:00:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Jeremy Christian"
+    ],
+    "link": "https://improv.com/hollywood/event/better+late+than+never+ft.+jeremy+christian+and+more+tba/15118503/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck",
+    "start": "2027-01-11T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mic-2027-january11th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2027-01-11T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/potluck-2027-january11th-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "I Survived Valhalla Fest Comedy Show hosted by Kenzie Gross",
+    "start": "2027-01-11T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/valhalla-fest-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mermaid Comedy Hour",
+    "start": "2027-01-11T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Kari Assad",
+     "Valerie Tosi"
+    ],
+    "link": "https://improv.com/hollywood/event/mermaid+comedy+hour+ft.+kari+assad%2c+valerie+tosi+and+more+tba/15071853/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Store Presents...",
+    "start": "2027-01-11T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/presents-2027-january11th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2027-01-11T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-january-11-2027-819219",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "First Draft Hosted by Frazer Smith",
+    "start": "2027-01-11T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://events.leapevents.com/event/pop-ins-2027-january11th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2027-01-11T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://events.leapevents.com/event/dds-2027-january11th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2027-01-11T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/15124353/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "WILL ABELES & HIS SUPER COOL PALS",
+    "start": "2027-01-12T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/will-abeles-his-super-cool-pals-12-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Orion Levine",
+    "start": "2027-01-12T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/orion-levine-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Just Pull Up",
+    "start": "2027-01-12T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Dulcé Sloan",
+     "Camille Waters"
+    ],
+    "link": "https://improv.com/hollywood/event/just+pull+up+ft.+dulc%c3%a9+sloan%2c+camille+waters%2c+and+more+tba/15112993/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-12T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Brian Monarch"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+brian+monarch+and+more+tba/15091883/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
+    "start": "2027-01-12T19:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/roomies-with-dylan-adler-sam-morrison-kylie-vincent-january-12-2027-819224",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Hang Her",
+    "start": "2027-01-12T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/hang-her-january-12-2027-806511",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Anniewood & Friends",
+    "start": "2027-01-12T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Annie Lederman",
+     "Sarah Silverman",
+     "Tim Dillon",
+     "Felipe Esparza"
+    ],
+    "link": "https://events.leapevents.com/event/anniewood-2027-january12th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Regulars",
+    "start": "2027-01-12T20:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january12th-830pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tasting Menu Comedy",
+    "start": "2027-01-12T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tasting-menu-comedy-january-12-2027-819446",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Roast Battle",
+    "start": "2027-01-12T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Brian Moses"
+    ],
+    "link": "https://events.leapevents.com/event/roast-battle-2027-january12th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set Me Up",
+    "start": "2027-01-12T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Vinny Fasline and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline+and+more+tba/15058723/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Who Wants $2.69 with Martin Urbano?",
+    "start": "2027-01-12T21:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/who-wants-2-69-with-martin-urbano-january-12-2027-823361",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-12T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january12th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Brittany Ross",
+    "start": "2027-01-13T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/brittany-ross-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "*Just added Davod Spade* Comedy Crush",
+    "start": "2027-01-13T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Iliza Shlesinger",
+     "Tiffany Haddish",
+     "Craig Robinson",
+     "Avery Pearson",
+     "Justine Marino and more"
+    ],
+    "link": "https://improv.com/hollywood/event/%2ajust+added+davod+spade%2a+comedy+crush+ft.+iliza+shlesinger%2c+tiffany+haddish%2c+craig+robinson%2c+avery+pearson%2c+justine+marino+and+more/15118703/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Caitlin Peluffo",
+    "start": "2027-01-13T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Caitlin Peluffo"
+    ],
+    "link": "https://events.leapevents.com/event/caitlin-peluffo-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Crystal Marie & Friends: New Material Night",
+    "start": "2027-01-13T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://tixr.com/e/217254",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-13T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january13th-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2027-01-13T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/set-mic-2027-january13th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-13T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january13th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "GREAT MOMENTS IN COMEDY MADE WORSE",
+    "start": "2027-01-14T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/great-moments-in-comedy-made-worse-14-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cooper Lyden",
+    "start": "2027-01-14T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Cooper Lyden"
+    ],
+    "link": "https://events.leapevents.com/event/lyden-2027-jan",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Babe Stoppp X Linda",
+    "start": "2027-01-14T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Caroline Timoney",
+     "Hannah Schoen",
+     "Johnny Marx",
+     "Bebe Katsenes!"
+    ],
+    "link": "https://improv.com/hollywood/event/babe+stoppp+x+linda+ft.+caroline+timoney%2c+hannah+schoen%2c+johnny+marx%2c+bebe+katsenes+and+more+tba%21/15118443/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-14T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Brian Monarch"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+brian+monarch+and+more+tba/15091893/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Someone Always Dies",
+    "start": "2027-01-14T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/someone-always-dies-january-14-2027-795286",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Brendan Scannell: The Abyss",
+    "start": "2027-01-14T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/brendan-scannell-the-abyss-january-14-2027-806071",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Originals",
+    "start": "2027-01-14T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/originals-2027-january14th-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Fahim Works On Stuff and His Friends Drop By",
+    "start": "2027-01-14T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Fahim Anwar"
+    ],
+    "link": "https://events.leapevents.com/event/fahim-works-on-stuff-2027-january14th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Basshole",
+    "start": "2027-01-14T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Doug Bass"
+    ],
+    "link": "https://improv.com/hollywood/event/basshole+ft.+doug+bass+and+more+tba/15122903/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-14T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january14th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Keys to the Store",
+    "start": "2027-01-15T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Avery Pearson",
+     "Pauly Shore",
+     "Fumi Abe"
+    ],
+    "link": "https://events.leapevents.com/event/keys-2027-january15th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mason James",
+    "start": "2027-01-15T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mason-james-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Psychic Standup with Karen Rontowski",
+    "start": "2027-01-15T19:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/psychic-standup-with-karen-rontowski-01-15-26-7-30pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Horror Nerd",
+    "start": "2027-01-15T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Samantha Hale",
+     "Dana Gould",
+     "Kandice Martellaro",
+     "James Graves",
+     "Luce Tomlin-Brenner",
+     "Max Lehman",
+     "Warren Elliott",
+     "KJ Alfrey"
+    ],
+    "link": "https://improv.com/hollywood/event/horror+nerd+ft.+samantha+hale%2c+dana+gould%2c+kandice+martellaro%2c+james+graves%2c+luce+tomlin-brenner%2c+max+lehman%2c+warren+elliott%2c+kj+alfrey%2c+jeremy+tinoco%2c+ashley+lawrence%2c+amy+geist/15100813/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-15T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Brian Monarch"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+brian+monarch+and+more+tba/14445964/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Let's Be Pop Stars!",
+    "start": "2027-01-15T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/let-s-be-pop-stars-january-15-2027-754985",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Punchlines Only",
+    "start": "2027-01-15T19:45:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/punchlines-only-01-15-27-7-45-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store XL",
+    "start": "2027-01-15T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january15th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Brendan Scannell: The Abyss",
+    "start": "2027-01-15T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/brendan-scannell-the-abyss-january-15-2027-806072",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-15T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january15th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Jester’s Court",
+    "start": "2027-01-15T21:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/the-jesters-court-01-15-27-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "LA vs. Transplants",
+    "start": "2027-01-15T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Kayla Hardy",
+     "Amber Easton"
+    ],
+    "link": "https://improv.com/hollywood/event/la+vs.+transplants+ft.+kayla+hardy%2c+amber+easton+and+more+tba/15110113/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-15T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january15th-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store",
+    "start": "2027-01-16T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january16th-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Jack Assadourian Jr",
+    "start": "2027-01-16T19:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/jack-assadourian-jr-01-16-26-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "13-YEAR-OLD MICHAEL AUSIELLO PRESENTS: BEVERLY HILLS - A PRETEND SOAP OPERA PERFORMED BY REAL ACTORS",
+    "start": "2027-01-16T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/13-year-old-michael-ausiello-presents-beverly-hills-a-pretend-soap-opera-performed-by-real-actors-16-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Eleanor Kerrigan and a few other idiots",
+    "start": "2027-01-16T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Eleanor Kerrigan"
+    ],
+    "link": "https://events.leapevents.com/event/eleanor-kerrigan-2027-jan",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "MOB Comics",
+    "start": "2027-01-16T19:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mob-comics-01-16-27-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Someone Always Dies",
+    "start": "2027-01-16T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/someone-always-dies-january-16-2027-795289",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-16T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/8pm-headliners-2027-january16th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Comedy Catwalk",
+    "start": "2027-01-16T20:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/comedy-catwalk-january-16-2027-808957",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Live from the Belly Room",
+    "start": "2027-01-16T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/lftbr-2027-january16th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "LYT Comedy Show",
+    "start": "2027-01-16T21:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/lyt-comedy-show-1-16-27-930pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Biz Baz",
+    "start": "2027-01-16T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/biz-baz-january-16-2027-819244",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ego Death",
+    "start": "2027-01-16T21:45:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Lauren Michaels",
+     "and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/ego+death+ft.+lauren+michaels%2c+and+more+tba/14371734/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Late Show",
+    "start": "2027-01-16T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-night-2027-january16th-10pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-16T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january16th-1030pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Laugh Heist",
+    "start": "2027-01-16T22:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/laugh-heist-january-16-2027-806482",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-16T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/at-the-store-2027-january16th-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TOMORROW! w/ Ron Lynch",
+    "start": "2027-01-16T23:59:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-january-16-2027-806144",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "13-YEAR-OLD MICHAEL AUSIELLO PRESENTS: BEVERLY HILLS - A PRETEND SOAP OPERA PERFORMED BY REAL ACTORS",
+    "start": "2027-01-17T15:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/13-year-old-michael-ausiello-presents-beverly-hills-a-pretend-soap-opera-performed-by-real-actors-17-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Potluck",
+    "start": "2027-01-17T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/sunday-potluck-2027-january17th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Good Story, Good Story!",
+    "start": "2027-01-17T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/good-story-good-story-january-17-2027-806154",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Rated R for RADICAL",
+    "start": "2027-01-17T19:00:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Grant Cotter",
+     "Stephen Furey",
+     "Chad Kroeger",
+     "Francisco Ramos"
+    ],
+    "link": "https://events.leapevents.com/event/rated-r-for-radical-2027-january17",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
+    "start": "2027-01-17T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-january-17-2027-814126",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Headliners",
+    "start": "2027-01-17T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january17th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mateen Stewart: A Birthday Show",
+    "start": "2027-01-17T20:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Mateen-Stewart-01-17-27-8-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Heavy Handed hosted by Handren Seavey",
+    "start": "2027-01-17T21:00:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Handren Seavey",
+     "Rick Ingraham",
+     "Nicole Becannon",
+     "Kelly Ryan",
+     "Katherine Blanford"
+    ],
+    "link": "https://events.leapevents.com/event/heavy-handed-2027-january17",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck",
+    "start": "2027-01-18T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mic-2027-january18th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2027-01-18T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/potluck-2027-january18th-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Brandi Denise",
+    "start": "2027-01-18T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Brandi Denise"
+    ],
+    "link": "https://events.leapevents.com/event/brandi-denise-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Silver Lining: Gianmarco Soresi",
+    "start": "2027-01-18T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/gianmarco-soresi-2027-january18",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2027-01-18T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-january-18-2027-819220",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2027-01-18T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://events.leapevents.com/event/dds-2027-january18th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "First Draft Hosted by Frazer Smith",
+    "start": "2027-01-18T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://events.leapevents.com/event/pop-ins-2027-january18th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2027-01-18T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/15112793/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Jiaoying Summers: Jiaoying Dynasty",
+    "start": "2027-01-19T19:00:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Jiaoying-Dynasty-01-19-27-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Chelsea Handler & Friends",
+    "start": "2027-01-19T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Atsuko Okatsuka",
+     "Chelsea Peretti",
+     "Natasha Leggero",
+     "Loni Love"
+    ],
+    "link": "https://improv.com/hollywood/event/chelsea+handler+%26+friends+ft.+atsuko+okatsuka%2c+chelsea+peretti%2c+natasha+leggero%2c+loni+love/15086723/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
+    "start": "2027-01-19T19:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/roomies-with-dylan-adler-sam-morrison-kylie-vincent-january-19-2027-819225",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Hang Her",
+    "start": "2027-01-19T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/hang-her-january-19-2027-806614",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Nightmare",
+    "start": "2027-01-19T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-nightmare-january-19-2027-819245",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Who Wants $2.69 with Martin Urbano?",
+    "start": "2027-01-19T21:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/who-wants-2-69-with-martin-urbano-january-19-2027-823362",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "SLAY THE HOUSE DOWN",
+    "start": "2027-01-20T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/slay-the-house-down-20-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Legends of Comedy",
+    "start": "2027-01-20T19:15:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Greg Baldwin"
+    ],
+    "link": "https://improv.com/hollywood/event/legends+of+comedy+ft.+greg+baldwin+and+more+tba/14445974/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Courtney Pauroso: Gutterplum",
+    "start": "2027-01-20T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/courtney-pauroso-gutterplum-january-20-2027-822169",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "#GRWM & The Fully Foley Mime Show",
+    "start": "2027-01-20T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/grwm-the-fully-foley-mime-show-january-20-2027-814197",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ELLE CORDOVA",
+    "start": "2027-01-21T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/elle-cordova-21-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sam Orson",
+    "start": "2027-01-21T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Sam Orson"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/4901/2027-01-21t193000-0800-sam-orson",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cult Comedy",
+    "start": "2027-01-21T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Laurie Douglas",
+     "Sam Grody"
+    ],
+    "link": "https://improv.com/hollywood/event/cult+comedy+ft.+laurie+douglas%2c+sam+grody+and+more+tba/14409524/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Spell Checc",
+    "start": "2027-01-21T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/spell-checc-january-21-2027-819211",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Derrick Stroup",
+    "start": "2027-01-21T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/derrick-stroup-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Gabbie Watts",
+    "start": "2027-01-21T20:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/gabbie-watts-01-21-27-8-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Originals",
+    "start": "2027-01-21T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/originals-2027-january21st-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Crack'Em Up Thursdays",
+    "start": "2027-01-21T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/crack-em-up-2027-january21st",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Queer Roast for the Straight Host",
+    "start": "2027-01-21T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Andrew Stier"
+    ],
+    "link": "https://improv.com/hollywood/event/queer+roast+for+the+straight+host+ft.+andrew+stier+and+more+tba/14447794/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ELLE CORDOVA",
+    "start": "2027-01-21T21:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/elle-cordova-21-jan-f60e9",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-21T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january21st-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Material Show",
+    "start": "2027-01-22T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Dan Levy"
+    ],
+    "link": "https://events.leapevents.com/event/material-2027-january22nd",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Kati O'Hearn is on OZEMPIC!",
+    "start": "2027-01-22T19:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/kati-o-hearn-is-on-ozempic-january-22-2027-755312",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Eric Freedman",
+    "start": "2027-01-22T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Eric Freedman"
+    ],
+    "link": "https://events.leapevents.com/event/eric-freedman-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tacos & Comedy",
+    "start": "2027-01-22T19:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/tacos-and-comedy-01-22-27-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-22T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Brian Monarch"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+brian+monarch+and+more+tba/14445984/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Spell Checc",
+    "start": "2027-01-22T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/spell-checc-january-22-2027-819215",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store XL",
+    "start": "2027-01-22T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january22nd-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CoPilots",
+    "start": "2027-01-22T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/copilots-january-22-2027-806156",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Dan Ramos Presents:",
+    "start": "2027-01-22T21:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/dan-ramos-presents-january-22-2027-807409",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-22T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january22nd-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tyler Horvath",
+    "start": "2027-01-22T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/tyler-horvath-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Eric Schwartz",
+    "start": "2027-01-22T21:30:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Eric-Schwartz-01-22-27-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Matt Puzhitsky: Don’t Be Debil!",
+    "start": "2027-01-22T21:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Matt-Puzhitsky-Dont-Be-Debil-01-22-27-9-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cruel Babes",
+    "start": "2027-01-22T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/cruel-babes-january-22-2027-814134",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-22T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january22nd-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Deez Nutz",
+    "start": "2027-01-23T17:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/deez-nutz-1-23-27-5pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "#GRWM & The Fully Foley Mime Show",
+    "start": "2027-01-23T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/grwm-the-fully-foley-mime-show-january-23-2027-814198",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Best of the Store",
+    "start": "2027-01-23T19:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/bots-2027-january23rd-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Mo Mandel & Friends: Parents Night Out",
+    "start": "2027-01-23T19:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Mo-Mandel-And-Friends-Parents-Night-Out-01-23-27-7-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Star Wars Mystery Live Read",
+    "start": "2027-01-23T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/mystery-star-wars-live-read-23-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CHAÏR",
+    "start": "2027-01-23T19:00:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/chair-january-23-2027-805960",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Weekend Headliners: Joe Wong, Will Pepper, Lauren Harding & More!",
+    "start": "2027-01-23T19:15:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/IHP-01-23-27-7-15-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Simon King",
+    "start": "2027-01-23T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/simon-king-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-23T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/8pm-headliners-2027-january23rd-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Cosos Canon",
+    "start": "2027-01-23T20:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://theupstairsla.com/cosos-canon/",
+    "venue": "The Upstairs Comedy Club",
+    "neighborhood": "Downtown LA (Fashion District)",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "IRL Autocours",
+    "start": "2027-01-23T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/irl-autocours-january-23-2027-814199",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "MOB Comics",
+    "start": "2027-01-23T21:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mob-comics-01-23-27-9-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Live from the Belly Room",
+    "start": "2027-01-23T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/lftbr-2027-january23rd-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Late Show",
+    "start": "2027-01-23T22:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-night-2027-january23rd-10pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR Late Night",
+    "start": "2027-01-23T22:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/930-headliners-2027-january23rd-1030pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-23T23:59:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/at-the-store-2027-january23rd-1159pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "TOMORROW! w/ Ron Lynch",
+    "start": "2027-01-23T23:59:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/tomorrow-w-ron-lynch-january-23-2027-806145",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Syrian Soap",
+    "start": "2027-01-24T17:00:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/syrian-soap-january-24-2027-806157",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Potluck",
+    "start": "2027-01-24T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/sunday-potluck-2027-january24th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Boomer Broads Comedy",
+    "start": "2027-01-24T18:00:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/Boomer-Broads-Comedy-01-24-27-6-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Hassan Phills",
+    "start": "2027-01-24T19:00:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/hassan-phills-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "THE FAMOUS PEOPLE IMPROV SHOW",
+    "start": "2027-01-24T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/the-famous-people-improv-show-january-24-2027-814127",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Headliners",
+    "start": "2027-01-24T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january24th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck",
+    "start": "2027-01-25T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mic-2027-january25th-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2027-01-25T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/potluck-2027-january25th-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sasquatch Presents: Mountain Time Live!",
+    "start": "2027-01-25T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/sasquatch-presents-mountain-time-live-25-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Ian Lara",
+    "start": "2027-01-25T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/ian-lara-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Joke Night",
+    "start": "2027-01-25T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "J.F. Harris",
+     "Mike Falzone"
+    ],
+    "link": "https://improv.com/hollywood/event/new+joke+night+ft.+j.f.+harris%2c+mike+falzone+and+more+tba/15058653/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "CONNOR RATLIFF presents THE ACTING CLASS",
+    "start": "2027-01-25T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/connor-ratliff-presents-the-acting-class-january-25-2027-806155",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Store Presents...",
+    "start": "2027-01-25T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/presents-2027-january25th-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Superbloom Comedy",
+    "start": "2027-01-25T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/superbloom-comedy-january-25-2027-819221",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2027-01-25T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://events.leapevents.com/event/dds-2027-january25th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "First Draft Hosted by Frazer Smith",
+    "start": "2027-01-25T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://events.leapevents.com/event/pop-ins-2027-january25th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Improv Presents: MONDERAYS",
+    "start": "2027-01-25T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [],
+    "link": "https://improv.com/hollywood/event/improv+presents%3a+monderays+with+deray+davis+%26+more/15124363/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "George Lucas Talk Show",
+    "start": "2027-01-26T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/george-lucas-talk-show-26-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "LIVESTREAM BUNDLE: George Lucas Talk Show!",
+    "start": "2027-01-26T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/livestream-bundle-george-lucas-talk-show-26-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Send News",
+    "start": "2027-01-26T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Felicia Folkes",
+     "Luke Binkow",
+     "Kat Bird"
+    ],
+    "link": "https://events.leapevents.com/event/send-news-2027-january",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ROOMIES with Dylan Adler, Sam Morrison & Kylie Vincent",
+    "start": "2027-01-26T19:30:00-08:00",
+    "room": "Skunk Room",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/roomies-with-dylan-adler-sam-morrison-kylie-vincent-january-26-2027-819227",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Steve Furey & Cronies",
+    "start": "2027-01-26T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [
+     "Stephen Furey"
+    ],
+    "link": "https://events.leapevents.com/event/cronies-2027-january26th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Regulars",
+    "start": "2027-01-26T20:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january26th-830pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Roast Battle",
+    "start": "2027-01-26T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Brian Moses"
+    ],
+    "link": "https://events.leapevents.com/event/roast-battle-2027-january26th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "John Campanelli & Guests",
+    "start": "2027-01-26T21:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "John Campanelli"
+    ],
+    "link": "https://improv.com/hollywood/event/john+campanelli+%26+guests+ft.+john+campanelli/14371744/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The George Lucas Talk Show After Dark",
+    "start": "2027-01-26T21:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/the-george-lucas-talk-show-after-dark-26-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-26T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january26th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sara Weinshenk",
+    "start": "2027-01-27T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Sara Weinshenk"
+    ],
+    "link": "https://events.leapevents.com/event/sara-weinshenk-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Baby Dick",
+    "start": "2027-01-27T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/baby-dick-january-27-2027-820347",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "John Luna doing standup",
+    "start": "2027-01-27T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/john-luna-doing-standup-january-27-2027-814200",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Headliners of the OR",
+    "start": "2027-01-27T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january27th-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set of the Night",
+    "start": "2027-01-27T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/set-mic-2027-january27th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Set Me Up",
+    "start": "2027-01-27T21:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Vinny Fasline and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/set+me+up+ft.+vinny+fasline+and+more+tba/15058733/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Baby Dick",
+    "start": "2027-01-27T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/baby-dick-january-27-2027-820572",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-27T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january27th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "ALEX PEARLMAN",
+    "start": "2027-01-28T19:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/alex-pearlman-28-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Tonight at the Improv",
+    "start": "2027-01-28T19:30:00-08:00",
+    "room": "The Main Room",
+    "performers": [
+     "Brian Monarch"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+brian+monarch+and+more+tba/14445994/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Baby Dick",
+    "start": "2027-01-28T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/baby-dick-january-28-2027-820575",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "DENNY LOVE: SHOW LOVE TOUR",
+    "start": "2027-01-28T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/denny-love-2027",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Originals",
+    "start": "2027-01-28T21:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/originals-2027-january28th-9pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Players",
+    "start": "2027-01-28T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/players-2027-january28th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Baby Dick",
+    "start": "2027-01-28T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/baby-dick-january-28-2027-820580",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Late Night at The Store",
+    "start": "2027-01-28T23:30:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/late-2027-january28th-1130pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-29T08:23:36+00:00",
-    "last_ok": "2026-12-29T08:23:36+00:00",
-    "shows": 39,
-    "on_page": 64,
+    "checked": "2026-12-29T23:37:37+00:00",
+    "last_ok": "2026-12-29T23:37:37+00:00",
+    "shows": 146,
+    "on_page": 161,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-29T08:23:37+00:00",
-    "last_ok": "2026-12-29T08:23:37+00:00",
-    "shows": 4,
-    "on_page": 153,
+    "checked": "2026-12-29T23:37:38+00:00",
+    "last_ok": "2026-12-29T23:37:38+00:00",
+    "shows": 27,
+    "on_page": 156,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-29T08:23:37+00:00",
-    "last_ok": "2026-12-29T08:23:37+00:00",
-    "shows": 21,
+    "checked": "2026-12-29T23:37:38+00:00",
+    "last_ok": "2026-12-29T23:37:38+00:00",
+    "shows": 51,
     "on_page": 70,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-29T08:23:37+00:00",
-    "last_ok": "2026-12-29T08:23:37+00:00",
-    "shows": 0,
-    "on_page": 12,
+    "checked": "2026-12-29T23:37:38+00:00",
+    "last_ok": "2026-12-29T23:37:38+00:00",
+    "shows": 3,
+    "on_page": 13,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-29T08:23:37+00:00",
-    "last_ok": "2026-12-29T08:23:37+00:00",
-    "shows": 5,
+    "checked": "2026-12-29T23:37:39+00:00",
+    "last_ok": "2026-12-29T23:37:39+00:00",
+    "shows": 24,
     "on_page": 39,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-29T08:23:37+00:00",
-    "last_ok": "2026-12-29T08:23:37+00:00",
-    "shows": 4,
-    "on_page": 134,
+    "checked": "2026-12-29T23:37:39+00:00",
+    "last_ok": "2026-12-29T23:37:39+00:00",
+    "shows": 61,
+    "on_page": 142,
     "error": null
    }
   }

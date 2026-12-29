@@ -30,7 +30,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import common
-from common import DATA_DIR, load_config, now_iso, run
+from common import DATA_DIR, ahead_days, load_config, now_iso, run
 
 LA = ZoneInfo("America/Los_Angeles")
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -151,12 +151,14 @@ def elysian(today: date) -> list[dict]:
 def comedy_store(today: date) -> list[dict]:
     """The Comedy Store's week pages (/calendar/by-week/<Monday>, Monday to Sunday) are plain HTML with every
     show, room and lineup; only its main /calendar page loads later days with JavaScript. Reads each week
-    the window touches (two or three pages)."""
+    the job keeps ('ahead_days': five or six pages for 30 days; it was two or three for a week until the owner
+    approved the rest for the page's date menu, December 29, 2026)."""
     base = "https://thecomedystore.com"
-    window = int(load_config("comedy-venues.json").get("window_days", 14))
+    cfg = load_config("comedy-venues.json")
+    ahead = ahead_days(cfg, int(cfg.get("window_days", 14)), "comedy-venues.json")
     monday = today - timedelta(days=today.weekday())
     out, seen = [], set()
-    while monday <= today + timedelta(days=window):
+    while monday <= today + timedelta(days=ahead):
         s = get(f"{base}/calendar/by-week/{monday.isoformat()}")
         for item in s.split('class="bg-black bg-opacity-75')[1:]:
             a = re.search(r'class="font-cooper display-6 show-title">\s*<a href="(/calendar/show/[^"]+)">(.*?)</a>', item, re.S)
@@ -219,9 +221,11 @@ READERS = {"The Comedy Store": comedy_store, "The Ice House": ice_house, "Hollyw
 
 def fetch() -> dict:
     venues = {v["name"]: v for v in load_config("comedy-venues.json").get("venues", [])}
-    window = int(load_config("comedy-venues.json").get("window_days", 14))
+    cfg = load_config("comedy-venues.json")
+    window = int(cfg.get("window_days", 14))
+    ahead = ahead_days(cfg, window, "comedy-venues.json")  # the page lists `window` days; its date menu reaches `ahead`
     today = datetime.now(LA).date()
-    last = today + timedelta(days=window)
+    last = today + timedelta(days=ahead)
     try:
         prev = json.loads((DATA_DIR / "comedy_shows.json").read_text()).get("data") or {}
     except (FileNotFoundError, json.JSONDecodeError):
@@ -250,12 +254,12 @@ def fetch() -> dict:
             continue
         for s in kept:
             shows.append({**s, "venue": name, "neighborhood": v.get("neighborhood"), "kind": "comedy", "source": "venue page"})
-        print(f"[comedy_shows] {name}: {len(kept)} shows in the next {window} days", file=sys.stderr)
+        print(f"[comedy_shows] {name}: {len(kept)} shows in the next {ahead} days", file=sys.stderr)
 
     if not any(c["ok"] for c in clubs.values()) and not shows:
         raise RuntimeError("no club's calendar could be read")
     shows.sort(key=lambda s: s["start"])
-    return {"window_days": window, "shows": shows, "clubs": clubs}
+    return {"window_days": window, "ahead_days": ahead, "shows": shows, "clubs": clubs}
 
 
 if __name__ == "__main__":

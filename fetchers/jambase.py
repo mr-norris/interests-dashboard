@@ -41,7 +41,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import musicbrainz
-from common import DATA_DIR, USER_AGENT, billed_artists, load_config, now_iso, run, venue_jambase_ids
+from common import DATA_DIR, USER_AGENT, ahead_days, billed_artists, load_config, now_iso, run, venue_jambase_ids
 
 API = "https://api.data.jambase.com/v3/"
 LA = ZoneInfo("America/Los_Angeles")
@@ -267,6 +267,12 @@ def search(client: Client, params: dict, max_pages: int = MAX_PAGES) -> list[dic
     return out
 
 
+def sweep_keeps(start: str | None, tracked: list, ahead_last: str) -> bool:
+    """Does the weekly venue sweep keep this show at one of the owner's venues? A tracked artist's show always;
+    any other concert only through `ahead_last`, the last day the page's date menu reaches."""
+    return bool(tracked) or bool(start and start[:10] <= ahead_last)
+
+
 def local_iso(s: str | None, tz: str | None) -> str | None:
     if not s:
         return None
@@ -405,7 +411,13 @@ def fetch() -> dict:
                  for j in [e["jambase"], *e.get("jambase_also", [])]}
 
     horizon = (today + timedelta(days=cfg["lookahead_days"])).isoformat()
-    window = int(load_config("music-venues.json").get("window_days", 14))
+    venues_cfg = load_config("music-venues.json")
+    window = int(venues_cfg.get("window_days", 14))
+    # The page's date menu reaches 'ahead_days' (30). The nightly venue search still asks for `window` days only:
+    # the days after that, to `ahead`, come from the weekly sweep below at no extra calls (the owner's choice,
+    # December 29, 2026), so a show announced between sweeps can take up to a week to appear there.
+    ahead = ahead_days(venues_cfg, window, "music-venues.json")
+    ahead_last = (today + timedelta(days=ahead)).isoformat()
     raw: list[tuple[dict, str]] = []
     for i in range(0, len(local_ids), BATCH):
         for ev in search(client, {"artistId": "|".join(local_ids[i:i + BATCH]), "geoStateIso": cfg["state"],
@@ -431,16 +443,20 @@ def fetch() -> dict:
             raw.append((ev, "venue"))
     mark = tally("venues this week", mark)
 
-    # Weekly sweep of the owner's venues past the two-week window, out to `lookahead_days`, keeping only shows
-    # that name a tracked artist (owner, November 29, 2026). It catches shows JamBase lists at the venue but
-    # hasn't linked to the artist's page. At most `sweep_pages` calls; skipped (and retried the next day) if
+    # Weekly sweep of the owner's venues past the window, out to `lookahead_days`, keeping shows that name a
+    # tracked artist (owner, November 29, 2026): it catches shows JamBase lists at the venue but hasn't linked to
+    # the artist's page. Since December 29, 2026 it also keeps every concert there in the next `ahead` days, for
+    # the page's date menu; the sweep read those all along and threw them away. At most `sweep_pages` calls; skipped (and retried the next day) if
     # this run's budget can't cover it. Between sweeps, the last sweep's finds are carried forward.
     try:
         prev = (json.loads((DATA_DIR / "jambase.json").read_text()).get("data") or {})
     except (FileNotFoundError, json.JSONDecodeError):
         prev = {}
     last_sweep = prev.get("last_venue_sweep")
-    sweep_due = not last_sweep or (today - date.fromisoformat(last_sweep)).days >= cfg["sweep_every_days"]
+    # Due once a week, and at once when 'ahead_days' has grown past what the last sweep kept.
+    sweep_due = (not last_sweep or (today - date.fromisoformat(last_sweep)).days >= cfg["sweep_every_days"]
+                 or int(prev.get("venue_ahead_days") or window) < ahead)
+    kept_ahead = ahead if (not sweep_due) else int(prev.get("venue_ahead_days") or window)
     swept = False
     if vids and sweep_due and client.allowed - client.used >= cfg["sweep_pages"] + 1:
         sweep_from = (today + timedelta(days=window + 1)).isoformat()
@@ -450,6 +466,7 @@ def fetch() -> dict:
                                       "eventDateFrom": sweep_from, "eventDateTo": horizon}, max_pages=per_batch):
                 raw.append((ev, "venue-sweep"))
         swept = True
+        kept_ahead = ahead
         last_sweep = today.isoformat()
         mark = tally("weekly venue sweep", mark)
     elif vids and sweep_due:
@@ -466,8 +483,8 @@ def fetch() -> dict:
         tracked, near = tracked_in(n, by_jb, artists)
         if near and (norm(n["city"]) in la_names or venue_ids.get(n["venue_id"])):
             near_misses.update(f"{a}: {n['title'][:80]} @ {n['venue']} ({(n['start'] or '')[:10]})" for a in near if a not in tracked)
-        if why == "venue-sweep" and not tracked:
-            continue  # the sweep keeps only shows by tracked artists
+        if why == "venue-sweep" and not sweep_keeps(n["start"], tracked, ahead_last):
+            continue  # past the next `ahead` days the sweep keeps only shows by tracked artists
         if why.startswith("title:"):
             name = why[6:]
             if norm(name) in norm(n["title"]):
@@ -504,7 +521,8 @@ def fetch() -> dict:
                 # was kept for comes off the list or the matching rule changes.
                 e["tracked"], near = tracked_in(e, by_jb, artists)
                 near_misses.update(f"{a}: {e.get('title', '')[:80]} @ {e.get('venue')} ({e.get('start', '')[:10]})" for a in near)
-                if e["tracked"]:
+                # A concert kept for the date menu stays while it is inside `ahead` days and its venue is on the list.
+                if e["tracked"] or (sweep_keeps(e.get("start"), [], ahead_last) and e.get("venue") in venue_names):
                     events[e["id"]] = e
 
     if dropped:
@@ -529,6 +547,7 @@ def fetch() -> dict:
         "dropped_cities": dropped,
         "near_misses": sorted(near_misses),
         "last_venue_sweep": last_sweep,
+        "venue_ahead_days": kept_ahead,  # how far ahead the last sweep kept every concert at the owner's venues
     }
 
 

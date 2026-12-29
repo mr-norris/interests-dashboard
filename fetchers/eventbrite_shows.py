@@ -49,7 +49,7 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from common import USER_AGENT, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules
+from common import USER_AGENT, ahead_days, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules
 
 LA = ZoneInfo("America/Los_Angeles")
 API = "https://www.eventbriteapi.com/v3/"
@@ -86,9 +86,12 @@ def eb_get(path: str, token: str, params: dict | None = None) -> dict:
         raise RuntimeError(f"{path} answered {e.code} ({why})") from None
 
 
+MAX_PAGES = 8  # 50 listings a page: room for a club's month (it was 4 while the job kept a week)
+
+
 def organizer_events(org_id: str, token: str, last: date, expand: str = "venue,category,subcategory") -> list[dict]:
     out, page = [], 1
-    while page <= 4:
+    while page <= MAX_PAGES:
         d = eb_get(f"organizers/{org_id}/events/", token, {
             "status": "live", "order_by": "start_asc", "only_public": "true",
             "start_date.range_start": datetime.now(LA).strftime("%Y-%m-%dT00:00:00"),
@@ -244,8 +247,10 @@ def fetch() -> dict:
     token = os.environ.get("EVENTBRITE_TOKEN", "").strip()
     cfg = load_config("music-venues.json")
     window = int(cfg.get("window_days", 14))
+    # The page lists `window` days until a date is chosen in its date menu, which reaches 'ahead_days'.
+    ahead = ahead_days(cfg, window, "music-venues.json")
     today = datetime.now(LA).date()
-    last = today + timedelta(days=window)
+    last = today + timedelta(days=ahead)
 
     rules = show_kind_rules()
     shows, errors, seen = [], [], set()
@@ -292,7 +297,7 @@ def fetch() -> dict:
     # Comedy clubs that sell on Eventbrite (Laugh Factory, Lyric Hyperion): every show in the comedy window, as
     # comedy, for the Comedy list. They're marked section "comedy" so Live music leaves them out.
     ccfg = load_config("comedy-venues.json")
-    clast = today + timedelta(days=int(ccfg.get("window_days", 14)))
+    clast = today + timedelta(days=ahead_days(ccfg, int(ccfg.get("window_days", 14)), "comedy-venues.json"))
     for v in ccfg.get("venues", []):
         for org in (v.get("eventbrite") or {}).get("organizers") or []:
             try:
@@ -404,7 +409,7 @@ def fetch() -> dict:
         print(f"[eventbrite] {e}", file=sys.stderr)
     shows.sort(key=lambda s: s["start"])
     print(f"[eventbrite] {len(shows)} shows kept", file=sys.stderr)
-    return {"window_days": window, "shows": shows, **({"held": held} if held else {})}
+    return {"window_days": window, "ahead_days": ahead, "shows": shows, **({"held": held} if held else {})}
 
 
 if __name__ == "__main__":

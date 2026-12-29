@@ -190,7 +190,7 @@ class ComedyOrConcert(unittest.TestCase):
         self.assertEqual(lm.page_row_kind("music", True, True, None, True), ("music", False))
 
     def test_the_real_venue_list(self):
-        venues, _ = lm.load_venues()
+        venues, *_ = lm.load_venues()
         kinds = {v["name"]: v["default_kind"] for v in venues if v.get("default_kind")}
         self.assertEqual(kinds, {"Largo at the Coronet": "comedy"})
 

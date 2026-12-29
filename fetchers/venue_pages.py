@@ -313,6 +313,8 @@ def dice_kind(url: str) -> str | None:
 def add_dice_kinds(shows: list[dict], prev: dict, today: date) -> dict:
     """Give rows with a DICE ticket link and no kind the kind DICE gives them. Returns counts for the output."""
     known = {s["link"]: s["dice_kind"] for s in prev.get("shows", []) if s.get("dice_kind")}
+    # Asked only for shows in the page's own week ('window_days'), as before the job kept a month ('ahead_days'):
+    # a show further out gets its kind when it comes inside the week.
     try:
         window = int(load_config("music-venues.json").get("window_days", 14))
     except SystemExit:

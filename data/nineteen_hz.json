@@ -1,7 +1,7 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-29T08:25:17+00:00",
- "last_attempt_at": "2026-12-29T08:25:17+00:00",
+ "fetched_at": "2026-12-29T23:37:39+00:00",
+ "last_attempt_at": "2026-12-29T23:37:39+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
@@ -154,16 +154,16 @@
     "at_venue": "1720"
    },
    {
-    "title": "First Saturdays w/Moonflower",
-    "venue": "The Stowaway",
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
     "city": "Los Angeles",
-    "start": "2027-01-02T22:00:00-08:00",
-    "cover": "Free w RSVP",
-    "link": "https://www.instagram.com/moonflowervibes/",
+    "start": "2027-01-06T21:00:00-08:00",
+    "cover": "Free w/RSVP",
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
     "tracked": [],
     "anywhere": false,
-    "at_venue": "The Stowaway",
-    "recurring": "monthly"
+    "at_venue": "The Love Song Bar",
+    "recurring": "weekly"
    },
    {
     "title": "Diamonds & Wood: Fat Tony, Zayallcaps, Lucas/Heaven, Sasha Ortiz, Rapmane Shane",
@@ -175,6 +175,30 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "The Airliner"
+   },
+   {
+    "title": "Machine Club",
+    "venue": "Club Tee Gee",
+    "city": "Los Angeles",
+    "start": "2027-01-07T21:00:00-08:00",
+    "cover": "Free",
+    "link": "https://www.instagram.com/remy_marc/",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Club Tee Gee",
+    "recurring": "monthly"
+   },
+   {
+    "title": "Funky Records",
+    "venue": "Short Stop",
+    "city": "Los Angeles",
+    "start": "2027-01-07T22:00:00-08:00",
+    "cover": "Free",
+    "link": "https://www.eventbrite.com/e/funky-records-a-night-of-funk-disco-soul-boogie-and-disco-house-tickets-288259561107?aff=erelexpmlt",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Short Stop",
+    "recurring": "monthly"
    },
    {
     "title": "Stan Christ",
@@ -232,6 +256,18 @@
     "at_venue": "Zebulon"
    },
    {
+    "title": "Vibration Centre",
+    "venue": "Old Towne Pub",
+    "city": "Pasadena",
+    "start": "2027-01-10T18:00:00-08:00",
+    "cover": "Free",
+    "link": "https://www.facebook.com/jaesdj",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "Old Towne Pub",
+    "recurring": "monthly"
+   },
+   {
     "title": "Immersion (Colin Newman and Malka Spigel)",
     "venue": "Zebulon",
     "city": "Los Angeles",
@@ -241,6 +277,18 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "Zebulon"
+   },
+   {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "city": "Los Angeles",
+    "start": "2027-01-13T21:00:00-08:00",
+    "cover": "Free w/RSVP",
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Love Song Bar",
+    "recurring": "weekly"
    },
    {
     "title": "Twinsick w/ Luke Alexander & Jesse Cruz",
@@ -287,6 +335,18 @@
     "at_venue": "1720"
    },
    {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "city": "Los Angeles",
+    "start": "2027-01-20T21:00:00-08:00",
+    "cover": "Free w/RSVP",
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Love Song Bar",
+    "recurring": "weekly"
+   },
+   {
     "title": "Klangkarussell",
     "venue": "1720",
     "city": "Los Angeles",
@@ -296,6 +356,18 @@
     "tracked": [],
     "anywhere": false,
     "at_venue": "1720"
+   },
+   {
+    "title": "Scenario",
+    "venue": "The Love Song Bar",
+    "city": "Los Angeles",
+    "start": "2027-01-27T21:00:00-08:00",
+    "cover": "Free w/RSVP",
+    "link": "https://www.eventbrite.com/o/scenario-33789237499",
+    "tracked": [],
+    "anywhere": false,
+    "at_venue": "The Love Song Bar",
+    "recurring": "weekly"
    },
    {
     "title": "George Clanton Meets Espirit",

@@ -176,5 +176,6 @@
       }
     }
   ],
-  "window_days": 7
+  "window_days": 7,
+  "ahead_days": 30
 }

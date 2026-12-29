@@ -27,7 +27,7 @@ venues it is still a night there.
 Under the dated table the page has a second one, "Recurring": weekly and monthly club nights with a day label
 ("Wednesdays", "1st Thursdays") where a dated row has its date, and none of them repeated as dated rows. Since
 December 9, 2026 (issue #51, the owner's OK) the job reads it in the same request and turns each row into its
-nights inside the Live music window ('window_days' in config/music-venues.json), then keeps them by the same
+nights as far ahead as Live music keeps ('ahead_days' in config/music-venues.json), then keeps them by the same
 two rules. A label it can't read is reported, not guessed. A recurring row has no end date: a night that has
 stopped keeps showing until 19hz takes the row down.
 
@@ -44,7 +44,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import common
-from common import billed, fold, load_config, name_words, run
+from common import ahead_days, billed, fold, load_config, name_words, run
 
 URL = "https://19hz.info/eventlisting_LosAngeles.php"
 LA = ZoneInfo("America/Los_Angeles")
@@ -275,7 +275,7 @@ def fetch() -> dict:
     # The Recurring table (issue #51): its rows become nights inside the Live music window, like a hand-entered
     # weekly night. They are counted apart from 'events', which the health check watches for the dated table.
     rows = parse_recurring(page)
-    last = now.date() + timedelta(days=int(venue_cfg.get("window_days", 14)))
+    last = now.date() + timedelta(days=ahead_days(venue_cfg, int(venue_cfg.get("window_days", 14)), "music-venues.json"))
     nights, unread = recurring_nights(rows, now.date(), last, events)
     nights = [n for n in nights if datetime.fromisoformat(n["start"]) > now]  # not one that started earlier today
 

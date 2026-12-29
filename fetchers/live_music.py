@@ -15,7 +15,7 @@ written by fetchers/skylight_books.py).
   - Weekly nights ("jazz every Thursday") are entered once and expanded into the window.
   - Shows by artists in config/live-artists.json (name or 'also' names billed as their own act in the title
     or performers: common.billed_artists) go under My Picks, kept however far ahead (the page shows the next `picks_window_days`); the rest only in the next
-    `window_days` (14).
+    `ahead_days` (30), of which the page lists `window_days` (7) until a date is chosen in its date menu.
 
 Run daily. Writes data/live_music.json.
 """
@@ -29,7 +29,7 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, SHOW_KINDS, billed_artists, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
+from common import DATA_DIR, SHOW_KINDS, ahead_days, billed_artists, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -43,7 +43,7 @@ def words(s: str) -> str:
     return " " + " ".join("".join(ch if ch.isalnum() else " " for ch in s).split()) + " "
 
 
-def load_venues() -> tuple[list[dict], int]:
+def load_venues() -> tuple[list[dict], int, int]:
     cfg = load_config("music-venues.json")
     venues = cfg.get("venues") if isinstance(cfg, dict) else None
     if not isinstance(venues, list) or not venues:
@@ -56,7 +56,8 @@ def load_venues() -> tuple[list[dict], int]:
         venue_jambase_ids(v)  # stops on a malformed 'jambase_id', here and in the pull-request check
         if "default_kind" in v and v["default_kind"] not in SHOW_KINDS:
             raise SystemExit(f"config/music-venues.json: {v['name']}: 'default_kind' must be one of {', '.join(sorted(SHOW_KINDS))}")
-    return venues, int(cfg.get("window_days", 14))
+    window = int(cfg.get("window_days", 14))
+    return venues, window, ahead_days(cfg, window, "music-venues.json")
 
 
 def check_artists(artists: list) -> None:
@@ -269,7 +270,7 @@ def billed_alike(ours: list[str], theirs: set[str]) -> bool:
 
 
 def fetch() -> dict:
-    venues, window = load_venues()
+    venues, window, ahead = load_venues()
     shows = load_shows()
     names = tracked_names()
     artists_cfg = load_config("live-artists.json")
@@ -279,7 +280,11 @@ def fetch() -> dict:
     kinds = artist_kinds()
     rules = show_kind_rules()
     today = datetime.now(LA).date()
-    soon = today + timedelta(days=window)
+    # The page lists `window` days (a week) until a date is chosen in its date menu, which reaches `ahead` days
+    # (the owner, December 29, 2026). Shows at the owner's venues are kept to `soon`; talks only for the week,
+    # because Before/After Dinner, the one place they show, is seven nights.
+    week = today + timedelta(days=window)
+    soon = today + timedelta(days=ahead)
     horizon = today + timedelta(days=HORIZON_DAYS)
     known = {v["name"] for v in venues}
     tags = {v["name"]: v["tag"] for v in venues if v.get("tag")}  # a venue's label on its rows ("Museum")
@@ -292,7 +297,7 @@ def fetch() -> dict:
         # the artist (common.billed_artists).
         hits, near = billed_artists(s["title"], s.get("performers", []), artists)
         near_misses.update(f"{a}: {s['title'][:80]} @ {s['venue']} ({s.get('date') or 'weekly'})" for a in near)
-        last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the window
+        last = horizon if (hits and s.get("date")) else soon  # weekly nights only ever fill the days the job keeps
         if s["venue"] not in known:
             print(f"[live_music] {s['title']}: venue '{s['venue']}' isn't in config/music-venues.json; shown anyway", file=sys.stderr)
         for d in dates_for(s, today, last):
@@ -349,7 +354,8 @@ def fetch() -> dict:
                       and s.get("dice_kind") != "music")
         on_jambase = billed_alike([s["title"], *s.get("performers", [])], jb_names.get((day, s["venue"]), set()))
         row["kind"], unsure = page_row_kind(kind, by_default, on_jambase, default_kinds.get(s["venue"]),
-                                            s["venue"] in jb_covered and day <= soon.isoformat())
+                                            # Only inside the week: past it JamBase's venue listings are a week old.
+                                            s["venue"] in jb_covered and day <= week.isoformat())
         if unsure:
             row["unconfirmed"] = True
             unconfirmed.append(f"{s['title']} ({s['venue']}, {day})")
@@ -455,10 +461,10 @@ def fetch() -> dict:
         hz_count += 1
 
     # The Adventurers' Club's Thursday programs (adventurers_club.py, issue #12): talks, shown inside the window.
-    club = club_rows(load_club(), today.isoformat(), soon.isoformat(), manual_nights, rules, hood_names)
+    club = club_rows(load_club(), today.isoformat(), week.isoformat(), manual_nights, rules, hood_names)
     out += club
     # Skylight Books' in-store author events (skylight_books.py, issue #56): talks too, and in the same shape.
-    out += club_rows(load_club("skylight_books"), today.isoformat(), soon.isoformat(), manual_nights, rules, hood_names,
+    out += club_rows(load_club("skylight_books"), today.isoformat(), week.isoformat(), manual_nights, rules, hood_names,
                      source="skylight books")
 
     if near_misses:
@@ -468,6 +474,7 @@ def fetch() -> dict:
     hoods = eastside_names()
     return {
         "window_days": window,
+        "ahead_days": ahead,
         "picks_window_days": picks_days,
         "nineteen_hz": {"shows": hz_count, "fetched_at": hz_file.get("fetched_at"), "error": hz_file.get("error")} if hz_file else None,
         "jambase": {"shows": jb_count, "fetched_at": jb_file.get("fetched_at"), "error": jb_file.get("error"),
