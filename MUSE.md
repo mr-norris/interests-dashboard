@@ -25,7 +25,7 @@ Muse's scheduled dashboard runs are Wednesday full runs (one for galleries and o
 
 ## Do these first
 
-The page shows only what happens in the evening over the next seven nights, so work in this order and stop when a run's time is up. (Its Movies, Comedy and Live Music lists can also be set to a date up to 30 days ahead, so a one-off concert or comedy night entered early shows there; the order below doesn't change.)
+The page shows only what happens in the evening over the next seven nights, so work in this order and stop when a run's time is up. (Its Movies, Comedy and Live Music lists can also be set to next week or the next 30 days, so a one-off concert or comedy night entered early shows there; the order below doesn't change.)
 
 1. **Weekly nights at the pop-in bars that have nothing on the page yet:** Bigfoot Lodge, Verdugo Bar, Solarc Brewing and Footsie's (then The Goldfish, Justine's Wine Bar and Old Towne Pub). As of 2026-12-01 none of them has a single show from any source. A regular night (karaoke, trivia, bingo, a DJ, a band) goes in once as `weekly`; that one entry fills every week.
 2. **Gallery openings with an evening reception in the next two weeks** (and evening talks or events). These are what Before/After Dinner shows for art.

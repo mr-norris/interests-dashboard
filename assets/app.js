@@ -432,13 +432,14 @@ function filterBar(key, root) {
 }
 
 // The date menu (owner, December 29, 2026): one choice of dates for Movies, Comedy and Live Music. The same menu sits
-// in each of the three sections and they change together, so a night is picked once: This week (the next seven days,
-// what the page lists on every visit), This weekend (Friday to Sunday), Next week (the seven days after this week's),
-// or one date as far ahead as the daily jobs keep ('ahead_days' in each section's data, 30). Like the neighborhood
-// buttons, the choice is never stored. My Picks and Before/After Dinner don't follow it. Later dates are less
-// complete than this week: some places announce only a week or two ahead.
-const DATE_CHOICES = [["week", "This week"], ["weekend", "This weekend"], ["next", "Next week"]];
-let dateChoice = "week";  // "week", "weekend", "next" or one day as YYYY-MM-DD
+// in each of the three sections and they change together, so the dates are picked once. Four choices, the owner's
+// list: This week (the next seven days, what the page lists on every visit), This weekend (Friday to Sunday), Next
+// week (the seven days after this week's) and This month (everything the daily jobs keep: the next 'ahead_days'
+// days in each section's data, 30). Like the neighborhood buttons, the choice is never stored. My Picks and
+// Before/After Dinner don't follow it. Later dates are less complete than this week: some places announce only a
+// week or two ahead.
+const DATE_CHOICES = [["week", "This week"], ["weekend", "This weekend"], ["next", "Next week"], ["month", "This month"]];
+let dateChoice = "week";
 let dateAhead = 0;        // days: the furthest any of the three sections' data reaches
 const dateRedraws = {};   // section → the function that redraws it for the chosen dates
 const DOW = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
@@ -457,20 +458,18 @@ function inDates(start, cut, windowDays) {
   const t = new Date(start).getTime();
   if (!(t > cut)) return false;
   const week = (windowDays || 7) * 864e5;
-  if (dateChoice === "week") return t <= Date.now() + week;
+  if (dateChoice === "month") return t <= Date.now() + dateAhead * 864e5;
   if (dateChoice === "next") return t > Date.now() + week && t <= Date.now() + 2 * week;
-  const day = new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date(t));
-  if (dateChoice === "weekend") { const [first, last] = weekendDays(); return day >= first && day <= last; }
-  return day === dateChoice;
+  if (dateChoice === "weekend") {
+    const day = new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date(t));
+    const [first, last] = weekendDays();
+    return day >= first && day <= last;
+  }
+  return t <= Date.now() + week;
 }
-// The chosen dates in words, for "12 more next week" and "No comedy on Sat, Jan 9."
-function datePhrase() {
-  if (dateChoice === "week") return "this week";
-  if (dateChoice === "weekend") return "this weekend";
-  if (dateChoice === "next") return "next week";
-  return `on ${fmtShortDate.format(new Date(`${dateChoice}T12:00:00Z`))}`;
-}
-const fmtShortDate = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
+// The chosen dates in words, for "12 more next week" and "No comedy this weekend."
+const DATE_WORDS = { week: "this week", weekend: "this weekend", next: "next week", month: "this month" };
+const datePhrase = () => DATE_WORDS[dateChoice] || DATE_WORDS.week;
 function dateMenu(key, root, d, redraw) {
   dateRedraws[key] = redraw;
   if (d && d.ahead_days > dateAhead) dateAhead = d.ahead_days;
@@ -481,6 +480,7 @@ function dateMenu(key, root, d, redraw) {
     menu = document.createElement("select");
     menu.className = "date-menu";
     menu.setAttribute("aria-label", "Choose dates for Movies, Comedy and Live Music");
+    menu.append(...DATE_CHOICES.map(([value, text]) => { const o = el("option", null, text); o.value = value; return o; }));
     bar.prepend(menu);
   }
   menu.onchange = () => {
@@ -489,13 +489,7 @@ function dateMenu(key, root, d, redraw) {
     // The redraws close the lists' expanders, so let go of the spacing they pinned.
     for (const row of document.querySelectorAll(".split")) if (!row.querySelector("details.schedule[open]")) unpin(row);
   };
-  const option = (value, text) => { const o = el("option", null, text); o.value = value; return o; };
-  const days = el("optgroup");
-  days.label = "Pick a date";
-  for (let n = 0; n <= dateAhead; n++) days.append(option(dayAhead(n), fmtShortDate.format(new Date(`${dayAhead(n)}T12:00:00Z`))));
-  menu.replaceChildren(...DATE_CHOICES.map(([value, text]) => option(value, text)), days);
   menu.value = dateChoice;
-  if (menu.value !== dateChoice) menu.value = dateChoice = "week"; // a day that has passed (the page was left open)
 }
 
 // The drop-down above Movies (owner, December 27, 2026), Comedy and Live Music (owner, December 29, 2026): "All …",

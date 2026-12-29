@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 29, 2026, the date menu's choices changed (the owner's request, hours after it was built):** the menu now offers This week, This weekend, Next week and This month, the same four in all three sections. "Pick a date", with its 31 single days, is gone. **"This month" is the next 30 days** (everything the jobs keep), not the calendar month: that is Claude's reading, chosen because "This week" is the next seven days and because on the 29th a calendar month would have held three days. Only the page changed; the jobs still keep 30 days.
+
 - **December 29, 2026, a date menu for Movies, Comedy and Live Music (the owner's request):**
   - **Why:** the page answered "what's on this week?" but not "what about next Saturday?", because the nightly jobs kept only seven days for these three sections.
   - **The owner's choices,** asked before building: the same menu in each of the three sections, changing together (over one menu above the Movies row); "Next week" as the seven days after this week's (over Monday to Sunday); both sets of extra page reads (The Comedy Store's and the Academy Museum's); and JamBase's later dates from the weekly sweep at no extra calls (over asking for 30 days every night).
