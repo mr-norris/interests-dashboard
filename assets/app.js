@@ -419,6 +419,43 @@ function appendShort(box, list, withYear, moreLabel, noStar) {
   }
 }
 
+// The drop-down above Movies (owner, December 27, 2026), Comedy and Live Music (owner, December 29, 2026): "All …",
+// then each place with something this week, alphabetical without a leading "The". One at a time; it works together
+// with the neighborhood buttons and, like them, is never stored, so every visit starts with all places. A place is a
+// row's venue without its room ("Academy Museum · Ted Mann" is the Academy Museum). Returns the place chosen, or "".
+const placeChoice = {}; // section → the place chosen in its drop-down
+const placeOf = (s) => String(s.venue || "").split(" · ")[0];
+function placeMenu(key, root, list, { all, label }, redraw) {
+  const plainName = (name) => name.replace(/^The /, "");
+  const places = [...new Set(list.map(placeOf))].filter(Boolean).sort((a, b) => plainName(a).localeCompare(plainName(b)));
+  if (!places.includes(placeChoice[key])) placeChoice[key] = "";
+  const id = `${key}-filters`;
+  let bar = document.getElementById(id);
+  if (places.length < 2) { if (bar) bar.remove(); return (placeChoice[key] = ""); }
+  if (!bar) {
+    bar = el("div", "rep-filter");
+    bar.id = id;
+    const menu = document.createElement("select");
+    menu.setAttribute("aria-label", label);
+    bar.append(menu);
+    root.before(bar);
+  }
+  const menu = bar.querySelector("select");
+  menu.onchange = () => {
+    placeChoice[key] = menu.value;
+    redraw();
+    const row = root.closest(".split"); // the redraw closes this list's expander, so let go of the spacing it pinned
+    if (row && !row.querySelector("details.schedule[open]")) unpin(row);
+  };
+  menu.replaceChildren(...[["", all], ...places.map((t) => [t, t])].map(([value, text]) => {
+    const o = el("option", null, text);
+    o.value = value;
+    return o;
+  }));
+  menu.value = placeChoice[key];
+  return placeChoice[key];
+}
+
 // Every show the jobs found: JamBase and hand-entered (data/live_music.json) plus Eventbrite's
 // (data/eventbrite_shows.json, built at deploy time), skipping an Eventbrite show already listed that
 // night at that venue. Shared by Live music and Out tonight, so neither fetches anything of its own.
@@ -504,7 +541,8 @@ function renderMusic(file, ebFile, artFile) {
   const now = Date.now() - 3 * 36e5;
   const soonEnd = Date.now() + d.window_days * 864e5;
   const starred = (s) => s.tracked && s.tracked.length;
-  const future = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now && inHoods(showHood(s)));
+  const listed = allShows(d, ebFile).filter((s) => new Date(s.start).getTime() > now);
+  const future = listed.filter((s) => inHoods(showHood(s)));
   const art = artPicks(artFile).filter((s) => inHoods(s.hood));
   // My Picks looks about six months ahead (the owner's choice): a tracked artist's show further out than
   // 'picks_window_days' stays in the data and appears once it comes inside the window. Watched artists' art
@@ -513,21 +551,29 @@ function renderMusic(file, ebFile, artFile) {
   const picksEnd = Date.now() + picksDays * 864e5;
   const yours = future.filter((s) => starred(s) && new Date(s.start).getTime() <= picksEnd).concat(art).sort((a, b) => new Date(a.start) - new Date(b.start));
   // Concerts only: karaoke, trivia, comedy, talks and events are listed elsewhere (see NOT_CONCERTS above).
-  const soon = future.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
+  const week = listed.filter((s) => new Date(s.start).getTime() <= soonEnd && !starred(s) && !NOT_CONCERTS.has(s.kind));
 
   // A failed update says so at the top of each list, above its last good data.
-  for (const box of [mine, whatsOn]) box.replaceChildren(...[failureNote(file)].filter(Boolean));
+  mine.replaceChildren(...[failureNote(file)].filter(Boolean));
   if (yours.length) {
     appendShort(mine, yours, true, (n) => `${n} more picks`, true);
   } else {
     mine.append(el("p", "note", hoodFilter.size ? `No shows by your picks in ${hoodPhrase()}.` : `No shows in the next ${picksDays % 30 ? `${picksDays} days` : picksDays === 30 ? "month" : `${picksDays / 30} months`}.`));
   }
 
-  if (soon.length) {
-    appendShort(whatsOn, soon, false, (n) => `${n} more this week`);
-  } else {
-    whatsOn.append(el("p", "note", hoodFilter.size ? `Nothing listed in ${hoodPhrase()} this week.` : "Nothing listed for the next week yet."));
-  }
+  // On its own, so choosing a venue leaves My Picks beside it as it is (an open expander stays open).
+  const drawWhatsOn = () => {
+    const venue = placeMenu("music", whatsOn, week, { all: "All venues", label: "Show one venue's concerts" }, drawWhatsOn);
+    const soon = week.filter((s) => (!venue || placeOf(s) === venue) && inHoods(showHood(s)));
+    whatsOn.replaceChildren(...[failureNote(file)].filter(Boolean));
+    if (soon.length) {
+      appendShort(whatsOn, soon, false, (n) => `${n} more this week`);
+    } else {
+      const at = venue ? ` at ${venue}` : "";
+      whatsOn.append(el("p", "note", hoodFilter.size || at ? `Nothing listed${at}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""} this week.` : "Nothing listed for the next week yet."));
+    }
+  };
+  drawWhatsOn();
   // No venue-calendar list: the owner asked to drop it once the search covered the venues (November 29, 2026).
 
   if (d.jambase) {
@@ -895,8 +941,11 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
   const key = (s) => `${s.start.slice(0, 10)}|${s.venue}|${s.title.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
   const have = new Set((read.shows || []).concat(fromEb).map(key));
   const fromMusic = ((musicFile && musicFile.data && musicFile.data.shows) || []).filter((s) => isComedy(s) && !have.has(key(s)));
-  const all = (read.shows || []).concat(fromEb, fromMusic)
-    .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; })
+  const week = (read.shows || []).concat(fromEb, fromMusic)
+    .filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; });
+  const club = placeMenu("comedy", root, week, { all: "All venues", label: "Show one venue's comedy" }, hoodRedraws.comedy);
+  const all = week
+    .filter((s) => !club || placeOf(s) === club)
     .filter((s) => inHoods(showHood(s)))
     .sort((x, y) => new Date(x.start) - new Date(y.start))
     // The section is all comedy, so no "Comedy" label; the room goes after the club's name.
@@ -908,7 +957,8 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
     appendShort(box, all, false, (n) => `${n} more this week`, true);
     parts.push(box);
   } else {
-    parts.push(el("p", "note", hoodFilter.size ? `No comedy in ${hoodPhrase()} this week.` : "No comedy listed for the next week yet."));
+    const at = club ? ` at ${club}` : "";
+    parts.push(el("p", "note", hoodFilter.size || at ? `No comedy${at}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""} this week.` : "No comedy listed for the next week yet."));
   }
 
   // Clubs whose calendar couldn't be read this time: say so, so a stale list is visible.
@@ -930,33 +980,7 @@ function renderComedy(venuesFile, showsFile, ebFile, musicFile) {
 // The next week at seven cinemas (data/repertory.json, read daily from each cinema's schedule): film prints
 // and guests (Q&A, introductions) marked, three shown and the rest behind an expander. The data also names the owner's
 // directors, but the page doesn't show them (owner, November 30, 2026).
-//
-// Theater drop-down (owner, December 27, 2026): "All theaters", then each theater with a screening this week, in
-// alphabetical order. One at a time; it works together with the neighborhood buttons and, like them, is never
-// stored, so every visit starts with all theaters. A theater is a row's venue without its room ("Academy Museum ·
-// Ted Mann" is the Academy Museum); the Cinematheque's three theaters are listed apart.
-let repTheater = "";
-const theaterOf = (s) => String(s.venue || "").split(" · ")[0];
-function theaterMenu(root, theaters) {
-  let bar = document.getElementById("repertory-filters");
-  if (theaters.length < 2) { if (bar) bar.remove(); return; }
-  if (!bar) {
-    bar = el("div", "rep-filter");
-    bar.id = "repertory-filters";
-    const menu = document.createElement("select");
-    menu.setAttribute("aria-label", "Show one theater's screenings");
-    menu.addEventListener("change", () => { repTheater = menu.value; hoodRedraws.repertory(); });
-    bar.append(menu);
-    root.before(bar);
-  }
-  const menu = bar.querySelector("select");
-  menu.replaceChildren(...[["", "All theaters"], ...theaters.map((t) => [t, t])].map(([value, label]) => {
-    const o = el("option", null, label);
-    o.value = value;
-    return o;
-  }));
-  menu.value = repTheater;
-}
+// Its theater drop-down is placeMenu; the Cinematheque's three theaters are listed apart.
 function renderRepertory(file) {
   const root = document.getElementById("repertory-body");
   const d = (file && file.data) || {};
@@ -964,11 +988,9 @@ function renderRepertory(file) {
   const now = Date.now() - 36e5;
   const end = Date.now() + (d.window_days || 7) * 864e5;
   const week = (d.screenings || []).filter((s) => { const t = new Date(s.start).getTime(); return t > now && t <= end; });
-  const theaters = [...new Set(week.map(theaterOf))].filter(Boolean).sort((a, b) => a.localeCompare(b));
-  if (!theaters.includes(repTheater)) repTheater = "";
-  theaterMenu(root, theaters);
+  const theater = placeMenu("repertory", root, week, { all: "All theaters", label: "Show one theater's screenings" }, hoodRedraws.repertory);
   const list = week
-    .filter((s) => !repTheater || theaterOf(s) === repTheater)
+    .filter((s) => !theater || placeOf(s) === theater)
     .filter((s) => inHoods(s.hood !== undefined ? s.hood : ((d.cinemas || {})[s.cinema] || {}).hood))
     .map((s) => ({
       ...s,
@@ -981,7 +1003,7 @@ function renderRepertory(file) {
     appendShort(box, list, false, (n) => `${n} more this week`, true); // no star or director names (owner, November 30, 2026)
     parts.push(box);
   } else {
-    const at = repTheater ? ` at ${repTheater}` : "";
+    const at = theater ? ` at ${theater}` : "";
     parts.push(el("p", "note", hoodFilter.size || at ? `No screenings${at}${hoodFilter.size ? ` in ${hoodPhrase()}` : ""} this week.` : "No screenings listed for the next week yet."));
   }
   const cinemas = Object.entries(d.cinemas || {});

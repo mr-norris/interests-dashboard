@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 29, 2026, Comedy and Live Music have a venue drop-down like the one in Movies (the owner's request):** the Movies menu became one shared function (`placeMenu` in `assets/app.js`), so all three behave alike: places with something this week, one at a time, together with the neighborhood buttons, never stored. A leading "The" is now ignored when sorting, since many clubs and venues have one; Movies' order didn't change. Choosing a venue in Live Music redraws that list alone, so My Picks beside it keeps its expander open. My Picks was not part of the request and has no menu. Checked in the preview: every option in the three menus showed only its own rows, and the rows added up to the full lists (107 screenings, 86 comedy shows, 38 concerts); the buttons under the lists still line up across each row.
 - **December 29, 2026, Skylight Books added as a talks source (issue #56; the owner's request and choice):**
   - **The request:** a comment on the issue, "Add Skylight Books as a source", naming the store's own events page.
   - **That page can't be read by a job.** One plain request each to `skylightbooks.com/events` and its robots.txt got a bot check's page (HTTP 403, "Just a moment..."), so the site's rules for crawlers couldn't be read either. Nothing was done to get past it (rule 4). What the store had on was learned from search results only.

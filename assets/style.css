@@ -292,7 +292,7 @@ details.schedule[open] summary::after { content: "–"; }
 /* 16px on phones, so iOS doesn't zoom the page when the box is tapped. */
 @media (max-width: 699px) { .qb-search input { font-size: 1rem; max-width: none; } }
 .qb-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
-/* Movies: a drop-down of the week's theaters, in the place Quick Bites has its search box. */
+/* Movies, Comedy and Live Music: a drop-down of the week's places, in the place Quick Bites has its search box. */
 .rep-filter { margin-bottom: 8px; }
 .rep-filter select {
   font: inherit; font-size: 0.875rem; line-height: 1.3; color: var(--fg); background-color: var(--surface);
