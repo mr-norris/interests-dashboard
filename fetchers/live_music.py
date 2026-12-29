@@ -28,7 +28,7 @@ import unicodedata
 from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from common import DATA_DIR, billed_artists, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
+from common import DATA_DIR, SHOW_KINDS, billed_artists, classify_show, eastside_hood, eastside_names, load_config, run, show_kind_override, show_kind_rules, venue_jambase_ids
 
 LA = ZoneInfo("America/Los_Angeles")
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -53,6 +53,8 @@ def load_venues() -> tuple[list[dict], int]:
         if not str(v.get("calendar_url", "")).startswith("https://"):
             raise SystemExit(f"config/music-venues.json: {v['name']} needs a 'calendar_url' starting with https://")
         venue_jambase_ids(v)  # stops on a malformed 'jambase_id', here and in the pull-request check
+        if "default_kind" in v and v["default_kind"] not in SHOW_KINDS:
+            raise SystemExit(f"config/music-venues.json: {v['name']}: 'default_kind' must be one of {', '.join(sorted(SHOW_KINDS))}")
     return venues, int(cfg.get("window_days", 14))
 
 
@@ -237,6 +239,21 @@ def jambase_concerts(jb_events: list[dict], jb_file: dict, today: date, soon: da
     return names, covered
 
 
+def page_row_kind(kind: str, by_default: bool, on_jambase: bool, default_kind: str | None, checkable: bool) -> tuple[str, bool]:
+    """The kind of a row read from a venue's own calendar, and whether it is `unconfirmed` (shown under Misc.).
+
+    `by_default` is true when the row came out as music only because nothing said otherwise; `on_jambase` when
+    JamBase lists a concert there that night under a shared name. A row that is music by default and not on
+    JamBase takes the venue's `default_kind` when it has one (Largo at the Coronet: comedy, so its listing's
+    shows are comedy unless JamBase has the concert), whether or not JamBase could be checked. At any other
+    venue it stays music but is marked unconfirmed, and only when JamBase could be checked (`checkable`)."""
+    if not by_default or on_jambase:
+        return kind, False
+    if default_kind:
+        return default_kind, False
+    return kind, checkable
+
+
 def billed_alike(ours: list[str], theirs: set[str]) -> bool:
     """True when a name on one bill appears, as whole words, in a name on the other ("Bed Bug Guru")."""
     for a in (words(n) for n in ours if n.strip()):
@@ -262,6 +279,7 @@ def fetch() -> dict:
     horizon = today + timedelta(days=HORIZON_DAYS)
     known = {v["name"] for v in venues}
     tags = {v["name"]: v["tag"] for v in venues if v.get("tag")}  # a venue's label on its rows ("Museum")
+    default_kinds = {v["name"]: v["default_kind"] for v in venues if v.get("default_kind")}
 
     out = []
     hood_names = eastside_names()
@@ -299,6 +317,9 @@ def fetch() -> dict:
     except (FileNotFoundError, json.JSONDecodeError):
         vp = {}
     page_venues = set((vp.get("venues") or {}).keys())
+    # A reader that sees only the start of a venue's calendar (Largo's listing: its first page) says how far it
+    # read; JamBase still supplies that venue's shows after that day.
+    page_through = {name: v["through"] for name, v in (vp.get("venues") or {}).items() if (v or {}).get("through")}
     manual_keys = {(x["start"][:10], words(x["venue"])) for x in out}
     jb_events, jb_file = load_jambase()
     jb_names, jb_covered = jambase_concerts(jb_events, jb_file, today, soon)
@@ -318,10 +339,14 @@ def fetch() -> dict:
                "kind": kind, "tag": tags.get(s["venue"]), "source": "venue page"}
         # Cross-check: a row that comes out as music only by default (nothing said so: no hand correction, no
         # DICE event type), at a venue JamBase covers, that JamBase doesn't list as a concert that night under
-        # any of its names, isn't shown as music (it sits under Misc.).
-        if (kind == "music" and not show_kind_override(rules, s["title"], s["venue"]) and not hits
-                and s.get("dice_kind") != "music" and s["venue"] in jb_covered and day <= soon.isoformat()
-                and not billed_alike([s["title"], *s.get("performers", [])], jb_names.get((day, s["venue"]), set()))):
+        # any of its names, isn't shown as music (it sits under Misc.). At a venue with a 'default_kind' it
+        # takes that kind instead (page_row_kind).
+        by_default = (kind == "music" and not show_kind_override(rules, s["title"], s["venue"]) and not hits
+                      and s.get("dice_kind") != "music")
+        on_jambase = billed_alike([s["title"], *s.get("performers", [])], jb_names.get((day, s["venue"]), set()))
+        row["kind"], unsure = page_row_kind(kind, by_default, on_jambase, default_kinds.get(s["venue"]),
+                                            s["venue"] in jb_covered and day <= soon.isoformat())
+        if unsure:
             row["unconfirmed"] = True
             unconfirmed.append(f"{s['title']} ({s['venue']}, {day})")
         out.append(row)
@@ -342,7 +367,8 @@ def fetch() -> dict:
                          | set(billed_artists(e.get("title", ""), e.get("performers", []), artists)[0]))
         if day < today.isoformat() or not (tracked or (e.get("at_followed_venue") and day <= soon.isoformat())):
             continue
-        if (day, words(e.get("venue") or "")) in manual_keys or (e.get("venue") in page_venues):
+        if (day, words(e.get("venue") or "")) in manual_keys or (
+                e.get("venue") in page_venues and day <= page_through.get(e["venue"], "9999")):
             continue  # a hand-entered show wins that night; a venue read from its own page doesn't need JamBase
         venue = e.get("venue") or "Venue TBA"
         if e.get("anywhere"):

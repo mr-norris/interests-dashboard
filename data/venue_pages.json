@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-29T08:25:16+00:00",
- "last_attempt_at": "2026-12-29T08:25:16+00:00",
+ "fetched_at": "2026-12-29T21:21:00+00:00",
+ "last_attempt_at": "2026-12-29T21:21:00+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -85,6 +85,28 @@
     "source": "venue page"
    },
    {
+    "title": "Judd Apatow & Friends - A Benefit",
+    "start": "2027-01-05T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/judd-apatow-and-friends-a-benefit/714657?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
+    "title": "Pete Holmes: Living At Largo",
+    "start": "2027-01-06T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/pete-holmes-living-at-largo/712571?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
     "title": "Perennial",
     "start": "2027-01-07T18:00:00-08:00",
     "doors": null,
@@ -93,6 +115,17 @@
     "link": "https://link.dice.fm/o117b71aabc4",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
+    "source": "venue page"
+   },
+   {
+    "title": "Vanessa Bayer and Jonah Bayer: How Did We Get Weird? Live!",
+    "start": "2027-01-08T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/vanessa-bayer-and-jonah-bayer-how-did-we-get-weird-live/714910?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
     "source": "venue page"
    },
    {
@@ -121,6 +154,17 @@
     "source": "venue page"
    },
    {
+    "title": "Gary Gulman's 7th Hour",
+    "start": "2027-01-09T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/gary-gulmans-7th-hour/708057?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
     "title": "Karaoke Night w/ KJ Yonny",
     "start": "2027-01-09T21:00:00-08:00",
     "doors": null,
@@ -129,6 +173,17 @@
     "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2027-01-09/",
     "kind": "karaoke",
     "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
+    "title": "Gary Gulman's 7th Hour",
+    "start": "2027-01-10T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/gary-gulmans-7th-hour/708486?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
     "source": "venue page"
    },
    {
@@ -143,6 +198,17 @@
     "source": "venue page"
    },
    {
+    "title": "Chris Fleming and Friends",
+    "start": "2027-01-11T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/chris-fleming-and-friends/711567?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
     "title": "Karaoke w/ Cousin Vinny!",
     "start": "2027-01-12T20:00:00-08:00",
     "doors": null,
@@ -151,6 +217,41 @@
     "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2027-01-12/",
     "kind": "karaoke",
     "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
+    "title": "Water Tower with John C. Reilly",
+    "start": "2027-01-12T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/water-tower-with-john-c-reilly/715019?afflky=largoatthecoronet",
+    "kind": null,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
+    "title": "LINDA PERRY (Rescheduled from 12/1 to 1/13)",
+    "start": "2027-01-13T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/linda-perry-rescheduled-from-121-to-113/708947?afflky=largoatthecoronet",
+    "kind": null,
+    "time_assumed": true,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
+    "title": "All Star Show Celebration for Together California",
+    "start": "2027-01-15T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/all-star-show-celebration-for-together-california/715705?afflky=largoatthecoronet",
+    "kind": null,
+    "time_assumed": true,
+    "venue": "Largo at the Coronet",
     "source": "venue page"
    },
    {
@@ -193,6 +294,18 @@
     "source": "venue page"
    },
    {
+    "title": "Dinosaur Improv w/ Paul Scheer",
+    "start": "2027-01-16T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/dinosaur-improv-w-paul-scheer/711526?afflky=largoatthecoronet",
+    "kind": null,
+    "time_assumed": true,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
     "title": "Fragile Porcelain Mice",
     "start": "2027-01-16T21:00:00-08:00",
     "doors": null,
@@ -229,6 +342,18 @@
     "source": "venue page"
    },
    {
+    "title": "Brett Goldstein and Mo Welch like to try new things",
+    "start": "2027-01-18T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/brett-goldstein-and-mo-welch-like-to-try-new-things/715612?afflky=largoatthecoronet",
+    "kind": null,
+    "time_assumed": true,
+    "venue": "Largo at the Coronet",
+    "source": "venue page"
+   },
+   {
     "title": "Karaoke w/ Cousin Vinny!",
     "start": "2027-01-19T20:00:00-08:00",
     "doors": null,
@@ -237,6 +362,18 @@
     "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2027-01-19/",
     "kind": "karaoke",
     "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
+    "title": "Janeane Garofalo",
+    "start": "2027-01-19T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/janeane-garofalo/705686?afflky=largoatthecoronet",
+    "kind": null,
+    "time_assumed": true,
+    "venue": "Largo at the Coronet",
     "source": "venue page"
    },
    {
@@ -557,23 +694,61 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-29T08:25:16+00:00",
+    "last_ok": "2026-12-29T21:21:01+00:00",
     "shows": 29,
     "on_page": 31,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-29T08:25:17+00:00",
+    "last_ok": "2026-12-29T21:21:03+00:00",
     "shows": 18,
     "on_page": 18,
     "error": null
+   },
+   "Largo at the Coronet": {
+    "ok": true,
+    "last_ok": "2026-12-29T21:21:08+00:00",
+    "shows": 12,
+    "on_page": 12,
+    "error": null,
+    "through": "2027-01-19"
    }
   },
   "dice": {
    "asked": 0,
    "found": 0,
    "failed": 0
+  },
+  "largo_pages": {
+   "714657": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   },
+   "712571": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   },
+   "714910": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   },
+   "708057": {
+    "time": "19:00",
+    "place": "Largo at the Coronet"
+   },
+   "708486": {
+    "time": "19:00",
+    "place": "Largo at the Coronet"
+   },
+   "711567": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   },
+   "715019": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   }
   }
  }
 }

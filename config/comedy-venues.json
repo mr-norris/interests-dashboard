@@ -155,10 +155,10 @@
       "note": "Comedy and music most nights. Tickets through See Tickets; bring ID, seats are assigned at the door.",
       "audit": {
         "feed": "none found",
-        "ticketing_api": "See Tickets; no public API found",
+        "ticketing_api": "See Tickets (Eventim US); no public API found. Its terms bar automated access without written permission; the owner chose to read the listing anyway (2026-12-29)",
         "ticketmaster": "not used",
-        "page_event_data": "not read",
-        "result": "link card (added 2026-12-02). Its site answers the dashboard's requests with 403 on its pages, so it isn't read and that isn't worked around."
+        "page_event_data": "the listing: name, date and ticket link, 12 shows a page; the time is on each show's page",
+        "result": "added 2026-12-02 as a link card. Its site answers the dashboard's requests with 403 on its pages, so it isn't read and that isn't worked around. Since 2026-12-29 (the owner's choice, issue #37) its shows come from its See Tickets (Eventim US) listing, read by fetchers/venue_pages.py, and reach the Comedy list through the merged shows."
       }
     },
     {
@@ -172,7 +172,7 @@
         "ticketing_api": "DICE; no public API",
         "ticketmaster": "not used",
         "page_event_data": "not read",
-        "result": "link card (added 2026-12-02). Squarespace site whose robots.txt disallows AI crawlers by name; reading it would need the owner's OK."
+        "result": "added 2026-12-02 as a link card. Checked 2026-12-29: the site has no show list of its own (it shows a DICE widget), and its robots.txt gives AI crawlers the same rules as everyone. Not read by a job (the owner's choice, issue #37); comedy nights are entered by hand."
       }
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "_help": "The owner's venues for Live music. Their concerts fill the page's Live Music list; 'window_days' is how far ahead that list looks (7: one week, at the owner's request, November 29, 2026; it was 14). Venue link cards are off the page, so 'calendar_url' is kept for reference. Shows come from JamBase, the venue calendars read by fetchers/venue_pages.py, Eventbrite, and config/music-shows.json (entered by hand, or by the owner's Muse agent). 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's), and can be a list when JamBase has two entries for the same room (Bigfoot Lodge); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true also puts a venue's shows in Before/After Dinner (places to drop in on the night of); they still appear in Live music.",
+  "_help": "The owner's venues for Live music. Their concerts fill the page's Live Music list; 'window_days' is how far ahead that list looks (7: one week, at the owner's request, November 29, 2026; it was 14). Venue link cards are off the page, so 'calendar_url' is kept for reference. Shows come from JamBase, the venue calendars read by fetchers/venue_pages.py, Eventbrite, and config/music-shows.json (entered by hand, or by the owner's Muse agent). 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's), and can be a list when JamBase has two entries for the same room (Bigfoot Lodge); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true also puts a venue's shows in Before/After Dinner (places to drop in on the night of); they still appear in Live music. 'default_kind' (Largo at the Coronet: \"comedy\") is the kind given to a show read from the venue's own calendar or ticket listing when nothing says what it is and JamBase doesn't list a concert there that night.",
   "window_days": 7,
   "venues": [
     {
@@ -338,14 +338,15 @@
       "neighborhood": "Beverly Grove",
       "address": "366 N La Cienega Blvd",
       "calendar_url": "https://largo-la.com/",
-      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). Tickets through See Tickets. Checked 2026-12-02: its site answers the job's client with 403 on its pages (robots.txt itself allows them), so no reader was built and it isn't worked around. Concerts come from JamBase if it lists the venue; comedy is a link under Comedy."
+      "default_kind": "comedy",
+      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). Tickets through See Tickets (Eventim US). Its own site answers the job's client with 403 on its pages (robots.txt itself allows them), which isn't worked around. Since 2026-12-29 (the owner's choice, issue #37) fetchers/venue_pages.py reads its ticket listing instead: the first page once a day, and each show's page once for its time. 'default_kind' makes a show on that listing comedy unless JamBase lists a concert there that night; a wrong one is fixed in config/show-kinds.json."
     },
     {
       "name": "Sid The Cat Auditorium",
       "neighborhood": "South Pasadena",
       "address": "1022 El Centro St, South Pasadena",
       "calendar_url": "https://www.sidthecatauditorium.com/",
-      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). All-ages room run by the promoter Sid The Cat; tickets through DICE; early-evening DJ sets most days. Squarespace site, no feed found; its robots.txt disallows AI crawlers by name. Concerts come from JamBase if it lists the venue; comedy is a link under Comedy."
+      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). All-ages room run by the promoter Sid The Cat; tickets through DICE; early-evening DJ sets most days. Squarespace site with no show list of its own: the page shows a DICE widget (checked 2026-12-29; its robots.txt names AI crawlers but gives them the same rules as everyone, so it doesn't block them, as an earlier note here said). Not read by a job (the owner's choice, issue #37). Concerts come from JamBase; comedy is entered by hand in config/music-shows.json."
     },
     {
       "name": "The Love Song Bar",

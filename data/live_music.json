@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-29T20:26:52+00:00",
- "last_attempt_at": "2026-12-29T20:26:52+00:00",
+ "fetched_at": "2026-12-29T21:21:14+00:00",
+ "last_attempt_at": "2026-12-29T21:21:14+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -871,6 +871,20 @@
     "recurring": false,
     "tracked": [],
     "kind": "karaoke",
+    "tag": null,
+    "source": "venue page"
+   },
+   {
+    "title": "Judd Apatow & Friends - A Benefit",
+    "venue": "Largo at the Coronet",
+    "start": "2027-01-05T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://wl.eventim.us/event/judd-apatow-and-friends-a-benefit/714657?afflky=largoatthecoronet",
+    "recurring": false,
+    "tracked": [],
+    "kind": "comedy",
     "tag": null,
     "source": "venue page"
    },

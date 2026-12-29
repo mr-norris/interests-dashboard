@@ -10,6 +10,9 @@ When a venue's page is read, live_music.py uses it instead of JamBase for that v
 twice; a hand-entered show still wins on the same night. A venue whose page fails or stops parsing keeps its
 last good shows and its error is recorded.
 
+Largo at the Coronet is read from its ticket seller's listing instead (the owner's choice, December 29, 2026;
+see the note above largo_listing below).
+
 Rows with a DICE ticket link and no kind get the kind DICE gives the event (see add_dice_kinds below).
 
 Run daily. Writes data/venue_pages.json.
@@ -149,7 +152,114 @@ def the_high_low(today: date) -> list[dict]:
     return out
 
 
-READERS = {"Permanent Records Roadhouse": permanent_records_roadhouse, "The High Low": the_high_low}
+# ---------- Largo at the Coronet ----------
+#
+# Largo's own site sits behind a bot check that refuses the job, which isn't worked around. Every ticket it sells
+# goes through See Tickets (Eventim US), whose listing for the room is plain HTML: 12 shows a page, each with a
+# name, a date and its ticket link, and nothing about the time or whether it is comedy or music. The time is on
+# each show's own ticket page.
+#
+# Eventim's US terms bar automated access without written permission. The owner chose to read the listing anyway
+# (December 29, 2026, issue #37; he had declined on December 2), because hand entry wasn't keeping up.
+#
+# Requests: the listing's first page once a day (about two weeks of shows), and each show's page once, when the
+# show first comes within LARGO_PAGE_DAYS, at most LARGO_PAGES_PER_RUN a run. A page that can't be read ends the
+# page reads for that run (nothing is retried, and a refusal is never worked around); the show is listed at
+# Largo's usual 8 PM until its page is read on a later day. Only the name, date, time and ticket link are kept.
+#
+# The listing covers only its first page, so JamBase still supplies the room's concerts after that page's last
+# show ('through' in the data; live_music.py). Whether a row is comedy or a concert is settled there too.
+
+LARGO = "Largo at the Coronet"
+LARGO_SITE = "https://wl.eventim.us"
+LARGO_PAGES_PER_RUN = 8
+LARGO_PAGE_DAYS = 14
+LARGO_USUAL_TIME = "20:00"
+
+
+def largo_listing(page: str) -> list[dict]:
+    """The shows on the listing: each one's id, name, day and ticket link, in the listing's order."""
+    out, seen = [], set()
+    for block in re.split(r'<div id="li\d+" class="search-event">', page)[1:]:
+        a = re.search(r'<a href="(/event/[^"/]+/(\d+)[^"]*)" aria-label="Buy tickets for ([^"]*) on ([A-Za-z]+) (\d{1,2}) (\d{4})"', block)
+        if not a or a.group(4).lower() not in MONTHS or a.group(2) in seen:
+            continue
+        seen.add(a.group(2))
+        name = re.search(r'<div class="event-name">(.*?)</div>', block, re.S)
+        title = clean(name.group(1)) if name else clean(a.group(3))
+        if not title:
+            continue
+        out.append({"id": a.group(2), "title": title, "link": LARGO_SITE + html.unescape(a.group(1)),
+                    "day": date(int(a.group(6)), MONTHS[a.group(4).lower()], int(a.group(5))).isoformat()})
+    return out
+
+
+def largo_show_page(page: str) -> dict | None:
+    """What a show's ticket page says: {'time': '20:00', 'place': 'Largo at the Coronet'}. None when the page
+    doesn't give a time (a waiting-room page, a page for a show that has gone)."""
+    t = re.search(r"'eventTime'\s*:\s*'(\d{1,2}):(\d{2})\s*([AaPp])[Mm]'", page)
+    if not t or not 1 <= int(t.group(1)) <= 12 or int(t.group(2)) > 59:
+        return None
+    hour = int(t.group(1)) % 12 + (12 if t.group(3).lower() == "p" else 0)
+    place = re.search(r"'eventLocation'\s*:\s*'\s*(?:at\s+)?([^']*)'", page)
+    return {"time": f"{hour:02d}:{t.group(2)}", "place": clean(place.group(1)) if place else ""}
+
+
+def largo_rows(listed: list[dict], pages: dict) -> tuple[list[dict], list[str], list[str]]:
+    """The listing's shows as rows, with each show's time from its own page when that has been read. Returns the
+    rows, the shows still at the usual time, and the shows whose page names another place (left out)."""
+    rows, assumed, elsewhere = [], [], []
+    for s in listed:
+        page = pages.get(s["id"]) or {}
+        if page.get("place") and "largo" not in page["place"].lower():
+            elsewhere.append(f"{s['title']} ({s['day']}, at {page['place']})")
+            continue
+        d = date.fromisoformat(s["day"])
+        h, mi = (int(x) for x in (page.get("time") or LARGO_USUAL_TIME).split(":"))
+        row = {"title": s["title"], "start": datetime(d.year, d.month, d.day, h, mi, tzinfo=LA).isoformat(), "doors": None,
+               "cover": None, "performers": [], "link": s["link"], "kind": title_kind(s["title"])}
+        if not page.get("time"):
+            row["time_assumed"] = True
+            assumed.append(f"{s['title']} ({s['day']})")
+        rows.append(row)
+    return rows, assumed, elsewhere
+
+
+def largo(today: date, pages: dict | None = None) -> list[dict]:
+    """`pages` is what earlier runs read from each show's page, by show id; this adds to it and drops shows that
+    have left the listing."""
+    pages = {} if pages is None else pages
+    listed = largo_listing(get(LARGO_SITE + "/largoatthecoronet"))
+    if not listed:
+        return []
+    for gone in set(pages) - {s["id"] for s in listed}:
+        del pages[gone]
+    near = (today + timedelta(days=LARGO_PAGE_DAYS)).isoformat()
+    unread = sorted((s for s in listed if s["id"] not in pages and today.isoformat() <= s["day"] <= near), key=lambda s: s["day"])
+    for s in unread[:LARGO_PAGES_PER_RUN]:
+        try:
+            found = largo_show_page(get(s["link"]))
+        except Exception as e:  # noqa: BLE001
+            print(f"[venue_pages] {LARGO}: {s['title']} ({s['day']}): its ticket page couldn't be read "
+                  f"({type(e).__name__}: {e})"[:300] + "; no more show pages this run", file=sys.stderr)
+            break
+        if not found:
+            print(f"[venue_pages] {LARGO}: {s['title']} ({s['day']}): its ticket page gave no time "
+                  f"(got {common.last_page})"[:300] + "; no more show pages this run", file=sys.stderr)
+            break
+        pages[s["id"]] = found
+    rows, assumed, elsewhere = largo_rows(listed, pages)
+    if assumed:
+        print(f"[venue_pages] {LARGO}: listed at the usual 8 PM until their ticket pages are read: " + "; ".join(assumed), file=sys.stderr)
+    if elsewhere:
+        print(f"[venue_pages] {LARGO}: left out, not at Largo: " + "; ".join(elsewhere), file=sys.stderr)
+    return rows
+
+
+READERS = {"Permanent Records Roadhouse": permanent_records_roadhouse, "The High Low": the_high_low, LARGO: largo}
+# Readers that see only the start of a venue's calendar: JamBase still supplies that venue's shows after the last
+# one read ('through' in the data).
+FIRST_PAGE_ONLY = {LARGO}
 
 # DICE event types (owner, December 1, 2026). A venue's calendar row often gives only a show's name (Popular Kids
 # Club, a comedy night at the Roadhouse, was shown as music). When the row's ticket link goes to DICE, the
@@ -237,21 +347,27 @@ def fetch() -> dict:
     except (FileNotFoundError, json.JSONDecodeError):
         prev = {}
     shows, venues = [], {}
+    largo_pages = dict(prev.get("largo_pages") or {})  # each Largo show's time, read once from its ticket page
     for name, reader in READERS.items():
         try:
             common.last_page = ""  # so an empty result is described by this reader's own page
-            found = reader(today)
+            found = reader(today, largo_pages) if reader is largo else reader(today)
             if not found:
                 raise ValueError("no shows found on the page; its layout may have changed" + common.empty_page_note())
             kept = [s for s in found if today.isoformat() <= s["start"][:10] <= last]
             # 'on_page': every show read, however far ahead (what the health check watches; see comedy_shows.py).
             venues[name] = {"ok": True, "last_ok": now_iso(), "shows": len(kept), "on_page": len(found), "error": None}
+            if name in FIRST_PAGE_ONLY:
+                venues[name]["through"] = max(s["start"][:10] for s in found)
             shows += [{**s, "venue": name, "source": "venue page"} for s in kept]
             print(f"[venue_pages] {name}: {len(kept)} shows", file=sys.stderr)
         except Exception as e:  # noqa: BLE001
             kept = [s for s in prev.get("shows", []) if s.get("venue") == name and s["start"][:10] >= today.isoformat()]
-            venues[name] = {"ok": False, "last_ok": (prev.get("venues", {}).get(name) or {}).get("last_ok"),
+            before = prev.get("venues", {}).get(name) or {}
+            venues[name] = {"ok": False, "last_ok": before.get("last_ok"),
                             "shows": len(kept), "error": f"{type(e).__name__}: {e}"[:200]}
+            if before.get("through"):
+                venues[name]["through"] = before["through"]
             shows += kept
             print(f"[venue_pages] {name}: {venues[name]['error']}; keeping {len(kept)} shows from the last good read", file=sys.stderr)
     if not any(v["ok"] for v in venues.values()) and not shows:
@@ -259,7 +375,7 @@ def fetch() -> dict:
     dice = add_dice_kinds(shows, prev, today)
     print(f"[venue_pages] DICE: {dice['asked']} pages read, {dice['found']} shows typed, {dice['failed']} failed", file=sys.stderr)
     shows.sort(key=lambda s: s["start"])
-    return {"shows": shows, "venues": venues, "dice": dice}
+    return {"shows": shows, "venues": venues, "dice": dice, "largo_pages": largo_pages}
 
 
 if __name__ == "__main__":
