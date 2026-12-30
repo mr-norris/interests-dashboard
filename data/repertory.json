@@ -1,135 +1,12 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-29T23:37:11+00:00",
- "last_attempt_at": "2026-12-29T23:37:11+00:00",
+ "fetched_at": "2026-12-30T08:23:29+00:00",
+ "last_attempt_at": "2026-12-30T08:23:29+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "screenings": [
-   {
-    "title": "Ocean's Eleven (1960)",
-    "venue": "Vidiots",
-    "start": "2026-12-29T16:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4933256/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "CatVideoFest 2026",
-    "venue": "Vidiots",
-    "start": "2026-12-29T16:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5044095/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "\"Steal Wool\" / MIDNIGHT RUN",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-29T19:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/midnight-run-12-29-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Bitter Christmas",
-    "venue": "Vidiots",
-    "start": "2026-12-29T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5044096/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-29T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-29-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "Star Trek: First Contact",
-    "venue": "Vidiots",
-    "start": "2026-12-29T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4942966/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "Phantom Thread",
-    "venue": "Brain Dead Studios",
-    "start": "2026-12-29T19:30:00-08:00",
-    "link": "https://studios.wearebraindead.com/purchase/1472261/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Brain Dead Studios",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "Vista Theater",
-    "start": "2026-12-29T19:30:00-08:00",
-    "link": "https://ticketing.uswest.veezi.com/purchase/4517?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vista Theater",
-    "print": "35mm",
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Jo Jo Dancer, Your Life Is Calling",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-29T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/jo-jo-dancer-your-life-is-calling-12-29-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
    {
     "title": "The Young and Prodigious T.S. Spivet in 3D",
     "venue": "Academy Museum · Ted Mann",
@@ -3423,6 +3300,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "The Plague of the Zombies",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-21T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-plague-of-zombies-01a19e1d-48a7-1c7a-891f-038260a17709",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Cry-Baby",
     "venue": "Brain Dead Studios",
     "start": "2027-01-21T19:30:00-08:00",
@@ -3462,6 +3352,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "Frankenstein in 4K",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-22T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/frankenstein-01a19dcb-981e-1825-7662-86531e1c9e14",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Cinematic Void Presents DRESSED TO KILL / I KNOW WHO KILLED ME",
     "venue": "Egyptian Theatre (Cinematheque)",
     "start": "2027-01-22T19:00:00-08:00",
@@ -3496,6 +3399,19 @@
     "sold_out": false,
     "cinema": "Brain Dead Studios",
     "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-22T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/quatermass-and-the-pit-five-million-years-to-earth-01a19e1e-0c91-26be-5a26-99eda946eae7",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": "35mm",
     "guest": false,
     "directors": [],
     "hood": null
@@ -3579,6 +3495,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "Coraline in Dolby Vision",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-23T11:00:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/coraline-01a19d95-19cb-daf2-7e74-71248ba9ca1f",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Matilda",
     "venue": "Vidiots",
     "start": "2027-01-23T12:45:00-08:00",
@@ -3599,6 +3528,19 @@
     "note": null,
     "sold_out": false,
     "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "In the Heat of the Night",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-23T15:00:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/in-the-heat-of-the-night-01a19e14-2ad6-8ddc-1d3e-0edc3158c8be",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
     "print": null,
     "guest": false,
     "directors": [],
@@ -3668,6 +3610,19 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Cabin Fever with Eli Roth",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-23T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/cabin-fever-with-eli-roth-01a19e25-cc7e-84b3-63bc-4276bc8a6a52",
+    "note": null,
+    "sold_out": true,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "Pulp Fiction",
@@ -3789,6 +3744,19 @@
     "hood": null
    },
    {
+    "title": "Poltergeist in 35mm",
+    "venue": "Academy Museum · David Geffen",
+    "start": "2027-01-24T14:00:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/poltergeist-01a19e04-09cb-4dc3-6168-871b62370923",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Casablanca",
     "venue": "Brain Dead Studios",
     "start": "2027-01-24T14:30:00-08:00",
@@ -3828,6 +3796,19 @@
     "hood": null
    },
    {
+    "title": "The Devil Rides Out (The Devil’s Bride)",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-24T18:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-devil-rides-out-the-devils-bride-01a19e1e-6355-8021-bdb2-a195d4941f2d",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Coal Miner's Daughter",
     "venue": "Vidiots",
     "start": "2027-01-24T19:00:00-08:00",
@@ -3849,6 +3830,19 @@
     "sold_out": false,
     "cinema": "Brain Dead Studios",
     "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Vampire Bat",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-25T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-vampire-bat-01a19dcc-22ec-79b4-3db2-082f2d0db25b",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
     "guest": false,
     "directors": [],
     "hood": null
@@ -3958,6 +3952,19 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "The Vampire Bat",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-27T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-vampire-bat-01a19dcc-8391-decf-849b-d6b8ddf7078f",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "End of the Century: The Story of the Ramones",
     "venue": "Vidiots",
     "start": "2027-01-27T19:30:00-08:00",
@@ -3969,6 +3976,19 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "Thelma & Louise in 4K",
+    "venue": "Academy Museum · David Geffen",
+    "start": "2027-01-27T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/thelma-louise-01a1d20c-8d10-acf5-e809-aca63586c389",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "2046",
@@ -4008,6 +4028,19 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Vampire Lovers in 35mm",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-28T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-vampire-lovers-01a19e1f-8150-98be-3216-84566982157e",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
    },
    {
     "title": "Straight Circle",
@@ -4060,66 +4093,183 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "The Vampire Bat",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-29T14:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-vampire-bat-01a19dcd-1702-2ef2-300a-283debf566b6",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Prestige: 20th Anniversary",
+    "venue": "Vista Theater",
+    "start": "2027-01-29T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4465?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Crumb",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-29T18:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500277/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Legend of the 7 Golden Vampires (The 7 Brothers Meet Dracula)",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-29T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/the-legend-of-the-7-golden-vampires-01a19e20-1912-794b-9141-9160c0003a3d",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Prestige: 20th Anniversary",
+    "venue": "Vista Theater",
+    "start": "2027-01-29T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4470?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "On the Town",
+    "venue": "Vista Theater · Video Archives",
+    "start": "2027-01-29T20:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4558?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "16mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Who Framed Roger Rabbit",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-29T21:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500279/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Snakes on a Plane",
+    "venue": "Vidiots",
+    "start": "2027-01-29T21:45:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5094800/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Prestige: 20th Anniversary",
+    "venue": "Vista Theater",
+    "start": "2027-01-29T23:15:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4509?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:11+00:00",
-    "screenings": 28,
-    "on_page": 28,
+    "last_ok": "2026-12-30T08:23:30+00:00",
+    "screenings": 27,
+    "on_page": 27,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
     "hood": null
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:12+00:00",
-    "screenings": 75,
-    "on_page": 75,
+    "last_ok": "2026-12-30T08:23:31+00:00",
+    "screenings": 73,
+    "on_page": 73,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
     "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:13+00:00",
-    "screenings": 72,
-    "on_page": 80,
+    "last_ok": "2026-12-30T08:23:31+00:00",
+    "screenings": 69,
+    "on_page": 76,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:19+00:00",
-    "screenings": 25,
-    "on_page": 25,
+    "last_ok": "2026-12-30T08:23:34+00:00",
+    "screenings": 39,
+    "on_page": 39,
     "error": null,
     "link": "https://www.academymuseum.org/calendar",
     "hood": null
    },
    "Brain Dead Studios": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:21+00:00",
-    "screenings": 52,
-    "on_page": 61,
+    "last_ok": "2026-12-30T08:23:35+00:00",
+    "screenings": 53,
+    "on_page": 60,
     "error": null,
     "link": "https://studios.wearebraindead.com/coming-soon/",
     "hood": null
    },
    "Vista Theater": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:21+00:00",
-    "screenings": 48,
-    "on_page": 82,
+    "last_ok": "2026-12-30T08:23:35+00:00",
+    "screenings": 51,
+    "on_page": 81,
     "error": null,
     "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "hood": "Los Feliz"
    },
    "Alex Theatre": {
     "ok": true,
-    "last_ok": "2026-12-29T23:37:22+00:00",
+    "last_ok": "2026-12-30T08:23:36+00:00",
     "screenings": 4,
     "on_page": 4,
     "error": null,
@@ -4129,14 +4279,14 @@
    }
   },
   "academy_pages": {
-   "life-of-pi-in-3-d-01a19da1-d810-8c8b-1e0c-0caa488d7d69": "2026-12-29",
-   "the-young-and-prodigious-t-s-spivet-in-3-d-01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f": "2026-12-29",
-   "inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a": "2026-12-29",
-   "kubo-and-the-two-strings-01a19d93-1c88-7514-0e9c-9c5fdf34d57b": "2026-12-29",
-   "the-apartment-01a19e0a-520a-24ea-bbda-33f0a57925d9": "2026-12-29",
-   "phantom-of-the-paradise-01a19e02-955c-c70e-0a90-6ac8ef19109f": "2026-12-29",
-   "the-magnificent-seven-01a19e0b-5ed6-d7a2-377a-0493d9f03125": "2026-12-29",
-   "fiddler-on-the-roof-01a19e0c-3088-577f-28a8-2d7ebe7f3b52": "2026-12-29",
+   "life-of-pi-in-3-d-01a19da1-d810-8c8b-1e0c-0caa488d7d69": "2026-12-30",
+   "the-young-and-prodigious-t-s-spivet-in-3-d-01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f": "2026-12-30",
+   "inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a": "2026-12-30",
+   "kubo-and-the-two-strings-01a19d93-1c88-7514-0e9c-9c5fdf34d57b": "2026-12-30",
+   "the-apartment-01a19e0a-520a-24ea-bbda-33f0a57925d9": "2026-12-30",
+   "phantom-of-the-paradise-01a19e02-955c-c70e-0a90-6ac8ef19109f": "2026-12-30",
+   "the-magnificent-seven-01a19e0b-5ed6-d7a2-377a-0493d9f03125": "2026-12-30",
+   "fiddler-on-the-roof-01a19e0c-3088-577f-28a8-2d7ebe7f3b52": "2026-12-30",
    "the-pink-phink-with-the-pink-panther-01a19e0e-ce0f-0462-18b3-6c26639b329e": "2026-12-29",
    "the-cabinet-of-dr-caligari-01a19dc8-db25-c731-9985-1491553d7738": "2026-12-29",
    "the-thomas-crown-affair-01a19e12-10cd-2e72-ef62-f4320686752e": "2026-12-29",
@@ -4153,7 +4303,21 @@
    "frankenstein-01a19dca-989c-abe4-e3d5-99a0d9a2aade": "2026-12-29",
    "the-nanny-01a19e1c-a05e-d7dd-4b03-2e72b5dbbfe1": "2026-12-29",
    "frankenstein-01a19dcb-1e7f-f0fb-bff8-d49cd323157c": "2026-12-29",
-   "pennies-from-heaven-01a19dad-56bc-3f4b-2db9-3efd1fb39769": "2026-12-29"
+   "pennies-from-heaven-01a19dad-56bc-3f4b-2db9-3efd1fb39769": "2026-12-29",
+   "the-plague-of-zombies-01a19e1d-48a7-1c7a-891f-038260a17709": "2026-12-30",
+   "frankenstein-01a19dcb-981e-1825-7662-86531e1c9e14": "2026-12-30",
+   "quatermass-and-the-pit-five-million-years-to-earth-01a19e1e-0c91-26be-5a26-99eda946eae7": "2026-12-30",
+   "cabin-fever-with-eli-roth-01a19e25-cc7e-84b3-63bc-4276bc8a6a52": "2026-12-30",
+   "coraline-01a19d95-19cb-daf2-7e74-71248ba9ca1f": "2026-12-30",
+   "in-the-heat-of-the-night-01a19e14-2ad6-8ddc-1d3e-0edc3158c8be": "2026-12-30",
+   "poltergeist-01a19e04-09cb-4dc3-6168-871b62370923": "2026-12-30",
+   "the-devil-rides-out-the-devils-bride-01a19e1e-6355-8021-bdb2-a195d4941f2d": "2026-12-30",
+   "the-vampire-bat-01a19dcc-22ec-79b4-3db2-082f2d0db25b": "2026-12-30",
+   "the-vampire-bat-01a19dcc-8391-decf-849b-d6b8ddf7078f": "2026-12-30",
+   "thelma-louise-01a1d20c-8d10-acf5-e809-aca63586c389": "2026-12-30",
+   "the-vampire-lovers-01a19e1f-8150-98be-3216-84566982157e": "2026-12-30",
+   "the-legend-of-the-7-golden-vampires-01a19e20-1912-794b-9141-9160c0003a3d": "2026-12-30",
+   "the-vampire-bat-01a19dcd-1702-2ef2-300a-283debf566b6": "2026-12-30"
   }
  }
 }

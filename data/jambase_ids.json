@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -904,6 +904,78 @@
    "status": "not on JamBase",
    "candidates": [],
    "checked": "2026-12-29"
+  },
+  "Richard Thompson||ecfeacaf-0399-470f-8207-d1c646569fd0": {
+   "name": "Richard Thompson",
+   "mbid": "ecfeacaf-0399-470f-8207-d1c646569fd0",
+   "mb_name": "Richard Thompson",
+   "jambase": "jambase:43079",
+   "jambase_name": "Richard Thompson",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-30"
+  },
+  "Roger Waters||": {
+   "name": "Roger Waters",
+   "mbid": "0f50beab-d77d-4f0f-ac26-0b87d3e9b11b",
+   "mb_name": "Roger Waters",
+   "jambase": "jambase:41314",
+   "jambase_name": "Roger Waters",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-30"
+  },
+  "Papa M||": {
+   "name": "Papa M",
+   "mbid": "6edbe0fb-734e-4b1d-9c64-73ebb04853e1",
+   "mb_name": "Papa M",
+   "jambase": "jambase:244209",
+   "jambase_name": "Papa M",
+   "status": "resolved by exact name",
+   "checked": "2026-12-30"
+  },
+  "Mick Turner||": {
+   "name": "Mick Turner",
+   "mbid": "fa40d389-1fd7-4f63-8498-0c8487109663",
+   "mb_name": "Mick Turner",
+   "jambase": "jambase:252282",
+   "jambase_name": "Mick Turner",
+   "status": "resolved by exact name",
+   "checked": "2026-12-30"
+  },
+  "Dirty Three||": {
+   "name": "Dirty Three",
+   "mbid": "af8bb921-4d67-4f0d-ba17-6215315f92e4",
+   "mb_name": "Dirty Three",
+   "jambase": "jambase:244208",
+   "jambase_name": "Dirty Three",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-30"
+  },
+  "Jay Bellerose||": {
+   "name": "Jay Bellerose",
+   "mbid": "aff2081b-821a-4b95-b125-21ebeb67d878",
+   "mb_name": "Jay Bellerose",
+   "jambase": "jambase:11642608",
+   "jambase_name": "Jay Bellerose",
+   "status": "resolved by exact name",
+   "checked": "2026-12-30"
+  },
+  "Derek Trucks||": {
+   "name": "Derek Trucks",
+   "mbid": "954a45e0-5e21-44ae-8d56-44b79b4f1cb3",
+   "mb_name": "Derek Trucks",
+   "jambase": "jambase:251769",
+   "jambase_name": "Derek Trucks",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-30"
+  },
+  "Tedeschi Trucks Band||": {
+   "name": "Tedeschi Trucks Band",
+   "mbid": "e33e1ccf-a3b9-4449-a66a-0091e8f55a60",
+   "mb_name": "Tedeschi Trucks Band",
+   "jambase": "jambase:48022",
+   "jambase_name": "Tedeschi Trucks Band",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2026-12-30"
   }
  },
  "venues": {
@@ -1020,7 +1092,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -1081,7 +1153,7 @@
   "The High Low": {
    "jambase": null,
    "status": "not on JamBase",
-   "checked": "2026-11-30",
+   "checked": "2026-12-30",
    "candidates": []
   },
   "The Goldfish": {
@@ -1094,7 +1166,7 @@
   "Verdugo Bar": {
    "jambase": null,
    "status": "not on JamBase",
-   "checked": "2026-11-30",
+   "checked": "2026-12-30",
    "candidates": []
   },
   "Bigfoot Lodge": {
@@ -1103,7 +1175,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -1115,7 +1187,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -1197,7 +1269,7 @@
   "Scribble": {
    "jambase": "jambase:11182625",
    "status": "set in config",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "Healing Force of the Universe": {
    "jambase": "jambase:11600953",

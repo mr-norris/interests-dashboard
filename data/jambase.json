@@ -1,42 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-29T08:23:42+00:00",
- "last_attempt_at": "2026-12-29T08:23:42+00:00",
+ "fetched_at": "2026-12-30T08:23:37+00:00",
+ "last_attempt_at": "2026-12-30T08:23:37+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17472231",
-    "type": "Concert",
-    "title": "Mike Dillon & Punkadelick",
-    "start": "2026-12-29T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Mike Dillon & Punkadelick",
-     "Petra Haden"
-    ],
-    "performer_ids": [
-     "jambase:7673985",
-     "jambase:44295"
-    ],
-    "headliner_ids": [
-     "jambase:7673985"
-    ],
-    "link": "https://www.jambase.com/show/mike-dillon-punkadelick-gold-diggers-20261229",
-    "ticket_link": "https://app.opendate.io/e/mike-dillon-and-punkadelick-featuring-nikki-glaspie-and-brian-haas-december-29-2026-805187?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17432657",
     "type": "Concert",
@@ -196,6 +164,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17686735",
+    "type": "Concert",
+    "title": "Talib Kweli",
+    "start": "2027-01-01T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talib Kweli"
+    ],
+    "performer_ids": [
+     "jambase:41796"
+    ],
+    "headliner_ids": [
+     "jambase:41796"
+    ],
+    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270101",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139563&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17687887",
     "type": "Concert",
     "title": "Travesura",
@@ -222,36 +220,6 @@
     "link": "https://www.jambase.com/show/travesura-gold-diggers-20270101",
     "ticket_link": "https://app.opendate.io/e/travesura-w-blaine-todd-january-01-2027-821788?utm_source=jambase",
     "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17686735",
-    "type": "Concert",
-    "title": "Talib Kweli",
-    "start": "2027-01-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Talib Kweli"
-    ],
-    "performer_ids": [
-     "jambase:41796"
-    ],
-    "headliner_ids": [
-     "jambase:41796"
-    ],
-    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270101",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139563&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -318,38 +286,6 @@
     "anywhere": false
    },
    {
-    "id": "jambase:17622684",
-    "type": "Concert",
-    "title": "D-Skarados",
-    "start": "2027-01-02T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "The Regent Theater",
-    "venue_id": "jambase:67270",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "D-Skarados",
-     "Happy Drunk Cartel"
-    ],
-    "performer_ids": [
-     "jambase:6478499",
-     "jambase:17621573"
-    ],
-    "headliner_ids": [
-     "jambase:6478499"
-    ],
-    "link": "https://www.jambase.com/show/d-skarados-regent-theatre-20270102",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fskabashed-ft-dskarados-happy-drunk-cartel-los-angeles-california-01-02-2027%2Fevent%2F09006589A6A89AD3%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
-    "seller": "Ticketmaster",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
     "id": "jambase:17686827",
     "type": "Concert",
     "title": "Theo Croker",
@@ -376,6 +312,38 @@
     "link": "https://www.jambase.com/show/theo-croker-blue-note-los-angeles-20270102",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftheo-croker-x-elijah-fox-blue-note-los-angeles-tickets%2F15142643&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622684",
+    "type": "Concert",
+    "title": "D-Skarados",
+    "start": "2027-01-02T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "D-Skarados",
+     "Happy Drunk Cartel"
+    ],
+    "performer_ids": [
+     "jambase:6478499",
+     "jambase:17621573"
+    ],
+    "headliner_ids": [
+     "jambase:6478499"
+    ],
+    "link": "https://www.jambase.com/show/d-skarados-regent-theatre-20270102",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fskabashed-ft-dskarados-happy-drunk-cartel-los-angeles-california-01-02-2027%2Fevent%2F09006589A6A89AD3%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
     "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
@@ -624,6 +592,2531 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17692819",
+    "type": "Concert",
+    "title": "DJ Libra",
+    "start": "2027-01-05T22:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJ Libra"
+    ],
+    "performer_ids": [
+     "jambase:13743901"
+    ],
+    "headliner_ids": [
+     "jambase:13743901"
+    ],
+    "link": "https://www.jambase.com/show/dj-libra-gold-diggers-20270105",
+    "ticket_link": "https://app.opendate.io/e/last-nite-indie-sleaze-dance-party-ft-dj-libra-january-05-2027-821849?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17620834",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-06T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Marsha Ambrosius"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:282049"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270106",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107923&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17556962",
+    "type": "Concert",
+    "title": "John Thayer",
+    "start": "2027-01-06T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "John Thayer",
+     "Ben Seretan",
+     "Ki Oni"
+    ],
+    "performer_ids": [
+     "jambase:281838",
+     "jambase:12603195",
+     "jambase:14285817"
+    ],
+    "headliner_ids": [
+     "jambase:281838"
+    ],
+    "link": "https://www.jambase.com/show/john-thayer-2220-arts-archives-20270106",
+    "ticket_link": "https://link.dice.fm/g8973e47d2eb?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324329",
+    "type": "Concert",
+    "title": "Robyn Hitchcock",
+    "start": "2027-01-06T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robyn Hitchcock",
+     "David J"
+    ],
+    "performer_ids": [
+     "jambase:44257",
+     "jambase:220614"
+    ],
+    "headliner_ids": [
+     "jambase:44257"
+    ],
+    "link": "https://www.jambase.com/show/robyn-hitchcock-lodge-room-20270106",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/",
+    "seller": "Ticketing Site",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17417974",
+    "type": "Concert",
+    "title": "Tashaki Miyaki",
+    "start": "2027-01-06T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tashaki Miyaki",
+     "Escape-ism",
+     "Poppy Jean Crawford",
+     "Ana Calderon"
+    ],
+    "performer_ids": [
+     "jambase:298234",
+     "jambase:4054629",
+     "jambase:4643843",
+     "jambase:270632"
+    ],
+    "headliner_ids": [
+     "jambase:298234"
+    ],
+    "link": "https://www.jambase.com/show/tashaki-miyaki-zebulon-20270106",
+    "ticket_link": "https://link.dice.fm/Ld6b0ae1c02c?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17620838",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-06T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Marsha Ambrosius"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:282049"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270106-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107953&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17357340",
+    "type": "Concert",
+    "title": "Perennial",
+    "start": "2027-01-07T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Perennial"
+    ],
+    "performer_ids": [
+     "jambase:4611448"
+    ],
+    "headliner_ids": [
+     "jambase:4611448"
+    ],
+    "link": "https://www.jambase.com/show/perennial-permanent-records-roadhouse-20270107",
+    "ticket_link": "https://link.dice.fm/H2174207dabb?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17620842",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-07T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Marsha Ambrosius"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:282049"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107963&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17292457",
+    "type": "Concert",
+    "title": "KatzPascale",
+    "start": "2027-01-07T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "KatzPascale",
+     "Anna von Hausswolff"
+    ],
+    "performer_ids": [
+     "jambase:13892438",
+     "jambase:276583"
+    ],
+    "headliner_ids": [
+     "jambase:13892438"
+    ],
+    "link": "https://www.jambase.com/show/katzpascale-teragram-ballroom-20270107",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fanna-von-hausswolff-iconoclasts-tour-los-angeles-california-01-07-2027%2Fevent%2F0900632FD01B2B89&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17614070",
+    "type": "Concert",
+    "title": "ETA IVtet",
+    "start": "2027-01-07T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "ETA IVtet"
+    ],
+    "performer_ids": [
+     "jambase:14252027"
+    ],
+    "headliner_ids": [
+     "jambase:14252027"
+    ],
+    "link": "https://www.jambase.com/show/eta-ivtet-sid-the-cat-auditorium-20270107",
+    "ticket_link": "https://link.dice.fm/pa7ce5dcd46b?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17648473",
+    "type": "Concert",
+    "title": "David Cultura",
+    "start": "2027-01-07T19:45:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "David Cultura",
+     "Nathalie Nesh"
+    ],
+    "performer_ids": [
+     "jambase:15194194",
+     "jambase:14186737"
+    ],
+    "headliner_ids": [
+     "jambase:15194194"
+    ],
+    "link": "https://www.jambase.com/show/david-cultura-gold-diggers-20270107",
+    "ticket_link": "https://app.opendate.io/e/david-cultura-w-nathalie-nesh-january-07-2027-807613?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17174725",
+    "type": "Concert",
+    "title": "Lefty Gunplay",
+    "start": "2027-01-07T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lefty Gunplay"
+    ],
+    "performer_ids": [
+     "jambase:12858712"
+    ],
+    "headliner_ids": [
+     "jambase:12858712"
+    ],
+    "link": "https://www.jambase.com/show/lefty-gunplay-regent-theatre-20270107",
+    "ticket_link": "https://www.spacelandpresents.com/?utm_source=jambase",
+    "seller": "Venue Website",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17540927",
+    "type": "Concert",
+    "title": "Normans",
+    "start": "2027-01-07T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Normans",
+     "Charm School"
+    ],
+    "performer_ids": [
+     "jambase:12894096",
+     "jambase:11553987"
+    ],
+    "headliner_ids": [
+     "jambase:12894096"
+    ],
+    "link": "https://www.jambase.com/show/normans-zebulon-20270107",
+    "ticket_link": "https://link.dice.fm/q028c5275a36?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17620846",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-07T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Marsha Ambrosius"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:282049"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107933&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17620856",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Marsha Ambrosius"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:282049"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107943&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17356802",
+    "type": "Concert",
+    "title": "Thief",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Thief",
+     "Iress",
+     "Mothica"
+    ],
+    "performer_ids": [
+     "jambase:285460",
+     "jambase:4638531",
+     "jambase:3933352"
+    ],
+    "headliner_ids": [
+     "jambase:285460"
+    ],
+    "link": "https://www.jambase.com/show/thief-gold-diggers-20270108",
+    "ticket_link": "https://link.dice.fm/Cdc07ff969da?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17144743",
+    "type": "Concert",
+    "title": "Swirlies",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Swirlies",
+     "Seko"
+    ],
+    "performer_ids": [
+     "jambase:46574",
+     "jambase:7168147"
+    ],
+    "headliner_ids": [
+     "jambase:46574"
+    ],
+    "link": "https://www.jambase.com/show/swirlies-echoplex-20270108",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpbw-presents-swirlies-with-seko-los-angeles-california-01-08-2027%2Fevent%2F09006539EB845047%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17271216",
+    "type": "Concert",
+    "title": "Leroy from the North",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Leroy from the North"
+    ],
+    "performer_ids": [
+     "jambase:5843776"
+    ],
+    "headliner_ids": [
+     "jambase:5843776"
+    ],
+    "link": "https://www.jambase.com/show/leroy-from-the-north-the-troubadour-20270108",
+    "ticket_link": "https://www.axs.com/events/1666258/leroy-from-the-north-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17145140",
+    "type": "Concert",
+    "title": "Chris Simpson",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Chris Simpson",
+     "Jordan Giordano"
+    ],
+    "performer_ids": [
+     "jambase:15752777",
+     "jambase:15678425"
+    ],
+    "headliner_ids": [
+     "jambase:15752777"
+    ],
+    "link": "https://www.jambase.com/show/chris-simpson-the-echo-20270108",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fchris-simpson-of-mineral-los-angeles-california-01-08-2027%2Fevent%2F0900653C09D977DC&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17004417",
+    "type": "Concert",
+    "title": "100 Flowers",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "100 Flowers",
+     "Shark Toys",
+     "The Comedians"
+    ],
+    "performer_ids": [
+     "jambase:14823153",
+     "jambase:2898387",
+     "jambase:16999620"
+    ],
+    "headliner_ids": [
+     "jambase:14823153"
+    ],
+    "link": "https://www.jambase.com/show/100-flowers-zebulon-20270108",
+    "ticket_link": "https://link.dice.fm/C51a347b8ac4?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17429820",
+    "type": "Concert",
+    "title": "Stan Christ",
+    "start": "2027-01-08T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Stan Christ",
+     "Aundreja",
+     "LOLA"
+    ],
+    "performer_ids": [
+     "jambase:8470855",
+     "jambase:12937085",
+     "jambase:17603240"
+    ],
+    "headliner_ids": [
+     "jambase:8470855"
+    ],
+    "link": "https://www.jambase.com/show/stan-christ-1720-20270108",
+    "ticket_link": "https://link.dice.fm/D8a5c1465de5?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17620867",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-08T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Marsha Ambrosius"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:282049"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107973&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17540963",
+    "type": "Concert",
+    "title": "boolymon",
+    "start": "2027-01-09T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "boolymon"
+    ],
+    "performer_ids": [
+     "jambase:14308447"
+    ],
+    "headliner_ids": [
+     "jambase:14308447"
+    ],
+    "link": "https://www.jambase.com/show/boolymon-1720-20270109",
+    "ticket_link": "https://link.dice.fm/zb0afe6b5f62?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622418",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Common"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:42092"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-common-blue-note-los-angeles-tickets%2F15107993&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16899109",
+    "type": "Concert",
+    "title": "The Loved Ones",
+    "start": "2027-01-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Loved Ones",
+     "Wyld Gooms"
+    ],
+    "performer_ids": [
+     "jambase:242832",
+     "jambase:9590081"
+    ],
+    "headliner_ids": [
+     "jambase:242832"
+    ],
+    "link": "https://www.jambase.com/show/the-loved-ones-zebulon-20270109",
+    "ticket_link": "https://link.dice.fm/Ndea5ba3d020?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17146929",
+    "type": "Concert",
+    "title": "Emo Kids",
+    "start": "2027-01-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Emo Kids"
+    ],
+    "performer_ids": [
+     "jambase:11129653"
+    ],
+    "headliner_ids": [
+     "jambase:11129653"
+    ],
+    "link": "https://www.jambase.com/show/emo-kids-the-troubadour-20270109",
+    "ticket_link": "https://www.axs.com/events/1633926/emo-kids-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17431749",
+    "type": "Concert",
+    "title": "Herman Dune",
+    "start": "2027-01-09T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Herman Dune"
+    ],
+    "performer_ids": [
+     "jambase:242374"
+    ],
+    "headliner_ids": [
+     "jambase:242374"
+    ],
+    "link": "https://www.jambase.com/show/herman-dune-gold-diggers-20270109",
+    "ticket_link": "https://app.opendate.io/e/herman-dune-january-09-2027-801580?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17367634",
+    "type": "Concert",
+    "title": "André Cymone",
+    "start": "2027-01-09T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "André Cymone",
+     "Peanut Butter Wolf"
+    ],
+    "performer_ids": [
+     "jambase:3930023",
+     "jambase:43963"
+    ],
+    "headliner_ids": [
+     "jambase:3930023"
+    ],
+    "link": "https://www.jambase.com/show/andr%c3%a9-cymone-lodge-room-20270109",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/andre-cymone/",
+    "seller": "Ticketing Site",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17597440",
+    "type": "Concert",
+    "title": "Tchotchke",
+    "start": "2027-01-09T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tchotchke"
+    ],
+    "performer_ids": [
+     "jambase:8412120"
+    ],
+    "headliner_ids": [
+     "jambase:8412120"
+    ],
+    "link": "https://www.jambase.com/show/tchotchke-the-echo-20270109",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftchotchke-los-angeles-california-01-09-2027%2Fevent%2F09006588AD05827B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17286561",
+    "type": "Concert",
+    "title": "Josh Fawaz",
+    "start": "2027-01-09T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Josh Fawaz"
+    ],
+    "performer_ids": [
+     "jambase:16813714"
+    ],
+    "headliner_ids": [
+     "jambase:16813714"
+    ],
+    "link": "https://www.jambase.com/show/josh-fawaz-the-fonda-theatre-20270109",
+    "ticket_link": "https://www.axs.com/events/1666435/josh-fawaz-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17397548",
+    "type": "Concert",
+    "title": "Judith Hill",
+    "start": "2027-01-09T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Judith Hill"
+    ],
+    "performer_ids": [
+     "jambase:294448"
+    ],
+    "headliner_ids": [
+     "jambase:294448"
+    ],
+    "link": "https://www.jambase.com/show/judith-hill-regent-theatre-20270109",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fafro-bowie-los-angeles-california-01-09-2027%2Fevent%2F0900656AEC431B34&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622431",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-09T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Common"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:42092"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-common-blue-note-los-angeles-tickets%2F15108003&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16832324",
+    "type": "Concert",
+    "title": "Lord Huron",
+    "start": "2027-01-10T18:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lord Huron"
+    ],
+    "performer_ids": [
+     "jambase:48624"
+    ],
+    "headliner_ids": [
+     "jambase:48624"
+    ],
+    "link": "https://www.jambase.com/show/lord-huron-the-wiltern-20270110",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-lord-huron-los-angeles-california-01-10-2027%2Fevent%2F090064FDB5118E0D&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622445",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Common"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:42092"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-common-blue-note-los-angeles-tickets%2F15108013&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17482559",
+    "type": "Concert",
+    "title": "Neighborhood Brats",
+    "start": "2027-01-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Neighborhood Brats",
+     "Sweat",
+     "Death Rites"
+    ],
+    "performer_ids": [
+     "jambase:4622857",
+     "jambase:229028",
+     "jambase:11786905"
+    ],
+    "headliner_ids": [
+     "jambase:4622857"
+    ],
+    "link": "https://www.jambase.com/show/neighborhood-brats-zebulon-20270110",
+    "ticket_link": "https://link.dice.fm/Ec7be02972ca?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17199612",
+    "type": "Concert",
+    "title": "sahn",
+    "start": "2027-01-10T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "rescheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "sahn"
+    ],
+    "performer_ids": [
+     "jambase:16379254"
+    ],
+    "headliner_ids": [
+     "jambase:16379254"
+    ],
+    "link": "https://www.jambase.com/show/sahn-the-echo-20270110",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsahn-ten-thousand-mistakes-tour-los-angeles-california-01-10-2027%2Fevent%2F09006546EBAB48CE%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17631814",
+    "type": "Concert",
+    "title": "Immersion",
+    "start": "2027-01-10T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Immersion"
+    ],
+    "performer_ids": [
+     "jambase:4202885"
+    ],
+    "headliner_ids": [
+     "jambase:4202885"
+    ],
+    "link": "https://www.jambase.com/show/immersion-sid-the-cat-auditorium-20270110",
+    "ticket_link": "https://link.dice.fm/Qe3f43ea350c?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622454",
+    "type": "Concert",
+    "title": "Robert Glasper",
+    "start": "2027-01-10T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Robert Glasper",
+     "Common"
+    ],
+    "performer_ids": [
+     "jambase:3621380",
+     "jambase:42092"
+    ],
+    "headliner_ids": [
+     "jambase:3621380"
+    ],
+    "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-common-blue-note-los-angeles-tickets%2F15108023&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16832327",
+    "type": "Concert",
+    "title": "Lord Huron",
+    "start": "2027-01-11T18:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lord Huron"
+    ],
+    "performer_ids": [
+     "jambase:48624"
+    ],
+    "headliner_ids": [
+     "jambase:48624"
+    ],
+    "link": "https://www.jambase.com/show/lord-huron-the-wiltern-20270111",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-lord-huron-los-angeles-california-01-11-2027%2Fevent%2F090064FDB5188E14%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16869998",
+    "type": "Concert",
+    "title": "Lord Huron",
+    "start": "2027-01-12T18:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lord Huron"
+    ],
+    "performer_ids": [
+     "jambase:48624"
+    ],
+    "headliner_ids": [
+     "jambase:48624"
+    ],
+    "link": "https://www.jambase.com/show/lord-huron-the-wiltern-20270112",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-lord-huron-los-angeles-california-01-12-2027%2Fevent%2F090064FED932CAE2%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17129382",
+    "type": "Concert",
+    "title": "Ovrkast.",
+    "start": "2027-01-12T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "rescheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ovrkast."
+    ],
+    "performer_ids": [
+     "jambase:6448204"
+    ],
+    "headliner_ids": [
+     "jambase:6448204"
+    ],
+    "link": "https://www.jambase.com/show/ovrkast-the-echo-20270112",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fovrkast-still-striking-tour-los-angeles-california-01-12-2027%2Fevent%2F09006537ED085900%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17636820",
+    "type": "Concert",
+    "title": "Star Parks",
+    "start": "2027-01-12T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Airliner",
+    "venue_id": "jambase:367085",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Star Parks"
+    ],
+    "performer_ids": [
+     "jambase:4196589"
+    ],
+    "headliner_ids": [
+     "jambase:4196589"
+    ],
+    "link": "https://www.jambase.com/show/star-parks-the-airliner-20270112",
+    "ticket_link": "https://link.dice.fm/f9d5de0ed7ef?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17568273",
+    "type": "Concert",
+    "title": "Killola",
+    "start": "2027-01-13T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Killola"
+    ],
+    "performer_ids": [
+     "jambase:259771"
+    ],
+    "headliner_ids": [
+     "jambase:259771"
+    ],
+    "link": "https://www.jambase.com/show/killola-the-echo-20270113",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-echo-vlsf-presents-killola-los-angeles-california-01-13-2027%2Fevent%2F090065821BAFBB1A%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17227975",
+    "type": "Concert",
+    "title": "Immersion",
+    "start": "2027-01-13T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Immersion"
+    ],
+    "performer_ids": [
+     "jambase:4202885"
+    ],
+    "headliner_ids": [
+     "jambase:4202885"
+    ],
+    "link": "https://www.jambase.com/show/immersion-zebulon-20270113",
+    "ticket_link": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzA4MjAzOjE4/clickthru?utm_source=jambase",
+    "seller": "See Tickets",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17693590",
+    "type": "Concert",
+    "title": "DJ Crenshaw",
+    "start": "2027-01-14T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJ Crenshaw"
+    ],
+    "performer_ids": [
+     "jambase:8136080"
+    ],
+    "headliner_ids": [
+     "jambase:8136080"
+    ],
+    "link": "https://www.jambase.com/show/dj-crenshaw-sid-the-cat-auditorium-20270114",
+    "ticket_link": "https://link.dice.fm/Cea1fc029921?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17689201",
+    "type": "Concert",
+    "title": "KAKI",
+    "start": "2027-01-14T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "KAKI"
+    ],
+    "performer_ids": [
+     "jambase:6260272"
+    ],
+    "headliner_ids": [
+     "jambase:6260272"
+    ],
+    "link": "https://www.jambase.com/show/kaki-permanent-records-roadhouse-20270114",
+    "ticket_link": "https://app.opendate.io/e/kaki-january-14-2027-822339?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16601742",
+    "type": "Concert",
+    "title": "La Reezy",
+    "start": "2027-01-14T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "rescheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "La Reezy"
+    ],
+    "performer_ids": [
+     "jambase:11302036"
+    ],
+    "headliner_ids": [
+     "jambase:11302036"
+    ],
+    "link": "https://www.jambase.com/show/la-reezy-the-echo-20270114",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fla-reezy-los-angeles-california-01-14-2027%2Fevent%2F090064D1EE712DA1%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17237377",
+    "type": "Concert",
+    "title": "Nighttime",
+    "start": "2027-01-14T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Nighttime",
+     "Jeffrey Silverstein"
+    ],
+    "performer_ids": [
+     "jambase:1486930",
+     "jambase:5220394"
+    ],
+    "headliner_ids": [
+     "jambase:1486930"
+    ],
+    "link": "https://www.jambase.com/show/nighttime-gold-diggers-20270114",
+    "ticket_link": "https://link.dice.fm/r2390741d9dc?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17303286",
+    "type": "Concert",
+    "title": "Greensky Bluegrass",
+    "start": "2027-01-14T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Greensky Bluegrass",
+     "Magoo"
+    ],
+    "performer_ids": [
+     "jambase:41944",
+     "jambase:285513"
+    ],
+    "headliner_ids": [
+     "jambase:41944"
+    ],
+    "link": "https://www.jambase.com/show/greensky-bluegrass-the-bellwether-20270114",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgreensky-bluegrass-los-angeles-california-01-14-2027%2Fevent%2F09006556B8658200%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17372564",
+    "type": "Concert",
+    "title": "Joseph",
+    "start": "2027-01-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Joseph"
+    ],
+    "performer_ids": [
+     "jambase:52583"
+    ],
+    "headliner_ids": [
+     "jambase:52583"
+    ],
+    "link": "https://www.jambase.com/show/joseph-gold-diggers-20270115",
+    "ticket_link": "https://link.dice.fm/V4d8bdc8f077?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17416942",
+    "type": "Concert",
+    "title": "The Band Feel",
+    "start": "2027-01-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Band Feel"
+    ],
+    "performer_ids": [
+     "jambase:12527639"
+    ],
+    "headliner_ids": [
+     "jambase:12527639"
+    ],
+    "link": "https://www.jambase.com/show/the-band-feel-the-troubadour-20270115",
+    "ticket_link": "https://www.axs.com/events/1695050/the-band-feel-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17234007",
+    "type": "Concert",
+    "title": "Dopethrone",
+    "start": "2027-01-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dopethrone",
+     "Conjurer",
+     "-(16)-"
+    ],
+    "performer_ids": [
+     "jambase:4000400",
+     "jambase:5080992",
+     "jambase:260920"
+    ],
+    "headliner_ids": [
+     "jambase:4000400"
+    ],
+    "link": "https://www.jambase.com/show/dopethrone-zebulon-20270115",
+    "ticket_link": "https://link.dice.fm/y5af932f4329?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17404146",
+    "type": "Concert",
+    "title": "Punk Racks",
+    "start": "2027-01-15T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Punk Racks",
+     "Ranai"
+    ],
+    "performer_ids": [
+     "jambase:17378868",
+     "jambase:17373676"
+    ],
+    "headliner_ids": [
+     "jambase:17378868"
+    ],
+    "link": "https://www.jambase.com/show/punk-racks-the-echo-20270115",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-events-presents-punk-racks-los-angeles-california-01-15-2027%2Fevent%2F0900655ED375DF22%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324333",
+    "type": "Concert",
+    "title": "Taper's Choice",
+    "start": "2027-01-15T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Taper’s Choice"
+    ],
+    "performer_ids": [
+     "jambase:8476183"
+    ],
+    "headliner_ids": [
+     "jambase:8476183"
+    ],
+    "link": "https://www.jambase.com/show/tapers-choice-lodge-room-20270115",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/tapers-choicetapers-choice/",
+    "seller": "Ticketing Site",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17622987",
+    "type": "Concert",
+    "title": "David Rosenboom",
+    "start": "2027-01-15T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "David Rosenboom"
+    ],
+    "performer_ids": [
+     "jambase:17620319"
+    ],
+    "headliner_ids": [
+     "jambase:17620319"
+    ],
+    "link": "https://www.jambase.com/show/david-rosenboom-2220-arts-archives-20270115",
+    "ticket_link": "https://link.dice.fm/j55351212603?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17066049",
+    "type": "Concert",
+    "title": "TWINSICK",
+    "start": "2027-01-15T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "TWINSICK"
+    ],
+    "performer_ids": [
+     "jambase:8427534"
+    ],
+    "headliner_ids": [
+     "jambase:8427534"
+    ],
+    "link": "https://www.jambase.com/show/twinsick-the-fonda-theatre-20270115",
+    "ticket_link": "https://www.axs.com/events/1607302/twinsick-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17334751",
+    "type": "Concert",
+    "title": "Talk Time",
+    "start": "2027-01-15T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talk Time"
+    ],
+    "performer_ids": [
+     "jambase:4587071"
+    ],
+    "headliner_ids": [
+     "jambase:4587071"
+    ],
+    "link": "https://www.jambase.com/show/talk-time-permanent-records-roadhouse-20270115",
+    "ticket_link": "https://app.opendate.io/e/talk-time-humanos-vega-coastal-ghosts-january-15-2027-795699?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17688656",
+    "type": "Concert",
+    "title": "BENNETT",
+    "start": "2027-01-15T22:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "BENNETT",
+     "Casska"
+    ],
+    "performer_ids": [
+     "jambase:52065",
+     "jambase:13686580"
+    ],
+    "headliner_ids": [
+     "jambase:52065"
+    ],
+    "link": "https://www.jambase.com/show/bennett-1720-20270115",
+    "ticket_link": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/80301315/abstractlaftbennettnektercasska-los-angeles-1720?utm_source=jambase",
+    "seller": "eTix",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17637755",
+    "type": "Concert",
+    "title": "Mr. Dinkles",
+    "start": "2027-01-16T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Mr. Dinkles"
+    ],
+    "performer_ids": [
+     "jambase:9977342"
+    ],
+    "headliner_ids": [
+     "jambase:9977342"
+    ],
+    "link": "https://www.jambase.com/show/mr-dinkles-permanent-records-roadhouse-20270116",
+    "ticket_link": "https://app.opendate.io/e/ughh-mr-dinkles-the-two-seasons-january-16-2027-802948?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611790",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110703&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17372567",
+    "type": "Concert",
+    "title": "Joseph",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Joseph"
+    ],
+    "performer_ids": [
+     "jambase:52583"
+    ],
+    "headliner_ids": [
+     "jambase:52583"
+    ],
+    "link": "https://www.jambase.com/show/joseph-gold-diggers-20270116",
+    "ticket_link": "https://link.dice.fm/hb9f71b93ce1?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17388419",
+    "type": "Concert",
+    "title": "Celebrating David Bowie",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Celebrating David Bowie",
+     "Jesse Hughes",
+     "Art Alexakis",
+     "Lady Blackbird"
+    ],
+    "performer_ids": [
+     "jambase:9243392",
+     "jambase:256990",
+     "jambase:263524",
+     "jambase:6035687"
+    ],
+    "headliner_ids": [
+     "jambase:9243392"
+    ],
+    "link": "https://www.jambase.com/show/celebrating-david-bowie-the-wiltern-20270116",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcelebrating-david-bowie-all-star-80th-los-angeles-california-01-16-2027%2Fevent%2F09006566CA634C65%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17143610",
+    "type": "Concert",
+    "title": "Tara Clerkin",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tara Clerkin"
+    ],
+    "performer_ids": [
+     "jambase:8540615"
+    ],
+    "headliner_ids": [
+     "jambase:8540615"
+    ],
+    "link": "https://www.jambase.com/show/tara-clerkin-zebulon-20270116",
+    "ticket_link": "https://link.dice.fm/q91400ff7bb7?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16785186",
+    "type": "Concert",
+    "title": "Homegrown",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Homegrown"
+    ],
+    "performer_ids": [
+     "jambase:3112431"
+    ],
+    "headliner_ids": [
+     "jambase:3112431"
+    ],
+    "link": "https://www.jambase.com/show/homegrown-el-rey-theatre-20270116",
+    "ticket_link": "https://www.axs.com/events/1527346/homegrown-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17289002",
+    "type": "Concert",
+    "title": "Thredge",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Thredge",
+     "Street Drum Corps"
+    ],
+    "performer_ids": [
+     "jambase:17287909",
+     "jambase:243049"
+    ],
+    "headliner_ids": [
+     "jambase:17287909"
+    ],
+    "link": "https://www.jambase.com/show/thredge-the-troubadour-20270116",
+    "ticket_link": "https://www.axs.com/events/1669478/thredge-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17249092",
+    "type": "Concert",
+    "title": "Sadistic Intent",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Sadistic Intent"
+    ],
+    "performer_ids": [
+     "jambase:5775464"
+    ],
+    "headliner_ids": [
+     "jambase:5775464"
+    ],
+    "link": "https://www.jambase.com/show/sadistic-intent-teragram-ballroom-20270116",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fborn-for-burning-presents-sadistic-intent-los-angeles-california-01-16-2027%2Fevent%2F0900654ECB60C737&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17574173",
+    "type": "Concert",
+    "title": "Sunday Mourners",
+    "start": "2027-01-16T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Sunday Mourners",
+     "Dagger Polyester"
+    ],
+    "performer_ids": [
+     "jambase:10985911",
+     "jambase:10901518"
+    ],
+    "headliner_ids": [
+     "jambase:10985911"
+    ],
+    "link": "https://www.jambase.com/show/sunday-mourners-the-echo-20270116",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsunday-mourners-los-angeles-california-01-16-2027%2Fevent%2F09006584B1E9CBA2%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17100838",
+    "type": "Concert",
+    "title": "Sister Nancy & The Fully Fullwood Band",
+    "start": "2027-01-16T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Sister Nancy",
+     "Mysta Crooks",
+     "Fully Fullwood"
+    ],
+    "performer_ids": [
+     "jambase:42499",
+     "jambase:9356752",
+     "jambase:266513"
+    ],
+    "headliner_ids": [
+     "jambase:42499",
+     "jambase:266513"
+    ],
+    "link": "https://www.jambase.com/show/sister-nancy-the-bellwether-20270116",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsister-nancy-the-fully-fullwood-band-los-angeles-california-01-16-2027%2Fevent%2F09006536B0DC9359%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17367639",
+    "type": "Concert",
+    "title": "Dominique and the Diamonds",
+    "start": "2027-01-16T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dominique and the Diamonds",
+     "Satán Es Real"
+    ],
+    "performer_ids": [
+     "jambase:16093417",
+     "jambase:17327034"
+    ],
+    "headliner_ids": [
+     "jambase:16093417"
+    ],
+    "link": "https://www.jambase.com/show/dominique-and-the-diamonds-lodge-room-20270116",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/dominique-and-the-diamonds/",
+    "seller": "Ticketing Site",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17626167",
+    "type": "Concert",
+    "title": "Trap Girl",
+    "start": "2027-01-16T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Trap Girl",
+     "Duderella"
+    ],
+    "performer_ids": [
+     "jambase:5157533",
+     "jambase:10236268"
+    ],
+    "headliner_ids": [
+     "jambase:5157533"
+    ],
+    "link": "https://www.jambase.com/show/trap-girl-permanent-records-roadhouse-20270116",
+    "ticket_link": "https://app.opendate.io/e/fragile-porcelain-duderella-mice-trap-girl-january-16-2027-819153?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611793",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-16T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270116-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110713&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17446930",
+    "type": "Concert",
+    "title": "Melissa Brooks",
+    "start": "2027-01-16T22:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Melissa Brooks"
+    ],
+    "performer_ids": [
+     "jambase:9294719"
+    ],
+    "headliner_ids": [
+     "jambase:9294719"
+    ],
+    "link": "https://www.jambase.com/show/melissa-brooks-1720-20270116",
+    "ticket_link": "https://www.eventbrite.com/e/2005033039796?aff=ebdijbjambase&utm_source=jambase",
+    "seller": "EventBrite",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611796",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110723&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17456893",
+    "type": "Concert",
+    "title": "Rin",
+    "start": "2027-01-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Teragram Ballroom",
+    "venue_id": "jambase:73662",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Rin"
+    ],
+    "performer_ids": [
+     "jambase:16690453"
+    ],
+    "headliner_ids": [
+     "jambase:16690453"
+    ],
+    "link": "https://www.jambase.com/show/rin-teragram-ballroom-20270117",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frin-dearest-diary-tour-los-angeles-california-01-17-2027%2Fevent%2F09006571B86B9730%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17335374",
+    "type": "Concert",
+    "title": "Tender Misfit",
+    "start": "2027-01-17T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tender Misfit"
+    ],
+    "performer_ids": [
+     "jambase:11068460"
+    ],
+    "headliner_ids": [
+     "jambase:11068460"
+    ],
+    "link": "https://www.jambase.com/show/tender-misfit-the-echo-20270117",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftender-misfit-los-angeles-california-01-17-2027%2Fevent%2F0900655D2BBDAC8D&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17611799",
+    "type": "Concert",
+    "title": "Terrace Martin",
+    "start": "2027-01-17T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Terrace Martin"
+    ],
+    "performer_ids": [
+     "jambase:3930196"
+    ],
+    "headliner_ids": [
+     "jambase:3930196"
+    ],
+    "link": "https://www.jambase.com/show/terrace-martin-blue-note-los-angeles-20270117-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fterrace-martin-blue-note-los-angeles-tickets%2F15110733&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:15939579",
+    "type": "Concert",
+    "title": "Talib Kweli",
+    "start": "2027-01-18T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talib Kweli"
+    ],
+    "performer_ids": [
+     "jambase:41796"
+    ],
+    "headliner_ids": [
+     "jambase:41796"
+    ],
+    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270118-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-friends-residency-blue-note-los-angeles-tickets%2F14801533&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17482519",
+    "type": "Concert",
+    "title": "Lea Bertucci",
+    "start": "2027-01-18T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lea Bertucci",
+     "Michael Beharie"
+    ],
+    "performer_ids": [
+     "jambase:4788430",
+     "jambase:14419408"
+    ],
+    "headliner_ids": [
+     "jambase:4788430"
+    ],
+    "link": "https://www.jambase.com/show/lea-bertucci-2220-arts-archives-20270118",
+    "ticket_link": "https://link.dice.fm/m1deb19b1b9f?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:15939576",
+    "type": "Concert",
+    "title": "Talib Kweli",
+    "start": "2027-01-18T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talib Kweli"
+    ],
+    "performer_ids": [
+     "jambase:41796"
+    ],
+    "headliner_ids": [
+     "jambase:41796"
+    ],
+    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270118",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-friends-residency-blue-note-los-angeles-tickets%2F14801513&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17284606",
+    "type": "Concert",
+    "title": "The Fearless Flyers",
+    "start": "2027-01-19T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Fearless Flyers"
+    ],
+    "performer_ids": [
+     "jambase:4627269"
+    ],
+    "headliner_ids": [
+     "jambase:4627269"
+    ],
+    "link": "https://www.jambase.com/show/the-fearless-flyers-blue-note-los-angeles-20270119",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthe-fearless-flyers-blue-note-los-angeles-tickets%2F14391214&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17284609",
+    "type": "Concert",
+    "title": "The Fearless Flyers",
+    "start": "2027-01-19T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Fearless Flyers"
+    ],
+    "performer_ids": [
+     "jambase:4627269"
+    ],
+    "headliner_ids": [
+     "jambase:4627269"
+    ],
+    "link": "https://www.jambase.com/show/the-fearless-flyers-blue-note-los-angeles-20270119-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthe-fearless-flyers-blue-note-los-angeles-tickets%2F14391244&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17687818",
     "type": "Concert",
     "title": "Dave Harrington",
@@ -652,10 +3145,1999 @@
     "link": "https://www.jambase.com/show/dave-harrington-zebulon-20270120",
     "ticket_link": "https://link.dice.fm/Sbc84b123011?utm_source=jambase",
     "seller": "DICE",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
-     "Dave Harrington"
+     "Dave Harrington",
+     "Jay Bellerose"
     ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17572673",
+    "type": "Concert",
+    "title": "vax",
+    "start": "2027-01-20T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "vax",
+     "Yves"
+    ],
+    "performer_ids": [
+     "jambase:17572384",
+     "jambase:5611050"
+    ],
+    "headliner_ids": [
+     "jambase:17572384"
+    ],
+    "link": "https://www.jambase.com/show/vax-the-echo-20270120",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-presents-vax-with-yves-los-angeles-california-01-20-2027%2Fevent%2F09006579FDDDC862%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17284600",
+    "type": "Concert",
+    "title": "The Fearless Flyers",
+    "start": "2027-01-20T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Fearless Flyers"
+    ],
+    "performer_ids": [
+     "jambase:4627269"
+    ],
+    "headliner_ids": [
+     "jambase:4627269"
+    ],
+    "link": "https://www.jambase.com/show/the-fearless-flyers-blue-note-los-angeles-20270120",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthe-fearless-flyers-blue-note-los-angeles-tickets%2F14391224&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16963881",
+    "type": "Concert",
+    "title": "Fruition",
+    "start": "2027-01-20T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Fruition"
+    ],
+    "performer_ids": [
+     "jambase:45526"
+    ],
+    "headliner_ids": [
+     "jambase:45526"
+    ],
+    "link": "https://www.jambase.com/show/fruition-the-troubadour-20270120",
+    "ticket_link": "https://www.axs.com/events/1586350/fruition-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17518996",
+    "type": "Concert",
+    "title": "Dante Elephante",
+    "start": "2027-01-20T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dante Elephante"
+    ],
+    "performer_ids": [
+     "jambase:3848313"
+    ],
+    "headliner_ids": [
+     "jambase:3848313"
+    ],
+    "link": "https://www.jambase.com/show/dante-elephante-gold-diggers-20270120",
+    "ticket_link": "https://app.opendate.io/e/vlsf-kcrw-presents-dante-elephante-january-20-2027-806057?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17284603",
+    "type": "Concert",
+    "title": "The Fearless Flyers",
+    "start": "2027-01-20T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Fearless Flyers"
+    ],
+    "performer_ids": [
+     "jambase:4627269"
+    ],
+    "headliner_ids": [
+     "jambase:4627269"
+    ],
+    "link": "https://www.jambase.com/show/the-fearless-flyers-blue-note-los-angeles-20270120-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthe-fearless-flyers-blue-note-los-angeles-tickets%2F14391234&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17693593",
+    "type": "Concert",
+    "title": "DJ Crenshaw",
+    "start": "2027-01-21T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJ Crenshaw"
+    ],
+    "performer_ids": [
+     "jambase:8136080"
+    ],
+    "headliner_ids": [
+     "jambase:8136080"
+    ],
+    "link": "https://www.jambase.com/show/dj-crenshaw-sid-the-cat-auditorium-20270121",
+    "ticket_link": "https://link.dice.fm/Q001887ce7e2?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17637162",
+    "type": "Concert",
+    "title": "Talulah Paisley",
+    "start": "2027-01-21T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Talulah Paisley"
+    ],
+    "performer_ids": [
+     "jambase:6127988"
+    ],
+    "headliner_ids": [
+     "jambase:6127988"
+    ],
+    "link": "https://www.jambase.com/show/talulah-paisley-permanent-records-roadhouse-20270121",
+    "ticket_link": "https://app.opendate.io/e/talulah-paisley-diners-fake-tala-january-21-2027-819144?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17293224",
+    "type": "Concert",
+    "title": "After Louise",
+    "start": "2027-01-21T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "After Louise"
+    ],
+    "performer_ids": [
+     "jambase:17253163"
+    ],
+    "headliner_ids": [
+     "jambase:17253163"
+    ],
+    "link": "https://www.jambase.com/show/after-louise-gold-diggers-20270121",
+    "ticket_link": "https://link.dice.fm/va59a3d86b5a?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17251002",
+    "type": "Concert",
+    "title": "Heathers",
+    "start": "2027-01-21T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Heathers"
+    ],
+    "performer_ids": [
+     "jambase:51533"
+    ],
+    "headliner_ids": [
+     "jambase:51533"
+    ],
+    "link": "https://www.jambase.com/show/heathers-the-echo-20270121",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fheathers-los-angeles-california-01-21-2027%2Fevent%2F0900654E2B4C9D0F&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17303708",
+    "type": "Concert",
+    "title": "Portugal. The Man",
+    "start": "2027-01-21T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Fonda Theatre",
+    "venue_id": "jambase:62535",
+    "city": "Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Portugal. The Man",
+     "Anthony Green"
+    ],
+    "performer_ids": [
+     "jambase:44087",
+     "jambase:194262"
+    ],
+    "headliner_ids": [
+     "jambase:44087"
+    ],
+    "link": "https://www.jambase.com/show/portugal-the-man-the-fonda-theatre-20270121",
+    "ticket_link": "https://www.axs.com/events/1672982/portugal-the-man-tickets?cid=usaffjambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17667428",
+    "type": "Concert",
+    "title": "Quinto Sol",
+    "start": "2027-01-21T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Quinto Sol"
+    ],
+    "performer_ids": [
+     "jambase:42952"
+    ],
+    "headliner_ids": [
+     "jambase:42952"
+    ],
+    "link": "https://www.jambase.com/show/quinto-sol-regent-theatre-20270121",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2F2007192681342%3Faff%3Doddtdtcreator&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster (other)",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17392433",
+    "type": "Concert",
+    "title": "Bebel Gilberto",
+    "start": "2027-01-22T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Bebel Gilberto"
+    ],
+    "performer_ids": [
+     "jambase:246817"
+    ],
+    "headliner_ids": [
+     "jambase:246817"
+    ],
+    "link": "https://www.jambase.com/show/bebel-gilberto-blue-note-los-angeles-20270122",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbebel-gilberto-celebrating-the-blue-note-los-angeles-tickets%2F14438504&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17397517",
+    "type": "Concert",
+    "title": "Ally Nicholas",
+    "start": "2027-01-22T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ally Nicholas"
+    ],
+    "performer_ids": [
+     "jambase:10513576"
+    ],
+    "headliner_ids": [
+     "jambase:10513576"
+    ],
+    "link": "https://www.jambase.com/show/ally-nicholas-the-echo-20270122",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fally-nicholas-los-angeles-california-01-22-2027%2Fevent%2F09006566FD0EE00B&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17139617",
+    "type": "Concert",
+    "title": "May Erlewine",
+    "start": "2027-01-22T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "May Erlewine"
+    ],
+    "performer_ids": [
+     "jambase:43689"
+    ],
+    "headliner_ids": [
+     "jambase:43689"
+    ],
+    "link": "https://www.jambase.com/show/may-erlewine-gold-diggers-20270122",
+    "ticket_link": "https://link.dice.fm/b4a599df24b1?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17689699",
+    "type": "Concert",
+    "title": "Kora Puckett",
+    "start": "2027-01-22T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Kora Puckett",
+     "Sepe"
+    ],
+    "performer_ids": [
+     "jambase:12994365",
+     "jambase:14255365"
+    ],
+    "headliner_ids": [
+     "jambase:12994365"
+    ],
+    "link": "https://www.jambase.com/show/kora-puckett-zebulon-20270122",
+    "ticket_link": "https://link.dice.fm/Z95d77ba11ff?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17051737",
+    "type": "Concert",
+    "title": "Brandy Clark",
+    "start": "2027-01-22T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Bellwether",
+    "venue_id": "jambase:10001134",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brandy Clark",
+     "The Carlile Family Band"
+    ],
+    "performer_ids": [
+     "jambase:52854",
+     "jambase:12814142"
+    ],
+    "headliner_ids": [
+     "jambase:52854"
+    ],
+    "link": "https://www.jambase.com/show/brandy-clark-the-bellwether-20270122",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fbrandy-clark-take-flight-world-tour-los-angeles-california-01-22-2027%2Fevent%2F09006529D0DCC90B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17692686",
+    "type": "Concert",
+    "title": "VORA",
+    "start": "2027-01-22T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "VORA"
+    ],
+    "performer_ids": [
+     "jambase:9456448"
+    ],
+    "headliner_ids": [
+     "jambase:9456448"
+    ],
+    "link": "https://www.jambase.com/show/vora-2220-arts-archives-20270122",
+    "ticket_link": "https://link.dice.fm/Hd5135cc7fd1?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17392436",
+    "type": "Concert",
+    "title": "Bebel Gilberto",
+    "start": "2027-01-22T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Bebel Gilberto"
+    ],
+    "performer_ids": [
+     "jambase:246817"
+    ],
+    "headliner_ids": [
+     "jambase:246817"
+    ],
+    "link": "https://www.jambase.com/show/bebel-gilberto-blue-note-los-angeles-20270122-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbebel-gilberto-celebrating-the-blue-note-los-angeles-tickets%2F14438514&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17666977",
+    "type": "Concert",
+    "title": "Empty Shell Casing",
+    "start": "2027-01-23T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "1720",
+    "venue_id": "jambase:3764321",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Empty Shell Casing",
+     "Since My Beloved",
+     "Guilt"
+    ],
+    "performer_ids": [
+     "jambase:13339397",
+     "jambase:9969899",
+     "jambase:5718187"
+    ],
+    "headliner_ids": [
+     "jambase:13339397"
+    ],
+    "link": "https://www.jambase.com/show/empty-shell-casing-1720-20270123",
+    "ticket_link": "https://link.dice.fm/C3f75d86e379?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17197511",
+    "type": "Concert",
+    "title": "Tesseract",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Tesseract",
+     "Entheos",
+     "Sunborn"
+    ],
+    "performer_ids": [
+     "jambase:281142",
+     "jambase:49822",
+     "jambase:17195108"
+    ],
+    "headliner_ids": [
+     "jambase:281142"
+    ],
+    "link": "https://www.jambase.com/show/tesseract-belasco-theater-20270123",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftesseract-los-angeles-california-01-23-2027%2Fevent%2F090065410DBAF5AC%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17440539",
+    "type": "Concert",
+    "title": "Bebel Gilberto",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Bebel Gilberto"
+    ],
+    "performer_ids": [
+     "jambase:246817"
+    ],
+    "headliner_ids": [
+     "jambase:246817"
+    ],
+    "link": "https://www.jambase.com/show/bebel-gilberto-blue-note-los-angeles-20270123",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbebel-gilberto-celebrating-the-blue-note-los-angeles-tickets%2F15056053&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17049260",
+    "type": "Concert",
+    "title": "The 8-Bit Big Band",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Wiltern",
+    "venue_id": "jambase:62766",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The 8-Bit Big Band"
+    ],
+    "performer_ids": [
+     "jambase:8153348"
+    ],
+    "headliner_ids": [
+     "jambase:8153348"
+    ],
+    "link": "https://www.jambase.com/show/the-8-bit-big-band-the-wiltern-20270123",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-8bit-big-band-los-angeles-california-01-23-2027%2Fevent%2F09006529D2AACBEE%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17049693",
+    "type": "Concert",
+    "title": "Joshua Idehen",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Joshua Idehen"
+    ],
+    "performer_ids": [
+     "jambase:7301024"
+    ],
+    "headliner_ids": [
+     "jambase:7301024"
+    ],
+    "link": "https://www.jambase.com/show/joshua-idehen-zebulon-20270123",
+    "ticket_link": "https://link.dice.fm/o4e9508d19f8?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17388021",
+    "type": "Concert",
+    "title": "The Phantom A.D.",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Phantom A.D.",
+     "Chaki"
+    ],
+    "performer_ids": [
+     "jambase:14013968",
+     "jambase:5245345"
+    ],
+    "headliner_ids": [
+     "jambase:14013968"
+    ],
+    "link": "https://www.jambase.com/show/the-phantom-a-d-gold-diggers-20270123",
+    "ticket_link": "https://link.dice.fm/e5d17c56ce97?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17645277",
+    "type": "Concert",
+    "title": "Lightris",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Lightris",
+     "414bigfrank",
+     "Sunny Lou"
+    ],
+    "performer_ids": [
+     "jambase:16750243",
+     "jambase:12153636",
+     "jambase:17637257"
+    ],
+    "headliner_ids": [
+     "jambase:16750243"
+    ],
+    "link": "https://www.jambase.com/show/lightris-the-echo-20270123",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpbw-presents-lightris-the-small-fish-los-angeles-california-01-23-2027%2Fevent%2F09006570B9FC80D0%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17667884",
+    "type": "Concert",
+    "title": "Blue Imagined",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Blue Imagined"
+    ],
+    "performer_ids": [
+     "jambase:17456495"
+    ],
+    "headliner_ids": [
+     "jambase:17456495"
+    ],
+    "link": "https://www.jambase.com/show/blue-imagined-the-troubadour-20270123",
+    "ticket_link": "https://www.axs.com/events/1694887/alan-vuong-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17117366",
+    "type": "Concert",
+    "title": "The Koffin Kats",
+    "start": "2027-01-23T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Echoplex",
+    "venue_id": "jambase:64280",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Koffin Kats",
+     "The Last Gang",
+     "Starving Wolves",
+     "Crimson Riot"
+    ],
+    "performer_ids": [
+     "jambase:44818",
+     "jambase:45889",
+     "jambase:5896472",
+     "jambase:6214978"
+    ],
+    "headliner_ids": [
+     "jambase:44818"
+    ],
+    "link": "https://www.jambase.com/show/the-koffin-kats-echoplex-20270123",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fkoffin-kats-with-the-last-gang-los-angeles-california-01-23-2027%2Fevent%2F09006538B887C97E%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17664042",
+    "type": "Concert",
+    "title": "Kamijo",
+    "start": "2027-01-23T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Kamijo"
+    ],
+    "performer_ids": [
+     "jambase:11762363"
+    ],
+    "headliner_ids": [
+     "jambase:11762363"
+    ],
+    "link": "https://www.jambase.com/show/kamijo-el-rey-theatre-20270123",
+    "ticket_link": "http://www.theelrey.com?utm_source=jambase",
+    "seller": "Venue Website",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324171",
+    "type": "Concert",
+    "title": "The Greyboy Allstars",
+    "start": "2027-01-23T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "The Greyboy Allstars"
+    ],
+    "performer_ids": [
+     "jambase:41144"
+    ],
+    "headliner_ids": [
+     "jambase:41144"
+    ],
+    "link": "https://www.jambase.com/show/the-greyboy-allstars-lodge-room-20270123",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/the-greyboy-allstars/",
+    "seller": "Ticketing Site",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17133087",
+    "type": "Concert",
+    "title": "Bree Runway",
+    "start": "2027-01-23T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Bree Runway",
+     "Mixed Feelings"
+    ],
+    "performer_ids": [
+     "jambase:6522943",
+     "jambase:5281413"
+    ],
+    "headliner_ids": [
+     "jambase:6522943"
+    ],
+    "link": "https://www.jambase.com/show/bree-runway-regent-theatre-20270123",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fbree-runway-presents-club-je-suis-los-angeles-california-01-23-2027%2Fevent%2F090065399A6D8724%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17440542",
+    "type": "Concert",
+    "title": "Bebel Gilberto",
+    "start": "2027-01-23T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Bebel Gilberto"
+    ],
+    "performer_ids": [
+     "jambase:246817"
+    ],
+    "headliner_ids": [
+     "jambase:246817"
+    ],
+    "link": "https://www.jambase.com/show/bebel-gilberto-blue-note-los-angeles-20270123-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbebel-gilberto-celebrating-the-blue-note-los-angeles-tickets%2F15056063&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17556746",
+    "type": "Concert",
+    "title": "Girl of Glass",
+    "start": "2027-01-24T18:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Girl of Glass",
+     "Azshara",
+     "Surfaced",
+     "Decadia"
+    ],
+    "performer_ids": [
+     "jambase:12410875",
+     "jambase:12415893",
+     "jambase:9692430",
+     "jambase:4164800"
+    ],
+    "headliner_ids": [
+     "jambase:12410875"
+    ],
+    "link": "https://www.jambase.com/show/girl-of-glass-the-echo-20270124",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsos-booking-presents-girl-of-glass-los-angeles-california-01-24-2027%2Fevent%2F0900657EF1D0BA84%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16990227",
+    "type": "Concert",
+    "title": "Ann Magnuson",
+    "start": "2027-01-24T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ann Magnuson"
+    ],
+    "performer_ids": [
+     "jambase:11153528"
+    ],
+    "headliner_ids": [
+     "jambase:11153528"
+    ],
+    "link": "https://www.jambase.com/show/ann-magnuson-zebulon-20270124",
+    "ticket_link": "https://link.dice.fm/uecc3cda4409?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17324177",
+    "type": "Concert",
+    "title": "Dead Floyd",
+    "start": "2027-01-24T19:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Dead Floyd"
+    ],
+    "performer_ids": [
+     "jambase:47017"
+    ],
+    "headliner_ids": [
+     "jambase:47017"
+    ],
+    "link": "https://www.jambase.com/show/dead-floyd-lodge-room-20270124",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/dead-floyd/",
+    "seller": "Ticketing Site",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17537357",
+    "type": "Concert",
+    "title": "Brian Blade & The Fellowship Band",
+    "start": "2027-01-25T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brian Blade & The Fellowship Band"
+    ],
+    "performer_ids": [
+     "jambase:6037616"
+    ],
+    "headliner_ids": [
+     "jambase:6037616"
+    ],
+    "link": "https://www.jambase.com/show/brian-blade-the-fellowship-band-blue-note-los-angeles-20270125",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbrian-blade-the-fellowship-blue-note-los-angeles-tickets%2F15082903&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17566195",
+    "type": "Concert",
+    "title": "Anastasia Coope",
+    "start": "2027-01-25T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Anastasia Coope",
+     "Syko Friend",
+     "Sun Araw"
+    ],
+    "performer_ids": [
+     "jambase:9365350",
+     "jambase:5606856",
+     "jambase:269371"
+    ],
+    "headliner_ids": [
+     "jambase:9365350"
+    ],
+    "link": "https://www.jambase.com/show/anastasia-coope-zebulon-20270125",
+    "ticket_link": "https://link.dice.fm/x91c47b523bf?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17382276",
+    "type": "Concert",
+    "title": "Morgan Garrett",
+    "start": "2027-01-25T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Morgan Garrett",
+     "Ryley Walker",
+     "Patrick Shiroishi",
+     "Doomi Soomi"
+    ],
+    "performer_ids": [
+     "jambase:9524947",
+     "jambase:51936",
+     "jambase:5723255",
+     "jambase:17436797"
+    ],
+    "headliner_ids": [
+     "jambase:9524947"
+    ],
+    "link": "https://www.jambase.com/show/morgan-garrett-2220-arts-archives-20270125",
+    "ticket_link": "https://link.dice.fm/t308847afd15?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17537366",
+    "type": "Concert",
+    "title": "Brian Blade & The Fellowship Band",
+    "start": "2027-01-25T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brian Blade & The Fellowship Band"
+    ],
+    "performer_ids": [
+     "jambase:6037616"
+    ],
+    "headliner_ids": [
+     "jambase:6037616"
+    ],
+    "link": "https://www.jambase.com/show/brian-blade-the-fellowship-band-blue-note-los-angeles-20270125-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbrian-blade-the-fellowship-blue-note-los-angeles-tickets%2F15082933&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17139209",
+    "type": "Concert",
+    "title": "I Dont Know How But They Found Me (iDKHOW)",
+    "start": "2027-01-26T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "I Dont Know How But They Found Me (iDKHOW)"
+    ],
+    "performer_ids": [
+     "jambase:4638536"
+    ],
+    "headliner_ids": [
+     "jambase:4638536"
+    ],
+    "link": "https://www.jambase.com/show/i-dont-know-how-but-they-found-me-idkhow-the-troubadour-20270126",
+    "ticket_link": "https://www.axs.com/events/1633927/i-dont-know-how-but-they-found-me-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17411411",
+    "type": "Concert",
+    "title": "John Roseboro",
+    "start": "2027-01-26T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "John Roseboro"
+    ],
+    "performer_ids": [
+     "jambase:8152694"
+    ],
+    "headliner_ids": [
+     "jambase:8152694"
+    ],
+    "link": "https://www.jambase.com/show/john-roseboro-the-echo-20270126",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjohn-roseboro-los-angeles-california-01-26-2027%2Fevent%2F0900656BDB8B1678%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17537369",
+    "type": "Concert",
+    "title": "Brian Blade & The Fellowship Band",
+    "start": "2027-01-26T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brian Blade & The Fellowship Band"
+    ],
+    "performer_ids": [
+     "jambase:6037616"
+    ],
+    "headliner_ids": [
+     "jambase:6037616"
+    ],
+    "link": "https://www.jambase.com/show/brian-blade-the-fellowship-band-blue-note-los-angeles-20270126",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbrian-blade-the-fellowship-blue-note-los-angeles-tickets%2F15082913&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17563623",
+    "type": "Concert",
+    "title": "Nat & Alex Wolff",
+    "start": "2027-01-26T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "El Rey Theatre",
+    "venue_id": "jambase:62384",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Nat & Alex Wolff"
+    ],
+    "performer_ids": [
+     "jambase:257947"
+    ],
+    "headliner_ids": [
+     "jambase:257947"
+    ],
+    "link": "https://www.jambase.com/show/nat-alex-wolff-el-rey-theatre-20270126",
+    "ticket_link": "http://www.theelrey.com?utm_source=jambase",
+    "seller": "Venue Website",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17526170",
+    "type": "Concert",
+    "title": "Galecstasy",
+    "start": "2027-01-26T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Galecstasy",
+     "Zach Tenorio-Miller"
+    ],
+    "performer_ids": [
+     "jambase:5302025",
+     "jambase:10057510"
+    ],
+    "headliner_ids": [
+     "jambase:5302025"
+    ],
+    "link": "https://www.jambase.com/show/galecstasy-2220-arts-archives-20270126",
+    "ticket_link": "https://link.dice.fm/d7f2239889ae?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17537372",
+    "type": "Concert",
+    "title": "Brian Blade & The Fellowship Band",
+    "start": "2027-01-26T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Brian Blade & The Fellowship Band"
+    ],
+    "performer_ids": [
+     "jambase:6037616"
+    ],
+    "headliner_ids": [
+     "jambase:6037616"
+    ],
+    "link": "https://www.jambase.com/show/brian-blade-the-fellowship-band-blue-note-los-angeles-20270126-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbrian-blade-the-fellowship-blue-note-los-angeles-tickets%2F15082923&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16953006",
+    "type": "Concert",
+    "title": "Ruth B",
+    "start": "2027-01-27T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ruth B"
+    ],
+    "performer_ids": [
+     "jambase:2537995"
+    ],
+    "headliner_ids": [
+     "jambase:2537995"
+    ],
+    "link": "https://www.jambase.com/show/ruth-b-the-echo-20270127",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fruth-b-peace-to-make-tour-los-angeles-california-01-27-2027%2Fevent%2F09006514DE0AD859&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17160398",
+    "type": "Concert",
+    "title": "I Dont Know How But They Found Me (iDKHOW)",
+    "start": "2027-01-27T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "I Dont Know How But They Found Me (iDKHOW)"
+    ],
+    "performer_ids": [
+     "jambase:4638536"
+    ],
+    "headliner_ids": [
+     "jambase:4638536"
+    ],
+    "link": "https://www.jambase.com/show/i-dont-know-how-but-they-found-me-idkhow-the-troubadour-20270127",
+    "ticket_link": "https://www.axs.com/events/1642562/i-dont-know-how-but-they-found-me-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16990230",
+    "type": "Concert",
+    "title": "Ann Magnuson",
+    "start": "2027-01-27T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Ann Magnuson"
+    ],
+    "performer_ids": [
+     "jambase:11153528"
+    ],
+    "headliner_ids": [
+     "jambase:11153528"
+    ],
+    "link": "https://www.jambase.com/show/ann-magnuson-zebulon-20270127",
+    "ticket_link": "https://link.dice.fm/Sc1563bd2b96?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17439669",
+    "type": "Concert",
+    "title": "Janet LaBelle",
+    "start": "2027-01-28T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Janet LaBelle"
+    ],
+    "performer_ids": [
+     "jambase:287083"
+    ],
+    "headliner_ids": [
+     "jambase:287083"
+    ],
+    "link": "https://www.jambase.com/show/janet-labelle-sid-the-cat-auditorium-20270128",
+    "ticket_link": "https://link.dice.fm/Af342f5225c1?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17282075",
+    "type": "Concert",
+    "title": "I Dont Know How But They Found Me (iDKHOW)",
+    "start": "2027-01-28T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "I Dont Know How But They Found Me (iDKHOW)"
+    ],
+    "performer_ids": [
+     "jambase:4638536"
+    ],
+    "headliner_ids": [
+     "jambase:4638536"
+    ],
+    "link": "https://www.jambase.com/show/i-dont-know-how-but-they-found-me-idkhow-the-troubadour-20270128",
+    "ticket_link": "https://www.axs.com/events/1669475/i-dont-know-how-but-they-found-me-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17621270",
+    "type": "Concert",
+    "title": "Eric Gales",
+    "start": "2027-01-28T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Eric Gales",
+     "Cory Henry",
+     "MonoNeon"
+    ],
+    "performer_ids": [
+     "jambase:41665",
+     "jambase:297931",
+     "jambase:3064383"
+    ],
+    "headliner_ids": [
+     "jambase:41665"
+    ],
+    "link": "https://www.jambase.com/show/eric-gales-blue-note-los-angeles-20270128",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fchris-dave-x-eric-gales-blue-note-los-angeles-tickets%2F15112913&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16780848",
+    "type": "Concert",
+    "title": "Isabel van Gelder",
+    "start": "2027-01-28T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "rescheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Isabel van Gelder"
+    ],
+    "performer_ids": [
+     "jambase:14672075"
+    ],
+    "headliner_ids": [
+     "jambase:14672075"
+    ],
+    "link": "https://www.jambase.com/show/isabel-van-gelder-the-echo-20270128",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fisabel-van-gelder-north-america-tour-los-angeles-california-01-28-2027%2Fevent%2F090064F218D8642F&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17377902",
+    "type": "Concert",
+    "title": "BB Wisely",
+    "start": "2027-01-28T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "BB Wisely"
+    ],
+    "performer_ids": [
+     "jambase:9667344"
+    ],
+    "headliner_ids": [
+     "jambase:9667344"
+    ],
+    "link": "https://www.jambase.com/show/bb-wisely-gold-diggers-20270128",
+    "ticket_link": "https://link.dice.fm/X987bc6c222c?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17276745",
+    "type": "Concert",
+    "title": "James Felice",
+    "start": "2027-01-28T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "James Felice",
+     "Emma Ogier"
+    ],
+    "performer_ids": [
+     "jambase:11401452",
+     "jambase:11095555"
+    ],
+    "headliner_ids": [
+     "jambase:11401452"
+    ],
+    "link": "https://www.jambase.com/show/james-felice-sid-the-cat-auditorium-20270128",
+    "ticket_link": "https://link.dice.fm/t1bee22287e0?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17139701",
+    "type": "Concert",
+    "title": "Angela Autumn",
+    "start": "2027-01-28T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Angela Autumn"
+    ],
+    "performer_ids": [
+     "jambase:3816577"
+    ],
+    "headliner_ids": [
+     "jambase:3816577"
+    ],
+    "link": "https://www.jambase.com/show/angela-autumn-zebulon-20270128",
+    "ticket_link": "https://link.dice.fm/Z0de2b41fd2b?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17621275",
+    "type": "Concert",
+    "title": "Eric Gales",
+    "start": "2027-01-28T21:30:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Blue Note Los Angeles",
+    "venue_id": "jambase:14311623",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Eric Gales",
+     "Cory Henry",
+     "MonoNeon"
+    ],
+    "performer_ids": [
+     "jambase:41665",
+     "jambase:297931",
+     "jambase:3064383"
+    ],
+    "headliner_ids": [
+     "jambase:41665"
+    ],
+    "link": "https://www.jambase.com/show/eric-gales-blue-note-los-angeles-20270128-2",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fchris-dave-x-eric-gales-blue-note-los-angeles-tickets%2F15112923&utm_medium=affiliate&utm_source=jambase",
+    "seller": "TicketWeb",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17376068",
+    "type": "Concert",
+    "title": "Presley Regier",
+    "start": "2027-01-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Troubadour",
+    "venue_id": "jambase:62865",
+    "city": "West Hollywood",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Presley Regier"
+    ],
+    "performer_ids": [
+     "jambase:11255736"
+    ],
+    "headliner_ids": [
+     "jambase:11255736"
+    ],
+    "link": "https://www.jambase.com/show/presley-regier-the-troubadour-20270129",
+    "ticket_link": "https://www.axs.com/events/1672992/presley-regier-tickets?cid=usaffjambase&utm_source=jambase",
+    "seller": "AXS",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17019362",
+    "type": "Concert",
+    "title": "Elephant Stone",
+    "start": "2027-01-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Elephant Stone",
+     "The Stevenson Ranch Davidians"
+    ],
+    "performer_ids": [
+     "jambase:290768",
+     "jambase:4167263"
+    ],
+    "headliner_ids": [
+     "jambase:290768"
+    ],
+    "link": "https://www.jambase.com/show/elephant-stone-zebulon-20270129",
+    "ticket_link": "https://link.dice.fm/Eabcac2c044e?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17378124",
+    "type": "Concert",
+    "title": "Trestles",
+    "start": "2027-01-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Gold-Diggers",
+    "venue_id": "jambase:4334424",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Trestles",
+     "Sunny Bear Forest",
+     "Coy"
+    ],
+    "performer_ids": [
+     "jambase:9933263",
+     "jambase:16271152",
+     "jambase:6100063"
+    ],
+    "headliner_ids": [
+     "jambase:9933263"
+    ],
+    "link": "https://www.jambase.com/show/trestles-gold-diggers-20270129",
+    "ticket_link": "https://link.dice.fm/Oe33332b923b?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17145147",
+    "type": "Concert",
+    "title": "Pratt & Moody",
+    "start": "2027-01-29T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Echo",
+    "venue_id": "jambase:63379",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Pratt & Moody"
+    ],
+    "performer_ids": [
+     "jambase:16252894"
+    ],
+    "headliner_ids": [
+     "jambase:16252894"
+    ],
+    "link": "https://www.jambase.com/show/pratt-moody-the-echo-20270129",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpratt-moody-2027-tour-los-angeles-california-01-29-2027%2Fevent%2F09006535ED79E98E%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:16796166",
+    "type": "Concert",
+    "title": "Vansire",
+    "start": "2027-01-29T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Regent Theater",
+    "venue_id": "jambase:67270",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Vansire",
+     "Eliza McLamb"
+    ],
+    "performer_ids": [
+     "jambase:5699045",
+     "jambase:9320882"
+    ],
+    "headliner_ids": [
+     "jambase:5699045"
+    ],
+    "link": "https://www.jambase.com/show/vansire-regent-theatre-20270129",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fvansire-wspecial-guest-eliza-mclamb-los-angeles-california-01-29-2027%2Fevent%2F090064F9CDDC7DA7%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17055796",
+    "type": "Concert",
+    "title": "Temachii",
+    "start": "2027-01-29T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Lodge Room",
+    "venue_id": "jambase:3816603",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Temachii",
+     "Inner Magic"
+    ],
+    "performer_ids": [
+     "jambase:12499240",
+     "jambase:12170547"
+    ],
+    "headliner_ids": [
+     "jambase:12499240"
+    ],
+    "link": "https://www.jambase.com/show/temachii-lodge-room-20270129",
+    "ticket_link": "https://www.lodgeroomhlp.com/shows/temachii/",
+    "seller": "Ticketing Site",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17446152",
+    "type": "Concert",
+    "title": "Negativland",
+    "start": "2027-01-29T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "2220 Arts + Archives",
+    "venue_id": "jambase:8256968",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Negativland"
+    ],
+    "performer_ids": [
+     "jambase:243880"
+    ],
+    "headliner_ids": [
+     "jambase:243880"
+    ],
+    "link": "https://www.jambase.com/show/negativland-2220-arts-archives-20270129",
+    "ticket_link": "https://link.dice.fm/k48391848b7c?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17671508",
+    "type": "Concert",
+    "title": "hyps",
+    "start": "2027-01-29T20:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Scribble",
+    "venue_id": "jambase:11182625",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "hyps"
+    ],
+    "performer_ids": [
+     "jambase:4792579"
+    ],
+    "headliner_ids": [
+     "jambase:4792579"
+    ],
+    "link": "https://www.jambase.com/show/hyps-scribble-20270129",
+    "ticket_link": "https://link.dice.fm/cfd303611367?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue-sweep",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17597602",
+    "type": "Concert",
+    "title": "Pink Fuzz",
+    "start": "2027-01-29T21:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Permanent Records Roadhouse",
+    "venue_id": "jambase:193254",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Pink Fuzz"
+    ],
+    "performer_ids": [
+     "jambase:4202002"
+    ],
+    "headliner_ids": [
+     "jambase:4202002"
+    ],
+    "link": "https://www.jambase.com/show/pink-fuzz-permanent-records-roadhouse-20270129",
+    "ticket_link": "https://app.opendate.io/e/pink-fuzz-january-29-2027-816191?utm_source=jambase",
+    "seller": "OpenDate",
+    "why": "venue-sweep",
+    "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
    },
@@ -748,9 +5230,41 @@
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Nu Genea"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17233625",
+    "type": "Concert",
+    "title": "Richard Thompson",
+    "start": "2027-02-18T19:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "The Belasco",
+    "venue_id": "jambase:70025",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Richard Thompson"
+    ],
+    "performer_ids": [
+     "jambase:43079"
+    ],
+    "headliner_ids": [
+     "jambase:43079"
+    ],
+    "link": "https://www.jambase.com/show/richard-thompson-belasco-theater-20270218",
+    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frichard-thompson-band-los-angeles-california-02-18-2027%2Fevent%2F09006547C6EDF7BD&utm_medium=affiliate&utm_source=jambase",
+    "seller": "Ticketmaster",
+    "why": "venue-sweep",
+    "tracked": [
+     "Richard Thompson"
     ],
     "at_followed_venue": true,
     "anywhere": false
@@ -782,7 +5296,7 @@
     "link": "https://www.jambase.com/show/ty-segall-scribble-20270220",
     "ticket_link": "https://link.dice.fm/v01a37769f61?utm_source=jambase",
     "seller": "DICE",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Ty Segall"
     ],
@@ -846,7 +5360,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Daniel Donato"
     ],
@@ -878,7 +5392,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -910,7 +5424,7 @@
     "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
     "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
     "seller": "DICE",
-    "why": "artist",
+    "why": "venue-sweep",
     "tracked": [
      "Mike Watt"
     ],
@@ -955,21 +5469,22 @@
    }
   ],
   "quota": {
-   "used_before_run": 234,
-   "calls_this_run": 21,
+   "used_before_run": 253,
+   "calls_this_run": 31,
    "calls_by_purpose": {
-    "one-time ID lookups": 11,
-    "tracked artists": 4,
+    "one-time ID lookups": 13,
+    "tracked artists": 5,
     "artists anywhere": 1,
     "title searches": 3,
-    "venues this week": 2
+    "venues this week": 2,
+    "weekly venue sweep": 7
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-29T08:25:15+00:00"
+   "checked_at": "2026-12-30T08:25:18+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -983,7 +5498,7 @@
    "Verdugo Bar"
   ],
   "dropped_cities": {
-   "San Francisco": 19,
+   "San Francisco": 21,
    "Stockton": 1,
    "Fresno": 2,
    "Bakersfield": 2,
@@ -991,22 +5506,29 @@
    "Pomona": 1,
    "Felton": 1,
    "Del Mar": 1,
-   "Solana Beach": 1,
+   "Solana Beach": 3,
    "Napa": 1,
    "Pioneertown": 3,
    "Oakland": 3,
    "Roseville": 1,
    "Santa Cruz": 1,
    "San Diego": 2,
+   "Grass Valley": 1,
    "Highland": 1,
+   "Sebastopol": 1,
    "Santa Rosa": 1,
    "Lincoln": 1,
    "Menlo Park": 1,
+   "Costa Mesa": 1,
    "Santa Ynez": 1,
    "Alpine": 1,
    "Sacramento": 1
   },
-  "near_misses": [],
-  "last_venue_sweep": "2026-12-27"
+  "near_misses": [
+   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
+   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
+  ],
+  "last_venue_sweep": "2026-12-30",
+  "venue_ahead_days": 30
  }
 }

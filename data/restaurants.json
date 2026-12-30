@@ -1,10 +1,18 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-29T08:23:41+00:00",
- "last_attempt_at": "2026-12-29T08:23:41+00:00",
+ "fetched_at": "2026-12-30T08:23:36+00:00",
+ "last_attempt_at": "2026-12-30T08:23:36+00:00",
  "error": null,
  "data": {
   "stories": [
+   {
+    "title": "The Best Dishes Eater Editors Ate This Year, Mapped",
+    "link": "https://la.eater.com/maps/editors-best-dishes-los-angeles-2026-restaurants",
+    "published": "2026-12-29T17:00:00+00:00",
+    "kind": "Guide",
+    "eastside": [],
+    "source": "Eater LA"
+   },
    {
     "title": "An Upscale West Hollywood Food Hall Brings Eight Omakase Counters From Japan Under One Roof",
     "link": "https://la.eater.com/restaurant-openings/309528/tenshou-collection-opening-west-hollywood-japan-restaurants",

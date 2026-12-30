@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-29T21:21:00+00:00",
- "last_attempt_at": "2026-12-29T21:21:00+00:00",
+ "fetched_at": "2026-12-30T08:25:18+00:00",
+ "last_attempt_at": "2026-12-30T08:25:18+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Karaoke w/ Cousin Vinny!",
-    "start": "2026-12-29T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/karaoke-w-cousin-vinny/2026-12-29/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "NYE Karaoke Night",
     "start": "2026-12-31T20:00:00-08:00",
@@ -238,7 +227,6 @@
     "performers": [],
     "link": "https://wl.eventim.us/event/linda-perry-rescheduled-from-121-to-113/708947?afflky=largoatthecoronet",
     "kind": null,
-    "time_assumed": true,
     "venue": "Largo at the Coronet",
     "source": "venue page"
    },
@@ -468,6 +456,17 @@
     "source": "venue page"
    },
    {
+    "title": "Friday Night Karaoke w/ GG",
+    "start": "2027-01-29T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-29/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Slow Coast",
     "start": "2027-01-30T21:00:00-08:00",
     "doors": null,
@@ -694,21 +693,21 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-29T21:21:01+00:00",
+    "last_ok": "2026-12-30T08:25:19+00:00",
     "shows": 29,
     "on_page": 31,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-29T21:21:03+00:00",
+    "last_ok": "2026-12-30T08:25:20+00:00",
     "shows": 18,
     "on_page": 18,
     "error": null
    },
    "Largo at the Coronet": {
     "ok": true,
-    "last_ok": "2026-12-29T21:21:08+00:00",
+    "last_ok": "2026-12-30T08:25:21+00:00",
     "shows": 12,
     "on_page": 12,
     "error": null,
@@ -746,6 +745,10 @@
     "place": "Largo at the Coronet"
    },
    "715019": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   },
+   "708947": {
     "time": "20:00",
     "place": "Largo at the Coronet"
    }

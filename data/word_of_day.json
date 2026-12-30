@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-29T08:23:34+00:00",
- "last_attempt_at": "2026-12-29T08:23:34+00:00",
+ "fetched_at": "2026-12-30T08:23:23+00:00",
+ "last_attempt_at": "2026-12-30T08:23:23+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-20",
-    "word": "palfrey",
-    "pos": "noun",
-    "definition": "(equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for riding (as contrasted with a warhorse).",
-    "senses": [
-     "(equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for riding (as contrasted with a warhorse)."
-    ],
-    "link": "https://en.wiktionary.org/wiki/palfrey#English"
-   },
    {
     "date": "2026-12-21",
     "word": "incessant",
@@ -115,21 +105,21 @@
      "(originally US, figurative, informal)"
     ],
     "link": "https://en.wiktionary.org/wiki/firecracker#English"
+   },
+   {
+    "date": "2026-12-30",
+    "word": "Macca's",
+    "pos": "proper n",
+    "definition": "(Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
+    "senses": [
+     "(Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
+     "(Australia, Fiji, New Zealand, slang) Food from a McDonald's fast food restaurant."
+    ],
+    "link": "https://en.wiktionary.org/wiki/Macca%27s#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-28",
-    "word": "tranza",
-    "pos": "sustantivo",
-    "meaning_es": "Engaño, fraude.",
-    "gloss_en": "scam",
-    "example": "Esa oferta es pura tranza.",
-    "register": "colloquial",
-    "dem_link": "https://dem.colmex.mx/Ver/tranza",
-    "rae_link": "https://dle.rae.es/tranza"
-   },
    {
     "date": "2026-12-29",
     "word": "molcajete",
@@ -217,6 +207,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/alberca",
     "rae_link": "https://dle.rae.es/alberca"
+   },
+   {
+    "date": "2027-01-06",
+    "word": "nixtamal",
+    "pos": "sustantivo",
+    "meaning_es": "Maíz cocido con cal para hacer masa.",
+    "gloss_en": "lime-treated corn",
+    "example": "Llevamos el nixtamal al molino.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/nixtamal",
+    "rae_link": "https://dle.rae.es/nixtamal"
    }
   ],
   "spanish_list_size": 269,

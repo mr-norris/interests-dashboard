@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-29T08:25:20+00:00",
- "last_attempt_at": "2026-12-29T08:25:20+00:00",
+ "fetched_at": "2026-12-30T08:25:25+00:00",
+ "last_attempt_at": "2026-12-30T08:25:25+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -126,64 +126,64 @@
     "since": null
    },
    {
+    "key": "file:skylight_books",
+    "label": "Skylight Books' RSVP listing",
+    "status": "ok",
+    "detail": "updated 0.0 hours ago",
+    "streak": 0,
+    "since": null
+   },
+   {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
     "detail": "updated 0.4 hours ago",
     "streak": 0,
     "since": null
-   },
-   {
-    "key": "drop:cinema:New Beverly Cinema",
-    "label": "New Beverly Cinema's schedule",
-    "status": "warn",
-    "detail": "found 3 (usually about 11); its page or feed may have changed",
-    "streak": 1,
-    "since": "2026-12-29T08:25:20+00:00"
    }
   ],
-  "problems": 1,
+  "problems": 0,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    75,
     74,
     74,
     74,
     71,
     69,
-    70
+    70,
+    66
    ],
    "comedy:The Upstairs Comedy Club": [
-    16,
     3,
     15,
     15,
     14,
     12,
-    12
+    12,
+    13
    ],
    "comedy:Dynasty Typewriter": [
     42,
     42,
     42,
-    42,
     41,
     39,
-    39
+    39,
+    38
    ],
    "comedy:The Elysian": [
     137,
     137,
     137,
-    137,
     136,
     136,
-    134
+    134,
+    142
    ],
    "venue:Permanent Records Roadhouse": [
-    31,
     29,
+    31,
     31,
     31,
     31,
@@ -193,29 +193,29 @@
    "jambase:events": [
     33,
     33,
-    33,
     37,
     33,
     33,
-    30
+    30,
+    175
    ],
    "eventbrite:Lyric Hyperion": [
-    11,
     11,
     11,
     12,
     14,
     17,
-    14
+    14,
+    65
    ],
    "eventbrite:Laugh Factory": [
-    12,
     12,
     12,
     14,
     12,
     11,
-    10
+    10,
+    55
    ],
    "eventbrite:Nico's": [
     1,
@@ -224,7 +224,7 @@
     1,
     1,
     1,
-    1
+    9
    ],
    "eventbrite:Club Tee Gee": [
     0,
@@ -233,11 +233,11 @@
     0,
     0,
     0,
-    0
+    4
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
     0,
-    0,
+    2,
     2,
     2,
     2,
@@ -245,76 +245,76 @@
     2
    ],
    "comedy:The Comedy Store": [
-    46,
     35,
     44,
     44,
     35,
     70,
-    64
+    64,
+    155
    ],
    "comedy:The Ice House": [
     152,
     152,
     152,
-    152,
     150,
     150,
-    153
+    153,
+    151
    ],
    "venue:The High Low": [
-    20,
     20,
     21,
     20,
     20,
     19,
+    18,
     18
    ],
    "cinema:New Beverly Cinema": [
-    13,
     11,
     11,
     9,
     6,
     4,
-    3
+    3,
+    27
    ],
    "cinema:American Cinematheque": [
-    32,
     35,
     35,
     42,
     42,
     37,
-    38
+    38,
+    73
    ],
    "cinema:Vidiots": [
-    106,
     102,
     98,
     98,
     90,
     84,
-    80
+    80,
+    76
    ],
    "cinema:Academy Museum": [
-    10,
     9,
     9,
     11,
     11,
     10,
-    8
+    8,
+    39
    ],
    "19hz:events": [
-    520,
     544,
     544,
     532,
     600,
     611,
-    609
+    609,
+    605
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -339,7 +339,7 @@
     3,
     3,
     3,
-    3,
+    4,
     4,
     4
    ],
@@ -349,11 +349,22 @@
     10,
     10,
     10,
+    10,
     10
    ],
    "cinema:Brain Dead Studios": [
     62,
-    61
+    61,
+    60
+   ],
+   "venue:Largo at the Coronet": [
+    12
+   ],
+   "cinema:Vista Theater": [
+    81
+   ],
+   "calendar:skylight_books": [
+    12
    ]
   }
  }
