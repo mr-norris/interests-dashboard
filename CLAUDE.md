@@ -25,7 +25,7 @@ A personal dashboard for its owner's interests: one page he reopens to see curre
 
 ## The page
 
-Top to bottom (the owner set this layout; below 700 px wide each row stacks, left one first):
+Top to bottom (the owner set this layout; below 700 px wide each row stacks, left one first, except that **Live Music comes before My Picks**, also his choice):
 
 | Position | Heading on the page | What it is |
 |---|---|---|
