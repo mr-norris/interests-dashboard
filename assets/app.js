@@ -815,6 +815,8 @@ function drawTonightFilters() {
   const items = tonightInHoods(); // the counts follow the neighborhood filter
   const counts = {};
   for (const s of items) for (const b of tonightBuckets(s)) counts[b] = (counts[b] || 0) + 1;
+  // Art also counts the exhibitions on view that pressing it lists (owner, December 29, 2026).
+  counts.art = (counts.art || 0) + tonightState.onView.filter((e) => inHoods(e.hood)).length;
   const buttons = TONIGHT_FILTERS.map(([key, label]) => {
     const b = el("button", "tonight-filter");
     b.type = "button";
