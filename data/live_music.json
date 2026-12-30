@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-30T08:25:25+00:00",
- "last_attempt_at": "2026-12-30T08:25:25+00:00",
+ "fetched_at": "2026-12-30T22:21:16+00:00",
+ "last_attempt_at": "2026-12-30T22:21:16+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -230,6 +230,22 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "New Year's Eve with In Sheep's Clothing & Friends",
+    "venue": "Zizou",
+    "start": "2026-12-31T21:00:00-08:00",
+    "doors": null,
+    "cover": "$28.33",
+    "performers": [
+     "In Sheep's Clothing"
+    ],
+    "link": "https://ra.co/events/2612503",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "New Year's Eve with Trap Girl",
@@ -5019,6 +5035,14 @@
     "tag": null
    },
    {
+    "name": "Zizou",
+    "neighborhood": "Lincoln Heights",
+    "hood": "Lincoln Heights",
+    "calendar_url": "https://www.instagram.com/zizou_losangeles",
+    "pop_in": true,
+    "tag": null
+   },
+   {
     "name": "The Baked Potato",
     "neighborhood": "Studio City",
     "hood": null,
@@ -5145,6 +5169,14 @@
     "calendar_url": "https://www.thebroad.org/events",
     "pop_in": true,
     "tag": "Museum"
+   },
+   {
+    "name": "Mount Wilson Observatory",
+    "neighborhood": "San Gabriel Mountains",
+    "hood": null,
+    "calendar_url": "https://www.mtwilson.edu/events/",
+    "pop_in": true,
+    "tag": "Observatory"
    },
    {
     "name": "Largo at the Coronet",
