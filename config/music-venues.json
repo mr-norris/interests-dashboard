@@ -1,5 +1,5 @@
 {
-  "_help": "The owner's venues for Live music. Their concerts fill the page's Live Music list; 'window_days' is how far ahead that list looks before a date is chosen (7: one week, at the owner's request, November 29, 2026; it was 14); 'ahead_days' is how far ahead the jobs keep these venues' shows, for the page's date menu (30: about a month). Venue link cards are off the page, so 'calendar_url' is kept for reference. Shows come from JamBase, the venue calendars read by fetchers/venue_pages.py, Eventbrite, and config/music-shows.json (entered by hand, or by the owner's Muse agent). 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's), and can be a list when JamBase has two entries for the same room (Bigfoot Lodge); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true also puts a venue's shows in Before/After Dinner (places to drop in on the night of); they still appear in Live music. 'default_kind' (Largo at the Coronet: \"comedy\") is the kind given to a show read from the venue's own calendar or ticket listing when nothing says what it is and JamBase doesn't list a concert there that night.",
+  "_help": "The owner's venues for Live music. Their concerts fill the page's Live Music list; 'window_days' is how far ahead that list looks before a date is chosen (7: one week, at the owner's request, November 29, 2026; it was 14); 'ahead_days' is how far ahead the jobs keep these venues' shows, for the page's date menu (30: about a month). Venue link cards are off the page, so 'calendar_url' is kept for reference. Shows come from JamBase, the venue calendars read by fetchers/venue_pages.py, Eventbrite, and config/music-shows.json (entered by hand, or by the owner's Muse agent). 'jambase_id' pins a venue's JamBase ID when JamBase has several by the name (El Rey Theatre: the one at 5515 Wilshire Blvd, not Chico's), and can be a list when JamBase has two entries for the same room (Bigfoot Lodge); 'jambase_search' searches JamBase under another name. 'eventbrite' lists a small venue's Eventbrite organizer IDs and which kinds of show to list ('music', 'comedy'); fetchers/eventbrite_shows.py reads it when the EVENTBRITE_TOKEN secret is set. 'tag' is a short label shown on the venue's rows (\"Museum\": issue #17, or \"Observatory\"; a tagged venue's shows appear in Before/After Dinner only from 4 PM). 'pop_in': true also puts a venue's shows in Before/After Dinner (places to drop in on the night of); they still appear in Live music. 'default_kind' (Largo at the Coronet: \"comedy\") is the kind given to a show read from the venue's own calendar or ticket listing when nothing says what it is and JamBase doesn't list a concert there that night.",
   "window_days": 7,
   "ahead_days": 30,
   "venues": [
@@ -191,6 +191,14 @@
       "pop_in": true
     },
     {
+      "name": "Zizou",
+      "neighborhood": "Lincoln Heights",
+      "address": "2425 Daly St",
+      "calendar_url": "https://www.instagram.com/zizou_losangeles",
+      "ticketing": "French-Moroccan restaurant and wine bar with a hi-fi sound system: DJ nights, vinyl listening sessions and some live sets, some ticketed (DICE) and some free. Added by the owner on 2026-12-30 as a pop-in venue; also on the Restaurants and Drinks lists. Checked that day: no site or calendar feed of its own was found, and it announces its nights on Instagram. 19hz.info lists some of them under this name (one that day: the New Year's Eve party); the rest come from hand entry (Muse), plus anything JamBase lists there.",
+      "pop_in": true
+    },
+    {
       "name": "The Baked Potato",
       "neighborhood": "Studio City",
       "address": "3787 Cahuenga Blvd W",
@@ -333,6 +341,15 @@
       "tag": "Museum",
       "pop_in": true,
       "ticketing": "Museum (issue #17, added 2026-12-01). 'A venue in the ether' performance series: free with general admission, first Thursdays 6 to 8 PM in the lobby, January to April 2027 (entered in config/music-shows.json). Past summers had ticketed after-hours concerts ('Summer Happenings'). Checked 2026-12-01: no feed found. Shows come from JamBase if it lists the venue, otherwise hand-entered."
+    },
+    {
+      "name": "Mount Wilson Observatory",
+      "neighborhood": "San Gabriel Mountains",
+      "address": "Mount Wilson Circle Rd",
+      "calendar_url": "https://www.mtwilson.edu/events/",
+      "tag": "Observatory",
+      "pop_in": true,
+      "ticketing": "Added by the owner on 2026-12-30. Its public season runs about May to October: Sunday Afternoon Concerts in the Dome (monthly, 3 and 5 PM, $65 in 2026), Saturday Talks & Telescopes (talk at 5:30 PM, then viewing to 11:30 PM, $50 in 2026) and occasional free star parties. Checked that day on its own site: off season, nothing listed, 2027 dates to come (the concert schedule is due in April), and no events feed found. Shows come from hand-entered dates (config/music-shows.json) once announced, and from JamBase if it lists the venue. Parking needs a Forest Service Adventure Pass ($5 a day at its cafe on weekends)."
     },
     {
       "name": "Largo at the Coronet",

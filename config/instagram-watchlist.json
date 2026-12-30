@@ -923,21 +923,21 @@
     {
       "username": "zizou_losangeles",
       "name": "Zizou",
-      "section": "restaurants",
+      "section": "live_music",
       "dashboard_sections": [
-        "restaurants",
+        "live_music",
         "date_night"
       ],
-      "priority": "secondary",
-      "muse": "hold",
+      "priority": "core",
+      "muse": "watch",
       "covered_by": [
-        "none: no place on the dashboard yet"
+        "19hz.info (some nights)"
       ],
       "area": "2425 Daly St, Los Angeles",
       "check_for": [
-        "events",
-        "menu changes",
-        "hours changes"
+        "DJ and listening nights",
+        "ticketed music events",
+        "special events"
       ],
       "source_basis": "Bio lists a Moroccan French bar and restaurant on Daly St."
     },

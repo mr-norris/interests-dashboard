@@ -279,7 +279,8 @@ function showRows(list, withYear, timeOnly, noStar) {
     main.append(t, el("span", "rel-artist", s.venue + (s.recurring ? " · weekly" : "")));
     const bits = [];
     // The kind's label, unless the title already says it ("Karaoke Night" needs no "Karaoke" under it).
-    if (s.tag) bits.push(s.tag); // the venue's label, e.g. "Museum" (config/music-venues.json)
+    // The venue's label, e.g. "Museum" (config/music-venues.json), unless its name already says it.
+    if (s.tag && !(s.venue || "").includes(s.tag)) bits.push(s.tag);
     const label = KIND_LABELS[s.kind];
     if (label && !(s.title || "").toLowerCase().includes(label.toLowerCase())) bits.push(label);
     if (s.kind === "art") bits.push(s.artLabel);
