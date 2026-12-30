@@ -1,39 +1,39 @@
 {
  "source": "weather",
- "fetched_at": "2026-12-30T19:00:37+00:00",
- "last_attempt_at": "2026-12-30T19:00:37+00:00",
+ "fetched_at": "2026-12-30T20:00:51+00:00",
+ "last_attempt_at": "2026-12-30T20:00:51+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-30T11:00:00-08:00",
-   "temperature_f": 54.4,
-   "weather_code": 3,
+   "time": "2026-12-30T12:00:00-08:00",
+   "temperature_f": 57.0,
+   "weather_code": 55,
    "is_day": true,
-   "wind_mph": 8.8,
-   "wind_dir": "E"
+   "wind_mph": 12.9,
+   "wind_dir": "SE"
   },
   "daily": [
    {
     "date": "2026-12-30",
     "weather_code": 63,
-    "high_f": 58.2,
+    "high_f": 58.8,
     "low_f": 52.9,
-    "precip_prob": 67
+    "precip_prob": 66
    },
    {
     "date": "2026-12-31",
     "weather_code": 65,
-    "high_f": 62.8,
-    "low_f": 49.8,
+    "high_f": 63.1,
+    "low_f": 52.5,
     "precip_prob": 100
    },
    {
     "date": "2027-01-01",
-    "weather_code": 95,
-    "high_f": 60.6,
-    "low_f": 49.7,
+    "weather_code": 82,
+    "high_f": 60.2,
+    "low_f": 49.9,
     "precip_prob": 100
    },
    {
@@ -68,7 +68,7 @@
   "alerts": [
    {
     "event": "Wind Advisory",
-    "headline": "Wind Advisory issued December 29 at 11:48PM PST until January 2 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+    "headline": "Wind Advisory issued December 30 at 11:34AM PST until January 2 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Moderate",
     "onset": "2026-12-31T21:00:00-08:00",
     "ends": "2027-01-02T03:00:00-08:00"
