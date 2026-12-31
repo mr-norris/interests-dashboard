@@ -1416,6 +1416,28 @@
       "price": "$",
       "note": "Small Filipino restaurant.",
       "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (48 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone."
+    },
+    {
+      "name": "10 Speed Coffee",
+      "address": "3014 Worthen Ave, Bldg C",
+      "neighborhood": "Frogtown",
+      "type": "other",
+      "cuisine": "Coffee and breakfast burritos",
+      "price": "$$",
+      "note": "Daytime only: coffee roaster's cafe by the river bike path, with breakfast burritos and pastries; closes 4 PM.",
+      "website": "https://www.10speedcoffee.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #40) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as 10 Speed Coffee Frogtown (69 reviews). Two listings give 6 AM to 4 PM daily and counter service, and one shows a breakfast burrito at about $16; none of that was read on its own site, which answered on https. The price is an estimate."
+    },
+    {
+      "name": "Lumen Coffee",
+      "address": "1809 Blake Ave",
+      "neighborhood": "Frogtown",
+      "type": ["other", "sandwiches"],
+      "cuisine": "Coffee and focaccia sandwiches",
+      "price": "$$",
+      "note": "Daytime only: coffee roaster's espresso bar and film lab with a short menu of focaccia sandwiches; closed Mondays.",
+      "website": "https://lumencoffeela.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #40) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Lumen Coffee Frogtown (60 reviews). Its second shop, opened in 2026. The hours (8 AM to 4 PM, closed Mondays) and the sandwiches come from search excerpts of its own posts, not from its site, which answered on https and was not read. The price is an estimate."
     }
   ]
 }

@@ -1315,6 +1315,26 @@
         "on-sale posts"
       ],
       "source_basis": "Tracked act in config/live-artists.json (Lucha VaVOOM, issue #16). Handle from its Instagram profile in search results; verify."
+    },
+    {
+      "username": "frogtownbrewery",
+      "name": "Frogtown Brewery",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "Frogtown",
+      "check_for": [
+        "live music",
+        "trivia and other weekly nights",
+        "markets and food pop-ups in the evening",
+        "Frogtown First Fridays"
+      ],
+      "source_basis": "Pop-in venue (added 2026-12-31, issue #40); its site has no calendar and its nights are announced here. Handle taken from the link in its own site's page data."
     }
   ],
   "needs_handle_verification": [

@@ -389,6 +389,22 @@
       "calendar_url": "https://www.littleripper.la/events",
       "pop_in": true,
       "ticketing": "All-day cafe and natural wine bar with wine tastings, bossa nova and other live music nights, and food pop-ups on some evenings. Added by the owner on 2026-12-31 as a pop-in venue (issue #39); also on the Restaurants and Drinks lists. Open at this address on a map listing that day. Its own events page lists the month's nights, some without a start time; dinner runs Thursday to Saturday, 5 to 10 PM. No job reads that page: nights are entered by hand (or by Muse), plus anything JamBase lists there."
+    },
+    {
+      "name": "Spoke Bicycle Cafe",
+      "neighborhood": "Frogtown",
+      "address": "3050 N Coolidge Ave",
+      "calendar_url": "https://www.spokebicyclecafe.com/",
+      "pop_in": true,
+      "ticketing": "Bike shop, cafe and beer garden on the LA River path. Added by the owner on 2026-12-31 as a pop-in venue (issue #40); also on the Quick Bites list. Open at this address on a map listing that day. Its own site lists trivia every Sunday, 6 to 8 PM, which is entered as a weekly night; the cafe closes at 6 PM on other days, so Sunday is its only evening. No job reads its site."
+    },
+    {
+      "name": "Frogtown Brewery",
+      "neighborhood": "Frogtown",
+      "address": "2931 Gilroy St",
+      "calendar_url": "https://www.frogtownbrewery.com/",
+      "pop_in": true,
+      "ticketing": "Brewery taproom near the LA River path, also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #40). Open at this address on a map listing that day. It hosts live music, markets and food pop-ups, and is the last stop of Frogtown First Fridays, but its own site has no calendar: its nights are announced on its social page, so they come from Muse or hand entry, plus anything JamBase lists there. Nothing is entered yet."
     }
   ]
 }
