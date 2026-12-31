@@ -1438,6 +1438,132 @@
       "note": "Daytime only: coffee roaster's espresso bar and film lab with a short menu of focaccia sandwiches; closed Mondays.",
       "website": "https://lumencoffeela.com/",
       "checked": "Added by the owner on 2026-12-31 (issue #40) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Lumen Coffee Frogtown (60 reviews). Its second shop, opened in 2026. The hours (8 AM to 4 PM, closed Mondays) and the sandwiches come from search excerpts of its own posts, not from its site, which answered on https and was not read. The price is an estimate."
+    },
+    {
+      "name": "Hi-Life Burgers",
+      "address": "1326 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": "burgers",
+      "cuisine": "Burgers",
+      "price": "$",
+      "note": "A mom-and-pop burger stand since 1978, open from breakfast until 10 PM.",
+      "website": "https://hilifeburgers.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (1,332 reviews). Its own site gives 'since 1978' and the hours (7 AM to 10 PM most days). The price is an estimate."
+    },
+    {
+      "name": "Twohey's",
+      "address": "424 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": "burgers",
+      "cuisine": "Diner",
+      "price": "$$",
+      "note": "A retro diner known for burgers and hot fudge sundaes since 1943.",
+      "website": "https://www.twoheys.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Twohey's Restaurant (2,190 reviews). A sit-down diner with table service, not a counter. Its own site answered on https and was not read. The price is an estimate."
+    },
+    {
+      "name": "Tomato Pie Pizza Joint",
+      "address": "1130 Mission St",
+      "neighborhood": "South Pasadena",
+      "type": "pizza",
+      "cuisine": "Pizza",
+      "price": "$",
+      "note": "Counter-service pizza by the slice or pie, plus pasta, subs and salads.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (605 reviews), which describes counter service. No website on its listing. The price is an estimate."
+    },
+    {
+      "name": "Mamma's Brick Oven Pizza & Pasta",
+      "address": "1007 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": "pizza",
+      "cuisine": "New York-style pizza",
+      "price": "$$",
+      "note": "New York-style pizza by the slice or in huge pies, in a simple room.",
+      "website": "https://mammasbrickoven.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (1,156 reviews). Its own site answered on https and was not read. The price is an estimate."
+    },
+    {
+      "name": "The Munch Company",
+      "address": "1028 Mission St",
+      "neighborhood": "South Pasadena",
+      "type": "sandwiches",
+      "cuisine": "Sandwiches and salads",
+      "price": "$$",
+      "note": "Sandwich and salad shop with plenty for vegans and vegetarians.",
+      "website": "https://www.the-munch-co.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (114 reviews), listed as a sandwich shop, coffee shop and vegan restaurant. Its own site is an ordering page; no hours were read. The price is an estimate."
+    },
+    {
+      "name": "Union Bakery",
+      "address": "1138 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": ["sandwiches", "other"],
+      "cuisine": "Bakery and sandwiches",
+      "price": "$",
+      "note": "An old-fashioned bakery with sandwiches, coffee, bread and pastries.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (95 reviews). No website on its listing; its hours were not read, and it is likely daytime only. The price is an estimate."
+    },
+    {
+      "name": "Piccadilly Grace",
+      "address": "1000 Fremont Ave",
+      "neighborhood": "South Pasadena",
+      "type": "sandwiches",
+      "cuisine": "Sandwiches and salads",
+      "price": "$$",
+      "note": "Neighborhood cafe for sandwiches, salads and breakfast, with a small front garden.",
+      "website": "https://piccadillygrace.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Piccadilly Grace South Pasadena (364 reviews). Its own site calls it a breakfast and lunch cafe with a second shop in San Marino. The map listing mentions weekly live jazz, which its site does not, so that is left out. The price is an estimate."
+    },
+    {
+      "name": "Heirloom Bakery & Cafe",
+      "address": "807-C Meridian Ave",
+      "neighborhood": "South Pasadena",
+      "type": ["other", "sandwiches"],
+      "cuisine": "Bakery cafe",
+      "price": "$$",
+      "note": "Baked goods, breakfast and lunch at a warm cafe with outdoor tables, and dinner some nights.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (390 reviews). The site on its listing is an ordering page at an unfamiliar address, so no website is entered. Which nights it serves dinner was not read. The price is an estimate."
+    },
+    {
+      "name": "Kontentsu",
+      "address": "700 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": "noodles",
+      "cuisine": "Ramen",
+      "price": "$$",
+      "note": "A laid-back ramen shop that also does sushi, in a plain room with wooden tables.",
+      "website": "https://www.kontentsula.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Kontentsu South Pasadena (403 reviews). Seated with table service and a waitlist, not a counter. Its own site shows a second shop in Montrose. The price is an estimate."
+    },
+    {
+      "name": "Dumpling Tops",
+      "address": "800 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": "other",
+      "cuisine": "Dumplings",
+      "price": "$",
+      "note": "A small Chinese spot for dumplings.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (130 reviews), listed as a dumpling restaurant. Its own site refused a read (HTTP 403), which was not worked around, so no website is entered. Counter or table service was not confirmed. The price is an estimate."
+    },
+    {
+      "name": "Katsu Jin",
+      "address": "711 Fair Oaks Ave, Unit K",
+      "neighborhood": "South Pasadena",
+      "type": "other",
+      "cuisine": "Japanese katsu",
+      "price": "$$",
+      "note": "A small Japanese shop for fried cutlets.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (127 reviews). The site on its listing is an ordering page, so no website is entered. Its menu was not read: 'katsu' is from its name. Counter or table service was not confirmed. The price is an estimate."
+    },
+    {
+      "name": "Rice & Nori",
+      "address": "901 Fair Oaks Ave, Unit D",
+      "neighborhood": "South Pasadena",
+      "type": "other",
+      "cuisine": "Sushi to go",
+      "price": "$$",
+      "note": "A takeout counter for sushi and Japanese rice dishes.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (163 reviews), listed as sushi takeaway. It has only a social page, which was not read. The price is an estimate."
     }
   ]
 }

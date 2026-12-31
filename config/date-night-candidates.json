@@ -1423,6 +1423,104 @@
       "reservations": "walk-in",
       "note": "A new-school Jewish deli with booths and a bar: bagels and pastrami by day, then schnitzel, latkes and pickle martinis at dinner, nightly from 5 PM.",
       "checked": "2026-12-29: added by the owner (issue #66: set aside from the Quick Bites shortlist in issue #35 as a possible sit-down restaurant). Open at this address on a map listing on 2026-12-29. Its own site gives Mon-Thu 7 AM-3 PM and 5-10 PM, Fri 7 AM-3 PM and 5 PM-midnight, Sat 8 AM-3 PM and 5 PM-midnight, Sun 8 AM-3 PM and 5-10 PM. Time Out (Aug 2024): $$, long lines at breakfast and lunch, thinner in the evenings. Reviews from Aug and Sep 2026 mention servers; the LA Times (Sep 2024) describes booths and full lunch and dinner service. Opened in this space in August 2024, so tagged proven. No booking link was found on Resy or OpenTable, so the card says walk-ins only; whether it takes reservations another way was not confirmed, and no menu prices were read."
+    },
+    {
+      "name": "Cannonball",
+      "address": "1010 Mission St",
+      "neighborhood": "South Pasadena",
+      "price": "$$$",
+      "tag": "new",
+      "cuisine": "Californian, with a wine bar",
+      "website": "https://www.cannonballla.com/",
+      "note": "Dinner and a wine bar from the chef behind Hippo; opens at 5 PM and is closed Tuesdays.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (105 reviews). Eater reported it opened in May 2025 and lists it on its Pasadena map. Its own site gives the hours and says reservations are recommended and walk-ins welcome. The price is an estimate.",
+      "booking": "https://resy.com/cities/south-pasadena-ca/venues/Cannonball"
+    },
+    {
+      "name": "NF Kitchen",
+      "address": "1009 El Centro St",
+      "neighborhood": "South Pasadena",
+      "price": "$$",
+      "tag": "new",
+      "cuisine": "American",
+      "website": "https://nfkitchen.com/",
+      "note": "Neighbors & Friends Kitchen: an easygoing dinner spot with a small bar and a patio, and trivia on Wednesdays.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (68 reviews). Eater reported it opened in May 2026, and The Infatuation reviewed it. Its own site gives dinner from 5 PM on the nights it opens, Wednesday trivia at 7:30 PM, and says walk-ins are welcome. The price is an estimate.",
+      "booking": "https://www.opentable.com/r/neighbors-and-friends-kitchen-south-pasadena"
+    },
+    {
+      "name": "Bistro de la Gare",
+      "address": "921 Meridian Ave",
+      "neighborhood": "South Pasadena",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "French bistro",
+      "website": "https://www.bistrodelagare.com/",
+      "note": "French bistro classics beside the Metro station, with sidewalk tables and a mahogany bar; dinner Wednesday to Sunday.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (292 reviews). Its own site gives dinner Wednesday to Sunday, 5 to 9 PM, and its booking page. No guide was read. The price is an estimate.",
+      "booking": "https://www.exploretock.com/bistrodelagare/"
+    },
+    {
+      "name": "Visionarium Live Italian",
+      "address": "1020 Mission St",
+      "neighborhood": "South Pasadena",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Italian",
+      "website": "https://www.visionarium.shop/",
+      "note": "An Italian restaurant, wine bar and shop in one, with live music several nights a month.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (166 reviews). Its own site gives its hours (closed Mondays) and its booking link. When it opened was not checked, so 'proven' is a guess; no guide was read. The price is an estimate. Also a pop-in venue on the dashboard.",
+      "booking": "https://www.opentable.com/r/visionarium-live-italian-reservations-south-pasadena"
+    },
+    {
+      "name": "Radhika Modern Indian",
+      "address": "966 Mission St",
+      "neighborhood": "South Pasadena",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Modern Indian",
+      "website": "https://www.radhikarestaurant.com/",
+      "note": "Inventive Indian cooking in a calm dining room with a patio.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (335 reviews). The booking link is the reservation form its own site links to. No guide was read, and no hours. The price is an estimate.",
+      "booking": "https://radhika.clorder.com/reservation.aspx"
+    },
+    {
+      "name": "Mike & Anne's",
+      "address": "1040 Mission St",
+      "neighborhood": "South Pasadena",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "New American",
+      "website": "https://www.mikeandannes.net/",
+      "note": "A local standby for New American classics on a big patio; dinner Tuesday to Saturday.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (808 reviews). Its own site gives dinner Tuesday to Thursday 5 to 9 PM and Friday and Saturday to 9:30, closed Mondays, and shows no booking link, so it is entered as a call. Whether it takes reservations was not confirmed. The price is an estimate.",
+      "reservations": "phone",
+      "phone": "(626) 799-7199"
+    },
+    {
+      "name": "Shiro",
+      "address": "1505 Mission St",
+      "neighborhood": "South Pasadena",
+      "price": "$$$",
+      "tag": "proven",
+      "cuisine": "French-Japanese",
+      "note": "A long-running French-Japanese dining room known for its sizzling whole catfish.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (225 reviews), which calls it fine dining and gives no website. Entered as a call for that reason; its hours and whether it books by phone were not confirmed. The price is an estimate.",
+      "reservations": "phone",
+      "phone": "(626) 799-4774"
+    },
+    {
+      "name": "Aro Latin",
+      "address": "1019 Mission St",
+      "neighborhood": "South Pasadena",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Pan-Latin",
+      "website": "https://www.arolatin.com/",
+      "note": "Pan-Latin plates and drinks in a rustic, woody room on Mission Street.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (412 reviews). Its own site refused a read (HTTP 403), which was not worked around, so how it books is not known: it is entered as a call. The price is an estimate.",
+      "reservations": "phone",
+      "phone": "(626) 799-9400"
     }
   ]
 }

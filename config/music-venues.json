@@ -364,7 +364,8 @@
       "neighborhood": "South Pasadena",
       "address": "1022 El Centro St, South Pasadena",
       "calendar_url": "https://www.sidthecatauditorium.com/",
-      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). All-ages room run by the promoter Sid The Cat; tickets through DICE; early-evening DJ sets most days. Squarespace site with no show list of its own: the page shows a DICE widget (checked 2026-12-29; its robots.txt names AI crawlers but gives them the same rules as everyone, so it doesn't block them, as an earlier note here said). Not read by a job (the owner's choice, issue #37). Concerts come from JamBase; comedy is entered by hand in config/music-shows.json."
+      "pop_in": true,
+      "ticketing": "Added 2026-12-02 at the owner's request (music and comedy). Marked a pop-in venue on 2026-12-31 (issue #50). All-ages room run by the promoter Sid The Cat; tickets through DICE; early-evening DJ sets most days. Squarespace site with no show list of its own: the page shows a DICE widget (checked 2026-12-29; its robots.txt names AI crawlers but gives them the same rules as everyone, so it doesn't block them, as an earlier note here said). Not read by a job (the owner's choice, issue #37). Concerts come from JamBase; comedy is entered by hand in config/music-shows.json."
     },
     {
       "name": "The Love Song Bar",
@@ -405,6 +406,38 @@
       "calendar_url": "https://www.frogtownbrewery.com/",
       "pop_in": true,
       "ticketing": "Brewery taproom near the LA River path, also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #40). Open at this address on a map listing that day. It hosts live music, markets and food pop-ups, and is the last stop of Frogtown First Fridays, but its own site has no calendar: its nights are announced on its social page, so they come from Muse or hand entry, plus anything JamBase lists there. Nothing is entered yet."
+    },
+    {
+      "name": "Visionarium Live Italian",
+      "neighborhood": "South Pasadena",
+      "address": "1020 Mission St, South Pasadena",
+      "calendar_url": "https://www.visionarium.shop/en-us/shows-us",
+      "pop_in": true,
+      "ticketing": "Italian restaurant, wine bar and shop with live music several nights a month. Added by the owner on 2026-12-31 as a pop-in venue (issue #50); also a restaurant pick. Open at this address on a map listing that day. Its own shows page lists dated nights and monthly ones (jazz on third Wednesdays and fourth Thursdays, bands on first Fridays and Saturdays, a free magic show on Sundays), with tickets on Eventbrite that count toward the bill. The page gives no start times: the nights entered are those whose time showed in search excerpts of its Eventbrite listings. No job reads its page or its Eventbrite organizer; reading the organizer would be a new source needing the owner's OK."
+    },
+    {
+      "name": "NF Kitchen",
+      "neighborhood": "South Pasadena",
+      "address": "1009 El Centro St, South Pasadena",
+      "calendar_url": "https://nfkitchen.com/",
+      "pop_in": true,
+      "ticketing": "Neighbors & Friends Kitchen, a dinner restaurant with a small bar. Added by the owner on 2026-12-31 as a pop-in venue (issue #50); also a restaurant pick. Open at this address on a map listing that day. Its own site lists trivia on Wednesdays at 7:30 PM, entered as a weekly night. Guides mention live music, which its site doesn't list. No job reads its site."
+    },
+    {
+      "name": "Griffins of Kinsale",
+      "neighborhood": "South Pasadena",
+      "address": "1007 Mission St, South Pasadena",
+      "calendar_url": "https://www.griffinsofkinsale.com/",
+      "pop_in": true,
+      "ticketing": "Irish pub, also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #50). Open at this address on a map listing that day, which calls it a live music venue. Bands play on weekends, but its own site has no calendar, so its nights come from Muse or hand entry, plus anything JamBase lists there. Nothing is entered yet."
+    },
+    {
+      "name": "The Barkley",
+      "neighborhood": "South Pasadena",
+      "address": "1400 Huntington Dr, South Pasadena",
+      "calendar_url": "https://www.google.com/maps/search/?api=1&query=The+Barkley+1400+Huntington+Dr+South+Pasadena",
+      "pop_in": true,
+      "ticketing": "Neighborhood bar and grill with live jazz and swing bands, also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #50). Open at this address on a map listing that day. It has only a social page, so the link here is a plain map search and its nights come from Muse or hand entry, plus anything JamBase lists there. Nothing is entered yet."
     }
   ]
 }

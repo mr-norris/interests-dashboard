@@ -692,6 +692,42 @@
       "note": "Walk-in-only wine bar behind Dunsmoor, with its own door on Avenue 35: snacks and small plates from the hearth.",
       "website": "https://www.dunsmoor.la/",
       "checked": "Added by the owner on 2026-12-31 (issue #39) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (17 reviews) under this name. Two reservation guides (September and December 2026) say it takes no reservations and opens 5:30 to 10 PM nightly; Eater's 2022 opening story describes the wine bar and its Avenue 35 entrance. Not confirmed on Dunsmoor's own site, whose front page shows no text. The restaurant itself is a restaurant pick on the dashboard."
+    },
+    {
+      "name": "Griffins of Kinsale",
+      "address": "1007 Mission St",
+      "neighborhood": "South Pasadena",
+      "type": "bars",
+      "note": "Irish pub with a full kitchen, open from 4 PM Monday to Saturday; bands play on weekends.",
+      "website": "https://www.griffinsofkinsale.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Griffins Of Kinsale (578 reviews), which also calls it a live music venue. Its own site gives the hours (closed Sundays) and has no calendar; the weekend bands come from reviews it quotes. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "The Barkley",
+      "address": "1400 Huntington Dr",
+      "neighborhood": "South Pasadena",
+      "type": ["bars", "cocktails"],
+      "note": "A dark, vintage neighborhood bar and grill with live jazz and swing bands.",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as The Barkley Restaurant & Bar (470 reviews), which describes the jazz and swing. It has only a social page, which was not read, so its hours and nights are unconfirmed. Also a pop-in venue on the dashboard."
+    },
+    {
+      "name": "Cannonball",
+      "address": "1010 Mission St",
+      "neighborhood": "South Pasadena",
+      "type": ["wine", "cocktails"],
+      "note": "The wine bar at a Mission Street dinner house, with Wednesday as its wine night; opens at 5 PM, closed Tuesdays.",
+      "website": "https://www.cannonballla.com/",
+      "booking": "https://resy.com/cities/south-pasadena-ca/venues/Cannonball",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (105 reviews). Its own site describes Wine Wednesday as 'wine bar, cocktails, full dinner menu' and says walk-ins are welcome; whether the bar seats guests for drinks alone on other nights was not confirmed. Also a restaurant pick on the dashboard."
+    },
+    {
+      "name": "Canoe House",
+      "address": "805 Fair Oaks Ave",
+      "neighborhood": "South Pasadena",
+      "type": "cocktails",
+      "note": "The tiki bar inside a Hawaiian restaurant, pouring tropical drinks under an outrigger canoe.",
+      "website": "https://www.canoehouserestaurant.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (926 reviews). Its own site describes the Tiki Bar. Its hours and whether the bar seats guests for drinks alone were not confirmed."
     }
   ]
 }

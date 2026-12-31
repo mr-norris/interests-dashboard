@@ -1335,9 +1335,36 @@
         "Frogtown First Fridays"
       ],
       "source_basis": "Pop-in venue (added 2026-12-31, issue #40); its site has no calendar and its nights are announced here. Handle taken from the link in its own site's page data."
+    },
+    {
+      "username": "thebarkley_",
+      "name": "The Barkley",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "South Pasadena",
+      "check_for": [
+        "live jazz and swing nights",
+        "weekly nights",
+        "one-off shows"
+      ],
+      "source_basis": "Pop-in venue (added 2026-12-31, issue #50); it has no website and its nights are announced here. Handle taken from the link on its map listing."
     }
   ],
   "needs_handle_verification": [
+    {
+      "name": "Griffins of Kinsale",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "note": "Pop-in venue at 1007 Mission St, South Pasadena (added 2026-12-31, issue #50): an Irish pub with bands on weekends and no calendar on its own site. Find its Instagram handle, verify it against a link on its own site, then move it to 'accounts' with muse: watch."
+    },
     {
       "name": "Nico",
       "dashboard_sections": [

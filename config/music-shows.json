@@ -494,6 +494,73 @@
       "time": "18:00",
       "link": "https://www.spokebicyclecafe.com/",
       "note": "Every Sunday, 6 to 8 PM, in the beer garden. Checked on the cafe's own site 2026-12-31, which also said it would be closed December 30 to January 1."
+    },
+    {
+      "title": "Trivia Night",
+      "venue": "NF Kitchen",
+      "weekly": "Wednesday",
+      "time": "19:30",
+      "link": "https://nfkitchen.com/",
+      "note": "Every Wednesday at 7:30 PM, its 'Community Night'. Checked on the restaurant's own site 2026-12-31."
+    },
+    {
+      "title": "Magic Sunday",
+      "venue": "Visionarium Live Italian",
+      "weekly": "Sunday",
+      "time": "17:30",
+      "kind": "event",
+      "cover": "Free",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "A magic show every Sunday, free with a ticket. Listed on Visionarium's own shows page, checked 2026-12-31; the start time is from a search excerpt of its Eventbrite listing, not from a page read."
+    },
+    {
+      "title": "Italian Night with Dave De Vita & Violet Mostes",
+      "venue": "Visionarium Live Italian",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "Live Italian music, monthly on first Saturdays. Listed on Visionarium's own shows page, checked 2026-12-31; the start time is from a search excerpt of its Eventbrite listing, not from a page read."
+    },
+    {
+      "title": "Vinyl Sunsets",
+      "venue": "Visionarium Live Italian",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "Jazz, funk and retro hits. Listed on Visionarium's own shows page, checked 2026-12-31; the start time is from a search excerpt of its Eventbrite listing, not from a page read."
+    },
+    {
+      "title": "Magic Mic: The Open Mic Magic Show",
+      "venue": "Visionarium Live Italian",
+      "date": "2027-01-14",
+      "time": "19:30",
+      "kind": "event",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "An open mic for magicians, monthly on second Thursdays. Listed on Visionarium's own shows page, checked 2026-12-31; the start time is from a search excerpt of its Eventbrite listing, not from a page read."
+    },
+    {
+      "title": "Alberto Dal Pino & Deb Ryder",
+      "venue": "Visionarium Live Italian",
+      "date": "2027-01-23",
+      "time": "19:00",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "Rock and blues, monthly on fourth Saturdays. Listed on Visionarium's own shows page, checked 2026-12-31; the start time is from a search excerpt of its Eventbrite listing, not from a page read."
+    },
+    {
+      "title": "Gregory Porée: Classical Guitar & Iconic Covers",
+      "venue": "Visionarium Live Italian",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "Monthly on fourth Tuesdays. Listed on Visionarium's own shows page, checked 2026-12-31; the start time is from a search excerpt of its Eventbrite listing, not from a page read."
+    },
+    {
+      "title": "Sophia Kaminski",
+      "venue": "Visionarium Live Italian",
+      "date": "2027-01-31",
+      "time": "18:30",
+      "link": "https://www.visionarium.shop/en-us/shows-us",
+      "note": "Jazz, 6:30 to 8:30 PM, as Visionarium's own shows page gives it. Checked 2026-12-31."
     }
   ]
 }
