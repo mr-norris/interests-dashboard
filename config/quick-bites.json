@@ -1242,6 +1242,180 @@
       "note": "Sundays only, 10 AM-4 PM: dozens of food vendors in the open air at ROW DTLA. Free entry.",
       "website": "https://smorgasburg.com/new-york/los-angeles",
       "checked": "Added by the owner on 2026-12-30. A weekly open-air food market, not a single counter: the first entry of its kind on this list. Its own Los Angeles page, read 2026-12-30: every Sunday 10am-4pm at 777 S Alameda St, free entry, beer garden, no pets. ROW DTLA's own page gives the same day, hours and address. Not checked: whether it is open on a given Sunday (it ran a holiday series through December 20, 2026, and other listings mark early January as a holiday period), and the vendors' prices ($$ is from general knowledge). The link is the market's own Los Angeles page; la.smorgasburg.com now lands on the company's front page."
+    },
+    {
+      "name": "La Abeja Restaurant",
+      "address": "3700 N Figueroa St",
+      "neighborhood": "Cypress Park",
+      "type": ["other", "tacos"],
+      "cuisine": "Mexican diner",
+      "price": "$",
+      "note": "Long-running Mexican diner: tacos, burritos and weekend menudo.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (711 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Likely table service. Its stretch of N Figueroa St is counted here as Cypress Park, which is general usage, not a surveyed line."
+    },
+    {
+      "name": "Restaurante Tierra Caliente",
+      "address": "2910 Division St",
+      "neighborhood": "Cypress Park",
+      "type": "other",
+      "cuisine": "Mexican",
+      "price": "$",
+      "note": "Small counter-service Mexican spot: enchiladas, chilaquiles and other classics.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (442 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Division St runs along the Cypress Park and Glassell Park line; one listing files it under Cypress Park."
+    },
+    {
+      "name": "Genesis",
+      "address": "901 Cypress Ave",
+      "neighborhood": "Cypress Park",
+      "type": "other",
+      "cuisine": "Salvadoran",
+      "price": "$",
+      "note": "Neighborhood Salvadoran restaurant.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (426 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone. Likely table service."
+    },
+    {
+      "name": "Lupita's Restaurant",
+      "address": "2634 Idell St",
+      "neighborhood": "Cypress Park",
+      "type": "other",
+      "cuisine": "Mexican",
+      "price": "$",
+      "note": "Small neighborhood Mexican cafe.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (326 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. The Infatuation writes up a 'Lupita's' with tamales by the dozen and files it under Glassell Park; that is taken to be this place but was not confirmed."
+    },
+    {
+      "name": "Salvamex Restaurant",
+      "address": "1910 Cypress Ave",
+      "neighborhood": "Cypress Park",
+      "type": "other",
+      "cuisine": "Salvadoran and Mexican",
+      "price": "$",
+      "note": "Salvadoran and Mexican plates, next door to Permanent Records Roadhouse.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (250 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone. Likely table service."
+    },
+    {
+      "name": "Maria's Restaurant",
+      "address": "3401 N Figueroa St",
+      "neighborhood": "Cypress Park",
+      "type": "other",
+      "cuisine": "Salvadoran",
+      "price": "$",
+      "note": "Neighborhood Salvadoran restaurant.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (201 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone. Likely table service."
+    },
+    {
+      "name": "1802 Roasters",
+      "address": "1206 Cypress Ave",
+      "neighborhood": "Cypress Park",
+      "type": "other",
+      "cuisine": "Coffee and Filipino brunch",
+      "price": "$$",
+      "note": "Daytime only: a coffee roaster with pastries and Filipino brunch plates.",
+      "website": "https://www.1802roasters.com/",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (119 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. A local guide gives its hours as 8 AM to 2:30 PM daily; not confirmed on its own site, which answered on https."
+    },
+    {
+      "name": "Tacos La Morenita",
+      "address": "2600 Arvia St",
+      "neighborhood": "Cypress Park",
+      "type": "tacos",
+      "cuisine": "Tacos",
+      "price": "$",
+      "note": "Neighborhood taco spot.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (74 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone."
+    },
+    {
+      "name": "Habitat Coffee",
+      "address": "3708 N Eagle Rock Blvd",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Cafe",
+      "price": "$$",
+      "note": "All-day cafe: coffee, breakfast, lunch and pastries; closes in the late afternoon.",
+      "website": "https://habitatcoffeela.com/",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (541 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. The Infatuation and another guide list it; one gives 7 AM to 5 PM daily. Its site redirected on https and was not read."
+    },
+    {
+      "name": "Kabob Bowl",
+      "address": "3125 N San Fernando Rd",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Mediterranean bowls",
+      "price": "$$",
+      "note": "Build-your-own Mediterranean bowls: kabobs, hummus and rice.",
+      "website": "https://www.kabobbowl.com/",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (386 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Its own site answered on https and was not read."
+    },
+    {
+      "name": "Little Barn Coffee House",
+      "address": "3329 Division St",
+      "neighborhood": "Glassell Park",
+      "type": ["sandwiches", "other"],
+      "cuisine": "Vegan breakfast",
+      "price": "$$",
+      "note": "Plant-based breakfast sandwiches, burritos and bowls from a walk-up window.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (314 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone; it has no site of its own, only a social page."
+    },
+    {
+      "name": "Lutong Bahay",
+      "address": "3756 W Ave 40",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Filipino",
+      "price": "$",
+      "note": "Filipino restaurant and grocery.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (300 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone, which calls it Lutong Bahay Restaurant."
+    },
+    {
+      "name": "Kusina Filipina",
+      "address": "4157 N Eagle Rock Blvd",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Filipino",
+      "price": "$",
+      "note": "Down-to-earth Filipino cooking: pinakbet, adobo and barbecue.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (297 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Reviewed by The Infatuation."
+    },
+    {
+      "name": "La Esquina Restaurant",
+      "address": "3301 Division St",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Salvadoran",
+      "price": "$",
+      "note": "Neighborhood Salvadoran restaurant.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (261 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone. Likely table service."
+    },
+    {
+      "name": "The Heights Deli & Bottle Shop (Glassell Park)",
+      "address": "2135 N San Fernando Rd",
+      "neighborhood": "Glassell Park",
+      "type": "sandwiches",
+      "cuisine": "Deli sandwiches",
+      "price": "$$",
+      "note": "Deli sandwiches plus a craft-beer bottle shop; the second shop of the Lincoln Heights deli.",
+      "website": "https://www.theheightsdeli.com/",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (218 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. The map listing calls it The Heights Deli & Bottle Shop 2. Its own site answered on https and was not read."
+    },
+    {
+      "name": "L.A. Chibugan",
+      "address": "4110 Verdugo Rd",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Filipino",
+      "price": "$",
+      "note": "Small Filipino restaurant.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (84 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone; it has no site of its own, only a social page."
+    },
+    {
+      "name": "Little Ongpin",
+      "address": "3756 W Ave 40",
+      "neighborhood": "Glassell Park",
+      "type": "other",
+      "cuisine": "Filipino",
+      "price": "$",
+      "note": "Small Filipino restaurant.",
+      "checked": "Added by the owner on 2026-12-31 (issues #38 and #39) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-31: open at this address on a map listing (48 reviews). The price, and whether it is counter or table service, are estimates from the listing's categories and general knowledge; hours were not read. Known from the map listing alone."
     }
   ]
 }

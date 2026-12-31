@@ -469,6 +469,23 @@
       ],
       "link": "https://www.ticketmaster.com/kentyah-norwood-present-a-tribute-to-los-angeles-california-01-27-2027/event/0900659EBD266C1E",
       "note": "18+. Added by the owner for My Picks. A tribute night, which the matching rule leaves out by title; it counts because the venue bills Bootsy Collins himself, as guest of honor. Norwood Fisher of Fishbone is musical director. Checked on the venue's site 2026-12-31; no price given."
+    },
+    {
+      "title": "Okkon Pop-Up",
+      "venue": "Little Ripper",
+      "date": "2027-01-14",
+      "time": "17:00",
+      "kind": "event",
+      "link": "https://www.littleripper.la/events",
+      "note": "An outdoor Japanese street food pop-up (savory Japanese pancakes), 5 to 8 PM. Checked on Little Ripper's own events page 2026-12-31."
+    },
+    {
+      "title": "Bossa Nova Night",
+      "venue": "Little Ripper",
+      "date": "2027-01-23",
+      "time": "17:00",
+      "link": "https://www.littleripper.la/events",
+      "note": "Live music with dinner and wine. The bar gives no start time: 5 PM is when its Saturday dinner service opens, not a set time. Checked on Little Ripper's own events page 2026-12-31."
     }
   ]
 }

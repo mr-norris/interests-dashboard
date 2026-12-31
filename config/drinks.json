@@ -683,6 +683,15 @@
       "note": "Wine bar and bistro inside the city's oldest working winery.",
       "booking": "https://www.exploretock.com/sanantoniowinerylosangeles",
       "checked": "Added by the owner on 2026-12-07 (issue #28) from an agent-researched shortlist, not re-checked entry by entry. Checked 2026-12-07: open at this address on a map listing only. Confirmed by map listing only. Lincoln Heights is from general knowledge of where the winery sits, not from a source read today. The listed website is a booking page, so it may need a reservation. The restaurant sweep in issue #34 found it closes by 4 or 5 PM, so it is a daytime stop; the owner chose to include it."
+    },
+    {
+      "name": "Dunsmoor Bar",
+      "address": "2855 W Ave 35",
+      "neighborhood": "Glassell Park",
+      "type": "wine",
+      "note": "Walk-in-only wine bar behind Dunsmoor, with its own door on Avenue 35: snacks and small plates from the hearth.",
+      "website": "https://www.dunsmoor.la/",
+      "checked": "Added by the owner on 2026-12-31 (issue #39) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (17 reviews) under this name. Two reservation guides (September and December 2026) say it takes no reservations and opens 5:30 to 10 PM nightly; Eater's 2022 opening story describes the wine bar and its Avenue 35 entrance. Not confirmed on Dunsmoor's own site, whose front page shows no text. The restaurant itself is a restaurant pick on the dashboard."
     }
   ]
 }
