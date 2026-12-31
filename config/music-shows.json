@@ -561,6 +561,64 @@
       "time": "18:30",
       "link": "https://www.visionarium.shop/en-us/shows-us",
       "note": "Jazz, 6:30 to 8:30 PM, as Visionarium's own shows page gives it. Checked 2026-12-31."
+    },
+    {
+      "title": "Singles Trivia Night",
+      "venue": "Benny Boy Brewing",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "link": "https://bennyboybrewing.com/calendar",
+      "note": "A matchmaking company's trivia night for singles. Ends 9 PM; 21 and over. From Benny Boy's own calendar, checked 2026-12-31."
+    },
+    {
+      "title": "Sketch Party",
+      "venue": "Benny Boy Brewing",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "kind": "event",
+      "link": "https://bennyboybrewing.com/calendar",
+      "note": "A drawing night; free entry. Ends 10 PM; 21 and over. From Benny Boy's own calendar, checked 2026-12-31."
+    },
+    {
+      "title": "Live Band Karaoke",
+      "venue": "Benny Boy Brewing",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "link": "https://bennyboybrewing.com/calendar",
+      "note": "Karaoke with the band Casual Encounters in the backyard, monthly. Ends 11 PM; 21 and over. From Benny Boy's own calendar, checked 2026-12-31."
+    },
+    {
+      "title": "Tia's Disco",
+      "venue": "Benny Boy Brewing",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "link": "https://bennyboybrewing.com/calendar",
+      "note": "A retro disco night. Ends 11 PM; 21 and over. From Benny Boy's own calendar, checked 2026-12-31."
+    },
+    {
+      "title": "Sketch Party",
+      "venue": "Benny Boy Brewing",
+      "date": "2027-01-26",
+      "time": "19:00",
+      "kind": "event",
+      "link": "https://bennyboybrewing.com/calendar",
+      "note": "A drawing night; free entry. Ends 10 PM; 21 and over. From Benny Boy's own calendar, checked 2026-12-31."
+    },
+    {
+      "title": "80s Alt Night",
+      "venue": "Benny Boy Brewing",
+      "date": "2027-01-29",
+      "time": "18:00",
+      "link": "https://bennyboybrewing.com/calendar",
+      "note": "PartyLine DJs The Smiths, The Cure, Joy Division and the like. Ends 11 PM; 21 and over. From Benny Boy's own calendar, checked 2026-12-31."
+    },
+    {
+      "title": "Karaoke Night",
+      "venue": "Plush Cellar",
+      "weekly": "Wednesday",
+      "time": "20:00",
+      "link": "https://plushcellarla.com/",
+      "note": "Every Wednesday, with $5 beers, per the bar's own site, checked 2026-12-31. The site gives no start time: 8 PM is a stand-in, not a set time."
     }
   ]
 }

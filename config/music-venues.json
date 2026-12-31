@@ -438,6 +438,22 @@
       "calendar_url": "https://www.google.com/maps/search/?api=1&query=The+Barkley+1400+Huntington+Dr+South+Pasadena",
       "pop_in": true,
       "ticketing": "Neighborhood bar and grill with live jazz and swing bands, also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #50). Open at this address on a map listing that day. It has only a social page, so the link here is a plain map search and its nights come from Muse or hand entry, plus anything JamBase lists there. Nothing is entered yet."
+    },
+    {
+      "name": "Benny Boy Brewing",
+      "neighborhood": "Lincoln Heights",
+      "address": "1821 Daly St",
+      "calendar_url": "https://bennyboybrewing.com/calendar",
+      "pop_in": true,
+      "ticketing": "Brewery and cider house with a big yard, 21 and over; also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #45). Open at this address on a map listing that day. Its own calendar lists its nights months ahead with start and end times (live band karaoke monthly, sketch parties, disco and DJ nights, plus leagues, dating nights and private closures). No job reads it: January's public evening nights are entered by hand, and reading the calendar by a job would be a new source needing the owner's OK."
+    },
+    {
+      "name": "Plush Cellar",
+      "neighborhood": "Lincoln Heights",
+      "address": "2420 Daly St",
+      "calendar_url": "https://plushcellarla.com/",
+      "pop_in": true,
+      "ticketing": "Neighborhood bar since 1962, also on the Drinks list. Added by the owner on 2026-12-31 as a pop-in venue (issue #45). Open at this address on a map listing that day. Its own site advertises karaoke every Wednesday with $5 beers and gives no start time, so the weekly night is entered at 8 PM as a stand-in. Listings disagree about its hours."
     }
   ]
 }

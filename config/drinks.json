@@ -728,6 +728,15 @@
       "note": "The tiki bar inside a Hawaiian restaurant, pouring tropical drinks under an outrigger canoe.",
       "website": "https://www.canoehouserestaurant.com/",
       "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (926 reviews). Its own site describes the Tiki Bar. Its hours and whether the bar seats guests for drinks alone were not confirmed."
+    },
+    {
+      "name": "La Chuperia",
+      "address": "1145 N Mission Rd",
+      "neighborhood": "Lincoln Heights",
+      "type": ["beer", "bars"],
+      "note": "A michelada cantina since 1985, known for goblets rimmed with chamoy and spice; open to 10 PM, midnight on Friday and Saturday.",
+      "website": "https://www.lachuperia.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as La Chuperia #1 (1,151 reviews), which calls it a gastropub and bar. It is on the neighborhood's southern edge, in ZIP 90033 near the county hospital; its own site calls this address Lincoln Heights, and gives the hours and 'since 1985'."
     }
   ]
 }

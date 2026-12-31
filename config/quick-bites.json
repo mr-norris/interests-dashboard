@@ -1564,6 +1564,109 @@
       "price": "$$",
       "note": "A takeout counter for sushi and Japanese rice dishes.",
       "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (163 reviews), listed as sushi takeaway. It has only a social page, which was not read. The price is an estimate."
+    },
+    {
+      "name": "Seedy",
+      "address": "3406 N Broadway",
+      "neighborhood": "Lincoln Heights",
+      "type": "other",
+      "cuisine": "Mexican American comfort food",
+      "price": "$",
+      "note": "A 12-seat daytime diner for Mexican American comfort food: papa tostadas, mushroom pozole verde and coffee cake.",
+      "website": "https://www.seedyla.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (39 reviews). Eater's opening story says nothing on the opening menu cost more than $15; another listing dates the opening to late April 2026. Its own site answered but showed no text, so its hours were not read: an earlier sweep found breakfast and lunch only. The price is an estimate."
+    },
+    {
+      "name": "Almaya",
+      "address": "2020 Barranca St, Ste 103",
+      "neighborhood": "Lincoln Heights",
+      "type": "other",
+      "cuisine": "Burritos and shawarma",
+      "price": "$$",
+      "note": "Mexican and Mediterranean on one menu: burritos, shawarma, kababs and falafel.",
+      "website": "https://almaya-la.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (116 reviews). Its own site's menu runs from $12 to $20 a plate. Counter or table service was not confirmed. The price is an estimate."
+    },
+    {
+      "name": "Taqueria La Naranja",
+      "address": "2333 Daly St",
+      "neighborhood": "Lincoln Heights",
+      "type": "tacos",
+      "cuisine": "Tacos and tortas",
+      "price": "$",
+      "note": "A no-frills taco counter popular for straightforward tacos and tortas.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (1,347 reviews), which describes counter service. The site on its listing is an ordering page, so no website is entered. The price is an estimate."
+    },
+    {
+      "name": "Carnes Asadas Pancho Lopez",
+      "address": "3328 Pasadena Ave",
+      "neighborhood": "Lincoln Heights",
+      "type": ["other", "tacos"],
+      "cuisine": "Carne en su jugo",
+      "price": "$$",
+      "note": "Guadalajara-style carne en su jugo, plus tacos and other grilled-meat plates, in a simple airy room.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (517 reviews). The Infatuation's Lincoln Heights page names the carne en su jugo as its specialty. Its own site did not answer, so no website is entered. Probably table service. The price is an estimate."
+    },
+    {
+      "name": "Cena Vegan",
+      "address": "3317 N Mission Rd, Unit K-4",
+      "neighborhood": "Lincoln Heights",
+      "type": "tacos",
+      "cuisine": "Vegan tacos and burritos",
+      "price": "$$",
+      "note": "Plant-based Mexican street food: tacos and burritos with seitan asada, pollo and al pastor.",
+      "website": "https://www.cenavegan.com/",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Cena Vegan - Mission (274 reviews), which describes it as set up for pickup and delivery; whether there is seating was not confirmed. The Infatuation lists it for Lincoln Heights. The price is an estimate."
+    },
+    {
+      "name": "La Morenita on Broadway",
+      "address": "2620 N Broadway",
+      "neighborhood": "Lincoln Heights",
+      "type": "other",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "note": "A long-standing Mexican restaurant on Broadway that Eater calls a neighborhood staple.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (312 reviews). Its own site did not answer, so no website is entered, and its menu and hours were not read. Probably table service. The price is an estimate."
+    },
+    {
+      "name": "Los Tres Cochinitos",
+      "address": "3111 N Main St",
+      "neighborhood": "Lincoln Heights",
+      "type": "other",
+      "cuisine": "Mexican",
+      "price": "$",
+      "note": "A neighborhood Mexican restaurant on Main Street.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as Los Tres Cochinitos Restaurant (698 reviews). No website on its listing; its menu and hours were not read. Counter or table service was not confirmed. The price is an estimate."
+    },
+    {
+      "name": "G.E. Chano's Drive Thru",
+      "address": "3309 N Mission Rd",
+      "neighborhood": "Lincoln Heights",
+      "type": ["burgers", "tacos"],
+      "cuisine": "Burgers and Mexican",
+      "price": "$",
+      "note": "A drive-through and walk-up counter for burgers, tacos, burritos and tortas, with picnic tables outside.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as G.E Chano's Drive Thru Mexican Food (1,326 reviews). No website on its listing. The price is an estimate."
+    },
+    {
+      "name": "La Pizza Del Sol",
+      "address": "1883 Daly St, #105",
+      "neighborhood": "Lincoln Heights",
+      "type": "pizza",
+      "cuisine": "Pizza",
+      "price": "$",
+      "note": "A small neighborhood pizza shop, mostly takeout and delivery.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (130 reviews), listed as a pizza and delivery restaurant. Its own site answered with almost nothing on it, so no website is entered. The price is an estimate."
+    },
+    {
+      "name": "Boda Restaurant",
+      "address": "2310 Pasadena Ave",
+      "neighborhood": "Lincoln Heights",
+      "type": "noodles",
+      "cuisine": "Vietnamese and Chinese",
+      "price": "$",
+      "note": "A humble strip-mall spot for pho and Vietnamese and Chinese plates, to eat in or take out.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (627 reviews). No website on its listing. Probably table service. The price is an estimate."
     }
   ]
 }

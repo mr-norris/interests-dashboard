@@ -1521,6 +1521,19 @@
       "checked": "Added by the owner on 2026-12-31 (issue #50) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing (412 reviews). Its own site refused a read (HTTP 403), which was not worked around, so how it books is not known: it is entered as a call. The price is an estimate.",
       "reservations": "phone",
       "phone": "(626) 799-9400"
+    },
+    {
+      "name": "El Arco",
+      "address": "2622 Pasadena Ave",
+      "neighborhood": "Lincoln Heights",
+      "price": "$$",
+      "tag": "proven",
+      "cuisine": "Mexican",
+      "website": "https://elarcolincolnheights.com/",
+      "note": "Sit-down Mexican with a bar, from the family behind Highland Park's old El Arco Iris: mole poblano and carnitas, margaritas and micheladas.",
+      "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as El Arco Lincoln Heights (268 reviews). Its own site tells the family's story (El Arco Iris ran in Highland Park from 1964 to 2017) and gives hours to 9 or 10 PM daily, a weekday happy hour and no booking link, so it is entered as a call. When this room opened was not found, so 'proven' is a guess; no guide was read. The price is an estimate.",
+      "reservations": "phone",
+      "phone": "(323) 221-2259"
     }
   ]
 }
