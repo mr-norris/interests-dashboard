@@ -8,8 +8,8 @@ No outside service is called. Rules (CLAUDE.md, Restaurants):
   - No restaurant repeats until every active candidate has been picked once (a "cycle").
   - Each week mixes new and proven places and spreads across neighborhoods where the pool allows.
   - No distance weighting (the owner chose not to use a home location).
-  - Eastside opening stories from the New restaurants section that aren't on the list yet are passed
-    along as suggestions for the owner to consider adding.
+  - Stories about Eastside places that aren't on the lists never reach the page: `leads` finds them, and
+    place_flags.py opens a GitHub issue for each.
 
 Run daily (it only picks once per week). Writes data/date_night.json.
 """
@@ -130,7 +130,7 @@ def map_url(c: dict) -> str:
 def leads(cands: list[dict]) -> list[dict]:
     """Eastside opening, review and feature stories from data/restaurants.json whose headline names no candidate
     and no place on the three lists, paused ones included, in the story's neighborhood. place_flags.py opens an
-    issue for each; the page lists the newest five."""
+    issue for each."""
     try:
         stories = (json.loads((DATA_DIR / "restaurants.json").read_text()).get("data") or {}).get("stories", [])
     except (FileNotFoundError, json.JSONDecodeError):
@@ -204,7 +204,6 @@ def fetch() -> dict:
         "left_this_cycle": len([c for c in cands if c["name"] not in cycle_used]),
         "cycle_used": cycle_used,
         "history": history[-52:],
-        "suggestions": leads(cands)[:5],
     }
 
 

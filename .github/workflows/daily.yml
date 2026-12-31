@@ -87,7 +87,6 @@ jobs:
         run: python restaurants.py
 
       # Picks three Eastside date-night spots once a week (Monday); later runs that week keep them.
-      # Runs after restaurants.py so its "not on your list yet" suggestions are current.
       - name: Date night
         continue-on-error: true
         working-directory: fetchers

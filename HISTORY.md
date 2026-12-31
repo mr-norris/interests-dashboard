@@ -10,6 +10,7 @@ How to read it:
 
 ## Changes since the split
 
+- **December 30, 2026, restaurant leads are off the page for good (owner: "Never show the leads on the dashboard page"):** the "not on your list yet" line under Restaurants, up to five article headlines, had grown into a block of text once four feeds filled it, and the `new-place` issues carry the same stories. Removed with it: the `suggestions` field in `data/date_night.json`, the footer's restaurant headline credit (no headline is shown any more), and the unused `renderRestaurants`. The feeds and the issues are unchanged.
 - **December 30, 2026, an issue for the Estrano pop-up (issue #69, the owner's request):** created to revisit, with what one search found (a street pasta pop-up running the kitchen at a Downtown LA brewery's sports bar, Fridays 6 to 9 PM and Sunday afternoons, per a November 2026 article) and the choices to make. Nothing was added to a list.
 
 - **December 30, 2026, an issue for each new place covered, and two more food feeds (owner: "All of it"):**

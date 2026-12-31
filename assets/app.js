@@ -1207,15 +1207,6 @@ function renderDateNight(file) {
       controls.append(back);
     }
     // No line explaining the picks or the Refresh (owner, December 8, 2026: less text on the page).
-    if (d.suggestions && d.suggestions.length) {
-      const s = el("span", "dn-leads"); // above the button, which stays level with the one beside it
-      s.append("On the Eastside, not on your list yet: ");
-      d.suggestions.forEach((x, i) => {
-        if (i) s.append("; ");
-        s.append(safeLink(x.link, x.title), ` (${x.eastside.join(", ")})`);
-      });
-      foot.append(s);
-    }
     foot.append(controls);
     const fail = failureNote(file);
     root.replaceChildren(...[fail, ul, foot].filter(Boolean));
@@ -1533,69 +1524,6 @@ function renderPicks(file, o) {
   if (narrowed() || (state && state.sel === "" && state.shown.length)) update(false);
 }
 
-// ---------- New restaurants ----------
-
-function storyRows(list) {
-  return list.map((s) => {
-    const li = el("li");
-    const d = new Date(s.published);
-    li.append(el("span", "rel-date", fmtDay.format(d)));
-    const main = el("span", "rel-main");
-    const t = el("span", "rel-title");
-    t.append(safeLink(s.link, s.title));
-    main.append(t);
-    const sub = el("span", "rel-type");
-    if (s.eastside && s.eastside.length) sub.append(el("span", "hood", s.eastside.join(", ")), " · ");
-    sub.append(`${s.kind} · ${s.source}`);
-    main.append(sub);
-    li.append(main);
-    return li;
-  });
-}
-
-function renderRestaurants(file) {
-  const root = document.getElementById("restaurants-body");
-  const meta = document.getElementById("restaurants-meta");
-  const d = file.data;
-  if (!d) {
-    root.replaceChildren(failureNote(file) || el("p", "note", "No restaurant news yet."));
-    return;
-  }
-  const stories = d.stories || [];
-  const isEast = (s) => s.eastside && s.eastside.length;
-  const east = stories.filter(isEast);
-  const other = stories.filter((s) => !isEast(s) && s.kind !== "Guide");
-  const guides = stories.filter((s) => !isEast(s) && s.kind === "Guide");
-
-  const eastBlock = el("div");
-  eastBlock.append(el("h3", null, "Eastside"));
-  if (east.length) {
-    const ul = el("ul", "rel-list");
-    ul.append(...storyRows(east));
-    eastBlock.append(ul);
-  } else {
-    eastBlock.append(el("p", "note", `No Eastside openings in the last ${d.keep_days} days yet.`));
-  }
-  root.replaceChildren(eastBlock);
-
-  for (const [label, list] of [["Other LA openings", other], ["Guides & roundups", guides]]) {
-    if (!list.length) continue;
-    const det = el("details", "schedule");
-    det.append(el("summary", null, `${label} (${list.length})`));
-    const ul = el("ul", "rel-list");
-    ul.append(...storyRows(list));
-    det.append(ul);
-    root.append(det);
-  }
-  const more = el("p", "more-link");
-  more.append(safeLink(d.roundup_url, `All new LA openings on ${d.source_name} →`));
-  root.append(more);
-
-  const fail = failureNote(file);
-  if (fail) root.prepend(fail);
-  if (file.fetched_at) meta.textContent = `Updated ${fmtStamp.format(new Date(file.fetched_at))}`;
-}
-
 // ---------- Data health ----------
 
 // One line under the title when the daily health check (fetchers/health.py) finds a source that failed, went
@@ -1693,8 +1621,6 @@ loadData("repertory").then(renderRepertory).catch((e) => showLoadError(document.
 loadData("date_night").then(renderDateNight).catch((e) => showLoadError(document.getElementById("datenight-body"), e));
 loadData("quick_bites").then((f) => renderPicks(f, QUICK_BITES)).catch((e) => showLoadError(document.getElementById("quickbites-body"), e));
 loadData("drinks").then((f) => renderPicks(f, DRINKS)).catch((e) => showLoadError(document.getElementById("drinks-body"), e));
-// New restaurants is off the page (owner, November 30, 2026); renderRestaurants is kept for reuse.
-// loadData("restaurants").then(renderRestaurants).catch((e) => showLoadError(document.getElementById("restaurants-body"), e));
 // Eventbrite shows (small venues) live in their own file, built at deploy time and never committed;
 // it may not exist, and both sections work without it. The same data fills Live music and Out tonight.
 Promise.all([loadData("live_music"), loadData("eventbrite_shows").catch(() => null), loadData("art").catch(() => null)])

@@ -4,7 +4,7 @@ one for each sign that a place on his lists may have closed.
 No outside site is read here; the stories are in data/restaurants.json, written by restaurants.py.
 
   - "new-place": an Eastside story about a place that isn't on the Restaurants, Drinks or Quick Bites lists
-    (`leads` in date_night.py; the page's "not on your list yet" shows the newest five). At most 10 a run, so a
+    (`leads` in date_night.py). At most 10 a run, so a
     feed gone wrong can't open a flood; the rest follow the next night.
   - "place-check": a closing story that names a place on those lists (`closings` in the data).
 

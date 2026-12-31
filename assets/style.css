@@ -215,7 +215,6 @@ details.schedule[open] summary::after { content: "–"; }
 .dn-walkin { color: var(--muted); }
 .dn-foot { font-size: 0.8125rem; color: var(--muted); margin: 8px 0 0; display: flex; flex-direction: column; gap: 2px; }
 /* "Show 3 others" and "Back to this week's picks" (owner, November 30, 2026), styled like the expander buttons. */
-.dn-leads { margin-bottom: 8px; }
 .dn-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
 .dn-refresh, .dn-back {
   font: inherit; font-size: 0.75rem; line-height: 1.3; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
