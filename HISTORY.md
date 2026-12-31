@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 30, 2026, Smorgasburg LA is on the Quick Bites list (the owner's request):** a weekly open-air food market, Sundays 10 AM to 4 PM at ROW DTLA (777 S Alameda St, Downtown LA), free entry; checked on its own Los Angeles page and ROW DTLA's. It is the first entry that is a market and not a single counter, and the first open one day a week: the list has no field for days, so the day and hours are in its note and the card can come up as a weekly pick, in a search or on Refresh on any day. The owner also asked for a better way to handle pop-up food events; Claude suggested an optional days field on a place (shown on the card, and used to bring the place up on its day), with dated one-off pop-ups left for later. Nothing of that is built. The list is at 112 and the three place lists at 305.
+
 - **December 30, 2026, Bootsy Collins is a tracked artist (the owner's request):** the owner asked whether he was in My Picks (he wasn't, nor were Parliament, Funkadelic or George Clinton) and whether The Regent Theater was a venue (it has been on the venue list, with JamBase finding its concerts). MusicBrainz has one artist by his name; "Bootsy's Rubber Band", his own band, was added as a billed name, which was Claude's addition, not the owner's. The list is at 110. JamBase looks him up at the next daily run.
 
 - **December 30, 2026, Mount Wilson Observatory is a Before/After Dinner venue (the owner's request):** tagged "Observatory" and handled as the museums are.
