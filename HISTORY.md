@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 30, 2026, an issue for the Estrano pop-up (issue #69, the owner's request):** created to revisit, with what one search found (a street pasta pop-up running the kitchen at a Downtown LA brewery's sports bar, Fridays 6 to 9 PM and Sunday afternoons, per a November 2026 article) and the choices to make. Nothing was added to a list.
+
 - **December 30, 2026, an issue for each new place covered, and two more food feeds (owner: "All of it"):**
   - **Why:** the owner asked how he would know when a publication covers a place in his neighborhoods. Nothing told him; the note under Restaurants had to be looked at. Each lead now opens a `new-place` issue. Six are expected on the first night, from the last 60 days.
   - **Sites tested** (feed, robots.txt, terms, and how many Eastside leads the feed held). **Added:** Time Out Los Angeles (its terms bar scraping; put to the owner separately, who chose to add it) and Food Journal Magazine.
