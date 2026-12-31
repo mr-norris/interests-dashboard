@@ -1534,6 +1534,18 @@
       "checked": "Added by the owner on 2026-12-31 (issue #45) from an agent-researched shortlist. Checked 2026-12-31: open at this address on a map listing as El Arco Lincoln Heights (268 reviews). Its own site tells the family's story (El Arco Iris ran in Highland Park from 1964 to 2017) and gives hours to 9 or 10 PM daily, a weekday happy hour and no booking link, so it is entered as a call. When this room opened was not found, so 'proven' is a guess; no guide was read. The price is an estimate.",
       "reservations": "phone",
       "phone": "(323) 221-2259"
+    },
+    {
+      "name": "Zui by Osen",
+      "address": "2903 W Sunset Blvd",
+      "neighborhood": "Silver Lake",
+      "price": "$$$$",
+      "tag": "new",
+      "cuisine": "French-Japanese omakase",
+      "website": "https://www.zuibyosen.com/",
+      "note": "An eight-seat chef's counter from the Izakaya Osen team: a set French-Japanese omakase built on seasonal seafood. Dinner only; closed Tuesday and Wednesday.",
+      "checked": "Added by the owner on 2026-12-31 from a new-place issue (#71; Food Journal Magazine, 2026-12-17). Checked 2026-12-31: open at this address on a map listing as 'Zui' (4 reviews), 5 to 10 PM, closed Tuesday and Wednesday; phone (323) 407-6060. Its own site has a 'Reserve a Table' button leading to the booking link, but the page's booking form could not be read, so it is not confirmed that it takes bookings online. Price and course count are unsettled: the story says the site describes eight courses, and cites The Infatuation for 11 courses at about $190 a person.",
+      "booking": "https://www.zuibyosen.com/reserve"
     }
   ]
 }
