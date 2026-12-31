@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-31T21:11:41+00:00",
- "last_attempt_at": "2026-12-31T21:11:41+00:00",
+ "fetched_at": "2026-12-31T21:31:59+00:00",
+ "last_attempt_at": "2026-12-31T21:31:59+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -888,6 +888,20 @@
     "source": "jambase"
    },
    {
+    "title": "Karaoke Night",
+    "venue": "Plush Cellar",
+    "start": "2027-01-06T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://plushcellarla.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Pete Holmes: Living At Largo",
     "venue": "Largo at the Coronet",
     "start": "2027-01-06T20:00:00-08:00",
@@ -1750,6 +1764,20 @@
     "source": "manual"
    },
    {
+    "title": "Singles Trivia Night",
+    "venue": "Benny Boy Brewing",
+    "start": "2027-01-10T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://bennyboybrewing.com/calendar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Vibration Centre",
     "venue": "Old Towne Pub",
     "start": "2027-01-10T18:00:00-08:00",
@@ -2033,6 +2061,20 @@
     "source": "jambase"
    },
    {
+    "title": "Sketch Party",
+    "venue": "Benny Boy Brewing",
+    "start": "2027-01-12T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://bennyboybrewing.com/calendar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Ovrkast.",
     "venue": "The Echo",
     "start": "2027-01-12T19:00:00-08:00",
@@ -2164,6 +2206,20 @@
     "recurring": true,
     "tracked": [],
     "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Karaoke Night",
+    "venue": "Plush Cellar",
+    "start": "2027-01-13T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://plushcellarla.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
     "tag": null,
     "source": "manual"
    },
@@ -2426,6 +2482,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Live Band Karaoke",
+    "venue": "Benny Boy Brewing",
+    "start": "2027-01-15T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://bennyboybrewing.com/calendar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "All Star Show Celebration for Together California",
@@ -3367,6 +3437,20 @@
     "source": "manual"
    },
    {
+    "title": "Karaoke Night",
+    "venue": "Plush Cellar",
+    "start": "2027-01-20T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://plushcellarla.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Trivia",
     "venue": "Bigfoot Lodge",
     "start": "2027-01-20T21:00:00-08:00",
@@ -3542,6 +3626,20 @@
     "kind": "music",
     "tag": null,
     "source": "venue page"
+   },
+   {
+    "title": "Tia's Disco",
+    "venue": "Benny Boy Brewing",
+    "start": "2027-01-22T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://bennyboybrewing.com/calendar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Bebel Gilberto",
@@ -4287,6 +4385,20 @@
     "source": "manual"
    },
    {
+    "title": "Sketch Party",
+    "venue": "Benny Boy Brewing",
+    "start": "2027-01-26T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://bennyboybrewing.com/calendar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "I Dont Know How But They Found Me (iDKHOW)",
     "venue": "Troubadour",
     "start": "2027-01-26T19:00:00-08:00",
@@ -4531,6 +4643,20 @@
     "source": "manual"
    },
    {
+    "title": "Karaoke Night",
+    "venue": "Plush Cellar",
+    "start": "2027-01-27T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://plushcellarla.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Trivia",
     "venue": "Bigfoot Lodge",
     "start": "2027-01-27T21:00:00-08:00",
@@ -4729,6 +4855,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "80s Alt Night",
+    "venue": "Benny Boy Brewing",
+    "start": "2027-01-29T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://bennyboybrewing.com/calendar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Late Night! The Comic Book Revolution",
@@ -5634,6 +5774,22 @@
     "neighborhood": "South Pasadena",
     "hood": "South Pasadena",
     "calendar_url": "https://www.google.com/maps/search/?api=1&query=The+Barkley+1400+Huntington+Dr+South+Pasadena",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Benny Boy Brewing",
+    "neighborhood": "Lincoln Heights",
+    "hood": "Lincoln Heights",
+    "calendar_url": "https://bennyboybrewing.com/calendar",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Plush Cellar",
+    "neighborhood": "Lincoln Heights",
+    "hood": "Lincoln Heights",
+    "calendar_url": "https://plushcellarla.com/",
     "pop_in": true,
     "tag": null
    }

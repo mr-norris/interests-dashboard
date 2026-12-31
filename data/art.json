@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-31T21:11:40+00:00",
- "last_attempt_at": "2026-12-31T21:11:40+00:00",
+ "fetched_at": "2026-12-31T21:31:58+00:00",
+ "last_attempt_at": "2026-12-31T21:31:58+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -322,6 +322,14 @@
     "address": "338 South Avenue 16, Los Angeles, CA 90031",
     "link": "https://www.keystoneartspace.com/",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Lincoln Heights",
+    "favorite": false
+   },
+   {
+    "name": "Wonzimer",
+    "address": "341-B S Avenue 17, Los Angeles, CA 90031",
+    "link": "https://www.wonzimer.com/",
+    "note": "Artist-run gallery with rotating exhibitions and evening opening receptions. Added by the owner on 2026-12-31 (issue #45). Open at this address on a map listing that day (42 reviews). Its own site has an exhibitions page and a calendar; no Instagram handle was looked up. Verify the official site before adding events.",
     "neighborhood": "Lincoln Heights",
     "favorite": false
    },
@@ -793,6 +801,20 @@
     "favorite": false,
     "link": "https://www.cjamesgallery.com/exhibitions/boulevardofdreams",
     "note": "Verified 2026-12-16 on Charlie James Gallery exhibition page: opening reception Friday, January 8, 2027, 5-8pm at 961 Chung King Road; on view January 8-February 6, 2027.",
+    "picks": []
+   },
+   {
+    "title": "Attention",
+    "gallery": "Wonzimer",
+    "neighborhood": "Lincoln Heights",
+    "hood": "Lincoln Heights",
+    "date": "2027-01-08",
+    "time": "19:00",
+    "ends": "2027-02-05",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.wonzimer.com/events",
+    "note": "Verified 2026-12-31 on Wonzimer's own calendar: solo exhibition by Brian Randolph, opening reception January 8, 2027, 7 to 10 PM at 341 S Avenue 17; on view January 8 to February 5, 2027.",
     "picks": []
    },
    {
