@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-31T15:29:02+00:00",
- "last_attempt_at": "2026-12-31T15:29:02+00:00",
+ "fetched_at": "2026-12-31T19:00:04+00:00",
+ "last_attempt_at": "2026-12-31T19:00:04+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -35,6 +35,22 @@
     "link": "https://www.blum-gallery.com",
     "note": "Verify the official site before adding events.",
     "neighborhood": "Culver City",
+    "favorite": false
+   },
+   {
+    "name": "Avenue 50 Studio on Fig",
+    "address": "3714 N Figueroa St, Los Angeles, CA 90065",
+    "link": "https://avenue50studio.org/",
+    "note": "Nonprofit gallery showing Latino artists, with workshops and talks. Added by the owner on 2026-12-31 (issue #38). Open at this address on a map listing that day. Its own site calls the location Highland Park; it is counted here as Cypress Park, from the street address. Its site gives Tuesday to Saturday, 1 to 5 PM, closed Fridays, and asks AI tools not to use its pages, so no job reads it. Verify the official site before adding events.",
+    "neighborhood": "Cypress Park",
+    "favorite": false
+   },
+   {
+    "name": "Digital Debris Video Gallery",
+    "address": "2646 N Figueroa St, Los Angeles, CA 90065",
+    "link": null,
+    "note": "Video art gallery beside Footsie's. Added by the owner on 2026-12-31 (issue #38). Open at this address on a map listing that day (25 reviews); no site of its own was found, so its openings have no source yet.",
+    "neighborhood": "Cypress Park",
     "favorite": false
    },
    {
@@ -194,6 +210,14 @@
     "address": "3342 Verdugo Road, Los Angeles",
     "link": "https://philipmartingallery.com/exhibitions",
     "note": "Verify the official site before adding events.",
+    "neighborhood": "Glassell Park",
+    "favorite": false
+   },
+   {
+    "name": "The Pit",
+    "address": "3015 Dolores St, Los Angeles, CA 90065",
+    "link": "https://www.the-pit.la/",
+    "note": "Artist-run contemporary gallery. Added by the owner on 2026-12-31 (issue #39). Open at this address on a map listing that day; its own site's page data still gives an earlier Glendale address. The last show on its site ended December 19, 2026, and none was listed as coming. The handle is the one its own site links to. Verify the official site before adding events.",
     "neighborhood": "Glassell Park",
     "favorite": false
    },

@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-31T15:29:02+00:00",
- "last_attempt_at": "2026-12-31T15:29:02+00:00",
+ "fetched_at": "2026-12-31T19:00:04+00:00",
+ "last_attempt_at": "2026-12-31T19:00:04+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -2115,6 +2115,20 @@
     "source": "19hz"
    },
    {
+    "title": "Okkon Pop-Up",
+    "venue": "Little Ripper",
+    "start": "2027-01-14T17:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.littleripper.la/events",
+    "recurring": false,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "DJ Crenshaw",
     "venue": "Sid The Cat Auditorium",
     "start": "2027-01-14T17:00:00-08:00",
@@ -3507,6 +3521,20 @@
     "performers": [],
     "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
     "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Bossa Nova Night",
+    "venue": "Little Ripper",
+    "start": "2027-01-23T17:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.littleripper.la/events",
+    "recurring": false,
     "tracked": [],
     "kind": "music",
     "tag": null,
@@ -5312,6 +5340,14 @@
     "neighborhood": "Echo Park",
     "hood": "Echo Park",
     "calendar_url": "https://19hz.info/eventlisting_LosAngeles.php",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Little Ripper",
+    "neighborhood": "Glassell Park",
+    "hood": "Glassell Park",
+    "calendar_url": "https://www.littleripper.la/events",
     "pop_in": true,
     "tag": null
    }
