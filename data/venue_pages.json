@@ -1,7 +1,7 @@
 {
  "source": "venue_pages",
- "fetched_at": "2026-12-30T08:25:18+00:00",
- "last_attempt_at": "2026-12-30T08:25:18+00:00",
+ "fetched_at": "2026-12-31T08:24:10+00:00",
+ "last_attempt_at": "2026-12-31T08:24:10+00:00",
  "error": null,
  "data": {
   "shows": [
@@ -104,7 +104,8 @@
     "link": "https://link.dice.fm/o117b71aabc4",
     "kind": null,
     "venue": "Permanent Records Roadhouse",
-    "source": "venue page"
+    "source": "venue page",
+    "dice_kind": "music"
    },
    {
     "title": "Vanessa Bayer and Jonah Bayer: How Did We Get Weird? Live!",
@@ -481,6 +482,17 @@
     "source": "venue page"
    },
    {
+    "title": "Karaoke Night w/ KJ Yonny",
+    "start": "2027-01-30T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2027-01-30/",
+    "kind": "karaoke",
+    "venue": "The High Low",
+    "source": "venue page"
+   },
+   {
     "title": "Cupid Comedy",
     "start": "2027-02-05T18:00:00-08:00",
     "doors": null,
@@ -693,21 +705,21 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2026-12-30T08:25:19+00:00",
+    "last_ok": "2026-12-31T08:24:10+00:00",
     "shows": 29,
     "on_page": 31,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2026-12-30T08:25:20+00:00",
-    "shows": 18,
-    "on_page": 18,
+    "last_ok": "2026-12-31T08:24:11+00:00",
+    "shows": 19,
+    "on_page": 19,
     "error": null
    },
    "Largo at the Coronet": {
     "ok": true,
-    "last_ok": "2026-12-30T08:25:21+00:00",
+    "last_ok": "2026-12-31T08:24:12+00:00",
     "shows": 12,
     "on_page": 12,
     "error": null,
@@ -715,8 +727,8 @@
    }
   },
   "dice": {
-   "asked": 0,
-   "found": 0,
+   "asked": 1,
+   "found": 1,
    "failed": 0
   },
   "largo_pages": {

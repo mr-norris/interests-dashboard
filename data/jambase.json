@@ -1,42 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-30T08:23:37+00:00",
- "last_attempt_at": "2026-12-30T08:23:37+00:00",
+ "fetched_at": "2026-12-31T08:23:45+00:00",
+ "last_attempt_at": "2026-12-31T08:23:45+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17432657",
-    "type": "Concert",
-    "title": "Rocco DeLuca",
-    "start": "2026-12-30T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Rocco DeLuca",
-     "Liberate Elemental Forces"
-    ],
-    "performer_ids": [
-     "jambase:242177",
-     "jambase:4859844"
-    ],
-    "headliner_ids": [
-     "jambase:242177"
-    ],
-    "link": "https://www.jambase.com/show/rocco-deluca-zebulon-20261230",
-    "ticket_link": "https://link.dice.fm/B64023b5a9a8?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17619556",
     "type": "Concert",
@@ -157,6 +125,36 @@
     ],
     "link": "https://www.jambase.com/show/kozlov-1720-20261231",
     "ticket_link": "https://link.dice.fm/s480c5655399?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
+    "id": "jambase:17699544",
+    "type": "Concert",
+    "title": "DJ Jenny LSQ",
+    "start": "2027-01-01T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJ Jenny LSQ"
+    ],
+    "performer_ids": [
+     "jambase:17699346"
+    ],
+    "headliner_ids": [
+     "jambase:17699346"
+    ],
+    "link": "https://www.jambase.com/show/dj-jenny-lsq-sid-the-cat-auditorium-20270101",
+    "ticket_link": "https://link.dice.fm/J295d7fe3fc2?utm_source=jambase",
     "seller": "DICE",
     "why": "venue",
     "tracked": [],
@@ -702,11 +700,11 @@
     "country": "US",
     "performers": [
      "Robyn Hitchcock",
-     "David J"
+     "David J (Bauhaus)"
     ],
     "performer_ids": [
      "jambase:44257",
-     "jambase:220614"
+     "jambase:17693229"
     ],
     "headliner_ids": [
      "jambase:44257"
@@ -812,7 +810,7 @@
     "link": "https://www.jambase.com/show/perennial-permanent-records-roadhouse-20270107",
     "ticket_link": "https://link.dice.fm/H2174207dabb?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -844,7 +842,7 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107963&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -876,7 +874,7 @@
     "link": "https://www.jambase.com/show/katzpascale-teragram-ballroom-20270107",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fanna-von-hausswolff-iconoclasts-tour-los-angeles-california-01-07-2027%2Fevent%2F0900632FD01B2B89&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -906,7 +904,7 @@
     "link": "https://www.jambase.com/show/eta-ivtet-sid-the-cat-auditorium-20270107",
     "ticket_link": "https://link.dice.fm/pa7ce5dcd46b?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -938,7 +936,7 @@
     "link": "https://www.jambase.com/show/david-cultura-gold-diggers-20270107",
     "ticket_link": "https://app.opendate.io/e/david-cultura-w-nathalie-nesh-january-07-2027-807613?utm_source=jambase",
     "seller": "OpenDate",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -968,7 +966,7 @@
     "link": "https://www.jambase.com/show/lefty-gunplay-regent-theatre-20270107",
     "ticket_link": "https://www.spacelandpresents.com/?utm_source=jambase",
     "seller": "Venue Website",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1000,7 +998,7 @@
     "link": "https://www.jambase.com/show/normans-zebulon-20270107",
     "ticket_link": "https://link.dice.fm/q028c5275a36?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1032,7 +1030,7 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107933&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -3145,7 +3143,7 @@
     "link": "https://www.jambase.com/show/dave-harrington-zebulon-20270120",
     "ticket_link": "https://link.dice.fm/Sbc84b123011?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Dave Harrington",
      "Jay Bellerose"
@@ -5230,7 +5228,7 @@
     "link": "https://www.jambase.com/show/nu-genea-belasco-theater-20270217",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnu-genea-people-of-the-moon-los-angeles-california-02-17-2027%2Fevent%2F09006570941A4DF9%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Nu Genea"
     ],
@@ -5262,7 +5260,7 @@
     "link": "https://www.jambase.com/show/richard-thompson-belasco-theater-20270218",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frichard-thompson-band-los-angeles-california-02-18-2027%2Fevent%2F09006547C6EDF7BD&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Richard Thompson"
     ],
@@ -5296,7 +5294,7 @@
     "link": "https://www.jambase.com/show/ty-segall-scribble-20270220",
     "ticket_link": "https://link.dice.fm/v01a37769f61?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Ty Segall"
     ],
@@ -5360,7 +5358,7 @@
     "link": "https://www.jambase.com/show/daniel-donato-the-bellwether-20270313",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaniel-donatos-cosmic-country-los-angeles-california-03-13-2027%2Fevent%2F0900654DDD17DC18&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Daniel Donato"
     ],
@@ -5392,7 +5390,7 @@
     "link": "https://www.jambase.com/show/wheeler-walker-jr-the-troubadour-20270316",
     "ticket_link": "https://www.axs.com/events/1450884/wheeler-walker-jr-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Wheeler Walker Jr."
     ],
@@ -5424,7 +5422,7 @@
     "link": "https://www.jambase.com/show/mike-watt-zebulon-20270402",
     "ticket_link": "https://link.dice.fm/P3333798ce00?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "artist",
     "tracked": [
      "Mike Watt"
     ],
@@ -5469,22 +5467,21 @@
    }
   ],
   "quota": {
-   "used_before_run": 253,
-   "calls_this_run": 31,
+   "used_before_run": 281,
+   "calls_this_run": 15,
    "calls_by_purpose": {
-    "one-time ID lookups": 13,
+    "one-time ID lookups": 4,
     "tracked artists": 5,
     "artists anywhere": 1,
     "title searches": 3,
-    "venues this week": 2,
-    "weekly venue sweep": 7
+    "venues this week": 2
    },
    "stop_at": 600,
    "free_quota": 1000,
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-30T08:25:18+00:00"
+   "checked_at": "2026-12-31T08:24:09+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -5492,13 +5489,14 @@
    "Robert Plant's Saving Grace"
   ],
   "unresolved_venues": [
+   "Mount Wilson Observatory",
    "Nico's",
    "Solarc Brewing",
    "The High Low",
    "Verdugo Bar"
   ],
   "dropped_cities": {
-   "San Francisco": 21,
+   "San Francisco": 20,
    "Stockton": 1,
    "Fresno": 2,
    "Bakersfield": 2,
@@ -5509,9 +5507,9 @@
    "Solana Beach": 3,
    "Napa": 1,
    "Pioneertown": 3,
-   "Oakland": 3,
+   "Oakland": 2,
    "Roseville": 1,
-   "Santa Cruz": 1,
+   "Santa Cruz": 2,
    "San Diego": 2,
    "Grass Valley": 1,
    "Highland": 1,
@@ -5525,8 +5523,7 @@
    "Sacramento": 1
   },
   "near_misses": [
-   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)",
-   "Santana: Molly Santana @ The Bellwether (2027-04-15)"
+   "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)"
   ],
   "last_venue_sweep": "2026-12-30",
   "venue_ahead_days": 30

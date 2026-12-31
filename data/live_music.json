@@ -1,104 +1,29 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-31T02:54:32+00:00",
- "last_attempt_at": "2026-12-31T02:54:32+00:00",
+ "fetched_at": "2026-12-31T08:24:17+00:00",
+ "last_attempt_at": "2026-12-31T08:24:17+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "picks_window_days": 180,
   "nineteen_hz": {
-   "shows": 24,
-   "fetched_at": "2026-12-30T08:25:21+00:00",
+   "shows": 27,
+   "fetched_at": "2026-12-31T08:24:14+00:00",
    "error": null
   },
   "jambase": {
    "shows": 165,
-   "fetched_at": "2026-12-30T08:23:37+00:00",
+   "fetched_at": "2026-12-31T08:23:45+00:00",
    "error": null,
    "usage": {
-    "used": 284,
+    "used": 296,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"
    }
   },
   "shows": [
-   {
-    "title": "Rocco DeLuca",
-    "venue": "Zebulon",
-    "start": "2026-12-30T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Liberate Elemental Forces"
-    ],
-    "link": "https://link.dice.fm/B64023b5a9a8?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Version Control: Dru, Motorist, AboutNothing",
-    "venue": "The Airliner",
-    "start": "2026-12-30T20:00:00-08:00",
-    "doors": null,
-    "cover": "free",
-    "performers": [],
-    "link": "https://ra.co/events/2610316",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "Trivia",
-    "venue": "Bigfoot Lodge",
-    "start": "2026-12-30T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://www.bigfootlodge.com/",
-    "recurring": true,
-    "tracked": [],
-    "kind": "trivia",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Scenario",
-    "venue": "The Love Song Bar",
-    "start": "2026-12-30T21:00:00-08:00",
-    "doors": null,
-    "cover": "Free w/RSVP",
-    "performers": [],
-    "link": "https://www.eventbrite.com/o/scenario-33789237499",
-    "recurring": true,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "D.O.S. Definition Of Sound: Scott Martin & Derek Monteiro",
-    "venue": "Gold-Diggers",
-    "start": "2026-12-30T22:30:00-08:00",
-    "doors": null,
-    "cover": "free",
-    "performers": [],
-    "link": "https://ra.co/events/2603497",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
    {
     "title": "Tropa Magica",
     "venue": "Gold-Diggers",
@@ -323,6 +248,23 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "DJ Jenny LSQ",
+    "venue": "Sid The Cat Auditorium",
+    "start": "2027-01-01T17:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://link.dice.fm/J295d7fe3fc2?utm_source=jambase",
+    "seller": "DICE",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
    },
    {
     "title": "Talib Kweli",
@@ -911,7 +853,7 @@
     "cover": null,
     "tz": null,
     "performers": [
-     "David J"
+     "David J (Bauhaus)"
     ],
     "link": "https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/",
     "seller": "Ticketing Site",
@@ -1020,6 +962,21 @@
     "kind": "music",
     "tag": null,
     "source": "venue page"
+   },
+   {
+    "title": "Nomad: A Love Story Filmed on Seven Continents - Screening and Q&A",
+    "venue": "The Adventurers' Club",
+    "start": "2027-01-07T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.adventurersclub.org/events/nomad-a-love-story-filmed-on-seven-continents-screening-and-qa/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "talk",
+    "tag": null,
+    "source": "adventurers club",
+    "hood": "Lincoln Heights"
    },
    {
     "title": "Robert Glasper",
@@ -1367,6 +1324,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Bajo w/ Sonido Tupinamba, Jeremy Sole, Captain Planet",
+    "venue": "The Airliner",
+    "start": "2027-01-08T21:00:00-08:00",
+    "doors": null,
+    "cover": "$11.50-17.25",
+    "performers": [],
+    "link": "https://ra.co/events/2617843",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
    },
    {
     "title": "Robert Glasper",
@@ -2230,6 +2201,20 @@
     "source": "manual"
    },
    {
+    "title": "Ultraviolet",
+    "venue": "1720",
+    "start": "2027-01-14T22:00:00-08:00",
+    "doors": null,
+    "cover": "free w/rsvp b4 11pm / $5-15",
+    "performers": [],
+    "link": "https://ra.co/events/2620400",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "Joseph",
     "venue": "Gold-Diggers",
     "start": "2027-01-15T19:00:00-08:00",
@@ -2439,6 +2424,20 @@
     "cover": "free",
     "performers": [],
     "link": "https://ra.co/events/2611173",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "The One Hundred: Juliet Mendoza, SAMO",
+    "venue": "The Airliner",
+    "start": "2027-01-15T22:00:00-08:00",
+    "doors": null,
+    "cover": "$11.50",
+    "performers": [],
+    "link": "https://ra.co/events/2615498",
     "recurring": false,
     "tracked": [],
     "kind": "music",
@@ -3749,6 +3748,20 @@
     "source": "jambase"
    },
    {
+    "title": "Discostan w/ Club Meknar",
+    "venue": "The Airliner",
+    "start": "2027-01-23T21:00:00-08:00",
+    "doors": null,
+    "cover": "$17.25-23",
+    "performers": [],
+    "link": "https://ra.co/events/2617401",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
     "title": "Klangkarussell",
     "venue": "1720",
     "start": "2027-01-23T21:00:00-08:00",
@@ -4626,6 +4639,79 @@
     "title": "Friday club night",
     "venue": "The Continental Club",
     "start": "2027-01-29T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "George Clanton Meets Espirit",
+    "venue": "The Wiltern",
+    "start": "2027-01-30T19:00:00-08:00",
+    "doors": null,
+    "cover": "$35+",
+    "performers": [],
+    "link": "https://www.ticketmaster.com/event/090065441DB66657",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "Slow Coast",
+    "venue": "Permanent Records Roadhouse",
+    "start": "2027-01-30T21:00:00-08:00",
+    "doors": null,
+    "cover": "$10",
+    "performers": [
+     "Plastic Nancy",
+     "Field Daze"
+    ],
+    "link": "https://app.opendate.io/e/slow-coast-plastic-nancy-field-daze-january-30-2027-758114",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "venue page"
+   },
+   {
+    "title": "Karaoke Night w/ KJ Yonny",
+    "venue": "The High Low",
+    "start": "2027-01-30T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-night-w-kj-yonny-2/2027-01-30/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "venue page"
+   },
+   {
+    "title": "Kx Chr",
+    "venue": "1720",
+    "start": "2027-01-30T21:00:00-08:00",
+    "doors": null,
+    "cover": "$23 b4 11 / $20-39",
+    "performers": [],
+    "link": "https://posh.vip/e/trinity-presents-kx-chr",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "19hz"
+   },
+   {
+    "title": "Recession Indicator",
+    "venue": "The Continental Club",
+    "start": "2027-01-30T23:00:00-08:00",
     "doors": null,
     "cover": null,
     "performers": [],

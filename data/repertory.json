@@ -1,231 +1,12 @@
 {
  "source": "repertory",
- "fetched_at": "2026-12-30T08:23:29+00:00",
- "last_attempt_at": "2026-12-30T08:23:29+00:00",
+ "fetched_at": "2026-12-31T08:23:36+00:00",
+ "last_attempt_at": "2026-12-31T08:23:36+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "screenings": [
-   {
-    "title": "The Young and Prodigious T.S. Spivet in 3D",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-30T14:00:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/the-young-and-prodigious-t-s-spivet-in-3-d-01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "Night has A Thousand Eyes/Strange Illusion",
-    "venue": "Vista Theater · Video Archives",
-    "start": "2026-12-30T14:00:00-08:00",
-    "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "note": "VHS and DVD",
-    "sold_out": true,
-    "cinema": "Vista Theater",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "Vista Theater",
-    "start": "2026-12-30T15:00:00-08:00",
-    "link": "https://ticketing.uswest.veezi.com/purchase/4515?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vista Theater",
-    "print": "35mm",
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Dune: Part Three",
-    "venue": "Alex Theatre",
-    "start": "2026-12-30T16:05:00-08:00",
-    "link": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734619/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Alex Theatre",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "When Harry Met Sally...",
-    "venue": "Vidiots",
-    "start": "2026-12-30T16:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4933284/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "CatVideoFest 2026",
-    "venue": "Vidiots",
-    "start": "2026-12-30T16:45:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5044123/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "La Gradiva",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-30T18:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/la-gradiva-12-30-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Bitter Christmas",
-    "venue": "Vidiots",
-    "start": "2026-12-30T19:00:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/5044117/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "Dune: Part Three",
-    "venue": "Alex Theatre",
-    "start": "2026-12-30T19:00:00-08:00",
-    "link": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734620/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Alex Theatre",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "New Beverly",
-    "start": "2026-12-30T19:30:00-08:00",
-    "link": "https://thenewbev.com/program/december-30-the-further-mis-adventures-of-cliff-booth/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "New Beverly Cinema",
-    "print": null,
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "2001: A SPACE ODYSSEY in 70mm",
-    "venue": "Aero Theatre (Cinematheque)",
-    "start": "2026-12-30T19:30:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-12-30-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "70mm",
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "Phantom Thread",
-    "venue": "Vidiots",
-    "start": "2026-12-30T19:30:00-08:00",
-    "link": "https://vidiotsfoundation.org/purchase/4933285/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vidiots",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": "Eagle Rock"
-   },
-   {
-    "title": "Life of Pi in 3D",
-    "venue": "Academy Museum · Ted Mann",
-    "start": "2026-12-30T19:30:00-08:00",
-    "link": "https://www.academymuseum.org/programs/detail/life-of-pi-in-3-d-01a19da1-d810-8c8b-1e0c-0caa488d7d69",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Academy Museum",
-    "print": null,
-    "guest": false,
-    "directors": [],
-    "hood": null
-   },
-   {
-    "title": "Fight Club",
-    "venue": "Brain Dead Studios",
-    "start": "2026-12-30T19:30:00-08:00",
-    "link": "https://studios.wearebraindead.com/purchase/1472263/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Brain Dead Studios",
-    "print": "35mm",
-    "guest": false,
-    "directors": [
-     "David Fincher"
-    ],
-    "hood": null
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "venue": "Vista Theater",
-    "start": "2026-12-30T19:30:00-08:00",
-    "link": "https://ticketing.uswest.veezi.com/purchase/4518?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "note": null,
-    "sold_out": false,
-    "cinema": "Vista Theater",
-    "print": "35mm",
-    "guest": false,
-    "directors": [
-     "Quentin Tarantino",
-     "David Fincher"
-    ],
-    "hood": "Los Feliz"
-   },
-   {
-    "title": "Punch Drunk Love",
-    "venue": "Los Feliz 3 (Cinematheque)",
-    "start": "2026-12-30T22:00:00-08:00",
-    "link": "https://www.americancinematheque.com/now-showing/punch-drunk-love-12-30-2026/",
-    "note": null,
-    "sold_out": false,
-    "cinema": "American Cinematheque",
-    "print": "35mm",
-    "guest": false,
-    "directors": [],
-    "hood": "Los Feliz"
-   },
    {
     "title": "The Apartment",
     "venue": "Los Feliz 3 (Cinematheque)",
@@ -1110,7 +891,7 @@
     "start": "2027-01-03T14:00:00-08:00",
     "link": "https://www.academymuseum.org/programs/detail/phantom-of-the-paradise-01a19e02-955c-c70e-0a90-6ac8ef19109f",
     "note": null,
-    "sold_out": false,
+    "sold_out": true,
     "cinema": "Academy Museum",
     "print": "35mm",
     "guest": false,
@@ -1322,6 +1103,22 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-04T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4560?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Cinematic Void Presents COLD EYES OF FEAR",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2027-01-04T19:00:00-08:00",
@@ -1381,7 +1178,7 @@
     "venue": "Aero Theatre (Cinematheque)",
     "start": "2027-01-04T19:30:00-08:00",
     "link": "https://www.americancinematheque.com/now-showing/minotaur-loveless-01-04-2027/",
-    "note": "Q&A with filmmaker Andrey Zvyagintsev",
+    "note": "Q&A with filmmaker Andrey Zvyagintsev, co-screewriter Simon Lyashenko and production designers Andrey Ponkratov and Mash",
     "sold_out": false,
     "cinema": "American Cinematheque",
     "print": null,
@@ -1401,6 +1198,22 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-04T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4563?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "The Mist",
@@ -1425,6 +1238,35 @@
     "cinema": "Vista Theater",
     "print": null,
     "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-05T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4561?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "\"Getar Hero\"",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-05T17:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/getar-hero-01-05-2027/",
+    "note": "Q&A with filmmaker and writer Teddy Stern and writer and producer Sneha Mehta",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
     "directors": [],
     "hood": "Los Feliz"
    },
@@ -1484,6 +1326,22 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-05T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4564?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Chronovisor",
     "venue": "Los Feliz 3 (Cinematheque)",
     "start": "2027-01-05T22:00:00-08:00",
@@ -1537,6 +1395,51 @@
     "guest": true,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-06T20:15:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4566?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Casualties of War",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-06T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/casualties-of-war-01-06-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-07T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4562?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Vertigo",
@@ -1594,6 +1497,22 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-07T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4565?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "O.V.A. Night - Vol. V",
     "venue": "Brain Dead Studios",
     "start": "2027-01-07T20:00:00-08:00",
@@ -1620,6 +1539,32 @@
     "hood": "Los Feliz"
    },
    {
+    "title": "Play Misty for Me",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-07T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/play-misty-for-me-01-07-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Sorcerer",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-08T13:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/sorcerer-01-08-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Long Goodbye",
     "venue": "New Beverly",
     "start": "2027-01-08T14:00:00-08:00",
@@ -1631,6 +1576,22 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-08T15:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4567?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Chronovisor",
@@ -1712,6 +1673,22 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-08T19:30:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4568?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "King Creole/Bubba Ho-Tep",
@@ -1859,6 +1836,35 @@
     "hood": null
    },
    {
+    "title": "Harakiri",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-09T14:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/harakiri-01-09-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-09T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4569?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Toni Erdmann",
     "venue": "Vidiots",
     "start": "2027-01-09T15:00:00-08:00",
@@ -1927,6 +1933,19 @@
     "hood": null
    },
    {
+    "title": "Casino",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-09T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/casino-01-09-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
     "title": "Something Wild",
     "venue": "Vidiots",
     "start": "2027-01-09T19:00:00-08:00",
@@ -1938,6 +1957,22 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-09T19:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4571?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Pulp Fiction",
@@ -2085,6 +2120,35 @@
     "hood": null
    },
    {
+    "title": "Vanishing Point",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-10T14:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/vanishing-point-01-10-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-10T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4570?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Spirit of the Beehive",
     "venue": "Brain Dead Studios",
     "start": "2027-01-10T14:30:00-08:00",
@@ -2192,6 +2256,32 @@
     "hood": null
    },
    {
+    "title": "IN THE LINE OF FIRE in 70mm",
+    "venue": "Aero Theatre (Cinematheque)",
+    "start": "2027-01-10T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/in-the-line-of-fire-in-70mm-01-10-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "70mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "To Wong Foo, Thanks for Everything! Julie Newmar",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-10T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/to-wong-foo-thanks-for-everything-julie-newmar-01-10-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Days of Heaven",
     "venue": "Vidiots",
     "start": "2027-01-10T19:00:00-08:00",
@@ -2203,6 +2293,22 @@
     "guest": false,
     "directors": [],
     "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "venue": "Vista Theater",
+    "start": "2027-01-10T19:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4572?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": "35mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino",
+     "David Fincher"
+    ],
+    "hood": "Los Feliz"
    },
    {
     "title": "Screamplay",
@@ -2231,6 +2337,19 @@
     "hood": null
    },
    {
+    "title": "Play Misty for Me",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-10T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/play-misty-for-me-01-10-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Cabinet of Dr. Caligari",
     "venue": "Academy Museum · Ted Mann",
     "start": "2027-01-11T14:30:00-08:00",
@@ -2242,6 +2361,19 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "The New Yorker Short Film Showcase",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-11T16:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/the-new-yorker-short-film-showcase-01-11-2027/",
+    "note": "Q&A with filmmakers",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": "Los Feliz"
    },
    {
     "title": "Cinematic Void Presents IDENTIKIT",
@@ -2393,6 +2525,19 @@
     "hood": null
    },
    {
+    "title": "Carlito's Way",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-12T22:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/carlitos-way-01-12-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Cabinet of Dr. Caligari",
     "venue": "Academy Museum · Ted Mann",
     "start": "2027-01-13T14:30:00-08:00",
@@ -2472,6 +2617,19 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "Ouray International Film Festival Short Film Showcase",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-14T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/ouray-international-film-festival-short-film-showcase-01-14-2027/",
+    "note": "Q&A with filmmakers. Moderated by Jim Cummings.",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": true,
+    "directors": [],
+    "hood": "Los Feliz"
    },
    {
     "title": "Sweet 16mm - Shape-Shifting Animation",
@@ -2605,6 +2763,19 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "La Gradiva",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-15T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/la-gradiva-01-15-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    },
    {
     "title": "Miss Congeniality",
@@ -3051,6 +3222,32 @@
     "hood": null
    },
    {
+    "title": "Cowboy Bebop: The Movie",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-17T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/cowboy-bebop-the-movie-01-17-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Romeo + Juliet",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-17T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/romeo-juliet-01-17-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "Beau Travail",
     "venue": "Vidiots",
     "start": "2027-01-17T19:00:00-08:00",
@@ -3207,6 +3404,19 @@
     "guest": false,
     "directors": [],
     "hood": null
+   },
+   {
+    "title": "La Gradiva",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-19T21:30:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/la-gradiva-01-19-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    },
    {
     "title": "The Ladykillers/Whisky Galore!",
@@ -3521,6 +3731,19 @@
     "hood": "Eagle Rock"
    },
    {
+    "title": "La Gradiva",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-23T13:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/la-gradiva-01-23-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
     "title": "The Iron Giant",
     "venue": "Brain Dead Studios",
     "start": "2027-01-23T13:00:00-08:00",
@@ -3528,6 +3751,19 @@
     "note": null,
     "sold_out": false,
     "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Spellbound",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-23T14:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/spellbound-01-23-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
     "print": null,
     "guest": false,
     "directors": [],
@@ -3594,6 +3830,19 @@
     "sold_out": false,
     "cinema": "Brain Dead Studios",
     "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Fly",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-23T19:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/the-fly-01-23-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
     "guest": false,
     "directors": [],
     "hood": null
@@ -4210,39 +4459,275 @@
     "guest": false,
     "directors": [],
     "hood": "Los Feliz"
+   },
+   {
+    "title": "What’s Up, Doc?",
+    "venue": "Egyptian Theatre (Cinematheque)",
+    "start": "2027-01-30T10:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/whats-up-doc-01-30-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "King Kong",
+    "venue": "Vista Theater",
+    "start": "2027-01-30T10:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4511?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "ParaNorman",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-30T11:00:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/para-norman-01a19d8f-204b-84fb-76e9-b92e496c9aa1",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Play Dirty",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-30T13:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/play-dirty-01-30-2027/",
+    "note": "Introduction by author Jeremy Arnold",
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": true,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "One Hundred and One Dalmatians",
+    "venue": "Vidiots",
+    "start": "2027-01-30T13:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5094826/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Kubo and the Two Strings",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-30T13:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500325/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "The Prestige: 20th Anniversary",
+    "venue": "Vista Theater",
+    "start": "2027-01-30T14:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4475?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Monkeybone",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-30T15:30:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500280/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Ricochet",
+    "venue": "Los Feliz 3 (Cinematheque)",
+    "start": "2027-01-30T16:00:00-08:00",
+    "link": "https://www.americancinematheque.com/now-showing/ricochet-01-30-2027/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "American Cinematheque",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Mothra",
+    "venue": "Vidiots",
+    "start": "2027-01-30T16:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5094823/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "Dawn of the Planet of the Apes",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-30T18:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500289/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Adaptation. on 35mm",
+    "venue": "Vidiots",
+    "start": "2027-01-30T19:00:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5094821/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Prestige: 20th Anniversary",
+    "venue": "Vista Theater",
+    "start": "2027-01-30T19:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4477?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Captain Kronos: Vampire Hunter in 4K",
+    "venue": "Academy Museum · Ted Mann",
+    "start": "2027-01-30T19:30:00-08:00",
+    "link": "https://www.academymuseum.org/programs/detail/captain-kronos-vampire-hunter-01a19e20-8f9c-3fdd-c4b2-8780f68fb030",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Academy Museum",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Pulp Fiction",
+    "venue": "Vista Theater · Video Archives",
+    "start": "2027-01-30T20:00:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": true,
+    "cinema": "Vista Theater",
+    "print": "16mm",
+    "guest": false,
+    "directors": [
+     "Quentin Tarantino"
+    ],
+    "hood": "Los Feliz"
+   },
+   {
+    "title": "Twelve Monkeys",
+    "venue": "Brain Dead Studios",
+    "start": "2027-01-30T21:00:00-08:00",
+    "link": "https://studios.wearebraindead.com/purchase/1500293/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Brain Dead Studios",
+    "print": "35mm",
+    "guest": false,
+    "directors": [],
+    "hood": null
+   },
+   {
+    "title": "Drag Me to Hell",
+    "venue": "Vidiots",
+    "start": "2027-01-30T21:45:00-08:00",
+    "link": "https://vidiotsfoundation.org/purchase/5094822/",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vidiots",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Eagle Rock"
+   },
+   {
+    "title": "The Prestige: 20th Anniversary",
+    "venue": "Vista Theater",
+    "start": "2027-01-30T23:15:00-08:00",
+    "link": "https://ticketing.uswest.veezi.com/purchase/4510?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "note": null,
+    "sold_out": false,
+    "cinema": "Vista Theater",
+    "print": null,
+    "guest": false,
+    "directors": [],
+    "hood": "Los Feliz"
    }
   ],
   "cinemas": {
    "New Beverly Cinema": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:30+00:00",
-    "screenings": 27,
-    "on_page": 27,
+    "last_ok": "2026-12-31T08:23:36+00:00",
+    "screenings": 26,
+    "on_page": 26,
     "error": null,
     "link": "https://thenewbev.com/schedule/",
     "hood": null
    },
    "American Cinematheque": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:31+00:00",
-    "screenings": 73,
-    "on_page": 73,
+    "last_ok": "2026-12-31T08:23:37+00:00",
+    "screenings": 93,
+    "on_page": 93,
     "error": null,
     "link": "https://www.americancinematheque.com/now-showing/",
     "hood": null
    },
    "Vidiots": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:31+00:00",
+    "last_ok": "2026-12-31T08:23:38+00:00",
     "screenings": 69,
-    "on_page": 76,
+    "on_page": 72,
     "error": null,
     "link": "https://vidiotsfoundation.org/",
     "hood": "Eagle Rock"
    },
    "Academy Museum": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:34+00:00",
+    "last_ok": "2026-12-31T08:23:40+00:00",
     "screenings": 39,
     "on_page": 39,
     "error": null,
@@ -4251,27 +4736,27 @@
    },
    "Brain Dead Studios": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:35+00:00",
-    "screenings": 53,
-    "on_page": 60,
+    "last_ok": "2026-12-31T08:23:41+00:00",
+    "screenings": 56,
+    "on_page": 59,
     "error": null,
     "link": "https://studios.wearebraindead.com/coming-soon/",
     "hood": null
    },
    "Vista Theater": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:35+00:00",
-    "screenings": 51,
-    "on_page": 81,
+    "last_ok": "2026-12-31T08:23:42+00:00",
+    "screenings": 66,
+    "on_page": 91,
     "error": null,
     "link": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "hood": "Los Feliz"
    },
    "Alex Theatre": {
     "ok": true,
-    "last_ok": "2026-12-30T08:23:36+00:00",
-    "screenings": 4,
-    "on_page": 4,
+    "last_ok": "2026-12-31T08:23:42+00:00",
+    "screenings": 2,
+    "on_page": 2,
     "error": null,
     "link": "https://cinema.thealex.com/",
     "may_be_empty": true,
@@ -4279,14 +4764,12 @@
    }
   },
   "academy_pages": {
-   "life-of-pi-in-3-d-01a19da1-d810-8c8b-1e0c-0caa488d7d69": "2026-12-30",
-   "the-young-and-prodigious-t-s-spivet-in-3-d-01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f": "2026-12-30",
-   "inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a": "2026-12-30",
-   "kubo-and-the-two-strings-01a19d93-1c88-7514-0e9c-9c5fdf34d57b": "2026-12-30",
-   "the-apartment-01a19e0a-520a-24ea-bbda-33f0a57925d9": "2026-12-30",
-   "phantom-of-the-paradise-01a19e02-955c-c70e-0a90-6ac8ef19109f": "2026-12-30",
-   "the-magnificent-seven-01a19e0b-5ed6-d7a2-377a-0493d9f03125": "2026-12-30",
-   "fiddler-on-the-roof-01a19e0c-3088-577f-28a8-2d7ebe7f3b52": "2026-12-30",
+   "inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a": "2026-12-31",
+   "kubo-and-the-two-strings-01a19d93-1c88-7514-0e9c-9c5fdf34d57b": "2026-12-31",
+   "the-apartment-01a19e0a-520a-24ea-bbda-33f0a57925d9": "2026-12-31",
+   "phantom-of-the-paradise-01a19e02-955c-c70e-0a90-6ac8ef19109f": "2026-12-31",
+   "the-magnificent-seven-01a19e0b-5ed6-d7a2-377a-0493d9f03125": "2026-12-31",
+   "fiddler-on-the-roof-01a19e0c-3088-577f-28a8-2d7ebe7f3b52": "2026-12-31",
    "the-pink-phink-with-the-pink-panther-01a19e0e-ce0f-0462-18b3-6c26639b329e": "2026-12-29",
    "the-cabinet-of-dr-caligari-01a19dc8-db25-c731-9985-1491553d7738": "2026-12-29",
    "the-thomas-crown-affair-01a19e12-10cd-2e72-ef62-f4320686752e": "2026-12-29",
@@ -4317,7 +4800,9 @@
    "thelma-louise-01a1d20c-8d10-acf5-e809-aca63586c389": "2026-12-30",
    "the-vampire-lovers-01a19e1f-8150-98be-3216-84566982157e": "2026-12-30",
    "the-legend-of-the-7-golden-vampires-01a19e20-1912-794b-9141-9160c0003a3d": "2026-12-30",
-   "the-vampire-bat-01a19dcd-1702-2ef2-300a-283debf566b6": "2026-12-30"
+   "the-vampire-bat-01a19dcd-1702-2ef2-300a-283debf566b6": "2026-12-30",
+   "captain-kronos-vampire-hunter-01a19e20-8f9c-3fdd-c4b2-8780f68fb030": "2026-12-31",
+   "para-norman-01a19d8f-204b-84fb-76e9-b92e496c9aa1": "2026-12-31"
   }
  }
 }

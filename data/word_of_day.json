@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-30T08:23:23+00:00",
- "last_attempt_at": "2026-12-30T08:23:23+00:00",
+ "fetched_at": "2026-12-31T08:23:24+00:00",
+ "last_attempt_at": "2026-12-31T08:23:24+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-21",
-    "word": "incessant",
-    "pos": "adjective",
-    "definition": "Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing.",
-    "senses": [
-     "Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing.",
-     "(obsolete) Lasting indefinitely; endless, everlasting, unending.",
-     "(dated) Synonym of incessantly (“in an incessant (adjective sense 1) manner; without pause or stop, especially to the point of annoyance; ceaselessly, unceasingly”)."
-    ],
-    "link": "https://en.wiktionary.org/wiki/incessant#English"
-   },
    {
     "date": "2026-12-22",
     "word": "chopstick",
@@ -116,21 +104,21 @@
      "(Australia, Fiji, New Zealand, slang) Food from a McDonald's fast food restaurant."
     ],
     "link": "https://en.wiktionary.org/wiki/Macca%27s#English"
+   },
+   {
+    "date": "2026-12-31",
+    "word": "last-ditch",
+    "pos": "adjective",
+    "definition": "Done at or to the very end; final.",
+    "senses": [
+     "Done at or to the very end; final.",
+     "Done in desperation as a last resort, to avoid bad consequences."
+    ],
+    "link": "https://en.wiktionary.org/wiki/last-ditch#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-29",
-    "word": "molcajete",
-    "pos": "sustantivo",
-    "meaning_es": "Mortero de piedra volcánica.",
-    "gloss_en": "stone mortar",
-    "example": "La salsa sabe mejor hecha en molcajete.",
-    "register": "everyday",
-    "dem_link": "https://dem.colmex.mx/Ver/molcajete",
-    "rae_link": "https://dle.rae.es/molcajete"
-   },
    {
     "date": "2026-12-30",
     "word": "chingar",
@@ -218,6 +206,17 @@
     "register": "everyday",
     "dem_link": "https://dem.colmex.mx/Ver/nixtamal",
     "rae_link": "https://dle.rae.es/nixtamal"
+   },
+   {
+    "date": "2027-01-07",
+    "word": "lana",
+    "pos": "sustantivo",
+    "meaning_es": "Dinero.",
+    "gloss_en": "money",
+    "example": "No tengo lana para ir de vacaciones.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/lana",
+    "rae_link": "https://dle.rae.es/lana"
    }
   ],
   "spanish_list_size": 269,

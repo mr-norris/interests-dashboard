@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -976,6 +976,15 @@
    "jambase_name": "Tedeschi Trucks Band",
    "status": "resolved by MusicBrainz ID",
    "checked": "2026-12-30"
+  },
+  "Bootsy Collins||": {
+   "name": "Bootsy Collins",
+   "mbid": "b0ca0d85-24a8-4a00-860d-357ff688b69c",
+   "mb_name": "Bootsy Collins",
+   "jambase": "jambase:41852",
+   "jambase_name": "Bootsy Collins",
+   "status": "resolved by exact name",
+   "checked": "2026-12-31"
   }
  },
  "venues": {
@@ -1092,7 +1101,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -1175,7 +1184,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -1187,7 +1196,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -1269,7 +1278,7 @@
   "Scribble": {
    "jambase": "jambase:11182625",
    "status": "set in config",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "Healing Force of the Universe": {
    "jambase": "jambase:11600953",
@@ -1277,6 +1286,19 @@
    "city": "Pasadena",
    "status": "resolved",
    "checked": "2026-12-24"
+  },
+  "Zizou": {
+   "jambase": "jambase:14665313",
+   "jambase_name": "Zizou",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2026-12-31"
+  },
+  "Mount Wilson Observatory": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2026-12-31",
+   "candidates": []
   }
  }
 }

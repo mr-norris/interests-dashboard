@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-30T08:25:25+00:00",
- "last_attempt_at": "2026-12-30T08:25:25+00:00",
+ "fetched_at": "2026-12-31T08:24:17+00:00",
+ "last_attempt_at": "2026-12-31T08:24:17+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -23,7 +23,7 @@
    },
    {
     "key": "file:restaurants",
-    "label": "New restaurants (Eater LA)",
+    "label": "Restaurant headlines",
     "status": "ok",
     "detail": "updated 0.0 hours ago",
     "streak": 0,
@@ -148,41 +148,41 @@
    "comedy:Hollywood Improv": [
     74,
     74,
-    74,
     71,
     69,
     70,
-    66
+    66,
+    63
    ],
    "comedy:The Upstairs Comedy Club": [
-    3,
     15,
     15,
     14,
     12,
     12,
-    13
+    13,
+    14
    ],
    "comedy:Dynasty Typewriter": [
-    42,
     42,
     42,
     41,
     39,
     39,
+    38,
     38
    ],
    "comedy:The Elysian": [
     137,
     137,
-    137,
     136,
     136,
     134,
-    142
+    142,
+    144
    ],
    "venue:Permanent Records Roadhouse": [
-    29,
+    31,
     31,
     31,
     31,
@@ -192,30 +192,30 @@
    ],
    "jambase:events": [
     33,
-    33,
     37,
     33,
     33,
     30,
+    175,
     175
    ],
    "eventbrite:Lyric Hyperion": [
-    11,
     11,
     12,
     14,
     17,
     14,
-    65
+    65,
+    67
    ],
    "eventbrite:Laugh Factory": [
-    12,
     12,
     14,
     12,
     11,
     10,
-    55
+    55,
+    56
    ],
    "eventbrite:Nico's": [
     1,
@@ -223,8 +223,8 @@
     1,
     1,
     1,
-    1,
-    9
+    9,
+    29
    ],
    "eventbrite:Club Tee Gee": [
     0,
@@ -232,11 +232,11 @@
     0,
     0,
     0,
-    0,
+    4,
     4
    ],
    "eventbrite:Ukrainian Culture Center, Los Angeles": [
-    0,
+    2,
     2,
     2,
     2,
@@ -245,76 +245,76 @@
     2
    ],
    "comedy:The Comedy Store": [
-    35,
     44,
     44,
     35,
     70,
     64,
-    155
+    155,
+    150
    ],
    "comedy:The Ice House": [
-    152,
     152,
     152,
     150,
     150,
     153,
+    151,
     151
    ],
    "venue:The High Low": [
-    20,
     21,
     20,
     20,
     19,
     18,
-    18
+    18,
+    19
    ],
    "cinema:New Beverly Cinema": [
-    11,
     11,
     9,
     6,
     4,
     3,
-    27
+    27,
+    26
    ],
    "cinema:American Cinematheque": [
-    35,
     35,
     42,
     42,
     37,
     38,
-    73
+    73,
+    93
    ],
    "cinema:Vidiots": [
-    102,
     98,
     98,
     90,
     84,
     80,
-    76
+    76,
+    72
    ],
    "cinema:Academy Museum": [
-    9,
     9,
     11,
     11,
     10,
     8,
+    39,
     39
    ],
    "19hz:events": [
-    544,
     544,
     532,
     600,
     611,
     609,
-    605
+    605,
+    673
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -338,7 +338,7 @@
     3,
     3,
     3,
-    3,
+    4,
     4,
     4,
     4
@@ -355,15 +355,19 @@
    "cinema:Brain Dead Studios": [
     62,
     61,
-    60
+    60,
+    59
    ],
    "venue:Largo at the Coronet": [
+    12,
     12
    ],
    "cinema:Vista Theater": [
-    81
+    81,
+    91
    ],
    "calendar:skylight_books": [
+    12,
     12
    ]
   }
