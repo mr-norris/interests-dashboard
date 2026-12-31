@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-31T19:33:31+00:00",
- "last_attempt_at": "2026-12-31T19:33:31+00:00",
+ "fetched_at": "2026-12-31T21:11:41+00:00",
+ "last_attempt_at": "2026-12-31T21:11:41+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -376,6 +376,20 @@
     "source": "manual"
    },
    {
+    "title": "Italian Night with Dave De Vita & Violet Mostes",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-02T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Neurosis",
     "venue": "The Wiltern",
     "start": "2027-01-02T19:00:00-08:00",
@@ -505,6 +519,20 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Magic Sunday",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-03T17:30:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": true,
+    "tracked": [],
+    "kind": "event",
     "tag": null,
     "source": "manual"
    },
@@ -824,6 +852,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Trivia Night",
+    "venue": "NF Kitchen",
+    "start": "2027-01-06T19:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://nfkitchen.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "John Thayer",
@@ -1176,6 +1218,20 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "Vinyl Sunsets",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-08T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Robert Glasper",
@@ -1666,6 +1722,20 @@
     "source": "manual"
    },
    {
+    "title": "Magic Sunday",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-10T17:30:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": true,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Trivia Night",
     "venue": "Spoke Bicycle Cafe",
     "start": "2027-01-10T18:00:00-08:00",
@@ -2084,6 +2154,20 @@
     "source": "jambase"
    },
    {
+    "title": "Trivia Night",
+    "venue": "NF Kitchen",
+    "start": "2027-01-13T19:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://nfkitchen.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "LINDA PERRY (Rescheduled from 12/1 to 1/13)",
     "venue": "Largo at the Coronet",
     "start": "2027-01-13T20:00:00-08:00",
@@ -2208,6 +2292,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Magic Mic: The Open Mic Magic Show",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-14T19:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": false,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Greensky Bluegrass",
@@ -2797,6 +2895,20 @@
     "source": "manual"
    },
    {
+    "title": "Magic Sunday",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-17T17:30:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": true,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Trivia Night",
     "venue": "Spoke Bicycle Cafe",
     "start": "2027-01-17T18:00:00-08:00",
@@ -3241,6 +3353,20 @@
     "source": "jambase"
    },
    {
+    "title": "Trivia Night",
+    "venue": "NF Kitchen",
+    "start": "2027-01-20T19:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://nfkitchen.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Trivia",
     "venue": "Bigfoot Lodge",
     "start": "2027-01-20T21:00:00-08:00",
@@ -3603,6 +3729,20 @@
     "source": "jambase"
    },
    {
+    "title": "Alberto Dal Pino & Deb Ryder",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Tesseract",
     "venue": "The Belasco",
     "start": "2027-01-23T19:00:00-08:00",
@@ -3877,6 +4017,20 @@
     "source": "manual"
    },
    {
+    "title": "Magic Sunday",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-24T17:30:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": true,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Trivia Night",
     "venue": "Spoke Bicycle Cafe",
     "start": "2027-01-24T18:00:00-08:00",
@@ -4119,6 +4273,20 @@
     "source": "manual"
    },
    {
+    "title": "Gregory Porée: Classical Guitar & Iconic Covers",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-26T18:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "I Dont Know How But They Found Me (iDKHOW)",
     "venue": "Troubadour",
     "start": "2027-01-26T19:00:00-08:00",
@@ -4328,6 +4496,20 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Trivia Night",
+    "venue": "NF Kitchen",
+    "start": "2027-01-27T19:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://nfkitchen.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Kentyah & Norwood Present: A Tribute to Bootsy Collins & Bill Laswell",
@@ -5380,7 +5562,7 @@
     "neighborhood": "South Pasadena",
     "hood": "South Pasadena",
     "calendar_url": "https://www.sidthecatauditorium.com/",
-    "pop_in": false,
+    "pop_in": true,
     "tag": null
    },
    {
@@ -5420,6 +5602,38 @@
     "neighborhood": "Frogtown",
     "hood": "Frogtown",
     "calendar_url": "https://www.frogtownbrewery.com/",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Visionarium Live Italian",
+    "neighborhood": "South Pasadena",
+    "hood": "South Pasadena",
+    "calendar_url": "https://www.visionarium.shop/en-us/shows-us",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "NF Kitchen",
+    "neighborhood": "South Pasadena",
+    "hood": "South Pasadena",
+    "calendar_url": "https://nfkitchen.com/",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Griffins of Kinsale",
+    "neighborhood": "South Pasadena",
+    "hood": "South Pasadena",
+    "calendar_url": "https://www.griffinsofkinsale.com/",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "The Barkley",
+    "neighborhood": "South Pasadena",
+    "hood": "South Pasadena",
+    "calendar_url": "https://www.google.com/maps/search/?api=1&query=The+Barkley+1400+Huntington+Dr+South+Pasadena",
     "pop_in": true,
     "tag": null
    }

@@ -1,7 +1,7 @@
 {
  "source": "quick_bites",
- "fetched_at": "2026-12-31T19:33:31+00:00",
- "last_attempt_at": "2026-12-31T19:33:31+00:00",
+ "fetched_at": "2026-12-31T21:11:41+00:00",
+ "last_attempt_at": "2026-12-31T21:11:41+00:00",
  "error": null,
  "data": {
   "week": "2026-12-28",
@@ -47,16 +47,16 @@
     "map": "https://www.google.com/maps/search/?api=1&query=The%20Oinkster%2C%202005%20Colorado%20Blvd%2C%20Los%20Angeles%2C%20CA"
    }
   ],
-  "pool_size": 131,
+  "pool_size": 143,
   "counts": {
    "tacos": 30,
-   "burgers": 16,
-   "pizza": 14,
-   "sandwiches": 31,
-   "noodles": 14,
-   "other": 43
+   "burgers": 18,
+   "pizza": 16,
+   "sandwiches": 35,
+   "noodles": 15,
+   "other": 48
   },
-  "left_this_cycle": 119,
+  "left_this_cycle": 131,
   "cycle_used": [
    "Tacos Delta",
    "Viet on Fletcher",

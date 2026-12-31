@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2026-12-31T19:33:31+00:00",
- "last_attempt_at": "2026-12-31T19:33:31+00:00",
+ "fetched_at": "2026-12-31T21:11:40+00:00",
+ "last_attempt_at": "2026-12-31T21:11:40+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -379,6 +379,14 @@
     "link": null,
     "note": "Verify the official site before adding events.",
     "neighborhood": "Silver Lake",
+    "favorite": false
+   },
+   {
+    "name": "SPARC Gallery",
+    "address": "1121 Mission St, South Pasadena, CA 91030",
+    "link": "https://sopasartscouncil.org/",
+    "note": "The South Pasadena Arts Council's gallery, inside the Chamber of Commerce office. Added by the owner on 2026-12-31 (issue #50). Not looked up on a map; the address is from local news stories and the council's own pages. It holds opening receptions for its shows, and the Chamber's Arts Crawl (a few Saturdays a year along Mission Street) stops here. The council's site showed its next show only as 'coming soon' that day, so no event is entered. No Instagram handle was looked up. Verify the official site before adding events.",
+    "neighborhood": "South Pasadena",
     "favorite": false
    },
    {
