@@ -13,7 +13,8 @@ import date_night  # noqa: E402
 import restaurants  # noqa: E402
 
 HOODS = restaurants.load_eastside()
-FEED = json.loads((ROOT / "config" / "restaurants.json").read_text())["more_feeds"][0]  # the real settings
+FEEDS = {f["source_name"]: f for f in json.loads((ROOT / "config" / "restaurants.json").read_text())["more_feeds"]}  # the real settings
+FEED = FEEDS["L.A. TACO"]
 PLACES = [
     {"name": "Zizou", "list": "Restaurants", "neighborhood": "Lincoln Heights"},
     {"name": "Taco Zone", "list": "Quick Bites", "neighborhood": "Echo Park"},
@@ -78,6 +79,31 @@ class FeatureStory(unittest.TestCase):
         self.assertEqual(set(story("A New Bar In Echo Park")), {"title", "link", "published", "kind", "eastside", "source"})
 
 
+class OtherFeeds(unittest.TestCase):
+    def kept(self, title, source="Time Out", paused=(), link="https://www.timeout.com/los-angeles/news/x"):
+        return restaurants.feature_story({**item(title, link=link), "categories": []}, FEEDS[source], HOODS, PLACES, paused)[0]
+
+    def test_time_out_needs_a_food_word(self):
+        self.assertIsNotNone(self.kept("Silver Lake’s new Thai spot has 12 ways to do pad Thai"))
+        self.assertIsNotNone(self.kept("The century-old Original Pantry Cafe will reopen in downtown L.A."))
+        self.assertIsNone(self.kept("More than 600 original manga drawings are coming to this Downtown L.A. museum"))
+        self.assertIsNotNone(self.kept("Oriel in Chinatown", link="https://www.timeout.com/los-angeles/bars/oriel"))
+
+    def test_best_of_lists_are_left_out_but_a_best_new_place_is_not(self):
+        for title in ("The 13 best pizza spots in Silver Lake", "Best Restaurants in Echo Park (2026)", "Where to Eat in Chinatown"):
+            self.assertIsNone(self.kept(title, "Food Journal Magazine"), title)
+        self.assertIsNotNone(self.kept("One of L.A.’s Best Chefs Opens in Echo Park", "Food Journal Magazine"))
+
+    def test_a_paused_place_is_not_a_new_lead(self):
+        paused = [{"name": "Camélia", "list": "Restaurants", "neighborhood": "Downtown LA"}]
+        self.assertIsNone(self.kept("Camélia Adds a Bar in the Arts District", paused=paused))
+
+    def test_a_last_dinner_or_last_call_is_a_closing(self):
+        for title in ("Taco Zone Will Serve Its Last Dinner on January 10", "Taco Zone Announces Last Call"):
+            c = restaurants.feature_story(item(title), FEEDS["Food Journal Magazine"], HOODS, PLACES)[1]
+            self.assertEqual([p["name"] for p in c["places"]], ["Taco Zone"], title)
+
+
 class Closing(unittest.TestCase):
     def test_a_closing_story_naming_a_listed_place_is_flagged(self):
         c = closing("Taco Zone Closes In Echo Park")
@@ -107,10 +133,10 @@ class Suggestions(unittest.TestCase):
     def test_features_are_suggested_unless_the_place_is_on_any_list(self):
         rows = [{"title": t, "link": "https://lataco.com/" + str(i), "eastside": ["Echo Park"], "kind": "Feature", "published": "2026-12-01"}
                 for i, t in enumerate(("Taco Zone Has a New Salsa", "A New Bar In Echo Park"))]
-        with mock.patch.object(date_night, "watched_places", return_value=PLACES), \
+        with mock.patch.object(date_night, "watched_places", side_effect=lambda paused=False: [] if paused else PLACES), \
              mock.patch.object(date_night, "DATA_DIR") as d:
             d.__truediv__.return_value.read_text.return_value = json.dumps({"data": {"stories": rows}})
-            self.assertEqual([s["title"] for s in date_night.suggestions([])], ["A New Bar In Echo Park"])
+            self.assertEqual([s["title"] for s in date_night.leads([])], ["A New Bar In Echo Park"])
 
 
 if __name__ == "__main__":

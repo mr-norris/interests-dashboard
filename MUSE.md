@@ -19,7 +19,7 @@ Muse's scheduled dashboard runs are Wednesday full runs (one for galleries and o
 | **Venue calendars** (daily) | Everything on Permanent Records Roadhouse's calendar page and The High Low's calendar feed (karaoke, trivia, comedy, free nights), used instead of JamBase for those two | `data/venue_pages.json` |
 | **Eventbrite** (each publish) | Comedy and music at Nico's (Baby Battista @ Nico's) and Club Tee Gee's Peacock comedy show; Laugh Factory and Lyric Hyperion comedy; Game Changer Wrestling's Los Angeles shows | The published site's `data/eventbrite_shows.json` (it is never committed to the repo) |
 | **Comedy club calendars** (daily) | The next 30 days at The Comedy Store, The Ice House, Hollywood Improv, The Upstairs, Dynasty Typewriter and The Elysian | `data/comedy_shows.json` |
-| **Eater LA and L.A. TACO feeds** (daily) | Restaurant openings, Eastside reviews and food features, guides | `data/restaurants.json` |
+| **Eater LA, L.A. TACO, Time Out and Food Journal Magazine feeds** (daily) | Restaurant openings, Eastside reviews and food features, guides | `data/restaurants.json` |
 
 `config/instagram-watchlist.json` marks each account with `muse`: **`watch`** (Muse's job), **`skip`** (already covered, or nowhere on the dashboard to put it) or **`hold`** (not used yet). `covered_by` says which source covers it.
 

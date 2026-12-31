@@ -1,5 +1,5 @@
 {
-  "_help": "New restaurants (section 3). Stories come from Eater LA's feed; only headlines, dates and links are kept and shown. 'opening_categories' marks a story as an opening; 'review_categories' stories are kept only when they're in the Eastside. 'guide_categories' stories (weekend guides, best-of lists, roundups) are kept as guides; the owner asked for them on November 28, 2026. 'closing_categories' marks a story as a closing (a closing word in the headline does too); a closing story that names a place on the Restaurants, Drinks or Quick Bites lists opens a GitHub issue asking for a re-check, and nothing is paused or removed by a job. The category name there is a guess by analogy with the openings one: no closing story was in the feed when this was written. 'keep_days' is how long a story stays on the list. 'roundup_url' is Eater's running list of LA openings, linked under the section. 'more_feeds' are other publications' feeds, added by the owner (L.A. TACO's food stories, December 30, 2026). They have no openings category, so a story is kept when its headline or a tag names an Eastside neighborhood and none of its tags is in 'skip_categories'; 'closing_categories' works as above.",
+  "_help": "New restaurants (section 3). Stories come from Eater LA's feed; only headlines, dates and links are kept and shown. 'opening_categories' marks a story as an opening; 'review_categories' stories are kept only when they're in the Eastside. 'guide_categories' stories (weekend guides, best-of lists, roundups) are kept as guides; the owner asked for them on November 28, 2026. 'closing_categories' marks a story as a closing (a closing word in the headline does too); a closing story that names a place on the Restaurants, Drinks or Quick Bites lists opens a GitHub issue asking for a re-check, and nothing is paused or removed by a job. The category name there is a guess by analogy with the openings one: no closing story was in the feed when this was written. 'keep_days' is how long a story stays on the list. 'roundup_url' is Eater's running list of LA openings, linked under the section. 'more_feeds' are other publications' feeds, added by the owner (December 30, 2026: L.A. TACO's food stories, Time Out Los Angeles, Food Journal Magazine). They have no openings category, so a story is kept when its headline or a tag names an Eastside neighborhood and none of its tags is in 'skip_categories'; 'closing_categories' works as above. 'need_words' is for a feed that isn't only about food (Time Out): its story also needs one of these words in the headline or web address. Best-of lists ('The 13 best…', 'Where to…') are always left out. Each new story that isn't about a listed place opens a GitHub issue.",
   "feed_url": "https://la.eater.com/rss/index.xml",
   "source_name": "Eater LA",
   "opening_categories": ["LA Restaurant Openings"],
@@ -12,6 +12,15 @@
       "feed_url": "https://lataco.com/category/food/feed",
       "skip_categories": ["L.A. Taco Guides", "Guides", "News", "Opinion", "Personal Essay", "Politics", "Events", "Site News", "Obituary"],
       "closing_categories": ["Obituary"]
+    },
+    {
+      "source_name": "Time Out",
+      "feed_url": "https://www.timeout.com/los-angeles/feed.rss",
+      "need_words": ["restaurant", "restaurants", "bar", "bars", "cafe", "diner", "dive", "eatery", "bistro", "bakery", "deli", "taco", "tacos", "taqueria", "pizza", "pizzeria", "burger", "burgers", "sandwich", "sandwiches", "bagel", "bagels", "doughnuts", "donuts", "sushi", "omakase", "izakaya", "ramen", "noodle", "noodles", "dumplings", "thai", "barbecue", "bbq", "steakhouse", "coffee", "matcha", "ice cream", "wine", "beer", "brewery", "cocktail", "cocktails", "chef", "menu", "brunch", "dinner", "food", "eats"]
+    },
+    {
+      "source_name": "Food Journal Magazine",
+      "feed_url": "https://www.foodjournalmagazine.com/blog-feed.xml"
     }
   ],
   "keep_days": 60,

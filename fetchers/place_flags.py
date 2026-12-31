@@ -1,12 +1,17 @@
-"""Places worth a re-check: one GitHub issue for each sign that a place on the owner's lists may have closed.
+"""GitHub issues from the restaurant headlines: one for each new place covered in the owner's neighborhoods, and
+one for each sign that a place on his lists may have closed.
 
-No outside site is read here. The one sign so far is a closing story in the Eater LA or L.A. TACO feed that names a place on
-the Restaurants, Drinks or Quick Bites lists (`closings` in data/restaurants.json, written by restaurants.py).
+No outside site is read here; the stories are in data/restaurants.json, written by restaurants.py.
 
-  - One issue per story, labeled "place-check", opened once. The owner closes it when he has looked; a closed
+  - "new-place": an Eastside story about a place that isn't on the Restaurants, Drinks or Quick Bites lists
+    (`leads` in date_night.py; the page's "not on your list yet" shows the newest five). At most 10 a run, so a
+    feed gone wrong can't open a flood; the rest follow the next night.
+  - "place-check": a closing story that names a place on those lists (`closings` in the data).
+
+  - One issue per story, opened once. The owner closes it when he has looked; a closed
     issue is never reopened or repeated, so closing it is how a false alarm is dismissed.
-  - Nothing is paused or removed by a job. The issue says which file to edit.
-  - The page shows nothing about it.
+  - Nothing is added, paused or removed by a job. The page shows nothing about the issues.
+  - Two publications covering the same new place open two issues: a headline alone doesn't say they match.
 
 Run by the daily workflow after the data commit:
 
@@ -23,9 +28,12 @@ import subprocess
 import sys
 
 from common import DATA_DIR
+from date_night import leads, load_candidates
 
 LABEL = "place-check"
-MARK = re.compile(r"<!-- place-check: (\S+) -->")
+LEAD_LABEL = "new-place"
+MAX_LEADS = 10
+MARK = re.compile(r"<!-- (?:place-check|new-place): (\S+) -->")
 FILES = {"Restaurants": "config/date-night-candidates.json", "Drinks": "config/drinks.json",
          "Quick Bites": "config/quick-bites.json"}
 
@@ -70,6 +78,36 @@ def flags(data: dict, mention: str = "") -> list[dict]:
     return [issue_for(c, mention) for c in data.get("closings") or [] if c.get("places") and c.get("link")]
 
 
+def lead_issue(lead: dict, mention: str = "") -> dict:
+    """The title and body of the issue for one story about a place that isn't on the lists."""
+    source, headline, hoods = lead.get("source", "Eater LA"), one_line(lead["title"]), ", ".join(lead["eastside"])
+    body = "\n".join([
+        f"{source} covered a place in {hoods} that doesn't seem to be on the lists:",
+        "",
+        f"[{headline}]({lead['link']}) ({lead['published'][:10]})",
+        "",
+        "**Matched on the headline, web address and tags alone.** It may be an older place, one already listed that the headline doesn't name, "
+        "or not a place to eat at all. Nothing has been added.",
+        "",
+        "- To add it: comment with the list it belongs on (Restaurants, Drinks or Quick Bites). It still has to be "
+        "looked up and added; no job does that.",
+        "- To pass: close this issue. It won't be opened again for this story.",
+        "",
+        f"<!-- new-place: {lead['link']} -->",
+        *([f"cc {mention}"] if mention else []),
+    ])
+    return {"key": lead["link"], "title": f"New place? {headline} ({hoods}; {source})"[:240], "body": body}
+
+
+def new_leads() -> list[dict]:
+    """The stories about places that aren't on the lists. A list that fails its check stops only these."""
+    try:
+        return leads(load_candidates()[0])
+    except SystemExit as e:
+        print(f"[place_flags] no new-place issues this run: {e}", file=sys.stderr)
+        return []
+
+
 def reported(bodies: list[str]) -> set[str]:
     """The stories that already have an issue, open or closed."""
     return {m.group(1) for b in bodies for m in MARK.finditer(b or "")}
@@ -82,6 +120,17 @@ def gh(*args: str, stdin: str | None = None) -> str:
     return done.stdout
 
 
+def open_issues(label: str, color: str, about: str, wanted: list[dict], most: int | None) -> None:
+    gh("label", "create", label, "--color", color, "--description", about, "--force")
+    have = reported([i.get("body") or "" for i in json.loads(
+        gh("issue", "list", "--label", label, "--state", "all", "--limit", "1000", "--json", "body"))])
+    todo = [w for w in wanted if w["key"] not in have]
+    print(f"[place_flags] {label}: {len(wanted)} stories, {len(todo)} not reported yet")
+    for w in todo[:most]:
+        print("[place_flags] opened", gh("issue", "create", "--title", w["title"], "--label", label, "--body-file", "-",
+                                         stdin=w["body"]).strip())
+
+
 def main() -> int:
     dry = "--dry-run" in sys.argv
     try:
@@ -90,24 +139,25 @@ def main() -> int:
         print(f"[place_flags] can't read data/restaurants.json: {e}", file=sys.stderr)
         return 1
     owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip()  # so GitHub emails the repository's owner
-    wanted = flags(data, mention=f"@{owner}" if owner else "")
-    if not wanted:
-        print("[place_flags] no closing story names a listed place")
-        return 0
-    if dry:
-        for w in wanted:
-            print(f"--- would open (unless already reported): {w['title']}\n{w['body']}\n")
-        return 0
-    gh("label", "create", LABEL, "--color", "FBCA04", "--description", "A sign that a listed place may have closed", "--force")
-    have = reported([i.get("body") or "" for i in json.loads(
-        gh("issue", "list", "--label", LABEL, "--state", "all", "--limit", "500", "--json", "body"))])
-    for w in wanted:
-        if w["key"] in have:
-            print(f"[place_flags] already reported: {w['title']}")
+    mention = f"@{owner}" if owner else ""
+    ok = True
+    for label, color, about, wanted, most in (
+        (LABEL, "FBCA04", "A sign that a listed place may have closed", flags(data, mention), None),
+        (LEAD_LABEL, "0E8A16", "A place in the news that isn't on the lists", [lead_issue(x, mention) for x in new_leads()], MAX_LEADS),
+    ):
+        if not wanted:
+            print(f"[place_flags] {label}: nothing to report")
             continue
-        print("[place_flags] opened", gh("issue", "create", "--title", w["title"], "--label", LABEL, "--body-file", "-",
-                                         stdin=w["body"]).strip())
-    return 0
+        if dry:
+            for w in wanted:
+                print(f"--- would open (unless already reported): {w['title']}\n{w['body']}\n")
+            continue
+        try:
+            open_issues(label, color, about, wanted, most)
+        except RuntimeError as e:  # one kind failing leaves the other alone
+            print(f"[place_flags] {label}: {e}", file=sys.stderr)
+            ok = False
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

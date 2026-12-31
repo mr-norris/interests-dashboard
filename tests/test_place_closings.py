@@ -1,9 +1,11 @@
 """Closing stories that name a listed place (fetchers/restaurants.py), and the issues opened for them
 (fetchers/place_flags.py)."""
 
+import json
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "fetchers"))
 
@@ -105,6 +107,27 @@ class Issues(unittest.TestCase):
     def test_a_story_already_reported_is_recognised_open_or_closed(self):
         issue = place_flags.issue_for(self.CLOSING)
         self.assertEqual(place_flags.reported([issue["body"], "an unrelated issue", ""]), {issue["key"]})
+
+    LEAD = {"title": "A [New] Bar\nIn Echo Park @all", "link": "https://lataco.com/new-bar", "published": "2026-12-20T18:00:00+00:00",
+            "eastside": ["Echo Park"], "source": "L.A. TACO"}
+
+    def test_a_new_place_gets_its_own_issue(self):
+        issue = place_flags.lead_issue(self.LEAD, mention="@someone")
+        self.assertEqual(issue["title"], "New place? A (New) Bar In Echo Park ＠all (Echo Park; L.A. TACO)")
+        for part in ("L.A. TACO covered a place in Echo Park", "(https://lataco.com/new-bar) (2026-12-20)", "cc @someone"):
+            self.assertIn(part, issue["body"])
+        self.assertEqual(place_flags.reported([issue["body"]]), {"https://lataco.com/new-bar"})
+
+    def test_reported_leads_are_skipped_and_a_run_opens_only_so_many(self):
+        wanted = [place_flags.lead_issue({**self.LEAD, "link": f"https://lataco.com/{i}"}) for i in range(5)]
+        calls = []
+
+        def gh(*args, stdin=None):
+            calls.append((args[:2], stdin))
+            return json.dumps([{"body": wanted[0]["body"]}]) if args[:2] == ("issue", "list") else "url"
+        with mock.patch.object(place_flags, "gh", gh):
+            place_flags.open_issues("new-place", "0E8A16", "x", wanted, 2)
+        self.assertEqual([s for a, s in calls if a == ("issue", "create")], [wanted[1]["body"], wanted[2]["body"]])
 
     def test_only_stories_that_name_a_place_get_an_issue(self):
         data = {"closings": [self.CLOSING, {**self.CLOSING, "link": "https://la.eater.com/y", "places": []}]}

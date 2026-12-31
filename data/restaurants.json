@@ -1,7 +1,7 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-31T02:42:03+00:00",
- "last_attempt_at": "2026-12-31T02:42:03+00:00",
+ "fetched_at": "2026-12-31T02:52:26+00:00",
+ "last_attempt_at": "2026-12-31T02:52:26+00:00",
  "error": null,
  "data": {
   "stories": [
@@ -76,6 +76,26 @@
     "kind": "Guide",
     "eastside": [],
     "source": "Eater LA"
+   },
+   {
+    "title": "Souu LA Brought Taiwanese Breakfast to the Old Angry Egret Space in Chinatown",
+    "link": "https://www.foodjournalmagazine.com/post/souu-la-brought-taiwanese-breakfast-to-the-old-angry-egret-space-in-chinatown",
+    "published": "2026-12-17T16:23:56+00:00",
+    "kind": "Feature",
+    "eastside": [
+     "Downtown LA"
+    ],
+    "source": "Food Journal Magazine"
+   },
+   {
+    "title": "Zui by Osen Is an Eight-Seat French-Japanese Omakase Counter in Silver Lake",
+    "link": "https://www.foodjournalmagazine.com/post/zui-by-osen-is-an-eight-seat-french-japanese-omakase-counter-in-silver-lake",
+    "published": "2026-12-17T16:23:12+00:00",
+    "kind": "Feature",
+    "eastside": [
+     "Silver Lake"
+    ],
+    "source": "Food Journal Magazine"
    },
    {
     "title": "La Morocha Brings Ensenada’s Seafood Swagger to the Arts District",
@@ -326,6 +346,16 @@
      "Los Feliz"
     ],
     "source": "L.A. TACO"
+   },
+   {
+    "title": "This legendary Los Feliz dive could close after 50 years—here’s the latest on its lease situation",
+    "link": "https://www.timeout.com/los-angeles/news/this-legendary-los-feliz-dive-could-close-after-50-yearsheres-the-latest-on-its-lease-situation-110226",
+    "published": "2026-11-02T20:25:00+00:00",
+    "kind": "Feature",
+    "eastside": [
+     "Los Feliz"
+    ],
+    "source": "Time Out"
    }
   ],
   "closings": [],
@@ -334,6 +364,16 @@
     "ok": true,
     "error": null,
     "in_feed": 10
+   },
+   "Time Out": {
+    "ok": true,
+    "error": null,
+    "in_feed": 100
+   },
+   "Food Journal Magazine": {
+    "ok": true,
+    "error": null,
+    "in_feed": 20
    }
   },
   "keep_days": 60,

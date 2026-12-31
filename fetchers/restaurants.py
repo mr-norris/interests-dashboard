@@ -15,10 +15,12 @@ Source: Eater LA's Atom feed (https://la.eater.com/rss/index.xml), no key.
     removes a place: a match is a name in a headline or web address, so it may be another place or a
     temporary closure.
 
-Second source: the other feeds in `more_feeds` (L.A. TACO's food feed, RSS, no key), read once a run each.
+Then the other feeds in `more_feeds` (L.A. TACO's food feed, Time Out Los Angeles, Food Journal Magazine; RSS, no
+key), read once a run each.
   - They have no "openings" category, so a story is kept when its headline, web address or one of its tags
     names an Eastside neighborhood, and none of its tags is in the feed's `skip_categories` (guides, news,
-    opinion). Its kind is "Feature". The one-line summary isn't used: it names places in passing.
+    opinion). Best-of lists are left out, and a feed that isn't only about food (Time Out) also needs one of its
+    `need_words` in the headline or web address. Its kind is "Feature". The one-line summary isn't used: it names places in passing.
   - A story whose headline, web address or tags name a place on the owner's lists isn't a new lead, so it
     isn't kept. The place must be in a neighborhood the story names: a story can mention a listed place
     elsewhere on its way to a new one.
@@ -71,7 +73,8 @@ def eastside_matches(text: str, hoods: list[dict]) -> list[str]:
 
 # Whole words or phrases in a headline, after words() has evened it out. Bare "close" is left out ("close to").
 CLOSING_WORDS = ("closing", "closes", "closed", "closure", "closures", "to close", "will close", "shutter", "shutters",
-                 "shuttered", "shuttering", "last day", "final day", "final service", "says goodbye", "calls it quits")
+                 "shuttered", "shuttering", "last day", "final day", "final service", "last call", "last dinner", "serve its last", "shutting its doors",
+                 "shutting down", "says goodbye", "calls it quits")
 # The owner's lists of places: file, the key its entries sit under, and the list's name on the page.
 PLACE_LISTS = (("date-night-candidates.json", "candidates", "Restaurants"), ("drinks.json", "bars", "Drinks"),
                ("quick-bites.json", "places", "Quick Bites"))
@@ -114,8 +117,8 @@ def name_keys(name: str) -> list[str]:
     return keys
 
 
-def watched_places() -> list[dict]:
-    """Every active place on the three lists. A list that can't be read is skipped here with a note: its own
+def watched_places(paused: bool = False) -> list[dict]:
+    """Every active place on the three lists, or every paused one. A list that can't be read is skipped here with a note: its own
     job reports the mistake, and the feed job shouldn't fail over it."""
     out = []
     for file, key, label in PLACE_LISTS:
@@ -125,7 +128,7 @@ def watched_places() -> list[dict]:
             print(f"[restaurants] closings: skipping config/{file}: {e}", file=sys.stderr)
             continue
         for p in rows:
-            if isinstance(p, dict) and p.get("name") and not p.get("paused"):
+            if isinstance(p, dict) and p.get("name") and bool(p.get("paused")) == paused:
                 out.append({"name": p["name"], "list": label, "neighborhood": p.get("neighborhood")})
     return out
 
@@ -199,8 +202,15 @@ def story_slug(link: str) -> str:
     return link.split("://", 1)[-1].split("/", 1)[-1].replace("-", " ").replace("/", " ")
 
 
-def feature_story(item: dict, feed: dict, hoods: list[dict], places: list[dict]) -> tuple[dict | None, dict | None]:
-    """(the story to keep, the closing to flag) for one story from a feed without an openings category."""
+def is_guide(title: str) -> bool:
+    """True for a best-of list: "The 13 best pizzas…", "Best French Restaurants…", "Where to eat…"."""
+    return bool(re.match(r" (the )?(\d+ )?best | where to ", words(title)))
+
+
+def feature_story(item: dict, feed: dict, hoods: list[dict], places: list[dict],
+                  paused: list[dict] = ()) -> tuple[dict | None, dict | None]:
+    """(the story to keep, the closing to flag) for one story from a feed without an openings category.
+    A place the owner has paused is still one he knows, so a story about it isn't a new lead either."""
     tags = item["categories"]
     lower = {t.casefold() for t in tags}
     text = f"{item['title']} {story_slug(item['link'])}"
@@ -212,7 +222,11 @@ def feature_story(item: dict, feed: dict, hoods: list[dict], places: list[dict])
     closing_cats = {c.casefold() for c in feed.get("closing_categories") or []}
     if is_closing(item["title"], lower, closing_cats):
         return None, ({**base, "places": list(named.values()), "source": feed["source_name"]} if named else None)
-    if not hits or any(p["neighborhood"] in hits for p in named.values()) or lower & {c.casefold() for c in feed.get("skip_categories") or []}:
+    known = [*named.values(), *(p for t in (text, *tags) for p in closing_matches(t, hits, paused))]
+    need = feed.get("need_words") or []
+    if is_guide(item["title"]) or (need and not any(words(w) in words(text) for w in need)):
+        return None, None
+    if not hits or any(p["neighborhood"] in hits for p in known) or lower & {c.casefold() for c in feed.get("skip_categories") or []}:
         return None, None
     return {**base, "kind": "Feature", "eastside": hits, "source": feed["source_name"]}, None
 
@@ -241,7 +255,7 @@ def fetch() -> dict:
     previous = previous_data.get("stories", [])
     stories = {s["link"]: s for s in previous}
     closing_cats = set(cfg.get("closing_categories") or [])
-    places = watched_places()
+    places, paused = watched_places(), watched_places(paused=True)
     closings = {c["link"]: c for c in previous_data.get("closings", [])}
 
     for item in read_feed(cfg["feed_url"]):
@@ -285,7 +299,7 @@ def fetch() -> dict:
             continue
         kept_now = 0
         for item in items:
-            story, closing = feature_story(item, feed, hoods, places)
+            story, closing = feature_story(item, feed, hoods, places, paused)
             for store, row in ((stories, story), (closings, closing)):
                 if row:
                     store[item["link"]] = row

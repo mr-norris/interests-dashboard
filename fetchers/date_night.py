@@ -127,15 +127,16 @@ def map_url(c: dict) -> str:
     return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(q)
 
 
-def suggestions(cands: list[dict]) -> list[dict]:
+def leads(cands: list[dict]) -> list[dict]:
     """Eastside opening, review and feature stories from data/restaurants.json whose headline names no candidate
-    and no place on the Drinks or Quick Bites lists in the story's neighborhood."""
+    and no place on the three lists, paused ones included, in the story's neighborhood. place_flags.py opens an
+    issue for each; the page lists the newest five."""
     try:
         stories = (json.loads((DATA_DIR / "restaurants.json").read_text()).get("data") or {}).get("stories", [])
     except (FileNotFoundError, json.JSONDecodeError):
         return []
     names = [norm(c["name"]) for c in cands]
-    listed = watched_places()
+    listed = watched_places() + watched_places(paused=True)
     out = []
     for s in stories:
         if not s.get("eastside") or s.get("kind") not in ("Opening", "Review", "Feature"):
@@ -144,8 +145,9 @@ def suggestions(cands: list[dict]) -> list[dict]:
         if any(f" {n} " in title for n in names) or any(
                 p["neighborhood"] in s["eastside"] for p in closing_matches(s["title"], s["eastside"], listed)):
             continue
-        out.append({"title": s["title"], "link": s["link"], "eastside": s["eastside"], "published": s["published"]})
-    return out[:5]
+        out.append({"title": s["title"], "link": s["link"], "eastside": s["eastside"], "published": s["published"],
+                    "source": s.get("source", "Eater LA")})
+    return out
 
 
 def fetch() -> dict:
@@ -202,7 +204,7 @@ def fetch() -> dict:
         "left_this_cycle": len([c for c in cands if c["name"] not in cycle_used]),
         "cycle_used": cycle_used,
         "history": history[-52:],
-        "suggestions": suggestions(cands),
+        "suggestions": leads(cands)[:5],
     }
 
 
