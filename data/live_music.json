@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-31T19:00:04+00:00",
- "last_attempt_at": "2026-12-31T19:00:04+00:00",
+ "fetched_at": "2026-12-31T19:33:31+00:00",
+ "last_attempt_at": "2026-12-31T19:33:31+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -505,6 +505,20 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Trivia Night",
+    "venue": "Spoke Bicycle Cafe",
+    "start": "2027-01-03T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.spokebicyclecafe.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
     "tag": null,
     "source": "manual"
    },
@@ -1652,6 +1666,20 @@
     "source": "manual"
    },
    {
+    "title": "Trivia Night",
+    "venue": "Spoke Bicycle Cafe",
+    "start": "2027-01-10T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.spokebicyclecafe.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Vibration Centre",
     "venue": "Old Towne Pub",
     "start": "2027-01-10T18:00:00-08:00",
@@ -2769,6 +2797,20 @@
     "source": "manual"
    },
    {
+    "title": "Trivia Night",
+    "venue": "Spoke Bicycle Cafe",
+    "start": "2027-01-17T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.spokebicyclecafe.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Karaoke",
     "venue": "Verdugo Bar",
     "start": "2027-01-17T19:00:00-08:00",
@@ -3831,6 +3873,20 @@
     "recurring": true,
     "tracked": [],
     "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Trivia Night",
+    "venue": "Spoke Bicycle Cafe",
+    "start": "2027-01-24T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.spokebicyclecafe.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
     "tag": null,
     "source": "manual"
    },
@@ -5348,6 +5404,22 @@
     "neighborhood": "Glassell Park",
     "hood": "Glassell Park",
     "calendar_url": "https://www.littleripper.la/events",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Spoke Bicycle Cafe",
+    "neighborhood": "Frogtown",
+    "hood": "Frogtown",
+    "calendar_url": "https://www.spokebicyclecafe.com/",
+    "pop_in": true,
+    "tag": null
+   },
+   {
+    "name": "Frogtown Brewery",
+    "neighborhood": "Frogtown",
+    "hood": "Frogtown",
+    "calendar_url": "https://www.frogtownbrewery.com/",
     "pop_in": true,
     "tag": null
    }
