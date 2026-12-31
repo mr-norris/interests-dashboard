@@ -1,7 +1,7 @@
 {
  "source": "date_night",
- "fetched_at": "2026-12-31T02:09:22+00:00",
- "last_attempt_at": "2026-12-31T02:09:22+00:00",
+ "fetched_at": "2026-12-31T02:42:04+00:00",
+ "last_attempt_at": "2026-12-31T02:42:04+00:00",
  "error": null,
  "data": {
   "week": "2026-12-28",
@@ -196,6 +196,31 @@
     ]
    }
   ],
-  "suggestions": []
+  "suggestions": [
+   {
+    "title": "NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home",
+    "link": "https://lataco.com/bun-bun-bakery-swedish",
+    "eastside": [
+     "Highland Park"
+    ],
+    "published": "2026-11-25T21:59:56+00:00"
+   },
+   {
+    "title": "Try Mexico City’s El Tigre Silencioso Before One of Mexico’s Best Chefs Opens His Arts District Restaurant Next Week",
+    "link": "https://lataco.com/hussong-tigre-silencioso-seco-saade",
+    "eastside": [
+     "Downtown LA"
+    ],
+    "published": "2026-11-13T18:48:42+00:00"
+   },
+   {
+    "title": "Ye Rustic Inn (and Its 50 Years Worth of Regulars) Are Not Going Down Without a Fight",
+    "link": "https://lataco.com/ye-rustic-inn-landlord",
+    "eastside": [
+     "Los Feliz"
+    ],
+    "published": "2026-11-05T19:11:21+00:00"
+   }
+  ]
  }
 }

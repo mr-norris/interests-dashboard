@@ -1,6 +1,6 @@
 """Places worth a re-check: one GitHub issue for each sign that a place on the owner's lists may have closed.
 
-No outside site is read here. The one sign so far is a closing story in the Eater LA feed that names a place on
+No outside site is read here. The one sign so far is a closing story in the Eater LA or L.A. TACO feed that names a place on
 the Restaurants, Drinks or Quick Bites lists (`closings` in data/restaurants.json, written by restaurants.py).
 
   - One issue per story, labeled "place-check", opened once. The owner closes it when he has looked; a closed

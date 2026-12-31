@@ -80,8 +80,8 @@ jobs:
         working-directory: fetchers
         run: python art.py
 
-      # Eater LA's feed holds only its 10 newest stories, so this runs daily and keeps a running list.
-      - name: New restaurants (Eater LA)
+      # Each feed holds only its 10 newest stories, so this runs daily and keeps a running list.
+      - name: Restaurant headlines (Eater LA, L.A. TACO)
         continue-on-error: true
         working-directory: fetchers
         run: python restaurants.py

@@ -1206,17 +1206,17 @@ function renderDateNight(file) {
       back.addEventListener("click", () => { state = null; dnSaveState(null); draw(d.picks || []); });
       controls.append(back);
     }
-    foot.append(controls);
     // No line explaining the picks or the Refresh (owner, December 8, 2026: less text on the page).
     if (d.suggestions && d.suggestions.length) {
-      const s = el("span");
-      s.append("New on the Eastside, not on your list yet: ");
+      const s = el("span", "dn-leads"); // above the button, which stays level with the one beside it
+      s.append("On the Eastside, not on your list yet: ");
       d.suggestions.forEach((x, i) => {
         if (i) s.append("; ");
         s.append(safeLink(x.link, x.title), ` (${x.eastside.join(", ")})`);
       });
       foot.append(s);
     }
+    foot.append(controls);
     const fail = failureNote(file);
     root.replaceChildren(...[fail, ul, foot].filter(Boolean));
   };

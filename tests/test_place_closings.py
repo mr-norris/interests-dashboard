@@ -51,6 +51,10 @@ class NameKeys(unittest.TestCase):
     def test_a_generic_last_word_stays_when_one_word_would_be_left(self):
         self.assertEqual(restaurants.name_keys("Homage Brewing"), ["homage brewing"])
 
+    def test_a_neighborhood_is_never_the_short_form(self):
+        self.assertEqual(restaurants.name_keys("Highland Park Brewery"), ["highland park brewery"])
+        self.assertEqual(restaurants.name_keys("Eagle Rock Brewery"), ["eagle rock brewery"])
+
     def test_a_leading_bar_stays(self):
         self.assertEqual(restaurants.name_keys("Bar Flores"), ["bar flores"])
 

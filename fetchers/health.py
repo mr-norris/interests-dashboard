@@ -34,7 +34,7 @@ HISTORY = 7
 # (data file, label, max age in hours)
 FRESHNESS = [
     ("weather", "Weather", 6), ("word_of_day", "Word of the day", 36),
-    ("restaurants", "New restaurants (Eater LA)", 36), ("date_night", "Date night", 36), ("drinks", "Drinks", 36), ("quick_bites", "Quick Bites", 36), ("art", "Art", 36),
+    ("restaurants", "Restaurant headlines (Eater LA, L.A. TACO)", 36), ("date_night", "Date night", 36), ("drinks", "Drinks", 36), ("quick_bites", "Quick Bites", 36), ("art", "Art", 36),
     ("comedy", "Comedy venue list", 36), ("comedy_shows", "Comedy calendars", 36), ("venue_pages", "Venue calendars", 36),
     ("jambase", "JamBase", 36), ("live_music", "Live music", 36), ("repertory", "Repertory film", 36),
     ("nineteen_hz", "19hz.info listing", 36), ("adventurers_club", "The Adventurers' Club's calendar", 36),
@@ -136,6 +136,11 @@ def fetch() -> dict:
         for club, c in ((load(name).get("data") or {}).get(key) or {}).items():
             if not c.get("ok"):
                 add(f"reader:{club}", f"{club}'s calendar", "fail", f"couldn't be read: {str(c.get('error'))[:140]}; showing the last good shows")
+
+    # The restaurant feeds read beside Eater LA's (restaurants.py keeps each one's error to itself).
+    for feed, c in ((load("restaurants").get("data") or {}).get("feeds") or {}).items():
+        if not c.get("ok"):
+            add(f"reader:{feed}", f"{feed}'s feed", "fail", f"couldn't be read: {str(c.get('error'))[:140]}; its earlier stories stay")
 
     # Eventbrite is built at deploy time; check the published copy.
     eb = published_eventbrite()

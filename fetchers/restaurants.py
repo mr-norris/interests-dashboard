@@ -15,6 +15,16 @@ Source: Eater LA's Atom feed (https://la.eater.com/rss/index.xml), no key.
     removes a place: a match is a name in a headline or web address, so it may be another place or a
     temporary closure.
 
+Second source: the other feeds in `more_feeds` (L.A. TACO's food feed, RSS, no key), read once a run each.
+  - They have no "openings" category, so a story is kept when its headline, web address or one of its tags
+    names an Eastside neighborhood, and none of its tags is in the feed's `skip_categories` (guides, news,
+    opinion). Its kind is "Feature". The one-line summary isn't used: it names places in passing.
+  - A story whose headline, web address or tags name a place on the owner's lists isn't a new lead, so it
+    isn't kept. The place must be in a neighborhood the story names: a story can mention a listed place
+    elsewhere on its way to a new one.
+  - Such a feed failing leaves the rest alone: its earlier stories stay, and its error is kept under `feeds`,
+    which the health check reads.
+
 Run daily. Writes data/restaurants.json.
 """
 
@@ -27,6 +37,8 @@ import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from functools import lru_cache
 from html import unescape
 
 from common import DATA_DIR, USER_AGENT, load_config, run
@@ -76,9 +88,16 @@ def is_closing(title: str, categories, closing_categories) -> bool:
     return any(f" {w} " in hay for w in CLOSING_WORDS)
 
 
+@lru_cache(maxsize=1)
+def hood_names() -> frozenset[str]:
+    """Every name an Eastside neighborhood goes by, as words() text."""
+    return frozenset(words(n).strip() for h in load_eastside() for n in h["names"])
+
+
 def name_keys(name: str) -> list[str]:
     """The forms of a place's name to look for, as words() text: the name without a leading "The", and the
-    same without a generic last word when at least two words are left ("Justine's Wine Bar" as "Justine's")."""
+    same without a generic last word when at least two words are left ("Justine's Wine Bar" as "Justine's"),
+    unless what is left is only a neighborhood ("Highland Park Brewery" isn't every Highland Park story)."""
     w = words(name).split()
     if len(w) > 1 and w[0] == "the":
         w = w[1:]
@@ -88,7 +107,9 @@ def name_keys(name: str) -> list[str]:
     for tail in NAME_TAILS:
         t = tail.split()
         if len(w) - len(t) >= 2 and w[-len(t):] == t:
-            keys.append(" ".join(w[:-len(t)]))
+            short = " ".join(w[:-len(t)])
+            if short not in hood_names():
+                keys.append(short)
             break
     return keys
 
@@ -148,11 +169,63 @@ def read_feed(url: str) -> list[dict]:
     return out
 
 
+def parse_rss(xml: bytes) -> list[dict]:
+    """The stories in an RSS feed: headline, link, date and tags."""
+    out = []
+    for e in ET.fromstring(xml).iter("item"):
+        title = unescape(e.findtext("title") or "").strip()
+        link = (e.findtext("link") or "").strip()
+        published = e.findtext("pubDate")
+        if not (title and link.startswith("https://") and published):
+            continue
+        out.append({
+            "title": title,
+            "link": link,
+            "published": parsedate_to_datetime(published).astimezone(timezone.utc).isoformat(),
+            "categories": [c.text.strip() for c in e.findall("category") if c.text and c.text.strip()],
+        })
+    if not out:
+        raise ValueError("no stories found in the feed")
+    return out
+
+
+def read_rss(url: str) -> list[dict]:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return parse_rss(resp.read())
+
+
+def story_slug(link: str) -> str:
+    return link.split("://", 1)[-1].split("/", 1)[-1].replace("-", " ").replace("/", " ")
+
+
+def feature_story(item: dict, feed: dict, hoods: list[dict], places: list[dict]) -> tuple[dict | None, dict | None]:
+    """(the story to keep, the closing to flag) for one story from a feed without an openings category."""
+    tags = item["categories"]
+    lower = {t.casefold() for t in tags}
+    text = f"{item['title']} {story_slug(item['link'])}"
+    # Each tag is matched by itself, so two side by side can't make a name.
+    found = set(eastside_matches(text, hoods)).union(*(eastside_matches(t, hoods) for t in tags))
+    hits = [h["name"] for h in hoods if h["name"] in found]
+    named = {p["name"]: p for t in (text, *tags) for p in closing_matches(t, hits, places)}
+    base = {"title": item["title"], "link": item["link"], "published": item["published"]}
+    closing_cats = {c.casefold() for c in feed.get("closing_categories") or []}
+    if is_closing(item["title"], lower, closing_cats):
+        return None, ({**base, "places": list(named.values()), "source": feed["source_name"]} if named else None)
+    if not hits or any(p["neighborhood"] in hits for p in named.values()) or lower & {c.casefold() for c in feed.get("skip_categories") or []}:
+        return None, None
+    return {**base, "kind": "Feature", "eastside": hits, "source": feed["source_name"]}, None
+
+
 def fetch() -> dict:
     cfg = load_config("restaurants.json")
     for k in ("feed_url", "opening_categories", "roundup_url"):
         if not cfg.get(k):
             raise SystemExit(f"config/restaurants.json is missing '{k}'")
+    more_feeds = cfg.get("more_feeds") or []
+    for f in more_feeds:
+        if not (isinstance(f, dict) and f.get("source_name") and str(f.get("feed_url", "")).startswith("https://")):
+            raise SystemExit("config/restaurants.json: each entry in 'more_feeds' needs 'source_name' and an https 'feed_url'")
     hoods = load_eastside()
     keep_days = int(cfg.get("keep_days", 60))
     openings = set(cfg["opening_categories"])
@@ -175,7 +248,7 @@ def fetch() -> dict:
         if item["link"].rstrip("/") == roundup:
             continue
         cats = set(item["categories"])
-        slug = item["link"].split("://", 1)[-1].split("/", 1)[-1].replace("-", " ").replace("/", " ")
+        slug = story_slug(item["link"])
         hits = eastside_matches(f"{item['title']} {slug}", hoods)
         if is_closing(item["title"], cats, closing_cats):
             named = closing_matches(f"{item['title']} {slug}", hits, places)
@@ -201,6 +274,27 @@ def fetch() -> dict:
             "source": cfg.get("source_name", "Eater LA"),
         }
 
+    feeds = {}
+    for feed in more_feeds:
+        name = feed["source_name"]
+        try:
+            items = read_rss(feed["feed_url"])
+        except Exception as e:  # one feed failing leaves the others, and its own earlier stories, alone
+            feeds[name] = {"ok": False, "error": f"{type(e).__name__}: {e}"}
+            print(f"[restaurants] {name}: {feeds[name]['error']}", file=sys.stderr)
+            continue
+        kept_now = 0
+        for item in items:
+            story, closing = feature_story(item, feed, hoods, places)
+            for store, row in ((stories, story), (closings, closing)):
+                if row:
+                    store[item["link"]] = row
+                else:
+                    store.pop(item["link"], None)
+            kept_now += bool(story)
+        feeds[name] = {"ok": True, "error": None, "in_feed": len(items)}
+        print(f"[restaurants] {name}: {len(items)} stories in the feed, {kept_now} on the Eastside kept", file=sys.stderr)
+
     cutoff = (datetime.now(timezone.utc) - timedelta(days=keep_days)).isoformat()
     kept = sorted((s for s in stories.values() if s["published"] >= cutoff), key=lambda s: s["published"], reverse=True)
     flagged = sorted((c for c in closings.values() if c["published"] >= cutoff), key=lambda c: c["published"], reverse=True)
@@ -209,6 +303,7 @@ def fetch() -> dict:
     return {
         "stories": kept,
         "closings": flagged,
+        "feeds": feeds,
         "keep_days": keep_days,
         "roundup_url": cfg["roundup_url"],
         "source_name": cfg.get("source_name", "Eater LA"),

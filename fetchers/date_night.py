@@ -26,6 +26,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from common import DATA_DIR, eastside_buttons, load_config, run
+from restaurants import closing_matches, watched_places
 
 LA = ZoneInfo("America/Los_Angeles")
 PRICES = {"$$", "$$$", "$$$$"}
@@ -127,18 +128,21 @@ def map_url(c: dict) -> str:
 
 
 def suggestions(cands: list[dict]) -> list[dict]:
-    """Eastside opening/review stories from data/restaurants.json whose headline names no candidate."""
+    """Eastside opening, review and feature stories from data/restaurants.json whose headline names no candidate
+    and no place on the Drinks or Quick Bites lists in the story's neighborhood."""
     try:
         stories = (json.loads((DATA_DIR / "restaurants.json").read_text()).get("data") or {}).get("stories", [])
     except (FileNotFoundError, json.JSONDecodeError):
         return []
     names = [norm(c["name"]) for c in cands]
+    listed = watched_places()
     out = []
     for s in stories:
-        if not s.get("eastside") or s.get("kind") not in ("Opening", "Review"):
+        if not s.get("eastside") or s.get("kind") not in ("Opening", "Review", "Feature"):
             continue
         title = f" {norm(s['title'])} "
-        if any(f" {n} " in title for n in names):
+        if any(f" {n} " in title for n in names) or any(
+                p["neighborhood"] in s["eastside"] for p in closing_matches(s["title"], s["eastside"], listed)):
             continue
         out.append({"title": s["title"], "link": s["link"], "eastside": s["eastside"], "published": s["published"]})
     return out[:5]

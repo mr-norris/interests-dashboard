@@ -1,7 +1,7 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-30T08:23:36+00:00",
- "last_attempt_at": "2026-12-30T08:23:36+00:00",
+ "fetched_at": "2026-12-31T02:42:03+00:00",
+ "last_attempt_at": "2026-12-31T02:42:03+00:00",
  "error": null,
  "data": {
   "stories": [
@@ -232,6 +232,16 @@
     "source": "Eater LA"
    },
    {
+    "title": "NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home",
+    "link": "https://lataco.com/bun-bun-bakery-swedish",
+    "published": "2026-11-25T21:59:56+00:00",
+    "kind": "Feature",
+    "eastside": [
+     "Highland Park"
+    ],
+    "source": "L.A. TACO"
+   },
+   {
     "title": "Sous Sous Is the Dining Celebration Silver Lake Has Been Waiting For",
     "link": "https://la.eater.com/dining-report/308721/sous-sous-silver-lake-review",
     "published": "2026-11-25T21:40:00+00:00",
@@ -296,9 +306,36 @@
     "kind": "Guide",
     "eastside": [],
     "source": "Eater LA"
+   },
+   {
+    "title": "Try Mexico City’s El Tigre Silencioso Before One of Mexico’s Best Chefs Opens His Arts District Restaurant Next Week",
+    "link": "https://lataco.com/hussong-tigre-silencioso-seco-saade",
+    "published": "2026-11-13T18:48:42+00:00",
+    "kind": "Feature",
+    "eastside": [
+     "Downtown LA"
+    ],
+    "source": "L.A. TACO"
+   },
+   {
+    "title": "Ye Rustic Inn (and Its 50 Years Worth of Regulars) Are Not Going Down Without a Fight",
+    "link": "https://lataco.com/ye-rustic-inn-landlord",
+    "published": "2026-11-05T19:11:21+00:00",
+    "kind": "Feature",
+    "eastside": [
+     "Los Feliz"
+    ],
+    "source": "L.A. TACO"
    }
   ],
   "closings": [],
+  "feeds": {
+   "L.A. TACO": {
+    "ok": true,
+    "error": null,
+    "in_feed": 10
+   }
+  },
   "keep_days": 60,
   "roundup_url": "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles",
   "source_name": "Eater LA",
