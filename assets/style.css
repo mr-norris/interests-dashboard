@@ -284,7 +284,7 @@ details.schedule[open] summary::after { content: "–"; }
 .tonight-filter[aria-pressed="true"], .drinks-filter[aria-pressed="true"], .hood-filter[aria-pressed="true"] { color: var(--surface); background: var(--accent); border-color: var(--accent); }
 .tonight-filter:focus-visible, .drinks-filter:focus-visible, .hood-filter:focus-visible, .hood-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #tonight-body { gap: 0; }
-/* Quick Bites: a search box for kinds of food, in the place Drinks has its buttons. */
+/* Quick Bites and Restaurants: a search box for kinds of food, in the place Drinks has its buttons. */
 .qb-search { margin-bottom: 8px; }
 .qb-search input {
   font: inherit; font-size: 0.875rem; line-height: 1.3; color: var(--fg); background: var(--surface);

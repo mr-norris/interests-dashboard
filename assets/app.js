@@ -936,7 +936,9 @@ function fitTonight() {
     const hasView = !!root.querySelector("details.on-view");
     // The filter buttons sit above the list, so they come out of the height the restaurant cards allow.
     const height = (node) => (node ? node.getBoundingClientRect().height : 0);
-    const limit = dn && dn.querySelector(".dn-cards") ? height(dn) - (bar ? height(bar) + 8 : 0) : 0;
+    // The restaurants' search box sits above their cards the same way, so it goes into what they allow.
+    const dnBar = document.getElementById("datenight-filters");
+    const limit = dn && dn.querySelector(".dn-cards") ? height(dn) + (dnBar ? height(dnBar) + 8 : 0) - (bar ? height(bar) + 8 : 0) : 0;
     if (!limit || root.getBoundingClientRect().height <= limit) return; // the cards haven't loaded yet, or all fits
     const top = root.getBoundingClientRect().top;
     const room = limit - 48 - (hasView ? 54 : 0); // leave space for the "more this week" and "On view now" buttons
@@ -1169,6 +1171,13 @@ function renderDateNight(file) {
   }
   const weekNames = (d.picks || []).map((p) => p.name);
   let state = dnLoadState(d.week); // { week, shown: [names on screen], seen: [names shown this week] }
+  // A food search above the cards, as Quick Bites has (owner, December 31, 2026). It works with the neighborhood
+  // buttons: with either in use the section is "narrowed" and shows places from the whole list (below).
+  let redraw = () => {};
+  const search = foodSearch("datenight", root, {
+    placeholder: "Search by food: sushi, Italian…", label: "Search Restaurants by kind of food", kinds: DN_KINDS,
+  }, () => redraw());
+  const narrowed = () => hoodFilter.size > 0 || search.on();
 
   const draw = (cards) => {
     const ul = el("ul", "dn-cards");
@@ -1181,7 +1190,7 @@ function renderDateNight(file) {
       more.disabled = true;
       try {
         const pool = await dnPoolFor(d.week);
-        if (hoodFilter.size) return; // a neighborhood was pressed while the list loaded
+        if (narrowed()) return; // a neighborhood was pressed or a search typed while the list loaded
         const seen = new Set([...weekNames, ...((state && state.seen) || [])]);
         let left = pool.filter((p) => !seen.has(p.name));
         if (left.length < 3) { // everyone's been shown: start over, still skipping the week's picks and what's on screen
@@ -1212,26 +1221,30 @@ function renderDateNight(file) {
     root.replaceChildren(...[fail, ul, foot].filter(Boolean));
   };
 
-  // With no neighborhood pressed: the week's picks, or the other places shown earlier this week in this browser.
+  // With no neighborhood pressed and no search: the week's picks, or the other places shown earlier this week in
+  // this browser.
   const usual = () => {
     draw(d.picks || []);
     if (state && state.shown && state.shown.length) {
       dnPoolFor(d.week).then((pool) => {
         const cards = state.shown.map((n) => pool.find((p) => p.name === n)).filter(Boolean);
-        if (cards.length && !hoodFilter.size) draw(cards);
+        if (cards.length && !narrowed()) draw(cards);
       }).catch(() => {});
     }
   };
 
-  // Neighborhood filter (issue #27): with one or more neighborhoods pressed, three places drawn at random from
-  // every active candidate there, and Refresh draws three more. A new choice starts fresh; clearing it brings
-  // back the week's picks. Nothing here is stored, and the weekly pick and its history are untouched.
+  // Neighborhood filter (issue #27) and the search: with one or more neighborhoods pressed, or words typed, three
+  // places drawn at random from every active candidate that fits both, and Refresh draws three more. A new choice
+  // starts fresh; clearing it brings back the week's picks. Nothing here is stored, and the weekly pick and its
+  // history are untouched.
+  const selection = () => `${[...hoodFilter].sort().join("|")}//${search.sel()}`;
   let hoodSel = "", hoodSeen = [], hoodShown = [];
   const drawHoods = (cards, list, repeats) => {
     const ul = el("ul", "dn-cards");
     for (const p of cards) ul.append(dnCard(p));
     const foot = el("p", "dn-foot");
-    const where = hoodPhrase();
+    const where = hoodFilter.size ? ` in ${hoodPhrase()}` : "";
+    const what = search.on() ? search.what() : "";
     if (list.length > cards.length) {
       const controls = el("span", "dn-controls");
       const more = el("button", "dn-refresh", "Refresh");
@@ -1242,22 +1255,22 @@ function renderDateNight(file) {
     }
     // Only two things are said under the cards: that there is nothing, and that Refresh has come round again.
     let line = null;
-    if (!list.length) line = `No places on your list in ${where}.`;
-    else if (list.length > cards.length && repeats) line = `That's all ${list.length} in ${where}. Refresh starts again.`;
+    if (!list.length) line = what ? `No places${what}${where} on your list.` : `No places on your list${where}.`;
+    else if (list.length > cards.length && repeats) line = `That's all ${list.length}${what}${where}. Refresh starts again.`;
     if (line) foot.append(el("span", null, line));
     root.replaceChildren(...[failureNote(file), ul, foot].filter(Boolean));
   };
   const pickHoods = async () => {
-    const sel = [...hoodFilter].sort().join("|");
+    const sel = selection();
     let pool;
     try { pool = await dnPoolFor(d.week); } catch (e) {
       dnPool = null; // try the file again on the next press
       root.replaceChildren(el("p", "err", "Couldn't load the full list of places."));
       return;
     }
-    if (sel !== [...hoodFilter].sort().join("|")) return; // the choice changed while the list loaded; that press draws
+    if (sel !== selection()) return; // the choice changed while the list loaded; that change draws
     if (sel !== hoodSel) { hoodSel = sel; hoodSeen = []; hoodShown = []; }
-    const list = pool.filter((p) => hoodFilter.has(p.neighborhood));
+    const list = pool.filter((p) => inHoods(p.neighborhood) && search.matches(p));
     const shuffle = (a) => a.slice().sort(() => Math.random() - 0.5);
     const want = Math.min(3, list.length);
     const left = list.filter((p) => !hoodSeen.includes(p.name));
@@ -1278,8 +1291,9 @@ function renderDateNight(file) {
   };
 
   drawHoodFilters(d.neighborhoods);
-  hoodRedraws.datenight = () => { if (hoodFilter.size) pickHoods(); else { hoodSel = ""; usual(); } };
-  hoodRedraws.datenight();
+  redraw = () => { if (narrowed()) pickHoods(); else { hoodSel = ""; usual(); } };
+  hoodRedraws.datenight = redraw;
+  redraw();
 }
 
 // ---------- Drinks and Quick Bites ----------
@@ -1374,27 +1388,31 @@ function drinksFilter(d, root, changed) {
   };
 }
 
-// Quick Bites' search: every word typed must appear in a place's kinds of food, its card label, name, note or
-// neighborhood. Plurals are evened out ("burger" finds Burgers; "sandwiches" finds a sandwich shop), and the five
-// kinds the owner named are offered as suggestions.
-const plain = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-function quickBitesFilter(d, root, changed) {
+// A food search box above a section's cards: Quick Bites' (owner, December 8, 2026) and Restaurants' (owner,
+// December 31, 2026). Every word typed must appear in a place's kinds of food, its card label, name, note or
+// neighborhood. Plurals are evened out ("burger" finds Burgers; "sandwiches" finds a sandwich shop), and a few kinds
+// are offered as suggestions (Quick Bites': the five the owner named). It builds its box above the cards (so a redraw
+// never moves focus off it), calls `changed` when the words change, and returns what a section's filter does (see
+// drinksFilter). A search is never stored.
+const plain = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const DN_KINDS = ["Italian", "Japanese", "Mexican", "French", "Sushi"];
+function foodSearch(id, root, o, changed) {
   let query = "";
-  let bar = document.getElementById("quickbites-filters");
+  let bar = document.getElementById(`${id}-filters`);
   if (!bar) {
     bar = el("div", "qb-search");
-    bar.id = "quickbites-filters";
+    bar.id = `${id}-filters`;
     root.before(bar);
   }
   const input = document.createElement("input");
   input.type = "search";
-  input.placeholder = "Search by food: tacos, pizza…";
-  input.setAttribute("aria-label", "Search Quick Bites by kind of food");
-  input.setAttribute("list", "quickbites-kinds");
+  input.placeholder = o.placeholder;
+  input.setAttribute("aria-label", o.label);
+  input.setAttribute("list", `${id}-kinds`);
   input.autocomplete = "off";
   const kinds = el("datalist");
-  kinds.id = "quickbites-kinds";
-  kinds.append(...QB_KINDS.map(([, label]) => { const o = el("option"); o.value = label; return o; }));
+  kinds.id = `${id}-kinds`;
+  kinds.append(...o.kinds.map((label) => { const opt = el("option"); opt.value = label; return opt; }));
   let timer = 0;
   input.addEventListener("input", () => {
     clearTimeout(timer);
@@ -1417,6 +1435,9 @@ function quickBitesFilter(d, root, changed) {
     what: () => ` matching “${input.value.trim()}”`,
   };
 }
+const quickBitesFilter = (d, root, changed) => foodSearch("quickbites", root, {
+  placeholder: "Search by food: tacos, pizza…", label: "Search Quick Bites by kind of food", kinds: QB_KINDS.map(([, label]) => label),
+}, changed);
 
 const DRINKS = {
   id: "drinks", poolFile: "drinks_pool", poolKey: "bars", storeKey: "drinks-others", one: "bar", many: "bars",
