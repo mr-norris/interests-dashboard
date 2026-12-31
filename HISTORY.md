@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 30, 2026, Bootsy Collins is a tracked artist (the owner's request):** the owner asked whether he was in My Picks (he wasn't, nor were Parliament, Funkadelic or George Clinton) and whether The Regent Theater was a venue (it has been on the venue list, with JamBase finding its concerts). MusicBrainz has one artist by his name; "Bootsy's Rubber Band", his own band, was added as a billed name, which was Claude's addition, not the owner's. The list is at 110. JamBase looks him up at the next daily run.
+
 - **December 30, 2026, Mount Wilson Observatory is a Before/After Dinner venue (the owner's request):** tagged "Observatory" and handled as the museums are.
   - **Checked on its own site** (four pages, once each, by hand): the 2026 season is over, all its ticket nights sold out, and every page says 2027 dates are to come. A charity auction's gift certificate says the 2027 concerts run monthly from May to October, with the schedule announced in April. So nothing could be entered yet.
   - **Source:** robots.txt allows everything (with a 20-second delay between requests). No events feed was found, only the site's news feed. No job reads it; dates are entered by hand, and Muse's guide asks it to watch for them.
