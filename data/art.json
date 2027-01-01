@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2027-01-01T08:49:00+00:00",
- "last_attempt_at": "2027-01-01T08:49:00+00:00",
+ "fetched_at": "2027-01-01T08:50:54+00:00",
+ "last_attempt_at": "2027-01-01T08:50:54+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -151,7 +151,7 @@
    },
    {
     "name": "WEBBER",
-    "address": null,
+    "address": "939 S Santa Fe Ave, Los Angeles, CA 90021",
     "link": "https://www.webberrepresents.com/exhibitions",
     "note": "Its site places the Los Angeles space (Webber 939) in the Arts District and gives no street address. Verify the official site before adding events.",
     "neighborhood": "Downtown LA",
@@ -168,7 +168,7 @@
    {
     "name": "Subliminal Projects",
     "address": "1331 W. Sunset Blvd, Los Angeles, CA",
-    "link": null,
+    "link": "https://subliminalprojects.com/",
     "note": "Verify the official site before adding events.",
     "neighborhood": "Echo Park",
     "favorite": false
@@ -468,6 +468,34 @@
     "picks": []
    },
    {
+    "title": "Glenn Ligon: Sit So Your Back Isn't Against The Door",
+    "gallery": "Hauser & Wirth Los Angeles",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-09-30",
+    "time": null,
+    "ends": "2027-01-17",
+    "kind": "exhibition",
+    "favorite": false,
+    "link": "https://www.hauserwirth.com/hauser-wirth-exhibitions/glenn-ligon-exhibition-los-angeles-2026/",
+    "note": "Verified 2026-12-23 on Hauser & Wirth Downtown Los Angeles page: on view through Sunday, January 17, 2027; opened September 30, 2026.",
+    "picks": []
+   },
+   {
+    "title": "Jack Whitten: The Numinous",
+    "gallery": "Hauser & Wirth Los Angeles",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-09-30",
+    "time": null,
+    "ends": "2027-01-10",
+    "kind": "exhibition",
+    "favorite": false,
+    "link": "https://www.hauserwirth.com/locations/10069-hauser-wirth-los-angeles/",
+    "note": "Verified 2026-12-23 on Hauser & Wirth Downtown Los Angeles page: on view through Sunday, January 10, 2027; opened September 30, 2026.",
+    "picks": []
+   },
+   {
     "title": "Dreams of Falling",
     "gallery": "ALLGORITHIM",
     "neighborhood": null,
@@ -580,6 +608,20 @@
     "picks": []
    },
    {
+    "title": "Beginnings",
+    "gallery": "Philip Martin Gallery",
+    "neighborhood": "Glassell Park",
+    "hood": "Glassell Park",
+    "date": "2026-11-14",
+    "time": null,
+    "ends": "2027-01-30",
+    "kind": "exhibition",
+    "favorite": false,
+    "link": "https://philipmartingallery.com/exhibitions/319-beginnings-tomory-dodge-rema-ghuloum-christy-matson-david-mcdonald/",
+    "note": "Verified 2026-11-30 on Philip Martin Gallery homepage listing: Beginnings, 14 November - 12 December 2026. End date corrected 2026-12-23 per the gallery site: 14 November 2026-30 January 2027.",
+    "picks": []
+   },
+   {
     "title": "Community Impact Media: Documentaries from Film Students of Cal State LA",
     "gallery": "Hauser & Wirth Los Angeles",
     "neighborhood": "Downtown LA",
@@ -650,6 +692,20 @@
     "picks": []
    },
    {
+    "title": "Tran Truong: Windows, Mirrors, and Bras",
+    "gallery": "François Ghebaly",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2026-11-21",
+    "time": null,
+    "ends": "2027-01-23",
+    "kind": "exhibition",
+    "favorite": false,
+    "link": "https://ghebaly.com/exhibitions/tran-truong-windows-mirrors-and-bras/",
+    "note": "Verified 2026-12-23 on François Ghebaly exhibitions page: November 21, 2026-January 23, 2027 at 2245 E Washington Blvd, Los Angeles.",
+    "picks": []
+   },
+   {
     "title": "Every Mountain Is an Ocean",
     "gallery": "OCHI",
     "neighborhood": "Melrose Hill",
@@ -717,6 +773,20 @@
     "favorite": false,
     "link": "https://www.shattogallery.com/exhibitions/two-landscapes-two-worlds",
     "note": "Verified 2026-12-09: dates on Shatto Gallery's site; opening reception Friday, December 11, 4-7pm per the gallery's press announcement.",
+    "picks": []
+   },
+   {
+    "title": "Marton Mora: I'M A STRANGER HERE MYSELF",
+    "gallery": "Gallery SADE Los Angeles",
+    "neighborhood": "Lincoln Heights",
+    "hood": "Lincoln Heights",
+    "date": "2026-12-11",
+    "time": "19:00",
+    "ends": "2027-01-03",
+    "kind": "exhibition",
+    "favorite": false,
+    "link": "https://sade-la.com/",
+    "note": "Verified 2026-12-23 on Gallery SADE Los Angeles site: opened Friday, December 11, 2026, 7-11pm; on view Saturdays and Sundays 7-11pm until January 3, 2027, at 204 S Ave 19.",
     "picks": []
    },
    {
@@ -832,6 +902,34 @@
     "picks": []
    },
    {
+    "title": "Benjamin Langford: Canopies",
+    "gallery": "OCHI",
+    "neighborhood": "Melrose Hill",
+    "hood": null,
+    "date": "2027-01-09",
+    "time": "18:00",
+    "ends": "2027-02-13",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://ochigallery.com/exhibition/benjamin-langford-canopies/",
+    "note": "Verified 2026-12-23 on OCHI exhibition page: public reception Saturday, January 9, 2027, 6-8pm at 605 N. Western Avenue; on view January 9-February 13, 2027.",
+    "picks": []
+   },
+   {
+    "title": "Anne Hayden Stevens: The Walled Garden",
+    "gallery": "FERNBERGER",
+    "neighborhood": "Melrose Hill",
+    "hood": null,
+    "date": "2027-01-14",
+    "time": "18:00",
+    "ends": "2027-02-16",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.fernbergergallery.com/exhibitions/the-walled-garden-2027",
+    "note": "Verified 2026-12-23 on Fernberger exhibition page: opening January 14, 2027, 6:00pm at 747 N Western Avenue; on view January 14-February 16, 2027.",
+    "picks": []
+   },
+   {
     "title": "Huma Bhabha: Another Table",
     "gallery": "David Kordansky Gallery",
     "neighborhood": "Mid-City",
@@ -871,6 +969,20 @@
     "favorite": false,
     "link": "https://www.davidkordanskygallery.com/exhibitions/sam-gilliam4",
     "note": "Verified 2026-12-16 on David Kordansky Gallery exhibition page: opening reception Friday, January 15, 2027, 6-8pm at 5130 W Edgewood Pl; on view January 15-February 28, 2027.",
+    "picks": []
+   },
+   {
+    "title": "Patrisse Cullors and noé olivas: Don’t Ever Integrate",
+    "gallery": "Charlie James Gallery",
+    "neighborhood": "Downtown LA",
+    "hood": "Downtown LA",
+    "date": "2027-01-16",
+    "time": "17:00",
+    "ends": "2027-02-13",
+    "kind": "opening",
+    "favorite": false,
+    "link": "https://www.galleryplatform.la/galleries/charlie-james-gallery/exhibitions/patrisse-cullors-and-noe-olivas-don-t-ever-integrate",
+    "note": "Verified 2026-12-30: dates January 16-February 13, 2027 on Charlie James Gallery site; opening Saturday, January 16, 2027, 5-8pm on the Gallery Platform LA listing.",
     "picks": []
    }
   ]
