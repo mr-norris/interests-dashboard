@@ -1,31 +1,31 @@
 {
  "source": "weather",
- "fetched_at": "2027-01-01T03:00:28+00:00",
- "last_attempt_at": "2027-01-01T03:00:28+00:00",
+ "fetched_at": "2027-01-01T04:00:27+00:00",
+ "last_attempt_at": "2027-01-01T04:00:27+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2026-12-31T19:00:00-08:00",
-   "temperature_f": 59.0,
-   "weather_code": 53,
+   "time": "2026-12-31T20:00:00-08:00",
+   "temperature_f": 59.2,
+   "weather_code": 61,
    "is_day": false,
-   "wind_mph": 7.3,
-   "wind_dir": "SE"
+   "wind_mph": 6.3,
+   "wind_dir": "ESE"
   },
   "daily": [
    {
     "date": "2026-12-31",
     "weather_code": 65,
     "high_f": 62.0,
-    "low_f": 58.1,
+    "low_f": 58.5,
     "precip_prob": 87
    },
    {
     "date": "2027-01-01",
-    "weather_code": 65,
-    "high_f": 62.2,
+    "weather_code": 80,
+    "high_f": 62.1,
     "low_f": 51.0,
     "precip_prob": 100
    },
@@ -66,6 +66,13 @@
    }
   ],
   "alerts": [
+   {
+    "event": "Wind Advisory",
+    "headline": "Wind Advisory issued December 31 at 7:22PM PST until January 1 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Moderate",
+    "onset": "2026-12-31T23:00:00-08:00",
+    "ends": "2027-01-01T14:00:00-08:00"
+   },
    {
     "event": "Flood Watch",
     "headline": "Flood Watch issued December 30 at 2:54PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
