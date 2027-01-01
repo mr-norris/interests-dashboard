@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2026-12-31T21:53:22+00:00",
- "last_attempt_at": "2026-12-31T21:53:22+00:00",
+ "fetched_at": "2027-01-01T00:39:38+00:00",
+ "last_attempt_at": "2027-01-01T00:39:38+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -5219,6 +5219,26 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Michael Pollan with Hannah Goldfield: LARB Luminary Dinner",
+    "venue": "Private home (Los Angeles Review of Books)",
+    "start": "2027-02-20T19:00:00-08:00",
+    "doors": null,
+    "cover": "$295",
+    "performers": [
+     "Michael Pollan",
+     "Hannah Goldfield"
+    ],
+    "link": "https://lareviewofbooks.org/event/michael-pollan-larb-luminary-dinner/",
+    "recurring": false,
+    "tracked": [
+     "Michael Pollan"
+    ],
+    "kind": "talk",
+    "tag": null,
+    "source": "manual",
+    "hood": "Silver Lake"
    },
    {
     "title": "Ty Segall",
