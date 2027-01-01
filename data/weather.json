@@ -1,84 +1,84 @@
 {
  "source": "weather",
- "fetched_at": "2027-01-01T15:00:27+00:00",
- "last_attempt_at": "2027-01-01T15:00:27+00:00",
+ "fetched_at": "2027-01-01T16:00:35+00:00",
+ "last_attempt_at": "2027-01-01T16:00:35+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2027-01-01T07:00:00-08:00",
-   "temperature_f": 61.3,
-   "weather_code": 3,
+   "time": "2027-01-01T08:00:00-08:00",
+   "temperature_f": 60.6,
+   "weather_code": 65,
    "is_day": true,
-   "wind_mph": 12.5,
+   "wind_mph": 20.3,
    "wind_dir": "S"
   },
   "daily": [
    {
     "date": "2027-01-01",
-    "weather_code": 81,
-    "high_f": 62.4,
-    "low_f": 50.9,
+    "weather_code": 82,
+    "high_f": 62.7,
+    "low_f": 50.2,
     "precip_prob": 100
    },
    {
     "date": "2027-01-02",
-    "weather_code": 51,
+    "weather_code": 61,
     "high_f": 56.8,
     "low_f": 44.3,
-    "precip_prob": 50
+    "precip_prob": 37
    },
    {
     "date": "2027-01-03",
     "weather_code": 80,
     "high_f": 60.9,
     "low_f": 43.9,
-    "precip_prob": 71
+    "precip_prob": 76
    },
    {
     "date": "2027-01-04",
     "weather_code": 80,
     "high_f": 64.0,
     "low_f": 56.3,
-    "precip_prob": 60
+    "precip_prob": 70
    },
    {
     "date": "2027-01-05",
     "weather_code": 3,
     "high_f": 66.7,
     "low_f": 56.7,
-    "precip_prob": 15
+    "precip_prob": 29
    },
    {
     "date": "2027-01-06",
     "weather_code": 2,
     "high_f": 68.8,
     "low_f": 57.5,
-    "precip_prob": 4
+    "precip_prob": 6
    },
    {
     "date": "2027-01-07",
     "weather_code": 0,
     "high_f": 69.4,
     "low_f": 58.2,
-    "precip_prob": 15
+    "precip_prob": 22
    }
   ],
   "alerts": [
+   {
+    "event": "Flash Flood Warning",
+    "headline": "Flash Flood Warning issued January 1 at 7:09AM PST until January 1 at 10:15AM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Severe",
+    "onset": "2027-01-01T07:09:00-08:00",
+    "ends": "2027-01-01T10:15:00-08:00"
+   },
    {
     "event": "Flash Flood Warning",
     "headline": "Flash Flood Warning issued January 1 at 6:10AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Severe",
     "onset": "2027-01-01T06:10:00-08:00",
     "ends": "2027-01-01T10:00:00-08:00"
-   },
-   {
-    "event": "Severe Thunderstorm Warning",
-    "headline": "Severe Thunderstorm Warning issued January 1 at 5:59AM PST until January 1 at 7:15AM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Severe",
-    "onset": "2027-01-01T05:59:00-08:00",
-    "ends": "2027-01-01T07:15:00-08:00"
    },
    {
     "event": "Wind Advisory",
