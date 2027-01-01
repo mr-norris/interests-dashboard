@@ -1,136 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2026-12-31T08:23:45+00:00",
- "last_attempt_at": "2026-12-31T08:23:45+00:00",
+ "fetched_at": "2027-01-01T08:23:38+00:00",
+ "last_attempt_at": "2027-01-01T08:23:38+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17619556",
-    "type": "Concert",
-    "title": "Tropa Magica",
-    "start": "2026-12-31T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Tropa Magica"
-    ],
-    "performer_ids": [
-     "jambase:4142470"
-    ],
-    "headliner_ids": [
-     "jambase:4142470"
-    ],
-    "link": "https://www.jambase.com/show/tropa-magica-gold-diggers-20261231",
-    "ticket_link": "https://app.opendate.io/e/tropa-magica-ft-thee-commons-los-quinceaneras-acoustic-nortenas-dj-nalgona-supertar-december-31-2026-817336?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:16882604",
-    "type": "Concert",
-    "title": "Egyptian Lover",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Zebulon",
-    "venue_id": "jambase:3408663",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Egyptian Lover"
-    ],
-    "performer_ids": [
-     "jambase:255000"
-    ],
-    "headliner_ids": [
-     "jambase:255000"
-    ],
-    "link": "https://www.jambase.com/show/egyptian-lover-zebulon-20261231",
-    "ticket_link": "https://link.dice.fm/ob3cdc7fc01c?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17619537",
-    "type": "Concert",
-    "title": "Antarctigo Vespucci",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Sid The Cat Auditorium",
-    "venue_id": "jambase:14900619",
-    "city": "South Pasadena",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Antarctigo Vespucci",
-     "Suzie True",
-     "Guppy"
-    ],
-    "performer_ids": [
-     "jambase:298630",
-     "jambase:5460806",
-     "jambase:5395357"
-    ],
-    "headliner_ids": [
-     "jambase:298630"
-    ],
-    "link": "https://www.jambase.com/show/antarctigo-vespucci-sid-the-cat-auditorium-20261231",
-    "ticket_link": "https://link.dice.fm/jcdd9333178a?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17430302",
-    "type": "Concert",
-    "title": "KØZLØV",
-    "start": "2026-12-31T21:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "1720",
-    "venue_id": "jambase:3764321",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "KØZLØV",
-     "evissimax"
-    ],
-    "performer_ids": [
-     "jambase:6825983",
-     "jambase:9793394"
-    ],
-    "headliner_ids": [
-     "jambase:6825983"
-    ],
-    "link": "https://www.jambase.com/show/kozlov-1720-20261231",
-    "ticket_link": "https://link.dice.fm/s480c5655399?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17699544",
     "type": "Concert",
@@ -1036,6 +910,36 @@
     "anywhere": false
    },
    {
+    "id": "jambase:17699548",
+    "type": "Concert",
+    "title": "DJ Jenny LSQ",
+    "start": "2027-01-08T17:00:00-08:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Sid The Cat Auditorium",
+    "venue_id": "jambase:14900619",
+    "city": "South Pasadena",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "DJ Jenny LSQ"
+    ],
+    "performer_ids": [
+     "jambase:17699346"
+    ],
+    "headliner_ids": [
+     "jambase:17699346"
+    ],
+    "link": "https://www.jambase.com/show/dj-jenny-lsq-sid-the-cat-auditorium-20270108",
+    "ticket_link": "https://link.dice.fm/I727dac24db5?utm_source=jambase",
+    "seller": "DICE",
+    "why": "venue",
+    "tracked": [],
+    "at_followed_venue": true,
+    "anywhere": false
+   },
+   {
     "id": "jambase:17620856",
     "type": "Concert",
     "title": "Robert Glasper",
@@ -1062,7 +966,7 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107943&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1096,7 +1000,7 @@
     "link": "https://www.jambase.com/show/thief-gold-diggers-20270108",
     "ticket_link": "https://link.dice.fm/Cdc07ff969da?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1128,7 +1032,7 @@
     "link": "https://www.jambase.com/show/swirlies-echoplex-20270108",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpbw-presents-swirlies-with-seko-los-angeles-california-01-08-2027%2Fevent%2F09006539EB845047%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1158,7 +1062,7 @@
     "link": "https://www.jambase.com/show/leroy-from-the-north-the-troubadour-20270108",
     "ticket_link": "https://www.axs.com/events/1666258/leroy-from-the-north-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1190,7 +1094,7 @@
     "link": "https://www.jambase.com/show/chris-simpson-the-echo-20270108",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fchris-simpson-of-mineral-los-angeles-california-01-08-2027%2Fevent%2F0900653C09D977DC&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1224,7 +1128,7 @@
     "link": "https://www.jambase.com/show/100-flowers-zebulon-20270108",
     "ticket_link": "https://link.dice.fm/C51a347b8ac4?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1258,7 +1162,7 @@
     "link": "https://www.jambase.com/show/stan-christ-1720-20270108",
     "ticket_link": "https://link.dice.fm/D8a5c1465de5?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1290,7 +1194,7 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets%2F15107973&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -5467,13 +5371,13 @@
    }
   ],
   "quota": {
-   "used_before_run": 281,
-   "calls_this_run": 15,
+   "used_before_run": 295,
+   "calls_this_run": 21,
    "calls_by_purpose": {
-    "one-time ID lookups": 4,
+    "one-time ID lookups": 9,
     "tracked artists": 5,
     "artists anywhere": 1,
-    "title searches": 3,
+    "title searches": 4,
     "venues this week": 2
    },
    "stop_at": 600,
@@ -5481,7 +5385,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2026-12-31T08:24:09+00:00"
+   "checked_at": "2027-01-01T08:24:03+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -5489,11 +5393,18 @@
    "Robert Plant's Saving Grace"
   ],
   "unresolved_venues": [
+   "Benny Boy Brewing",
+   "Frogtown Brewery",
+   "Griffins of Kinsale",
+   "Little Ripper",
    "Mount Wilson Observatory",
+   "NF Kitchen",
    "Nico's",
+   "Plush Cellar",
    "Solarc Brewing",
    "The High Low",
-   "Verdugo Bar"
+   "Verdugo Bar",
+   "Visionarium Live Italian"
   ],
   "dropped_cities": {
    "San Francisco": 20,
@@ -5507,7 +5418,6 @@
    "Solana Beach": 3,
    "Napa": 1,
    "Pioneertown": 3,
-   "Oakland": 2,
    "Roseville": 1,
    "Santa Cruz": 2,
    "San Diego": 2,
@@ -5520,6 +5430,7 @@
    "Costa Mesa": 1,
    "Santa Ynez": 1,
    "Alpine": 1,
+   "Oakland": 1,
    "Sacramento": 1
   },
   "near_misses": [

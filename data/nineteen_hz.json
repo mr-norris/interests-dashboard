@@ -1,91 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2026-12-31T08:24:14+00:00",
- "last_attempt_at": "2026-12-31T08:24:14+00:00",
+ "fetched_at": "2027-01-01T08:24:06+00:00",
+ "last_attempt_at": "2027-01-01T08:24:06+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 673,
+  "events": 601,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "The Egyptian Lover",
-    "venue": "Zebulon",
-    "city": "Los Angeles",
-    "start": "2026-12-31T20:00:00-08:00",
-    "cover": "$32 pre",
-    "link": "https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tickets",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Zebulon"
-   },
-   {
-    "title": "Soul Source: Patrick Wilson, blksoap, Packrat, January, Mr. Choc, Woes, Jayski, Mantron",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2026-12-31T20:00:00-08:00",
-    "cover": "$20",
-    "link": "https://ra.co/events/2610169",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
-   {
-    "title": "Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate",
-    "venue": "The Belasco",
-    "city": "Los Angeles",
-    "start": "2026-12-31T20:00:00-08:00",
-    "cover": "$37-172",
-    "link": "https://www.universe.com/events/category-vol-004-decadence-nye-tickets-ZD3094?ref=tickets&utm_source=categoryparty.com&utm_medium=website&utm_campaign=decadence",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Belasco"
-   },
-   {
-    "title": "Electric Feels: Indie Sleaze Prom",
-    "venue": "Echoplex",
-    "city": "Los Angeles",
-    "start": "2026-12-31T21:00:00-08:00",
-    "cover": "$23-28",
-    "link": "https://www.ticketmaster.com/event/0900658218CFBAFA",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Echoplex"
-   },
-   {
-    "title": "In Sheep's Clothing & Friends",
-    "venue": "Zizou",
-    "city": "Los Angeles",
-    "start": "2026-12-31T21:00:00-08:00",
-    "cover": "$25",
-    "link": "https://ra.co/events/2612503",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Zizou"
-   },
-   {
-    "title": "Abstract Nye Feat. Kozlov, Evissimax, Katha, Kyrxmi",
-    "venue": "1720",
-    "city": "Los Angeles",
-    "start": "2026-12-31T21:00:00-08:00",
-    "cover": "$23 pre",
-    "link": "https://ra.co/events/2586628",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "1720"
-   },
-   {
-    "title": "Dance Yourself Clean",
-    "venue": "The Teragram Ballroom",
-    "city": "Los Angeles",
-    "start": "2026-12-31T22:00:00-08:00",
-    "cover": "$39",
-    "link": "https://ticketmaster.evyy.net/c/253158/264167/4272",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Teragram Ballroom"
-   },
    {
     "title": "Free Dance Party w/ DJ Burgers",
     "venue": "Zebulon",
@@ -681,7 +604,7 @@
     "venue": "The Bellwether",
     "city": "Los Angeles",
     "start": "2027-04-22T19:00:00-07:00",
-    "cover": "$48.6",
+    "cover": "$48.60",
     "link": "https://www.ticketmaster.com/klangphonics-the-zest-tour-los-angeles-california-04-22-2027/event/09006564EE132984",
     "tracked": [],
     "anywhere": false,

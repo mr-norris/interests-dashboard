@@ -1,240 +1,29 @@
 {
  "source": "live_music",
- "fetched_at": "2027-01-01T00:39:38+00:00",
- "last_attempt_at": "2027-01-01T00:39:38+00:00",
+ "fetched_at": "2027-01-01T08:24:10+00:00",
+ "last_attempt_at": "2027-01-01T08:24:10+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "picks_window_days": 180,
   "nineteen_hz": {
-   "shows": 27,
-   "fetched_at": "2026-12-31T08:24:14+00:00",
+   "shows": 23,
+   "fetched_at": "2027-01-01T08:24:06+00:00",
    "error": null
   },
   "jambase": {
-   "shows": 165,
-   "fetched_at": "2026-12-31T08:23:45+00:00",
+   "shows": 162,
+   "fetched_at": "2027-01-01T08:23:38+00:00",
    "error": null,
    "usage": {
-    "used": 296,
+    "used": 316,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"
    }
   },
   "shows": [
-   {
-    "title": "Tropa Magica",
-    "venue": "Gold-Diggers",
-    "start": "2026-12-31T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://app.opendate.io/e/tropa-magica-ft-thee-commons-los-quinceaneras-acoustic-nortenas-dj-nalgona-supertar-december-31-2026-817336?utm_source=jambase",
-    "seller": "OpenDate",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "A New Year's Eve Celebration with LA Dead Night Allstars",
-    "venue": "Lodge Room",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": "2026-12-31T19:00:00-08:00",
-    "cover": null,
-    "performers": [
-     "LA Dead Night Allstars",
-     "Peenus (Ween tribute)",
-     "Heads of Steele (Steely Dan tribute)"
-    ],
-    "link": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
-    "recurring": false,
-    "tracked": [
-     "LA Dead Night"
-    ],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Shitshow Bingo",
-    "venue": "Verdugo Bar",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "cover": "Free",
-    "performers": [],
-    "link": "https://www.instagram.com/verdugobar",
-    "recurring": true,
-    "tracked": [],
-    "kind": "bingo",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "NYE Karaoke Night",
-    "venue": "Permanent Records Roadhouse",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "cover": "Free",
-    "performers": [
-     "Hosted by OKIllDoIt"
-    ],
-    "link": "https://app.opendate.io/e/new-year-s-eve-karaoke-december-31-2026-817009",
-    "recurring": false,
-    "tracked": [],
-    "kind": "karaoke",
-    "tag": null,
-    "source": "venue page"
-   },
-   {
-    "title": "Egyptian Lover",
-    "venue": "Zebulon",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://link.dice.fm/ob3cdc7fc01c?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Antarctigo Vespucci",
-    "venue": "Sid The Cat Auditorium",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Suzie True",
-     "Guppy"
-    ],
-    "link": "https://link.dice.fm/jcdd9333178a?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Soul Source: Patrick Wilson, blksoap, Packrat, January, Mr. Choc, Woes, Jayski, Mantron",
-    "venue": "The Airliner",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "cover": "$20",
-    "performers": [],
-    "link": "https://ra.co/events/2610169",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate",
-    "venue": "The Belasco",
-    "start": "2026-12-31T20:00:00-08:00",
-    "doors": null,
-    "cover": "$37-172",
-    "performers": [],
-    "link": "https://www.universe.com/events/category-vol-004-decadence-nye-tickets-ZD3094?ref=tickets&utm_source=categoryparty.com&utm_medium=website&utm_campaign=decadence",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "New Year's Eve with In Sheep's Clothing & Friends",
-    "venue": "Zizou",
-    "start": "2026-12-31T21:00:00-08:00",
-    "doors": null,
-    "cover": "$28.33",
-    "performers": [
-     "In Sheep's Clothing"
-    ],
-    "link": "https://ra.co/events/2612503",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "New Year's Eve with Trap Girl",
-    "venue": "Bigfoot Lodge",
-    "start": "2026-12-31T21:00:00-08:00",
-    "doors": null,
-    "cover": "Free",
-    "performers": [
-     "Trap Girl"
-    ],
-    "link": "https://www.bigfootlodge.com/",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "KØZLØV",
-    "venue": "1720",
-    "start": "2026-12-31T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "evissimax"
-    ],
-    "link": "https://link.dice.fm/s480c5655399?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Electric Feels: Indie Sleaze Prom",
-    "venue": "Echoplex",
-    "start": "2026-12-31T21:00:00-08:00",
-    "doors": null,
-    "cover": "$23-28",
-    "performers": [],
-    "link": "https://www.ticketmaster.com/event/0900658218CFBAFA",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "Dance Yourself Clean",
-    "venue": "Teragram Ballroom",
-    "start": "2026-12-31T22:00:00-08:00",
-    "doors": null,
-    "cover": "$39",
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/253158/264167/4272",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
    {
     "title": "Free Dance Party w/ DJ Burgers",
     "venue": "Zebulon",
@@ -1232,6 +1021,23 @@
     "kind": "music",
     "tag": null,
     "source": "19hz"
+   },
+   {
+    "title": "DJ Jenny LSQ",
+    "venue": "Sid The Cat Auditorium",
+    "start": "2027-01-08T17:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://link.dice.fm/I727dac24db5?utm_source=jambase",
+    "seller": "DICE",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
    },
    {
     "title": "Vinyl Sunsets",
@@ -5146,6 +4952,76 @@
     "kind": "music",
     "tag": null,
     "source": "manual"
+   },
+   {
+    "title": "Magic Sunday",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-31T17:30:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": true,
+    "tracked": [],
+    "kind": "event",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Trivia Night",
+    "venue": "Spoke Bicycle Cafe",
+    "start": "2027-01-31T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.spokebicyclecafe.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "trivia",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Sophia Kaminski",
+    "venue": "Visionarium Live Italian",
+    "start": "2027-01-31T18:30:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.visionarium.shop/en-us/shows-us",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Karaoke",
+    "venue": "Verdugo Bar",
+    "start": "2027-01-31T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.instagram.com/verdugobar",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Heavy Karaoke w/ Jack",
+    "venue": "The High Low",
+    "start": "2027-01-31T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://thehighlowbar.com/event/karaoke-w-jack-mike/2027-01-31/",
+    "recurring": false,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "venue page"
    },
    {
     "title": "Dwight Yoakam",

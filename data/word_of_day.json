@@ -1,22 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2026-12-31T08:23:24+00:00",
- "last_attempt_at": "2026-12-31T08:23:24+00:00",
+ "fetched_at": "2027-01-01T08:23:15+00:00",
+ "last_attempt_at": "2027-01-01T08:23:15+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-22",
-    "word": "chopstick",
-    "pos": "noun",
-    "definition": "(usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating implement; they are held together between the thumb, index finger, and middle finger of one hand to grip or scoop food. [...]",
-    "senses": [
-     "(usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating implement; they are held together between the thumb, index finger, and middle finger of one hand to grip or scoop food. [...]",
-     "(transitive) To eat (food or a meal) with, or as if with, chopsticks (etymology 1, noun sense 1).",
-     "(intransitive) To eat with chopsticks."
-    ],
-    "link": "https://en.wiktionary.org/wiki/chopstick#English"
-   },
    {
     "date": "2026-12-23",
     "word": "comfy",
@@ -115,21 +103,20 @@
      "Done in desperation as a last resort, to avoid bad consequences."
     ],
     "link": "https://en.wiktionary.org/wiki/last-ditch#English"
+   },
+   {
+    "date": "2027-01-01",
+    "word": "a good beginning makes a good ending",
+    "pos": "proverb",
+    "definition": "Start off on a good basis to enjoy the benefits at the end.",
+    "senses": [
+     "Start off on a good basis to enjoy the benefits at the end."
+    ],
+    "link": "https://en.wiktionary.org/wiki/a_good_beginning_makes_a_good_ending#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-30",
-    "word": "chingar",
-    "pos": "verbo",
-    "meaning_es": "Molestar; también arruinar.",
-    "gloss_en": "to bug; to screw up",
-    "example": "Deja de chingar a tu hermano.",
-    "register": "vulgar",
-    "dem_link": "https://dem.colmex.mx/Ver/chingar",
-    "rae_link": "https://dle.rae.es/chingar"
-   },
    {
     "date": "2026-12-31",
     "word": "huevón",
@@ -217,6 +204,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/lana",
     "rae_link": "https://dle.rae.es/lana"
+   },
+   {
+    "date": "2027-01-08",
+    "word": "chilango",
+    "pos": "sustantivo, adjetivo",
+    "meaning_es": "Persona originaria de la Ciudad de México.",
+    "gloss_en": "person from Mexico City",
+    "example": "Los chilangos dicen que el tráfico ya es normal.",
+    "register": "colloquial",
+    "dem_link": "https://dem.colmex.mx/Ver/chilango",
+    "rae_link": "https://dle.rae.es/chilango"
    }
   ],
   "spanish_list_size": 269,

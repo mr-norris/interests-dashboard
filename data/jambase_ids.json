@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -1101,7 +1101,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -1184,7 +1184,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -1196,7 +1196,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -1278,7 +1278,7 @@
   "Scribble": {
    "jambase": "jambase:11182625",
    "status": "set in config",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "Healing Force of the Universe": {
    "jambase": "jambase:11600953",
@@ -1298,6 +1298,62 @@
    "jambase": null,
    "status": "not on JamBase",
    "checked": "2026-12-31",
+   "candidates": []
+  },
+  "Little Ripper": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
+   "candidates": []
+  },
+  "Spoke Bicycle Cafe": {
+   "jambase": "jambase:6223162",
+   "jambase_name": "Spoke Bicycle Cafe",
+   "city": "Los Angeles",
+   "status": "resolved",
+   "checked": "2027-01-01"
+  },
+  "Frogtown Brewery": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
+   "candidates": []
+  },
+  "Visionarium Live Italian": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
+   "candidates": []
+  },
+  "NF Kitchen": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
+   "candidates": []
+  },
+  "Griffins of Kinsale": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
+   "candidates": []
+  },
+  "The Barkley": {
+   "jambase": "jambase:2396390",
+   "jambase_name": "The Barkley Restaurant & Bar",
+   "city": "South Pasadena",
+   "status": "resolved by close name",
+   "checked": "2027-01-01"
+  },
+  "Benny Boy Brewing": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
+   "candidates": []
+  },
+  "Plush Cellar": {
+   "jambase": null,
+   "status": "not on JamBase",
+   "checked": "2027-01-01",
    "candidates": []
   }
  }

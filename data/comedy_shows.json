@@ -1,149 +1,12 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2026-12-31T08:23:27+00:00",
- "last_attempt_at": "2026-12-31T08:23:27+00:00",
+ "fetched_at": "2027-01-01T08:23:16+00:00",
+ "last_attempt_at": "2027-01-01T08:23:16+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "shows": [
-   {
-    "title": "Early New Year's Eve in the OR",
-    "start": "2026-12-31T19:00:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://thecomedystore.com/calendar/show/4633/2026-12-31t190000-0800-early-new-years-eve-in-the-or",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Horribly Funny",
-    "start": "2026-12-31T19:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "David Spade",
-     "Jim Jefferies",
-     "Arsenio Hall",
-     "Patton Oswalt"
-    ],
-    "link": "https://thecomedystore.com/calendar/show/4635/2026-12-31t190000-0800-horribly-funny",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "New Year's Eve At The Improv",
-    "start": "2026-12-31T19:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Ron Funches",
-     "Eddie Pepitone",
-     "Kira Soltanovich",
-     "Doug Benson",
-     "Andre Kelley"
-    ],
-    "link": "https://improv.com/hollywood/event/new+year%27s+eve+at+the+improv+ft.+nikki+glaser%2c+ron+funches%2c+eddie+pepitone%2c+kira+soltanovich%2c+doug+benson%2c+andre+kelley+and+more+tba/15114003/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Deon Cole",
-    "start": "2026-12-31T20:00:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/deon-cole-2026-december31",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "New Year's Eve at Dynasty Typewriter! w/ Megan Gailey, Guy Branum, Ashley Ray, Felicia Folkes, Biniam Bizuneh, Luke Mones + More!",
-    "start": "2026-12-31T21:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-branum-more-31-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "LIVESTREAM! New Year's Eve at Dynasty Typewriter!",
-    "start": "2026-12-31T21:00:00-08:00",
-    "room": null,
-    "performers": [],
-    "link": "https://calendar.dynastytypewriter.com/shows/livestream-new-year-s-eve-at-dynasty-typewriter-31-dec",
-    "venue": "Dynasty Typewriter",
-    "neighborhood": "Westlake",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "New Year's Eve At The Improv",
-    "start": "2026-12-31T21:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Iliza Shlesinger",
-     "Craig Conant",
-     "Natasha Leggero",
-     "Moshe Kasher",
-     "Frankie Quinones",
-     "Julia Hladkowicz"
-    ],
-    "link": "https://improv.com/hollywood/event/new+year%27s+eve+at+the+improv+ft.+nikki+glaser%2c+iliza+shlesinger%2c+craig+conant%2c+natasha+leggero%2c+moshe+kasher%2c+frankie+quinones%2c+julia+hladkowicz+and+more+tba/15114013/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Horribly Funny",
-    "start": "2026-12-31T22:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "David Spade",
-     "Jim Jefferies",
-     "Patton Oswalt",
-     "Iliza Shlesinger"
-    ],
-    "link": "https://events.leapevents.com/event/late-horribly-2026-december31st",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "New Year's Eve in the OR",
-    "start": "2026-12-31T22:30:00-08:00",
-    "room": "Original Room",
-    "performers": [],
-    "link": "https://thecomedystore.com/calendar/show/4634/2026-12-31t223000-0800-new-years-eve-in-the-or",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Deon Cole",
-    "start": "2026-12-31T22:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/deon-cole-2026-december31-late",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Tonight at the Improv",
     "start": "2027-01-01T19:30:00-08:00",
@@ -207,13 +70,14 @@
     "performers": [
      "Katherine Blanford",
      "Rachel Scanlon",
+     "Kirk Fox",
      "Megan Gailey",
      "Simon Gibson",
      "Mike Estime",
-     "Jay Washington",
-     "and More TBA"
+     "Brent Weinbach",
+     "Jay Washington and More TBA"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+katherine+blanford%2c+rachel+scanlon%2c+megan+gailey%2c+simon+gibson%2c+mike+estime%2c+jay+washington%2c+and+more+tba/15091533/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+katherine+blanford%2c+rachel+scanlon%2c+kirk+fox%2c+megan+gailey%2c+simon+gibson%2c+mike+estime%2c+brent+weinbach%2c+jay+washington+and+more+tba/15091533/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -267,10 +131,11 @@
      "Melissa Villasenor",
      "Ian Bagg",
      "Orny Adams",
+     "Charles Fleischer",
      "Jay Larson",
      "Frazer Smith"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+melissa+villasenor%2c+ian+bagg%2c+orny+adams%2c+jay+larson%2c+frazer+smith+and+more+tba/15091623/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+melissa+villasenor%2c+ian+bagg%2c+orny+adams%2c+charles+fleischer%2c+jay+larson%2c+frazer+smith+and+more+tba/15091623/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -434,11 +299,12 @@
      "Nikki Glaser",
      "Brett Gelman",
      "Amir K",
+     "Andrea Jin",
      "Jessie Jetski Johnson",
      "Kevin Sullivan",
      "Cid Williams"
     ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+brett+gelman%2c+amir+k%2c+jessie+jetski+johnson%2c+kevin+sullivan%2c+cid+williams%2c+and+more+tba/15091773/",
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+brett+gelman%2c+amir+k%2c+andrea+jin%2c+jessie+jetski+johnson%2c+kevin+sullivan%2c+cid+williams%2c+and+more+tba/15091773/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -652,9 +518,12 @@
     "start": "2027-01-05T19:30:00-08:00",
     "room": "The Lab",
     "performers": [
-     "John Campanelli"
+     "John Campanelli",
+     "Jennie Mintz",
+     "Hannah Malone",
+     "Megan Lomeli"
     ],
-    "link": "https://improv.com/hollywood/event/john+campanelli+%26+guests+ft.+john+campanelli/14371724/",
+    "link": "https://improv.com/hollywood/event/john+campanelli+%26+guests+ft.+john+campanelli%2c+jennie+mintz%2c+hannah+malone%2c+megan+lomeli/14371724/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1004,6 +873,17 @@
     "source": "venue page"
    },
    {
+    "title": "The Comedy Spotlight: Nikki Glaser, Laura Peek, Francisco Ramos & More!",
+    "start": "2027-01-08T19:30:00-08:00",
+    "room": "California Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/The-Comedy-Spotlight-01-08-27-7-30-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
     "title": "Chaps Comedy",
     "start": "2027-01-08T19:30:00-08:00",
     "room": "The Lab",
@@ -1056,6 +936,17 @@
     "link": "https://calendar.elysiantheater.com/shows/robot-karaoke-january-08-2027-806147",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Comedy Spotlight: Nikki Glaser, Laura Peek, Francisco Ramos & More!",
+    "start": "2027-01-08T19:45:00-08:00",
+    "room": "Legendary Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/the-comedy-spotlight-01-08-27-7-45-pm",
+    "venue": "The Ice House",
+    "neighborhood": "Pasadena",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -1539,11 +1430,13 @@
     "source": "venue page"
    },
    {
-    "title": "The Comedy Store Presents...",
+    "title": "Ari Matti",
     "start": "2027-01-11T20:00:00-08:00",
     "room": "Main Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/presents-2027-january11th-8pm",
+    "performers": [
+     "Ari Matti"
+    ],
+    "link": "https://events.leapevents.com/event/ari-matti-2027-january11th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -1561,19 +1454,6 @@
     "source": "venue page"
    },
    {
-    "title": "First Draft Hosted by Frazer Smith",
-    "start": "2027-01-11T21:30:00-08:00",
-    "room": "Original Room",
-    "performers": [
-     "Frazer Smith"
-    ],
-    "link": "https://events.leapevents.com/event/pop-ins-2027-january11th-930pm",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "The Ding Dong Show",
     "start": "2027-01-11T21:30:00-08:00",
     "room": "Belly Room",
@@ -1581,6 +1461,19 @@
      "Don Barris"
     ],
     "link": "https://events.leapevents.com/event/dds-2027-january11th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "First Draft Hosted by Frazer Smith",
+    "start": "2027-01-11T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://events.leapevents.com/event/pop-ins-2027-january11th-930pm",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -3979,54 +3872,170 @@
     "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "BRAVE NEW CONGRESS",
+    "start": "2027-01-31T16:00:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/the-bitchuation-room-podcast-presents-brave-new-congress-31-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Potluck",
+    "start": "2027-01-31T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/sunday-potluck-2027-january31st-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Freakus! An Improv Show",
+    "start": "2027-01-31T18:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/freakus-an-improv-show-january-31-2027-819663",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sam Orson: Added Show",
+    "start": "2027-01-31T19:00:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Sam Orson"
+    ],
+    "link": "https://thecomedystore.com/calendar/show/5168/2027-01-31t190000-0800-sam-orson-added-show",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Twilight Zone UnScripted",
+    "start": "2027-01-31T19:30:00-08:00",
+    "room": null,
+    "performers": [],
+    "link": "https://calendar.dynastytypewriter.com/shows/twilight-zone-unscripted-31-jan",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "BADPACKS 2 Year Anniversary Show!",
+    "start": "2027-01-31T19:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/badpacks-2-year-anniversary-show-january-31-2027-807421",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Sunday Headliners",
+    "start": "2027-01-31T20:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/headliners-2027-january31st-8pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Kami Girl",
+    "start": "2027-01-31T20:30:00-08:00",
+    "room": "The Vault",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/kami-girl-january-31-2027-814195",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Comedy Mayhem",
+    "start": "2027-01-31T21:00:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "Todd Glass",
+     "Chaunté Wayans",
+     "Pardis Parker"
+    ],
+    "link": "https://improv.com/hollywood/event/comedy+mayhem+ft.+todd+glass%2c+chaunt%c3%a9+wayans%2c+pardis+parker%2c++and+more+tba/15104513/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Stand Up and Clown",
+    "start": "2027-01-31T21:30:00-08:00",
+    "room": "Main Stage",
+    "performers": [],
+    "link": "https://calendar.elysiantheater.com/shows/stand-up-and-clown-january-31-2027-819243",
+    "venue": "The Elysian",
+    "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2026-12-31T08:23:34+00:00",
-    "last_ok": "2026-12-31T08:23:34+00:00",
-    "shows": 147,
-    "on_page": 150,
+    "checked": "2027-01-01T08:23:23+00:00",
+    "last_ok": "2027-01-01T08:23:23+00:00",
+    "shows": 144,
+    "on_page": 144,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2026-12-31T08:23:35+00:00",
-    "last_ok": "2026-12-31T08:23:35+00:00",
-    "shows": 32,
-    "on_page": 151,
+    "checked": "2027-01-01T08:23:24+00:00",
+    "last_ok": "2027-01-01T08:23:24+00:00",
+    "shows": 34,
+    "on_page": 157,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2026-12-31T08:23:35+00:00",
-    "last_ok": "2026-12-31T08:23:35+00:00",
-    "shows": 48,
-    "on_page": 63,
+    "checked": "2027-01-01T08:23:24+00:00",
+    "last_ok": "2027-01-01T08:23:24+00:00",
+    "shows": 47,
+    "on_page": 61,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2026-12-31T08:23:36+00:00",
-    "last_ok": "2026-12-31T08:23:36+00:00",
+    "checked": "2027-01-01T08:23:24+00:00",
+    "last_ok": "2027-01-01T08:23:24+00:00",
     "shows": 5,
     "on_page": 14,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2026-12-31T08:23:36+00:00",
-    "last_ok": "2026-12-31T08:23:36+00:00",
+    "checked": "2027-01-01T08:23:24+00:00",
+    "last_ok": "2027-01-01T08:23:24+00:00",
     "shows": 24,
-    "on_page": 38,
+    "on_page": 36,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2026-12-31T08:23:36+00:00",
-    "last_ok": "2026-12-31T08:23:36+00:00",
-    "shows": 70,
+    "checked": "2027-01-01T08:23:25+00:00",
+    "last_ok": "2027-01-01T08:23:25+00:00",
+    "shows": 74,
     "on_page": 144,
     "error": null
    }

@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2027-01-01T00:39:38+00:00",
- "last_attempt_at": "2027-01-01T00:39:38+00:00",
+ "fetched_at": "2027-01-01T08:23:36+00:00",
+ "last_attempt_at": "2027-01-01T08:23:36+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -577,20 +577,6 @@
     "favorite": false,
     "link": "https://parkergallery.com/exhibitions/sam-falls-picture-of-health",
     "note": "Verified on Parker Gallery exhibition page, checked 2026-11-30.",
-    "picks": []
-   },
-   {
-    "title": "Black Polished Chrome",
-    "gallery": "ALLGORITHIM",
-    "neighborhood": null,
-    "hood": null,
-    "date": "2026-11-14",
-    "time": null,
-    "ends": "2026-12-31",
-    "kind": "exhibition",
-    "favorite": false,
-    "link": "https://www.artsy.net/show/allgorithim-black-polished-chrome",
-    "note": "Dates and Los Angeles venue address verified on ALLGORITHIM's Artsy partner listing, 2026-11-30; gallery's own site confirms the show but lists no dates.",
     "picks": []
    },
    {

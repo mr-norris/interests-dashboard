@@ -1,7 +1,7 @@
 {
  "source": "restaurants",
- "fetched_at": "2026-12-31T08:23:42+00:00",
- "last_attempt_at": "2026-12-31T08:23:42+00:00",
+ "fetched_at": "2027-01-01T08:23:36+00:00",
+ "last_attempt_at": "2027-01-01T08:23:36+00:00",
  "error": null,
  "data": {
   "stories": [
@@ -76,16 +76,6 @@
     "kind": "Guide",
     "eastside": [],
     "source": "Eater LA"
-   },
-   {
-    "title": "Souu LA Brought Taiwanese Breakfast to the Old Angry Egret Space in Chinatown",
-    "link": "https://www.foodjournalmagazine.com/post/souu-la-brought-taiwanese-breakfast-to-the-old-angry-egret-space-in-chinatown",
-    "published": "2026-12-17T16:23:56+00:00",
-    "kind": "Feature",
-    "eastside": [
-     "Downtown LA"
-    ],
-    "source": "Food Journal Magazine"
    },
    {
     "title": "Zui by Osen Is an Eight-Seat French-Japanese Omakase Counter in Silver Lake",

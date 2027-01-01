@@ -1,7 +1,7 @@
 {
  "source": "health",
- "fetched_at": "2026-12-31T08:24:17+00:00",
- "last_attempt_at": "2026-12-31T08:24:17+00:00",
+ "fetched_at": "2027-01-01T08:24:11+00:00",
+ "last_attempt_at": "2027-01-01T08:24:11+00:00",
  "error": null,
  "data": {
   "checks": [
@@ -134,6 +134,14 @@
     "since": null
    },
    {
+    "key": "reader:American Cinematheque",
+    "label": "American Cinematheque's calendar",
+    "status": "fail",
+    "detail": "couldn't be read: RuntimeError: GET https://www.americancinematheque.com/wp-json/wp/v2/algolia_get_events failed: HTTP Error 500: Internal Server Error; showing the last good shows",
+    "streak": 1,
+    "since": "2027-01-01T08:24:11+00:00"
+   },
+   {
     "key": "file:eventbrite_shows",
     "label": "Eventbrite",
     "status": "ok",
@@ -142,43 +150,43 @@
     "since": null
    }
   ],
-  "problems": 0,
+  "problems": 1,
   "alerting": 0,
   "history": {
    "comedy:Hollywood Improv": [
-    74,
     74,
     71,
     69,
     70,
     66,
-    63
+    63,
+    61
    ],
    "comedy:The Upstairs Comedy Club": [
-    15,
     15,
     14,
     12,
     12,
     13,
+    14,
     14
    ],
    "comedy:Dynasty Typewriter": [
-    42,
     42,
     41,
     39,
     39,
     38,
-    38
+    38,
+    36
    ],
    "comedy:The Elysian": [
-    137,
     137,
     136,
     136,
     134,
     142,
+    144,
     144
    ],
    "venue:Permanent Records Roadhouse": [
@@ -191,30 +199,30 @@
     31
    ],
    "jambase:events": [
-    33,
     37,
     33,
     33,
     30,
     175,
-    175
+    175,
+    172
    ],
    "eventbrite:Lyric Hyperion": [
-    11,
     12,
     14,
     17,
     14,
     65,
+    67,
     67
    ],
    "eventbrite:Laugh Factory": [
-    12,
     14,
     12,
     11,
     10,
     55,
+    56,
     56
    ],
    "eventbrite:Nico's": [
@@ -222,16 +230,16 @@
     1,
     1,
     1,
-    1,
     9,
-    29
+    29,
+    30
    ],
    "eventbrite:Club Tee Gee": [
     0,
     0,
     0,
     0,
-    0,
+    4,
     4,
     4
    ],
@@ -246,75 +254,75 @@
    ],
    "comedy:The Comedy Store": [
     44,
-    44,
     35,
     70,
     64,
     155,
-    150
+    150,
+    144
    ],
    "comedy:The Ice House": [
-    152,
     152,
     150,
     150,
     153,
     151,
-    151
+    151,
+    157
    ],
    "venue:The High Low": [
-    21,
     20,
     20,
     19,
     18,
     18,
-    19
+    19,
+    20
    ],
    "cinema:New Beverly Cinema": [
-    11,
     9,
     6,
     4,
     3,
     27,
-    26
+    26,
+    25
    ],
    "cinema:American Cinematheque": [
-    35,
     42,
     42,
     37,
     38,
     73,
-    93
+    93,
+    89
    ],
    "cinema:Vidiots": [
-    98,
     98,
     90,
     84,
     80,
     76,
-    72
+    72,
+    70
    ],
    "cinema:Academy Museum": [
-    9,
     11,
     11,
     10,
     8,
     39,
-    39
+    39,
+    40
    ],
    "19hz:events": [
-    544,
     532,
     600,
     611,
     609,
     605,
-    673
+    673,
+    601
    ],
    "eventbrite:Ukranian cultural center, Los Angeles": [
     1,
@@ -337,7 +345,7 @@
    "eventbrite:Lectures on Tap": [
     3,
     3,
-    3,
+    4,
     4,
     4,
     4,
@@ -350,23 +358,27 @@
     10,
     10,
     10,
-    10
+    9
    ],
    "cinema:Brain Dead Studios": [
     62,
     61,
     60,
+    59,
     59
    ],
    "venue:Largo at the Coronet": [
+    12,
     12,
     12
    ],
    "cinema:Vista Theater": [
     81,
-    91
+    91,
+    89
    ],
    "calendar:skylight_books": [
+    12,
     12,
     12
    ]
