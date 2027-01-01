@@ -1354,6 +1354,100 @@
         "one-off shows"
       ],
       "source_basis": "Pop-in venue (added 2026-12-31, issue #50); it has no website and its nights are announced here. Handle taken from the link on its map listing."
+    },
+    {
+      "username": "nicos.wines",
+      "name": "Nico's",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "comedy"
+      ],
+      "priority": "core",
+      "muse": "skip",
+      "covered_by": [
+        "eventbrite"
+      ],
+      "area": "Atwater Village",
+      "check_for": [
+        "show announcements"
+      ],
+      "source_basis": "Dashboard venue; handle verified 2026-12-15 against its Instagram profile (Atwater Village bottle shop and Baby Battista bar). Covered by Eventbrite, so Muse can skip it."
+    },
+    {
+      "username": "continentalclub",
+      "name": "The Continental Club",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [],
+      "area": "Downtown LA",
+      "check_for": [
+        "weekly nights",
+        "one-off nights",
+        "schedule changes"
+      ],
+      "source_basis": "Pop-in venue at 116 W 4th St, Downtown LA. Handle verified 2026-12-15 against its Instagram profile (DTLA; Monday, first-Thursday and Friday-Saturday hours match the venue's known nights; ticket links for the venue)."
+    },
+    {
+      "username": "andreww.me",
+      "name": "Andrew Callaghan",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (partly)"
+      ],
+      "check_for": [
+        "show announcements",
+        "on-sale posts"
+      ],
+      "source_basis": "Tracked act in config/live-artists.json (added 2026-12-07). Handle verified 2026-12-15: verified Instagram profile under his name, linking c5.now and tagging the Channel 5 account. See MUSE.md, job 2."
+    },
+    {
+      "username": "channel5",
+      "name": "Channel 5",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase (partly)"
+      ],
+      "check_for": [
+        "show announcements",
+        "on-sale posts"
+      ],
+      "source_basis": "Andrew Callaghan's outlet; its live shows are billed under the Channel 5 name. Handle verified 2026-12-15: verified Instagram profile named Channel Five, linking c5.now. See MUSE.md, job 2."
+    },
+    {
+      "username": "airlinerbar",
+      "name": "The Airliner",
+      "section": "live_music",
+      "dashboard_sections": [
+        "live_music",
+        "date_night"
+      ],
+      "priority": "core",
+      "muse": "watch",
+      "covered_by": [
+        "jambase",
+        "19hz.info"
+      ],
+      "area": "Lincoln Heights",
+      "check_for": [
+        "karaoke, comedy and other one-off nights JamBase and 19hz.info miss"
+      ],
+      "source_basis": "Pop-in venue at 2419 N Broadway, Lincoln Heights (added 2026-12-07). Handle verified 2026-12-15 against its Instagram profile, which gives that address and links barairliner.com."
     }
   ],
   "needs_handle_verification": [
@@ -1364,44 +1458,6 @@
         "date_night"
       ],
       "note": "Pop-in venue at 1007 Mission St, South Pasadena (added 2026-12-31, issue #50): an Irish pub with bands on weekends and no calendar on its own site. Find its Instagram handle, verify it against a link on its own site, then move it to 'accounts' with muse: watch."
-    },
-    {
-      "name": "Nico",
-      "dashboard_sections": [
-        "live_music",
-        "comedy"
-      ],
-      "note": "Dashboard venue in Atwater Village; Instagram search did not verify a handle on 2026-11-29, and the official events page check is still pending. Covered by Eventbrite (Baby Battista @ Nico's), so Muse can skip it."
-    },
-    {
-      "name": "The Continental Club",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "note": "Pop-in venue at 116 W 4th St, Downtown LA, with jazz and DJ nights; no website found. Find its Instagram handle and watch it."
-    },
-    {
-      "name": "Andrew Callaghan",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "note": "Tracked act in config/live-artists.json (added 2026-12-07): the journalist and comedian behind Channel 5. Find his Instagram handle, verify it against an official site link, then move him to 'accounts' with muse: watch, covered_by: [\"jambase (partly)\"], check_for: show announcements, on-sale posts. See MUSE.md, job 2."
-    },
-    {
-      "name": "Channel 5",
-      "dashboard_sections": [
-        "live_music"
-      ],
-      "note": "Andrew Callaghan's outlet (formerly All Gas No Brakes); its live shows are billed under the Channel 5 name. Find its Instagram handle, verify it against an official site link, then move it to 'accounts' with muse: watch, as for Andrew Callaghan above. Several unrelated accounts and acts share the name: don't guess."
-    },
-    {
-      "name": "The Airliner",
-      "dashboard_sections": [
-        "live_music",
-        "date_night"
-      ],
-      "note": "Pop-in venue at 2419 N Broadway, Lincoln Heights (added 2026-12-07). JamBase lists its concerts and 19hz.info its club nights, so watch it only for what those miss: karaoke, comedy and other one-off nights. A search on 2026-12-07 showed an account named airlinerbar giving the venue's address; verify it against an official link, then move it to 'accounts' with muse: watch and covered_by: [\"jambase\", \"19hz.info\"]. Its own site's calendar is stale."
     }
   ]
 }
