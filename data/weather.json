@@ -1,18 +1,18 @@
 {
  "source": "weather",
- "fetched_at": "2027-01-01T11:00:26+00:00",
- "last_attempt_at": "2027-01-01T11:00:26+00:00",
+ "fetched_at": "2027-01-01T12:00:28+00:00",
+ "last_attempt_at": "2027-01-01T12:00:28+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2027-01-01T03:00:00-08:00",
-   "temperature_f": 60.9,
-   "weather_code": 53,
+   "time": "2027-01-01T04:00:00-08:00",
+   "temperature_f": 61.8,
+   "weather_code": 3,
    "is_day": false,
-   "wind_mph": 11.7,
-   "wind_dir": "SSE"
+   "wind_mph": 10.6,
+   "wind_dir": "S"
   },
   "daily": [
    {
@@ -27,45 +27,52 @@
     "weather_code": 53,
     "high_f": 58.3,
     "low_f": 48.3,
-    "precip_prob": 52
+    "precip_prob": 53
    },
    {
     "date": "2027-01-03",
-    "weather_code": 61,
-    "high_f": 60.2,
-    "low_f": 53.0,
+    "weather_code": 80,
+    "high_f": 60.9,
+    "low_f": 52.7,
     "precip_prob": 71
    },
    {
     "date": "2027-01-04",
-    "weather_code": 3,
-    "high_f": 63.8,
-    "low_f": 55.8,
+    "weather_code": 80,
+    "high_f": 64.0,
+    "low_f": 56.3,
     "precip_prob": 60
    },
    {
     "date": "2027-01-05",
     "weather_code": 3,
-    "high_f": 65.5,
+    "high_f": 66.7,
     "low_f": 56.7,
     "precip_prob": 15
    },
    {
     "date": "2027-01-06",
-    "weather_code": 1,
-    "high_f": 68.9,
+    "weather_code": 2,
+    "high_f": 68.8,
     "low_f": 57.5,
     "precip_prob": 4
    },
    {
     "date": "2027-01-07",
-    "weather_code": 2,
-    "high_f": 67.0,
-    "low_f": 57.9,
+    "weather_code": 0,
+    "high_f": 69.4,
+    "low_f": 58.2,
     "precip_prob": 15
    }
   ],
   "alerts": [
+   {
+    "event": "Special Weather Statement",
+    "headline": "Special Weather Statement issued January 1 at 3:27AM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Moderate",
+    "onset": "2027-01-01T03:27:00-08:00",
+    "ends": "2027-01-01T06:30:00-08:00"
+   },
    {
     "event": "Tornado Watch",
     "headline": "Tornado Watch issued January 1 at 2:47AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
