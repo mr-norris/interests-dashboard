@@ -1,25 +1,25 @@
 {
  "source": "weather",
- "fetched_at": "2027-01-01T14:00:59+00:00",
- "last_attempt_at": "2027-01-01T14:00:59+00:00",
+ "fetched_at": "2027-01-01T15:00:27+00:00",
+ "last_attempt_at": "2027-01-01T15:00:27+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2027-01-01T06:00:00-08:00",
+   "time": "2027-01-01T07:00:00-08:00",
    "temperature_f": 61.3,
    "weather_code": 3,
-   "is_day": false,
-   "wind_mph": 13.0,
-   "wind_dir": "SSE"
+   "is_day": true,
+   "wind_mph": 12.5,
+   "wind_dir": "S"
   },
   "daily": [
    {
     "date": "2027-01-01",
-    "weather_code": 82,
+    "weather_code": 81,
     "high_f": 62.4,
-    "low_f": 51.3,
+    "low_f": 50.9,
     "precip_prob": 100
    },
    {
@@ -67,6 +67,13 @@
   ],
   "alerts": [
    {
+    "event": "Flash Flood Warning",
+    "headline": "Flash Flood Warning issued January 1 at 6:10AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+    "severity": "Severe",
+    "onset": "2027-01-01T06:10:00-08:00",
+    "ends": "2027-01-01T10:00:00-08:00"
+   },
+   {
     "event": "Severe Thunderstorm Warning",
     "headline": "Severe Thunderstorm Warning issued January 1 at 5:59AM PST until January 1 at 7:15AM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Severe",
@@ -79,13 +86,6 @@
     "severity": "Moderate",
     "onset": "2027-01-01T05:50:00-08:00",
     "ends": "2027-01-01T14:00:00-08:00"
-   },
-   {
-    "event": "Special Weather Statement",
-    "headline": "Special Weather Statement issued January 1 at 3:27AM PST by NWS Los Angeles/Oxnard CA",
-    "severity": "Moderate",
-    "onset": "2027-01-01T03:27:00-08:00",
-    "ends": "2027-01-01T06:30:00-08:00"
    },
    {
     "event": "Tornado Watch",
