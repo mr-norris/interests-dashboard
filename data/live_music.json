@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2027-01-01T08:40:14+00:00",
- "last_attempt_at": "2027-01-01T08:40:14+00:00",
+ "fetched_at": "2027-01-01T08:49:00+00:00",
+ "last_attempt_at": "2027-01-01T08:49:00+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -92,6 +92,25 @@
     "source": "jambase"
    },
    {
+    "title": "Endorphins, Party War, Jet Sonic and DJ Lis Bomb",
+    "venue": "Old Towne Pub",
+    "start": "2027-01-01T20:00:00-08:00",
+    "doors": null,
+    "cover": "$5",
+    "performers": [
+     "Endorphins",
+     "Party War",
+     "Jet Sonic",
+     "DJ Lis Bomb"
+    ],
+    "link": "https://www.instagram.com/oldtownepub",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
     "venue": "The Regent Theater",
     "start": "2027-01-01T20:00:00-08:00",
@@ -165,6 +184,24 @@
     "source": "manual"
    },
    {
+    "title": "Dark Disco: Hangover Edition",
+    "venue": "Footsie's",
+    "start": "2027-01-01T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "LoveKat",
+     "Milagro",
+     "Nuwes"
+    ],
+    "link": "https://www.instagram.com/footsiesbar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Italian Night with Dave De Vita & Violet Mostes",
     "venue": "Visionarium Live Italian",
     "start": "2027-01-02T19:00:00-08:00",
@@ -173,6 +210,22 @@
     "performers": [],
     "link": "https://www.visionarium.shop/en-us/shows-us",
     "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "The Cormorants January Residency",
+    "venue": "Solarc Brewing",
+    "start": "2027-01-02T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Cormorants"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": true,
     "tracked": [],
     "kind": "music",
     "tag": null,
@@ -298,6 +351,40 @@
     "source": "jambase"
    },
    {
+    "title": "Shake Holiday Hangover",
+    "venue": "Bigfoot Lodge",
+    "start": "2027-01-02T22:00:00-08:00",
+    "doors": null,
+    "cover": "Free",
+    "performers": [
+     "Deejay Devil One"
+    ],
+    "link": "https://www.instagram.com/bigfootlodge",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Spin the Bottle",
+    "venue": "The Airliner",
+    "start": "2027-01-02T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "Lambswool",
+     "Revival",
+     "Sister Signs"
+    ],
+    "link": "https://www.instagram.com/airlinerbar",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Recession Indicator",
     "venue": "The Continental Club",
     "start": "2027-01-02T23:00:00-08:00",
@@ -369,6 +456,22 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Jed's Dog",
+    "venue": "Old Towne Pub",
+    "start": "2027-01-03T20:00:00-08:00",
+    "doors": null,
+    "cover": "$5",
+    "performers": [
+     "Jed's Dog"
+    ],
+    "link": "https://www.instagram.com/oldtownepub",
+    "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Heavy Karaoke w/ Jack",
@@ -1309,6 +1412,22 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "The Cormorants January Residency",
+    "venue": "Solarc Brewing",
+    "start": "2027-01-09T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Cormorants"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
    },
    {
     "title": "Gary Gulman's 7th Hour",
@@ -2494,6 +2613,22 @@
     "source": "manual"
    },
    {
+    "title": "The Cormorants January Residency",
+    "venue": "Solarc Brewing",
+    "start": "2027-01-16T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Cormorants"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Terrace Martin",
     "venue": "Blue Note Los Angeles",
     "start": "2027-01-16T19:00:00-08:00",
@@ -3641,6 +3776,22 @@
     "performers": [],
     "link": "https://www.visionarium.shop/en-us/shows-us",
     "recurring": false,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "The Cormorants January Residency",
+    "venue": "Solarc Brewing",
+    "start": "2027-01-23T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Cormorants"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": true,
     "tracked": [],
     "kind": "music",
     "tag": null,
@@ -4881,6 +5032,22 @@
     "source": "manual"
    },
    {
+    "title": "The Cormorants January Residency",
+    "venue": "Solarc Brewing",
+    "start": "2027-01-30T19:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [
+     "The Cormorants"
+    ],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "George Clanton Meets Espirit",
     "venue": "The Wiltern",
     "start": "2027-01-30T19:00:00-08:00",
@@ -5041,6 +5208,25 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Lucha VaVoom de La Liz: Amor Pirata",
+    "venue": "Mayan Theatre",
+    "start": "2027-02-06T20:00:00-08:00",
+    "doors": "2027-02-06T19:00:00-08:00",
+    "cover": "$51.65",
+    "performers": [
+     "Lucha VaVOOM"
+    ],
+    "link": "https://www.ticketweb.com/event/lucha-vavoom-de-la-liz-mayan-theatre-tickets/15126353",
+    "recurring": false,
+    "tracked": [
+     "Lucha VaVOOM"
+    ],
+    "kind": "wrestling",
+    "tag": null,
+    "source": "manual",
+    "hood": "Downtown LA"
    },
    {
     "title": "Gatta Morta with special guests, Long Beach",
