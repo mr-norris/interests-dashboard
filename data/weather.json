@@ -1,25 +1,25 @@
 {
  "source": "weather",
- "fetched_at": "2027-01-01T19:00:26+00:00",
- "last_attempt_at": "2027-01-01T19:00:26+00:00",
+ "fetched_at": "2027-01-01T20:00:43+00:00",
+ "last_attempt_at": "2027-01-01T20:00:43+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2027-01-01T11:00:00-08:00",
-   "temperature_f": 59.8,
+   "time": "2027-01-01T12:00:00-08:00",
+   "temperature_f": 59.5,
    "weather_code": 51,
    "is_day": true,
-   "wind_mph": 12.7,
-   "wind_dir": "SSW"
+   "wind_mph": 7.9,
+   "wind_dir": "SW"
   },
   "daily": [
    {
     "date": "2027-01-01",
     "weather_code": 81,
     "high_f": 61.9,
-    "low_f": 52.0,
+    "low_f": 51.9,
     "precip_prob": 100
    },
    {
@@ -27,7 +27,7 @@
     "weather_code": 51,
     "high_f": 56.8,
     "low_f": 44.3,
-    "precip_prob": 42
+    "precip_prob": 36
    },
    {
     "date": "2027-01-03",
@@ -68,10 +68,10 @@
   "alerts": [
    {
     "event": "Flash Flood Warning",
-    "headline": "Flash Flood Warning issued January 1 at 9:36AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+    "headline": "Flash Flood Warning issued January 1 at 11:49AM PST until January 1 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Severe",
-    "onset": "2027-01-01T09:36:00-08:00",
-    "ends": "2027-01-01T12:00:00-08:00"
+    "onset": "2027-01-01T11:49:00-08:00",
+    "ends": "2027-01-01T14:00:00-08:00"
    },
    {
     "event": "Wind Advisory",
