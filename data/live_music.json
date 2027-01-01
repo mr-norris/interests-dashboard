@@ -1,7 +1,7 @@
 {
  "source": "live_music",
- "fetched_at": "2027-01-01T08:24:10+00:00",
- "last_attempt_at": "2027-01-01T08:24:10+00:00",
+ "fetched_at": "2027-01-01T08:40:14+00:00",
+ "last_attempt_at": "2027-01-01T08:40:14+00:00",
  "error": null,
  "data": {
   "window_days": 7,
@@ -1966,7 +1966,7 @@
     "link": "https://wl.eventim.us/event/water-tower-with-john-c-reilly/715019?afflky=largoatthecoronet",
     "recurring": false,
     "tracked": [],
-    "kind": "comedy",
+    "kind": "music",
     "tag": null,
     "source": "venue page"
    },
@@ -2039,7 +2039,7 @@
     "link": "https://wl.eventim.us/event/linda-perry-rescheduled-from-121-to-113/708947?afflky=largoatthecoronet",
     "recurring": false,
     "tracked": [],
-    "kind": "comedy",
+    "kind": "music",
     "tag": null,
     "source": "venue page"
    },
