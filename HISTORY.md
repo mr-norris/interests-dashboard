@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 31, 2026, issue #78 created (the owner's request):** a scrolling ticker for the weather in place of its tile. An idea only: the issue lists the choices to make before building. Nothing changed on the page.
+
 - **December 31, 2026, Restaurants has a food search (the owner's request: a search bar like Quick Bites'):** a box above the cards, "Search by food: sushi, Italian…".
   - **What it does:** every word typed must appear in a place's cuisine label, name, note or neighborhood. A search shows three matching places drawn from all 124 active candidates, Refresh brings three more until all have been shown, and emptying the box brings back the week's picks. It works together with the neighborhood buttons and is never stored.
   - **How:** Quick Bites' search box became one shared piece (`foodSearch` in `assets/app.js`) that both sections use, and the Restaurants draw that served the neighborhood buttons now serves the search too. Before/After Dinner's fit counts the new box, so the row's two columns still end level. No job, config or data file changed.
