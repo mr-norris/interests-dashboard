@@ -165,6 +165,11 @@ class MergedRows(unittest.TestCase):
     def test_a_hand_entered_show_that_night_wins(self):
         self.assertEqual(self.rows({("2027-01-12", lm.venue_key("Skylight Books"))}), [])
 
+    def test_a_tracked_authors_talk_is_kept_past_the_week_for_my_picks(self):
+        rows = lm.club_rows(self.NIGHTS, "2027-01-08", "2027-01-15", set(), [], {}, artists=[{"name": "Zed"}])
+        self.assertEqual([(r["title"], r["tracked"], r["kind"]) for r in rows],
+                         [("Ada Example", [], "talk"), ("Zed", ["Zed"], "talk")])
+
     def test_the_clubs_rows_keep_their_source(self):
         rows = lm.club_rows([{"title": "A Talk", "venue": "The Adventurers' Club", "start": "2027-01-14T18:00:00-08:00",
                               "link": None, "neighborhood": "Lincoln Heights"}],

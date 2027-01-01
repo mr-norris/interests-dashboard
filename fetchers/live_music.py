@@ -180,15 +180,18 @@ def load_club(name: str = "adventurers_club") -> list[dict]:
 
 
 def club_rows(nights: list[dict], first: str, last: str, manual_nights: set, rules, hood_names: dict,
-              source: str = "adventurers club") -> list[dict]:
+              source: str = "adventurers club", artists: list[dict] = ()) -> list[dict]:
     """The Adventurers' Club's nights from 'first' to 'last' (dates) as rows for the merged list (issue #12).
     Each is a talk unless config/show-kinds.json says otherwise, and carries its own neighborhood, because the
     club isn't a venue in config/music-venues.json. A hand-entered show there that night wins. Skylight Books'
-    talks (issue #56) become rows the same way, with their own 'source' and, when the RSVP is free, a cover."""
+    talks (issue #56) become rows the same way, with their own 'source' and, when the RSVP is free, a cover.
+    A talk billing one of the tracked `artists` (an author on the owner's list) goes to My Picks, so it is kept as
+    far ahead as its source lists it."""
     rows = []
     for s in nights:
         day = s["start"][:10]
-        if not first <= day <= last or (day, venue_key(s["venue"])) in manual_nights:
+        hits, _ = billed_artists(s["title"], [], list(artists))
+        if day < first or (day > last and not hits) or (day, venue_key(s["venue"])) in manual_nights:
             continue
         rows.append({
             "title": s["title"],
@@ -199,7 +202,7 @@ def club_rows(nights: list[dict], first: str, last: str, manual_nights: set, rul
             "performers": [],
             "link": s.get("link"),
             "recurring": False,
-            "tracked": [],
+            "tracked": hits,
             "kind": classify_show(rules, s["title"], s["venue"], "talk"),
             "tag": None,
             "source": source,
@@ -461,11 +464,12 @@ def fetch() -> dict:
         hz_count += 1
 
     # The Adventurers' Club's Thursday programs (adventurers_club.py, issue #12): talks, shown inside the window.
-    club = club_rows(load_club(), today.isoformat(), week.isoformat(), manual_nights, rules, hood_names)
+    club = club_rows(load_club(), today.isoformat(), week.isoformat(), manual_nights, rules, hood_names,
+                     artists=artists)
     out += club
     # Skylight Books' in-store author events (skylight_books.py, issue #56): talks too, and in the same shape.
     out += club_rows(load_club("skylight_books"), today.isoformat(), week.isoformat(), manual_nights, rules, hood_names,
-                     source="skylight books")
+                     source="skylight books", artists=artists)
 
     if near_misses:
         print("[live_music] a tracked name appears but not as its own billed act (not counted; add an 'also' name to "

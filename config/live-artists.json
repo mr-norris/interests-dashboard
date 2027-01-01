@@ -111,6 +111,7 @@
     { "name": "Jay Bellerose", "note": "The US drummer and percussionist. Added by the owner on 2026-12-29. Only one artist by this name in MusicBrainz. Mostly plays in other people's bands, so a show counts only when the listing names him." },
     { "name": "Derek Trucks", "also": ["Derek Trucks Band", "The Derek Trucks Band"], "note": "The US slide guitarist, for shows under his own name. Added by the owner on 2026-12-29. Only one artist by this name in MusicBrainz. Tedeschi Trucks Band is tracked on its own." },
     { "name": "Tedeschi Trucks Band", "also": ["Tedeschi Trucks"], "note": "Susan Tedeschi and Derek Trucks's band. Added by the owner on 2026-12-29, with Derek Trucks. Only one artist by this name in MusicBrainz." },
-    { "name": "Bootsy Collins", "also": ["Bootsy's Rubber Band"], "note": "The US funk bassist and singer. Added by the owner on 2026-12-30. Only one artist by this name in MusicBrainz. Bootsy's Rubber Band, his own band, is a billed name, not a separate JamBase lookup." }
+    { "name": "Bootsy Collins", "also": ["Bootsy's Rubber Band"], "note": "The US funk bassist and singer. Added by the owner on 2026-12-30. Only one artist by this name in MusicBrainz. Bootsy's Rubber Band, his own band, is a billed name, not a separate JamBase lookup." },
+    { "name": "Michael Pollan", "match_title": true, "title_only": true, "kind": "talk", "note": "The author and journalist. Added by the owner on 2026-12-31. Not a music act: his events are talks, so he isn't looked up as an artist; 'match_title' searches JamBase by his name, and his name counts wherever it appears in a title. JamBase lists few talks, so expect gaps; other dates are entered by hand in config/music-shows.json." }
   ]
 }
