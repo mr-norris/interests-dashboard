@@ -1,8 +1,14 @@
 {
   "_help": "Art galleries and their openings, for the Before/After Dinner section (next to Restaurants). 'artists': the owner's watched artists (name, note); the owner keeps this list, not Muse. An event whose title or 'artists' names one of them, as whole words, is also listed under My Picks, however far ahead. Muse, the owner's Instagram agent, adds to this file by pull request (see MUSE.md); the owner can too. 'galleries': name (required), neighborhood and address (give both for every new gallery, taken from the gallery's own site; see below), link (https: the gallery's own site), instagram (handle, no @), favorite (true for galleries the owner cares most about; the owner sets this, not Muse; favorites' openings always get their own row on the page, and others may be grouped by neighborhood on busy nights), note. 'neighborhood' is the name the page uses: one of the Eastside names in config/eastside.json when the gallery is there (a sub-area counts as its neighborhood, so Chinatown, the Arts District and Little Tokyo are \"Downtown LA\" and Elysian Valley is \"Frogtown\"; the job rewrites those), otherwise the ordinary name (Hollywood, Fairfax, Mid-City, West Hollywood). Decide it from the street address, not the ZIP code. 'events': title, gallery (a name from 'galleries', or any venue), date (YYYY-MM-DD; the opening or first day), optional time (24-hour, Los Angeles), ends (YYYY-MM-DD, last day on view), kind ('opening', 'exhibition', 'talk', 'event'), link (https), note, optional artists (a list of the artists showing, for a group show or a title that doesn't name them), and optional neighborhood, which overrides the gallery's: set it on every event at a gallery with more than one Los Angeles space (Hauser & Wirth, François Ghebaly) or with no fixed address, and on an event held somewhere other than the gallery. An opening shows from a week before its date; an exhibition with 'ends' shows as on view until then. Add openings with an evening reception (and talks or events in the evening), not every daytime exhibition change. Verify every date on the gallery's own site or an official listing before adding it.",
   "artists": [
-    { "name": "Raymond Pettibon", "note": "Added by the owner on 2026-12-13." },
-    { "name": "Terry Allen", "note": "Added by the owner on 2026-12-13. Also tracked for his concerts in config/live-artists.json." }
+    {
+      "name": "Raymond Pettibon",
+      "note": "Added by the owner on 2026-12-13."
+    },
+    {
+      "name": "Terry Allen",
+      "note": "Added by the owner on 2026-12-13. Also tracked for his concerts in config/live-artists.json."
+    }
   ],
   "galleries": [
     {
@@ -308,7 +314,8 @@
       "name": "Subliminal Projects",
       "neighborhood": "Echo Park",
       "address": "1331 W. Sunset Blvd, Los Angeles, CA",
-      "note": "Verify the official site before adding events."
+      "note": "Verify the official site before adding events.",
+      "link": "https://subliminalprojects.com/"
     },
     {
       "name": "The Box LA",
@@ -350,7 +357,8 @@
       "instagram": "webber_gallery",
       "neighborhood": "Downtown LA",
       "link": "https://www.webberrepresents.com/exhibitions",
-      "note": "Its site places the Los Angeles space (Webber 939) in the Arts District and gives no street address. Verify the official site before adding events."
+      "note": "Its site places the Los Angeles space (Webber 939) in the Arts District and gives no street address. Verify the official site before adding events.",
+      "address": "939 S Santa Fe Ave, Los Angeles, CA 90021"
     },
     {
       "name": "WILDING CRAN GALLERY",
@@ -863,10 +871,90 @@
       "time": "19:00",
       "ends": "2027-02-05",
       "kind": "opening",
-      "artists": ["Brian Randolph"],
+      "artists": [
+        "Brian Randolph"
+      ],
       "link": "https://www.wonzimer.com/events",
       "note": "Verified 2026-12-31 on Wonzimer's own calendar: solo exhibition by Brian Randolph, opening reception January 8, 2027, 7 to 10 PM at 341 S Avenue 17; on view January 8 to February 5, 2027."
+    },
+    {
+      "title": "Glenn Ligon: Sit So Your Back Isn't Against The Door",
+      "gallery": "Hauser & Wirth Los Angeles",
+      "neighborhood": "Downtown LA",
+      "date": "2026-09-30",
+      "ends": "2027-01-17",
+      "kind": "exhibition",
+      "link": "https://www.hauserwirth.com/hauser-wirth-exhibitions/glenn-ligon-exhibition-los-angeles-2026/",
+      "note": "Verified 2026-12-23 on Hauser & Wirth Downtown Los Angeles page: on view through Sunday, January 17, 2027; opened September 30, 2026."
+    },
+    {
+      "title": "Jack Whitten: The Numinous",
+      "gallery": "Hauser & Wirth Los Angeles",
+      "neighborhood": "Downtown LA",
+      "date": "2026-09-30",
+      "ends": "2027-01-10",
+      "kind": "exhibition",
+      "link": "https://www.hauserwirth.com/locations/10069-hauser-wirth-los-angeles/",
+      "note": "Verified 2026-12-23 on Hauser & Wirth Downtown Los Angeles page: on view through Sunday, January 10, 2027; opened September 30, 2026."
+    },
+    {
+      "title": "Beginnings",
+      "gallery": "Philip Martin Gallery",
+      "date": "2026-11-14",
+      "ends": "2027-01-30",
+      "kind": "exhibition",
+      "link": "https://philipmartingallery.com/exhibitions/319-beginnings-tomory-dodge-rema-ghuloum-christy-matson-david-mcdonald/",
+      "note": "Verified 2026-11-30 on Philip Martin Gallery homepage listing: Beginnings, 14 November - 12 December 2026. End date corrected 2026-12-23 per the gallery site: 14 November 2026-30 January 2027."
+    },
+    {
+      "title": "Tran Truong: Windows, Mirrors, and Bras",
+      "gallery": "François Ghebaly",
+      "neighborhood": "Downtown LA",
+      "date": "2026-11-21",
+      "ends": "2027-01-23",
+      "kind": "exhibition",
+      "link": "https://ghebaly.com/exhibitions/tran-truong-windows-mirrors-and-bras/",
+      "note": "Verified 2026-12-23 on François Ghebaly exhibitions page: November 21, 2026-January 23, 2027 at 2245 E Washington Blvd, Los Angeles."
+    },
+    {
+      "title": "Marton Mora: I'M A STRANGER HERE MYSELF",
+      "gallery": "Gallery SADE Los Angeles",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "ends": "2027-01-03",
+      "kind": "exhibition",
+      "link": "https://sade-la.com/",
+      "note": "Verified 2026-12-23 on Gallery SADE Los Angeles site: opened Friday, December 11, 2026, 7-11pm; on view Saturdays and Sundays 7-11pm until January 3, 2027, at 204 S Ave 19."
+    },
+    {
+      "title": "Benjamin Langford: Canopies",
+      "gallery": "OCHI",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "ends": "2027-02-13",
+      "kind": "opening",
+      "link": "https://ochigallery.com/exhibition/benjamin-langford-canopies/",
+      "note": "Verified 2026-12-23 on OCHI exhibition page: public reception Saturday, January 9, 2027, 6-8pm at 605 N. Western Avenue; on view January 9-February 13, 2027."
+    },
+    {
+      "title": "Anne Hayden Stevens: The Walled Garden",
+      "gallery": "FERNBERGER",
+      "date": "2027-01-14",
+      "time": "18:00",
+      "ends": "2027-02-16",
+      "kind": "opening",
+      "link": "https://www.fernbergergallery.com/exhibitions/the-walled-garden-2027",
+      "note": "Verified 2026-12-23 on Fernberger exhibition page: opening January 14, 2027, 6:00pm at 747 N Western Avenue; on view January 14-February 16, 2027."
+    },
+    {
+      "title": "Patrisse Cullors and noé olivas: Don’t Ever Integrate",
+      "gallery": "Charlie James Gallery",
+      "date": "2027-01-16",
+      "time": "17:00",
+      "ends": "2027-02-13",
+      "kind": "opening",
+      "link": "https://www.galleryplatform.la/galleries/charlie-james-gallery/exhibitions/patrisse-cullors-and-noe-olivas-don-t-ever-integrate",
+      "note": "Verified 2026-12-30: dates January 16-February 13, 2027 on Charlie James Gallery site; opening Saturday, January 16, 2027, 5-8pm on the Gallery Platform LA listing."
     }
   ]
 }
-
