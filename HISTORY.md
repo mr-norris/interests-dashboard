@@ -10,6 +10,8 @@ How to read it:
 
 ## Changes since the split
 
+- **December 31, 2026, two Largo concerts moved to Live Music (the owner's request; issue #80, still open):** Water Tower with John C. Reilly (January 12, 2027) and Linda Perry (January 13) each got a `music` line in `config/show-kinds.json`, limited to Largo. Both had come out as comedy because JamBase listed neither. A stopgap for these two only: later Largo concerts still default to comedy until the issue is settled.
+
 - **December 31, 2026, issue #80 created (the owner's request):** adding Largo at the Coronet as a venue in the Live Music section. Largo was already read daily, but a look at the data that day found all 12 of its listed shows labeled comedy, so none was in Live Music; two were concerts JamBase hadn't listed (Water Tower, January 12, 2027; Linda Perry, January 13), the miss the December 29 build had warned of. The issue lists the ways to handle it. Nothing changed on the page.
 
 - **December 31, 2026, issue #78 created (the owner's request):** a scrolling ticker for the weather in place of its tile. An idea only: the issue lists the choices to make before building. Nothing changed on the page.

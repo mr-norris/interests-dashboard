@@ -12,6 +12,18 @@
       "venue": "Permanent Records Roadhouse",
       "kind": "event",
       "note": "Free all-day event (noon to 8 PM), not a concert; JamBase doesn't list it. December 1, 2026."
+    },
+    {
+      "title": "Water Tower",
+      "venue": "Largo at the Coronet",
+      "kind": "music",
+      "note": "A band's concert (January 12, 2027, with John C. Reilly). Largo's listing doesn't say comedy or music and JamBase didn't list it, so it came out as comedy. Owner, December 31, 2026 (issue #80)."
+    },
+    {
+      "title": "Linda Perry",
+      "venue": "Largo at the Coronet",
+      "kind": "music",
+      "note": "A concert (January 13, 2027, rescheduled from December 1). Largo's listing doesn't say comedy or music and JamBase didn't list it, so it came out as comedy. Owner, December 31, 2026 (issue #80)."
     }
   ]
 }
