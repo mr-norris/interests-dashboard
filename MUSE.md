@@ -93,7 +93,7 @@ Not Muse's job: the venues JamBase lists (Lodge Room, Zebulon, Gold-Diggers, The
 
 ## How to add a show
 
-1. **Verify** the date, time, venue and price on an official page: the venue's site, the ticket page, or the artist's site. An Instagram post alone isn't enough. If no official page exists (common at Footsie's and Solarc), say so in `note`, for example "Announced on the venue's Instagram, 2026-12-01".
+1. **Verify** the date, time, venue and price on an official page: the venue's site, the ticket page, or the artist's site. An Instagram post alone isn't enough. If no official page exists (common at Footsie's and Solarc), say so in `note`, for example "Announced on the venue's Instagram, 2026-12-01". The page never shows ticket prices (the owner's rule): of `cover`, only "Free" reaches a row, so a price is optional and is kept for the record only.
 2. **Add** an entry to `shows` in `config/music-shows.json`:
 
    ```json

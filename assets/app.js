@@ -285,7 +285,9 @@ function showRows(list, withYear, timeOnly, noStar) {
     if (label && !(s.title || "").toLowerCase().includes(label.toLowerCase())) bits.push(label);
     if (s.kind === "art") bits.push(s.artLabel);
     if (s.extra) bits.push(...s.extra.filter(Boolean));
-    if (s.cover) bits.push(s.cover === "Free" ? "Free" : `Cover ${s.cover}`);
+    // No ticket prices anywhere on the page (owner, December 31, 2026): a cover in the data is shown only when it
+    // says the show is free and names no amount ("Free", "Free w/RSVP"), never "$20" or "free before 11 / $5-15".
+    if (isFree(s.cover)) bits.push(s.cover[0].toUpperCase() + s.cover.slice(1));
     const clock = new Intl.DateTimeFormat("en-US", { timeZone: zone ? s.tz : TZ, hour: "numeric", minute: "2-digit" });
     if (s.doors) bits.push(`Doors ${clock.format(new Date(s.doors))}`);
     if (s.performers && s.performers.length) bits.push(s.performers.join(", "));
@@ -297,6 +299,7 @@ function showRows(list, withYear, timeOnly, noStar) {
   });
 }
 
+const isFree = (cover) => typeof cover === "string" && /^free\b/i.test(cover) && !/[$\d]/.test(cover);
 // The next few shows, then the rest behind an expander (owner: three per list, November 29, 2026).
 // ---------- Neighborhood filter ----------
 
