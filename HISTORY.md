@@ -11,7 +11,7 @@ How to read it:
 ## Changes since the split
 
 - **January 1, 2027, ticket prices are off the page (the owner: never list ticket prices in any category):** rows in Movies, Comedy, My Picks, Live Music and Before/After Dinner no longer show a cover or ticket price. Until then a show with a cover read "Cover $20" (or a range, from 19hz.info, Eventbrite and hand entries).
-  - **Kept, decided while building and put to the owner:** a free show still says "Free" (or "Free w/RSVP") when its cover names no amount. The price levels on restaurant, bar and quick-bite cards stay, as they are not ticket prices, and so does a dollar figure in a show's own title.
+  - **Kept:** a free show still says "Free" (or "Free w/RSVP") when its cover names no amount; decided while building, and the owner confirmed it the same day ("Keep Free"). Also kept, not put to him as a question: the price levels on restaurant, bar and quick-bite cards stay, as they are not ticket prices, and so does a dollar figure in a show's own title.
   - **How:** one line where every list's rows are drawn (`isFree` in `assets/app.js`). The jobs and data files are unchanged and still carry `cover`.
   - **Checked in the local preview** with every list opened and the date menu on This month: 965 rows, none with a price, 39 saying "Free". Eventbrite's rows aren't in the local preview; they are drawn by the same line.
 
