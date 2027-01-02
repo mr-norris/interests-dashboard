@@ -1,20 +1,10 @@
 {
  "source": "word_of_day",
- "fetched_at": "2027-01-01T08:23:15+00:00",
- "last_attempt_at": "2027-01-01T08:23:15+00:00",
+ "fetched_at": "2027-01-02T08:23:14+00:00",
+ "last_attempt_at": "2027-01-02T08:23:14+00:00",
  "error": null,
  "data": {
   "english": [
-   {
-    "date": "2026-12-23",
-    "word": "comfy",
-    "pos": "adjective",
-    "definition": "(informal) Synonym of comfortable.",
-    "senses": [
-     "(informal) Synonym of comfortable."
-    ],
-    "link": "https://en.wiktionary.org/wiki/comfy#English"
-   },
    {
     "date": "2026-12-24",
     "word": "convivial",
@@ -113,21 +103,21 @@
      "Start off on a good basis to enjoy the benefits at the end."
     ],
     "link": "https://en.wiktionary.org/wiki/a_good_beginning_makes_a_good_ending#English"
+   },
+   {
+    "date": "2027-01-02",
+    "word": "moon",
+    "pos": "proper n",
+    "definition": "(singular only) The Earth's only natural satellite, which completes an orbit in one lunar month and can generally be seen at night by the light it reflects from the Sun.",
+    "senses": [
+     "(singular only) The Earth's only natural satellite, which completes an orbit in one lunar month and can generally be seen at night by the light it reflects from the Sun.",
+     "(mythology, paganism, singular only) A personification of the moon. [...]"
+    ],
+    "link": "https://en.wiktionary.org/wiki/moon#English"
    }
   ],
   "english_error": null,
   "spanish": [
-   {
-    "date": "2026-12-31",
-    "word": "huevón",
-    "pos": "adjetivo",
-    "meaning_es": "Flojo, perezoso.",
-    "gloss_en": "lazy",
-    "example": "No seas huevón y ayúdame a lavar los trastes.",
-    "register": "vulgar",
-    "dem_link": "https://dem.colmex.mx/Ver/huev%C3%B3n",
-    "rae_link": "https://dle.rae.es/huev%C3%B3n"
-   },
    {
     "date": "2027-01-01",
     "word": "comida corrida",
@@ -215,6 +205,17 @@
     "register": "colloquial",
     "dem_link": "https://dem.colmex.mx/Ver/chilango",
     "rae_link": "https://dle.rae.es/chilango"
+   },
+   {
+    "date": "2027-01-09",
+    "word": "cortar",
+    "pos": "verbo",
+    "meaning_es": "Terminar una relación de pareja.",
+    "gloss_en": "to break up",
+    "example": "Mi prima cortó con su novio.",
+    "register": "everyday",
+    "dem_link": "https://dem.colmex.mx/Ver/cortar",
+    "rae_link": "https://dle.rae.es/cortar"
    }
   ],
   "spanish_list_size": 269,

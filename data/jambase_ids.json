@@ -418,7 +418,7 @@
    "name": "El-P",
    "jambase": "jambase:224994",
    "status": "set in config",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "Pentagram|doom metal|": {
    "name": "Pentagram",
@@ -985,6 +985,78 @@
    "jambase_name": "Bootsy Collins",
    "status": "resolved by exact name",
    "checked": "2026-12-31"
+  },
+  "Nicolas Jaar||": {
+   "name": "Nicolas Jaar",
+   "mbid": "06e99a1b-4020-4380-ab27-1a3e0c5e557c",
+   "mb_name": "Nicolas Jaar",
+   "jambase": "jambase:49709",
+   "jambase_name": "Nicolas Jaar",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Jeff Parker||4894f8eb-be75-4bd5-a3a3-7c20894439f9": {
+   "name": "Jeff Parker",
+   "mbid": "4894f8eb-be75-4bd5-a3a3-7c20894439f9",
+   "mb_name": "Jeff Parker",
+   "jambase": "jambase:251124",
+   "jambase_name": "Jeff Parker",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Marc Ribot||": {
+   "name": "Marc Ribot",
+   "mbid": "e6071b18-261e-46a1-8ee6-4dbd7f5f99f3",
+   "mb_name": "Marc Ribot",
+   "jambase": "jambase:41813",
+   "jambase_name": "Marc Ribot",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Nels Cline||": {
+   "name": "Nels Cline",
+   "mbid": "afa7b889-c499-4194-9367-7b80c9f88325",
+   "mb_name": "Nels Cline",
+   "jambase": "jambase:42735",
+   "jambase_name": "Nels Cline",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Dinosaur Jr.||": {
+   "name": "Dinosaur Jr.",
+   "mbid": "77c167d2-4965-4421-830a-9815e4956475",
+   "mb_name": "Dinosaur Jr.",
+   "jambase": "jambase:43050",
+   "jambase_name": "Dinosaur Jr.",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Melvins||9ccfbc94-a4f4-42f7-b6f5-d903ab77cccb": {
+   "name": "Melvins",
+   "mbid": "9ccfbc94-a4f4-42f7-b6f5-d903ab77cccb",
+   "mb_name": "Melvins",
+   "jambase": "jambase:43412",
+   "jambase_name": "Melvins",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Caribou||735e3514-a8ae-401f-af3b-6300df1b8d2c": {
+   "name": "Caribou",
+   "mbid": "735e3514-a8ae-401f-af3b-6300df1b8d2c",
+   "mb_name": "Caribou",
+   "jambase": "jambase:43386",
+   "jambase_name": "Caribou",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
+  },
+  "Daphni||": {
+   "name": "Daphni",
+   "mbid": "859216c4-5d01-479b-b6c3-e20cc591a86a",
+   "mb_name": "Daphni",
+   "jambase": "jambase:1479665",
+   "jambase_name": "Daphni",
+   "status": "resolved by MusicBrainz ID",
+   "checked": "2027-01-02"
   }
  },
  "venues": {
@@ -1101,7 +1173,7 @@
   "El Rey Theatre": {
    "jambase": "jambase:62384",
    "status": "set in config",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "Permanent Records Roadhouse": {
    "jambase": "jambase:193254",
@@ -1184,7 +1256,7 @@
     "jambase:393924"
    ],
    "status": "set in config",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "2220 Arts + Archives": {
    "jambase": "jambase:8256968",
@@ -1196,7 +1268,7 @@
   "LACMA": {
    "jambase": "jambase:65412",
    "status": "set in config",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "Natural History Museum": {
    "jambase": "jambase:367250",
@@ -1278,7 +1350,7 @@
   "Scribble": {
    "jambase": "jambase:11182625",
    "status": "set in config",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "Healing Force of the Universe": {
    "jambase": "jambase:11600953",

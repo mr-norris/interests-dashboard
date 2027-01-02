@@ -1,88 +1,12 @@
 {
  "source": "comedy_shows",
- "fetched_at": "2027-01-01T08:23:16+00:00",
- "last_attempt_at": "2027-01-01T08:23:16+00:00",
+ "fetched_at": "2027-01-02T08:23:15+00:00",
+ "last_attempt_at": "2027-01-02T08:23:15+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "shows": [
-   {
-    "title": "Tonight at the Improv",
-    "start": "2027-01-01T19:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Charles Fleischer. Erica Rhodes",
-     "Kira Soltanovich",
-     "Brian Monarch",
-     "Eric Freedman and More TBA"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+charles+fleischer.+erica+rhodes%2c+kira+soltanovich%2c+brian+monarch%2c+eric+freedman+and+more+tba/15054803/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Chris Fleming",
-    "start": "2027-01-01T19:30:00-08:00",
-    "room": "Main Stage",
-    "performers": [],
-    "link": "https://calendar.elysiantheater.com/shows/chris-fleming-january-01-2027-823588",
-    "venue": "The Elysian",
-    "neighborhood": "Elysian Valley",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Headliners of the MR",
-    "start": "2027-01-01T20:00:00-08:00",
-    "room": "Main Room",
-    "performers": [
-     "Nikki Glaser",
-     "Harland Williams",
-     "Esther Povitsky",
-     "Katherine Blanford",
-     "Stephen Furey"
-    ],
-    "link": "https://events.leapevents.com/event/8pm-headliners-2027-january1st-8pm",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Late Night at The Store",
-    "start": "2027-01-01T21:30:00-08:00",
-    "room": "Main Room",
-    "performers": [],
-    "link": "https://events.leapevents.com/event/late-2027-january1st-930pm-mr",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
-    "title": "Tonight at the Improv",
-    "start": "2027-01-01T21:30:00-08:00",
-    "room": "The Main Room",
-    "performers": [
-     "Katherine Blanford",
-     "Rachel Scanlon",
-     "Kirk Fox",
-     "Megan Gailey",
-     "Simon Gibson",
-     "Mike Estime",
-     "Brent Weinbach",
-     "Jay Washington and More TBA"
-    ],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+katherine+blanford%2c+rachel+scanlon%2c+kirk+fox%2c+megan+gailey%2c+simon+gibson%2c+mike+estime%2c+brent+weinbach%2c+jay+washington+and+more+tba/15091533/",
-    "venue": "Hollywood Improv",
-    "neighborhood": "Fairfax",
-    "kind": "comedy",
-    "source": "venue page"
-   },
    {
     "title": "Best of the Store",
     "start": "2027-01-02T19:00:00-08:00",
@@ -376,11 +300,18 @@
     "source": "venue page"
    },
    {
-    "title": "Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA",
+    "title": "Tonight at the Improv",
     "start": "2027-01-04T19:15:00-08:00",
     "room": "The Main Room",
-    "performers": [],
-    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.nikki+glaser%2c+anthony+jeselnik%2c+tiffany+haddish%2c+jay+leno%2c+brian+monarch%2c+heather+pasternak+and+more+tba/15091873/",
+    "performers": [
+     "Nikki Glaser",
+     "Anthony Jeselnik",
+     "Tiffany Haddish",
+     "Jay Leno",
+     "Brian Monarch",
+     "Heather Pasternak and More TBA"
+    ],
+    "link": "https://improv.com/hollywood/event/tonight+at+the+improv+ft.+nikki+glaser%2c+anthony+jeselnik%2c+tiffany+haddish%2c+jay+leno%2c+brian+monarch%2c+heather+pasternak+and+more+tba/15091873/",
     "venue": "Hollywood Improv",
     "neighborhood": "Fairfax",
     "kind": "comedy",
@@ -1454,19 +1385,6 @@
     "source": "venue page"
    },
    {
-    "title": "The Ding Dong Show",
-    "start": "2027-01-11T21:30:00-08:00",
-    "room": "Belly Room",
-    "performers": [
-     "Don Barris"
-    ],
-    "link": "https://events.leapevents.com/event/dds-2027-january11th",
-    "venue": "The Comedy Store",
-    "neighborhood": "West Hollywood",
-    "kind": "comedy",
-    "source": "venue page"
-   },
-   {
     "title": "First Draft Hosted by Frazer Smith",
     "start": "2027-01-11T21:30:00-08:00",
     "room": "Original Room",
@@ -1474,6 +1392,19 @@
      "Frazer Smith"
     ],
     "link": "https://events.leapevents.com/event/pop-ins-2027-january11th-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2027-01-11T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://events.leapevents.com/event/dds-2027-january11th",
     "venue": "The Comedy Store",
     "neighborhood": "West Hollywood",
     "kind": "comedy",
@@ -1793,6 +1724,17 @@
     "link": "https://calendar.elysiantheater.com/shows/someone-always-dies-january-14-2027-795286",
     "venue": "The Elysian",
     "neighborhood": "Elysian Valley",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Horribly Funny",
+    "start": "2027-01-14T20:00:00-08:00",
+    "room": "Main Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/horribly-2027-january14th",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
     "kind": "comedy",
     "source": "venue page"
    },
@@ -3988,55 +3930,130 @@
     "neighborhood": "Elysian Valley",
     "kind": "comedy",
     "source": "venue page"
+   },
+   {
+    "title": "Monday Potluck",
+    "start": "2027-02-01T18:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/mic-2027-february1st-6pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Potluck: Friends & Family",
+    "start": "2027-02-01T19:00:00-08:00",
+    "room": "Original Room",
+    "performers": [],
+    "link": "https://events.leapevents.com/event/potluck-2027-february1st-7pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "Argus Hamilton's Comedy Store Tonight Show",
+    "start": "2027-02-01T19:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Argus Hamilton"
+    ],
+    "link": "https://events.leapevents.com/event/argus-tonight-2027-february",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "New Joke Night",
+    "start": "2027-02-01T19:30:00-08:00",
+    "room": "The Lab",
+    "performers": [
+     "J.F. Harris",
+     "Mike Falzone"
+    ],
+    "link": "https://improv.com/hollywood/event/new+joke+night+ft.+j.f.+harris%2c+mike+falzone+and+more+tba/15058673/",
+    "venue": "Hollywood Improv",
+    "neighborhood": "Fairfax",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "The Ding Dong Show",
+    "start": "2027-02-01T21:30:00-08:00",
+    "room": "Belly Room",
+    "performers": [
+     "Don Barris"
+    ],
+    "link": "https://events.leapevents.com/event/dds-2027-february1st",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
+   },
+   {
+    "title": "First Draft Hosted by Frazer Smith",
+    "start": "2027-02-01T21:30:00-08:00",
+    "room": "Original Room",
+    "performers": [
+     "Frazer Smith"
+    ],
+    "link": "https://events.leapevents.com/event/pop-ins-2027-february1st-930pm",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "kind": "comedy",
+    "source": "venue page"
    }
   ],
   "clubs": {
    "The Comedy Store": {
     "ok": true,
-    "checked": "2027-01-01T08:23:23+00:00",
-    "last_ok": "2027-01-01T08:23:23+00:00",
-    "shows": 144,
-    "on_page": 144,
+    "checked": "2027-01-02T08:23:20+00:00",
+    "last_ok": "2027-01-02T08:23:20+00:00",
+    "shows": 148,
+    "on_page": 171,
     "error": null
    },
    "The Ice House": {
     "ok": true,
-    "checked": "2027-01-01T08:23:24+00:00",
-    "last_ok": "2027-01-01T08:23:24+00:00",
+    "checked": "2027-01-02T08:23:20+00:00",
+    "last_ok": "2027-01-02T08:23:20+00:00",
     "shows": 34,
     "on_page": 157,
     "error": null
    },
    "Hollywood Improv": {
     "ok": true,
-    "checked": "2027-01-01T08:23:24+00:00",
-    "last_ok": "2027-01-01T08:23:24+00:00",
-    "shows": 47,
-    "on_page": 61,
+    "checked": "2027-01-02T08:23:21+00:00",
+    "last_ok": "2027-01-02T08:23:21+00:00",
+    "shows": 46,
+    "on_page": 59,
     "error": null
    },
    "The Upstairs Comedy Club": {
     "ok": true,
-    "checked": "2027-01-01T08:23:24+00:00",
-    "last_ok": "2027-01-01T08:23:24+00:00",
+    "checked": "2027-01-02T08:23:21+00:00",
+    "last_ok": "2027-01-02T08:23:21+00:00",
     "shows": 5,
     "on_page": 14,
     "error": null
    },
    "Dynasty Typewriter": {
     "ok": true,
-    "checked": "2027-01-01T08:23:24+00:00",
-    "last_ok": "2027-01-01T08:23:24+00:00",
+    "checked": "2027-01-02T08:23:21+00:00",
+    "last_ok": "2027-01-02T08:23:21+00:00",
     "shows": 24,
     "on_page": 36,
     "error": null
    },
    "The Elysian": {
     "ok": true,
-    "checked": "2027-01-01T08:23:25+00:00",
-    "last_ok": "2027-01-01T08:23:25+00:00",
-    "shows": 74,
-    "on_page": 144,
+    "checked": "2027-01-02T08:23:21+00:00",
+    "last_ok": "2027-01-02T08:23:21+00:00",
+    "shows": 73,
+    "on_page": 143,
     "error": null
    }
   }

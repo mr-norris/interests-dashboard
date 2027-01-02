@@ -1,206 +1,29 @@
 {
  "source": "live_music",
- "fetched_at": "2027-01-02T01:42:14+00:00",
- "last_attempt_at": "2027-01-02T01:42:14+00:00",
+ "fetched_at": "2027-01-02T08:24:23+00:00",
+ "last_attempt_at": "2027-01-02T08:24:23+00:00",
  "error": null,
  "data": {
   "window_days": 7,
   "ahead_days": 30,
   "picks_window_days": 180,
   "nineteen_hz": {
-   "shows": 23,
-   "fetched_at": "2027-01-01T08:24:06+00:00",
+   "shows": 20,
+   "fetched_at": "2027-01-02T08:24:16+00:00",
    "error": null
   },
   "jambase": {
-   "shows": 162,
-   "fetched_at": "2027-01-01T08:23:38+00:00",
+   "shows": 159,
+   "fetched_at": "2027-01-02T08:23:34+00:00",
    "error": null,
    "usage": {
-    "used": 316,
+    "used": 336,
     "stop_at": 600,
     "period_end": "2027-01-11T08:04:26.360Z",
     "plan": "developer"
    }
   },
   "shows": [
-   {
-    "title": "Free Dance Party w/ DJ Burgers",
-    "venue": "Zebulon",
-    "start": "2027-01-01T00:15:00-08:00",
-    "doors": null,
-    "cover": "free",
-    "performers": [],
-    "link": "https://dice.fm/event/6b05e68e5628a40001f9b36f",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "DJ Jenny LSQ",
-    "venue": "Sid The Cat Auditorium",
-    "start": "2027-01-01T17:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://link.dice.fm/J295d7fe3fc2?utm_source=jambase",
-    "seller": "DICE",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Talib Kweli",
-    "venue": "Blue Note Los Angeles",
-    "start": "2027-01-01T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139563&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Travesura",
-    "venue": "Gold-Diggers",
-    "start": "2027-01-01T19:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [
-     "Blaine Todd"
-    ],
-    "link": "https://app.opendate.io/e/travesura-w-blaine-todd-january-01-2027-821788?utm_source=jambase",
-    "seller": "OpenDate",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Endorphins, Party War, Jet Sonic and DJ Lis Bomb",
-    "venue": "Old Towne Pub",
-    "start": "2027-01-01T20:00:00-08:00",
-    "doors": null,
-    "cover": "$5",
-    "performers": [
-     "Endorphins",
-     "Party War",
-     "Jet Sonic",
-     "DJ Lis Bomb"
-    ],
-    "link": "https://www.instagram.com/oldtownepub",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
-    "venue": "The Regent Theater",
-    "start": "2027-01-01T20:00:00-08:00",
-    "doors": null,
-    "cover": "$13-36",
-    "performers": [],
-    "link": "https://www.ticketmaster.com/event/09006570BFFB88AC",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "Friday Night Karaoke w/ GG",
-    "venue": "The High Low",
-    "start": "2027-01-01T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-01/",
-    "recurring": false,
-    "tracked": [],
-    "kind": "karaoke",
-    "tag": null,
-    "source": "venue page"
-   },
-   {
-    "title": "XII Afterdark: Korex, GEEZUS, OkiTheWizard, Badman Ladi",
-    "venue": "The Airliner",
-    "start": "2027-01-01T21:00:00-08:00",
-    "doors": null,
-    "cover": "free w/rsvp / $11.10-16.65",
-    "performers": [],
-    "link": "https://ra.co/events/2612384",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "19hz"
-   },
-   {
-    "title": "Talib Kweli",
-    "venue": "Blue Note Los Angeles",
-    "start": "2027-01-01T21:30:00-08:00",
-    "doors": null,
-    "cover": null,
-    "tz": null,
-    "performers": [],
-    "link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139573&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "status": null,
-    "source": "jambase"
-   },
-   {
-    "title": "Friday club night",
-    "venue": "The Continental Club",
-    "start": "2027-01-01T22:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
-    "recurring": true,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
-   {
-    "title": "Dark Disco: Hangover Edition",
-    "venue": "Footsie's",
-    "start": "2027-01-01T22:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [
-     "LoveKat",
-     "Milagro",
-     "Nuwes"
-    ],
-    "link": "https://www.instagram.com/footsiesbar",
-    "recurring": false,
-    "tracked": [],
-    "kind": "music",
-    "tag": null,
-    "source": "manual"
-   },
    {
     "title": "Italian Night with Dave De Vita & Violet Mostes",
     "venue": "Visionarium Live Italian",
@@ -1394,7 +1217,8 @@
     "tracked": [],
     "kind": "music",
     "tag": null,
-    "source": "venue page"
+    "source": "venue page",
+    "unconfirmed": true
    },
    {
     "title": "boolymon",
@@ -2570,7 +2394,7 @@
     "venue": "The Airliner",
     "start": "2027-01-15T22:00:00-08:00",
     "doors": null,
-    "cover": "$11.50",
+    "cover": "$11.5",
     "performers": [],
     "link": "https://ra.co/events/2615498",
     "recurring": false,
@@ -5191,6 +5015,62 @@
     "source": "venue page"
    },
    {
+    "title": "Ladle Night",
+    "venue": "Solarc Brewing",
+    "start": "2027-02-01T18:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.instagram.com/solarcbrewing",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "50/50 Salsa & Bachata Night",
+    "venue": "The Continental Club",
+    "start": "2027-02-01T20:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.circa93.com/downtown-las-premiere-entertainment-destination/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "music",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Karaoke",
+    "venue": "Bigfoot Lodge",
+    "start": "2027-02-01T21:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.bigfootlodge.com/",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
+    "title": "Industry Night Karaoke",
+    "venue": "Footsie's",
+    "start": "2027-02-01T22:00:00-08:00",
+    "doors": null,
+    "cover": null,
+    "performers": [],
+    "link": "https://www.instagram.com/footsiesbar",
+    "recurring": true,
+    "tracked": [],
+    "kind": "karaoke",
+    "tag": null,
+    "source": "manual"
+   },
+   {
     "title": "Dwight Yoakam",
     "venue": "The Roxy Theatre, West Hollywood",
     "start": "2027-02-03T20:00:00-08:00",
@@ -5436,9 +5316,30 @@
     "tag": null,
     "status": null,
     "source": "jambase"
+   },
+   {
+    "title": "Marc Ribot",
+    "venue": "Zebulon",
+    "start": "2027-05-06T20:00:00-07:00",
+    "doors": null,
+    "cover": null,
+    "tz": null,
+    "performers": [],
+    "link": "https://link.dice.fm/X7bdedd5f31c?utm_source=jambase",
+    "seller": "DICE",
+    "recurring": false,
+    "tracked": [
+     "Marc Ribot"
+    ],
+    "kind": "music",
+    "tag": null,
+    "status": null,
+    "source": "jambase"
    }
   ],
-  "unconfirmed": [],
+  "unconfirmed": [
+   "Dustin Wong (Permanent Records Roadhouse, 2027-01-09)"
+  ],
   "near_misses": [
    "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)"
   ],

@@ -1,47 +1,14 @@
 {
  "source": "nineteen_hz",
- "fetched_at": "2027-01-01T08:24:06+00:00",
- "last_attempt_at": "2027-01-01T08:24:06+00:00",
+ "fetched_at": "2027-01-02T08:24:16+00:00",
+ "last_attempt_at": "2027-01-02T08:24:16+00:00",
  "error": null,
  "data": {
   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-  "events": 601,
+  "events": 564,
   "recurring_rows": 24,
   "recurring_unread": [],
   "shows": [
-   {
-    "title": "Free Dance Party w/ DJ Burgers",
-    "venue": "Zebulon",
-    "city": "Los Angeles",
-    "start": "2027-01-01T00:15:00-08:00",
-    "cover": "free",
-    "link": "https://dice.fm/event/6b05e68e5628a40001f9b36f",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "Zebulon"
-   },
-   {
-    "title": "Day Ones Ft. Miles Medina, Olea, & B4bylexig1rl",
-    "venue": "The Regent Theater",
-    "city": "Los Angeles",
-    "start": "2027-01-01T20:00:00-08:00",
-    "cover": "$13-36",
-    "link": "https://www.ticketmaster.com/event/09006570BFFB88AC",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Regent Theater"
-   },
-   {
-    "title": "XII Afterdark: Korex, GEEZUS, OkiTheWizard, Badman Ladi",
-    "venue": "The Airliner",
-    "city": "Los Angeles",
-    "start": "2027-01-01T21:00:00-08:00",
-    "cover": "free w/rsvp / $11.10-16.65",
-    "link": "https://ra.co/events/2612384",
-    "tracked": [],
-    "anywhere": false,
-    "at_venue": "The Airliner"
-   },
    {
     "title": "Blade Rave",
     "venue": "1720",
@@ -239,7 +206,7 @@
     "venue": "The Airliner",
     "city": "Los Angeles",
     "start": "2027-01-15T22:00:00-08:00",
-    "cover": "$11.50",
+    "cover": "$11.5",
     "link": "https://ra.co/events/2615498",
     "tracked": [],
     "anywhere": false,
@@ -604,7 +571,7 @@
     "venue": "The Bellwether",
     "city": "Los Angeles",
     "start": "2027-04-22T19:00:00-07:00",
-    "cover": "$48.60",
+    "cover": "$48.6",
     "link": "https://www.ticketmaster.com/klangphonics-the-zest-tour-los-angeles-california-04-22-2027/event/09006564EE132984",
     "tracked": [],
     "anywhere": false,

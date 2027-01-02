@@ -1,7 +1,7 @@
 {
  "source": "restaurants",
- "fetched_at": "2027-01-01T08:23:36+00:00",
- "last_attempt_at": "2027-01-01T08:23:36+00:00",
+ "fetched_at": "2027-01-02T08:23:32+00:00",
+ "last_attempt_at": "2027-01-02T08:23:32+00:00",
  "error": null,
  "data": {
   "stories": [
@@ -336,16 +336,6 @@
      "Los Feliz"
     ],
     "source": "L.A. TACO"
-   },
-   {
-    "title": "This legendary Los Feliz dive could close after 50 years—here’s the latest on its lease situation",
-    "link": "https://www.timeout.com/los-angeles/news/this-legendary-los-feliz-dive-could-close-after-50-yearsheres-the-latest-on-its-lease-situation-110226",
-    "published": "2026-11-02T20:25:00+00:00",
-    "kind": "Feature",
-    "eastside": [
-     "Los Feliz"
-    ],
-    "source": "Time Out"
    }
   ],
   "closings": [],

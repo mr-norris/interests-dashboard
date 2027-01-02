@@ -1,132 +1,10 @@
 {
  "source": "jambase",
- "fetched_at": "2027-01-01T08:23:38+00:00",
- "last_attempt_at": "2027-01-01T08:23:38+00:00",
+ "fetched_at": "2027-01-02T08:23:34+00:00",
+ "last_attempt_at": "2027-01-02T08:23:34+00:00",
  "error": null,
  "data": {
   "events": [
-   {
-    "id": "jambase:17699544",
-    "type": "Concert",
-    "title": "DJ Jenny LSQ",
-    "start": "2027-01-01T17:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Sid The Cat Auditorium",
-    "venue_id": "jambase:14900619",
-    "city": "South Pasadena",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "DJ Jenny LSQ"
-    ],
-    "performer_ids": [
-     "jambase:17699346"
-    ],
-    "headliner_ids": [
-     "jambase:17699346"
-    ],
-    "link": "https://www.jambase.com/show/dj-jenny-lsq-sid-the-cat-auditorium-20270101",
-    "ticket_link": "https://link.dice.fm/J295d7fe3fc2?utm_source=jambase",
-    "seller": "DICE",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17686735",
-    "type": "Concert",
-    "title": "Talib Kweli",
-    "start": "2027-01-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Talib Kweli"
-    ],
-    "performer_ids": [
-     "jambase:41796"
-    ],
-    "headliner_ids": [
-     "jambase:41796"
-    ],
-    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270101",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139563&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17687887",
-    "type": "Concert",
-    "title": "Travesura",
-    "start": "2027-01-01T19:00:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Gold-Diggers",
-    "venue_id": "jambase:4334424",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Travesura",
-     "Blaine Todd"
-    ],
-    "performer_ids": [
-     "jambase:3390537",
-     "jambase:5658121"
-    ],
-    "headliner_ids": [
-     "jambase:3390537"
-    ],
-    "link": "https://www.jambase.com/show/travesura-gold-diggers-20270101",
-    "ticket_link": "https://app.opendate.io/e/travesura-w-blaine-todd-january-01-2027-821788?utm_source=jambase",
-    "seller": "OpenDate",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
-   {
-    "id": "jambase:17686738",
-    "type": "Concert",
-    "title": "Talib Kweli",
-    "start": "2027-01-01T21:30:00-08:00",
-    "doors": null,
-    "tz": "America/Los_Angeles",
-    "status": "scheduled",
-    "venue": "Blue Note Los Angeles",
-    "venue_id": "jambase:14311623",
-    "city": "Los Angeles",
-    "region": "CA",
-    "country": "US",
-    "performers": [
-     "Talib Kweli"
-    ],
-    "performer_ids": [
-     "jambase:41796"
-    ],
-    "headliner_ids": [
-     "jambase:41796"
-    ],
-    "link": "https://www.jambase.com/show/talib-kweli-blue-note-los-angeles-20270101-2",
-    "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ftalib-kweli-feat-javotti-all-blue-note-los-angeles-tickets%2F15139573&utm_medium=affiliate&utm_source=jambase",
-    "seller": "TicketWeb",
-    "why": "venue",
-    "tracked": [],
-    "at_followed_venue": true,
-    "anywhere": false
-   },
    {
     "id": "jambase:17021641",
     "type": "Concert",
@@ -1224,7 +1102,7 @@
     "link": "https://www.jambase.com/show/boolymon-1720-20270109",
     "ticket_link": "https://link.dice.fm/zb0afe6b5f62?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1256,7 +1134,7 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-common-blue-note-los-angeles-tickets%2F15107993&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1288,7 +1166,7 @@
     "link": "https://www.jambase.com/show/the-loved-ones-zebulon-20270109",
     "ticket_link": "https://link.dice.fm/Ndea5ba3d020?utm_source=jambase",
     "seller": "DICE",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1318,7 +1196,7 @@
     "link": "https://www.jambase.com/show/emo-kids-the-troubadour-20270109",
     "ticket_link": "https://www.axs.com/events/1633926/emo-kids-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1348,7 +1226,7 @@
     "link": "https://www.jambase.com/show/herman-dune-gold-diggers-20270109",
     "ticket_link": "https://app.opendate.io/e/herman-dune-january-09-2027-801580?utm_source=jambase",
     "seller": "OpenDate",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1380,7 +1258,7 @@
     "link": "https://www.jambase.com/show/andr%c3%a9-cymone-lodge-room-20270109",
     "ticket_link": "https://www.lodgeroomhlp.com/shows/andre-cymone/",
     "seller": "Ticketing Site",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1410,7 +1288,7 @@
     "link": "https://www.jambase.com/show/tchotchke-the-echo-20270109",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftchotchke-los-angeles-california-01-09-2027%2Fevent%2F09006588AD05827B%3Futm_content%3Dhotevent&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1440,7 +1318,7 @@
     "link": "https://www.jambase.com/show/josh-fawaz-the-fonda-theatre-20270109",
     "ticket_link": "https://www.axs.com/events/1666435/josh-fawaz-tickets?cid=usaffjambase&utm_source=jambase",
     "seller": "AXS",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1470,7 +1348,7 @@
     "link": "https://www.jambase.com/show/judith-hill-regent-theatre-20270109",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fafro-bowie-los-angeles-california-01-09-2027%2Fevent%2F0900656AEC431B34&utm_medium=affiliate&utm_source=jambase",
     "seller": "Ticketmaster",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -1502,7 +1380,7 @@
     "link": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109-2",
     "ticket_link": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-with-common-blue-note-los-angeles-tickets%2F15108003&utm_medium=affiliate&utm_source=jambase",
     "seller": "TicketWeb",
-    "why": "venue-sweep",
+    "why": "venue",
     "tracked": [],
     "at_followed_venue": true,
     "anywhere": false
@@ -5368,13 +5246,45 @@
     ],
     "at_followed_venue": false,
     "anywhere": false
+   },
+   {
+    "id": "jambase:17630975",
+    "type": "Concert",
+    "title": "Marc Ribot",
+    "start": "2027-05-06T20:00:00-07:00",
+    "doors": null,
+    "tz": "America/Los_Angeles",
+    "status": "scheduled",
+    "venue": "Zebulon",
+    "venue_id": "jambase:3408663",
+    "city": "Los Angeles",
+    "region": "CA",
+    "country": "US",
+    "performers": [
+     "Marc Ribot"
+    ],
+    "performer_ids": [
+     "jambase:41813"
+    ],
+    "headliner_ids": [
+     "jambase:41813"
+    ],
+    "link": "https://www.jambase.com/show/marc-ribot-zebulon-20270506",
+    "ticket_link": "https://link.dice.fm/X7bdedd5f31c?utm_source=jambase",
+    "seller": "DICE",
+    "why": "artist",
+    "tracked": [
+     "Marc Ribot"
+    ],
+    "at_followed_venue": true,
+    "anywhere": false
    }
   ],
   "quota": {
-   "used_before_run": 295,
-   "calls_this_run": 21,
+   "used_before_run": 316,
+   "calls_this_run": 20,
    "calls_by_purpose": {
-    "one-time ID lookups": 9,
+    "one-time ID lookups": 8,
     "tracked artists": 5,
     "artists anywhere": 1,
     "title searches": 4,
@@ -5385,7 +5295,7 @@
    "period_start": "2026-12-11T08:04:26.360Z",
    "period_end": "2027-01-11T08:04:26.360Z",
    "plan": "developer",
-   "checked_at": "2027-01-01T08:24:03+00:00"
+   "checked_at": "2027-01-02T08:24:11+00:00"
   },
   "unresolved_artists": [
    "Andrew Callaghan",
@@ -5431,7 +5341,8 @@
    "Santa Ynez": 1,
    "Alpine": 1,
    "Oakland": 1,
-   "Sacramento": 1
+   "Sacramento": 1,
+   "Berkeley": 1
   },
   "near_misses": [
    "Fuzz: Pink Fuzz @ Permanent Records Roadhouse (2027-01-29)"

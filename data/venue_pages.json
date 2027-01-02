@@ -1,21 +1,10 @@
 {
  "source": "venue_pages",
- "fetched_at": "2027-01-01T08:24:03+00:00",
- "last_attempt_at": "2027-01-01T08:24:03+00:00",
+ "fetched_at": "2027-01-02T08:24:12+00:00",
+ "last_attempt_at": "2027-01-02T08:24:12+00:00",
  "error": null,
  "data": {
   "shows": [
-   {
-    "title": "Friday Night Karaoke w/ GG",
-    "start": "2027-01-01T21:00:00-08:00",
-    "doors": null,
-    "cover": null,
-    "performers": [],
-    "link": "https://thehighlowbar.com/event/friday-night-karaoke-w-gg/2027-01-01/",
-    "kind": "karaoke",
-    "venue": "The High Low",
-    "source": "venue page"
-   },
    {
     "title": "Karaoke Night w/ KJ Yonny",
     "start": "2027-01-02T21:00:00-08:00",
@@ -276,7 +265,6 @@
     "performers": [],
     "link": "https://wl.eventim.us/event/dinosaur-improv-w-paul-scheer/711526?afflky=largoatthecoronet",
     "kind": null,
-    "time_assumed": true,
     "venue": "Largo at the Coronet",
     "source": "venue page"
    },
@@ -702,21 +690,21 @@
   "venues": {
    "Permanent Records Roadhouse": {
     "ok": true,
-    "last_ok": "2027-01-01T08:24:03+00:00",
+    "last_ok": "2027-01-02T08:24:13+00:00",
     "shows": 28,
     "on_page": 31,
     "error": null
    },
    "The High Low": {
     "ok": true,
-    "last_ok": "2027-01-01T08:24:05+00:00",
-    "shows": 20,
-    "on_page": 20,
+    "last_ok": "2027-01-02T08:24:14+00:00",
+    "shows": 19,
+    "on_page": 19,
     "error": null
    },
    "Largo at the Coronet": {
     "ok": true,
-    "last_ok": "2027-01-01T08:24:06+00:00",
+    "last_ok": "2027-01-02T08:24:16+00:00",
     "shows": 12,
     "on_page": 12,
     "error": null,
@@ -762,6 +750,10 @@
     "place": "Largo at the Coronet"
    },
    "715705": {
+    "time": "20:00",
+    "place": "Largo at the Coronet"
+   },
+   "711526": {
     "time": "20:00",
     "place": "Largo at the Coronet"
    }
