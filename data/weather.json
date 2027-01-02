@@ -1,77 +1,77 @@
 {
  "source": "weather",
- "fetched_at": "2027-01-02T05:00:43+00:00",
- "last_attempt_at": "2027-01-02T05:00:43+00:00",
+ "fetched_at": "2027-01-02T06:00:28+00:00",
+ "last_attempt_at": "2027-01-02T06:00:28+00:00",
  "error": null,
  "data": {
   "label": "Downtown LA",
   "stale_after_hours": 3,
   "current": {
-   "time": "2027-01-01T21:00:00-08:00",
+   "time": "2027-01-01T22:00:00-08:00",
    "temperature_f": 52.1,
-   "weather_code": 61,
+   "weather_code": 55,
    "is_day": false,
-   "wind_mph": 5.3,
-   "wind_dir": "E"
+   "wind_mph": 0.7,
+   "wind_dir": "WSW"
   },
   "daily": [
    {
     "date": "2027-01-01",
     "weather_code": 81,
     "high_f": 61.9,
-    "low_f": 50.2,
+    "low_f": 51.7,
     "precip_prob": 100
    },
    {
     "date": "2027-01-02",
-    "weather_code": 3,
-    "high_f": 57.1,
+    "weather_code": 53,
+    "high_f": 56.9,
     "low_f": 44.1,
-    "precip_prob": 16
+    "precip_prob": 23
    },
    {
     "date": "2027-01-03",
-    "weather_code": 81,
-    "high_f": 57.6,
+    "weather_code": 51,
+    "high_f": 57.4,
     "low_f": 43.6,
-    "precip_prob": 88
+    "precip_prob": 100
    },
    {
     "date": "2027-01-04",
-    "weather_code": 55,
-    "high_f": 63.9,
-    "low_f": 54.8,
+    "weather_code": 51,
+    "high_f": 64.2,
+    "low_f": 54.9,
     "precip_prob": 81
    },
    {
     "date": "2027-01-05",
     "weather_code": 3,
-    "high_f": 66.1,
-    "low_f": 56.3,
+    "high_f": 66.4,
+    "low_f": 56.5,
     "precip_prob": 14
    },
    {
     "date": "2027-01-06",
-    "weather_code": 0,
-    "high_f": 68.1,
-    "low_f": 57.5,
+    "weather_code": 3,
+    "high_f": 68.7,
+    "low_f": 57.1,
     "precip_prob": 12
    },
    {
     "date": "2027-01-07",
-    "weather_code": 1,
-    "high_f": 69.5,
-    "low_f": 58.1,
+    "weather_code": 2,
+    "high_f": 70.1,
+    "low_f": 58.3,
     "precip_prob": 34
    }
   ],
   "alerts": [
    {
     "event": "Flood Advisory",
-    "headline": "Flood Advisory issued January 1 at 7:01PM PST until January 1 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+    "headline": "Flood Advisory issued January 1 at 9:37PM PST until January 2 at 12:00AM PST by NWS Los Angeles/Oxnard CA",
     "severity": "Minor",
-    "onset": "2027-01-01T19:01:00-08:00",
-    "ends": "2027-01-01T22:00:00-08:00"
+    "onset": "2027-01-01T21:37:00-08:00",
+    "ends": "2027-01-02T00:00:00-08:00"
    },
    {
     "event": "Flood Watch",
