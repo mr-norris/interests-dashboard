@@ -10,6 +10,12 @@ How to read it:
 
 ## Changes since the split
 
+- **January 1, 2027, eight artists added to My Picks (the owner's request; 119 entries):** Nicolas Jaar, Jeff Parker, Marc Ribot, Nels Cline, Dinosaur Jr., Melvins, Caribou and Daphni. He picked them from a list of acts connected to ones already tracked, which Claude drew up from general knowledge at his asking.
+  - **Names that others share, pinned by ID:** Jeff Parker (eight in MusicBrainz; the Tortoise guitarist, based in Los Angeles), Melvins (a Tokyo band spells it MELViNS) and Caribou (four; Dan Snaith's act). Which was meant was clear from the list he picked from. A title-only listing can't tell one Jeff Parker from another.
+  - **Caribou and Daphni are two entries** (the owner wrote "Caribou / Daphni"): the same person under two names, which JamBase lists apart.
+  - **Billed names added:** Nels Cline's own groups (the Singers, the 4), Marc Ribot's Ceramic Dog and his trio, Jeff Parker's ETA IVtet and New Breed. Wilco is not tracked.
+  - **Cost:** one or two JamBase calls for each, once, on the next nightly run; the daily count stays at five batches of artists.
+
 - **January 1, 2027, ticket prices are off the page (the owner: never list ticket prices in any category):** rows in Movies, Comedy, My Picks, Live Music and Before/After Dinner no longer show a cover or ticket price. Until then a show with a cover read "Cover $20" (or a range, from 19hz.info, Eventbrite and hand entries).
   - **Kept:** a free show still says "Free" (or "Free w/RSVP") when its cover names no amount; decided while building, and the owner confirmed it the same day ("Keep Free"). Also kept, not put to him as a question: the price levels on restaurant, bar and quick-bite cards stay, as they are not ticket prices, and so does a dollar figure in a show's own title.
   - **How:** one line where every list's rows are drawn (`isFree` in `assets/app.js`). The jobs and data files are unchanged and still carry `cover`.
