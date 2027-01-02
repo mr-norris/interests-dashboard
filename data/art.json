@@ -1,7 +1,7 @@
 {
  "source": "art",
- "fetched_at": "2027-01-02T17:40:08+00:00",
- "last_attempt_at": "2027-01-02T17:40:08+00:00",
+ "fetched_at": "2027-01-02T17:41:07+00:00",
+ "last_attempt_at": "2027-01-02T17:41:07+00:00",
  "error": null,
  "data": {
   "galleries": [
@@ -748,20 +748,6 @@
     "picks": []
    },
    {
-    "title": "Beautiful Mutants",
-    "gallery": "MutMuz Gallery",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2026-12-04",
-    "time": "18:00",
-    "ends": "2027-01-09",
-    "kind": "opening",
-    "favorite": false,
-    "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-01: date on MutMuz official events page; 6-10pm reception on the gallery flyer. Closing reception January 9, 2027, 6-9pm, verified on the events page 2026-12-09.",
-    "picks": []
-   },
-   {
     "title": "Two Landscapes, Two Worlds",
     "gallery": "Shatto Gallery",
     "neighborhood": "Koreatown",
@@ -871,20 +857,6 @@
     "favorite": false,
     "link": "https://www.wonzimer.com/events",
     "note": "Verified 2026-12-31 on Wonzimer's own calendar: solo exhibition by Brian Randolph, opening reception January 8, 2027, 7 to 10 PM at 341 S Avenue 17; on view January 8 to February 5, 2027.",
-    "picks": []
-   },
-   {
-    "title": "Beautiful Mutants Closing Reception",
-    "gallery": "MutMuz Gallery",
-    "neighborhood": "Downtown LA",
-    "hood": "Downtown LA",
-    "date": "2027-01-09",
-    "time": "18:00",
-    "ends": null,
-    "kind": "event",
-    "favorite": false,
-    "link": "https://www.mutmuzgallery.com/events",
-    "note": "Verified 2026-12-09 on MutMuz official events page: closing reception January 9, 6-9pm.",
     "picks": []
    },
    {
